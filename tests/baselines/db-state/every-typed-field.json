@@ -1,0 +1,7305 @@
+{
+ "baseline": "every-typed-field",
+ "project": "Every Typed Field",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BELIEF_FROST_SPIRIT": [
+   "Beliefs.ShortDescription@BELIEF_FROST_SPIRIT"
+  ],
+  "TXT_KEY_BELIEF_FROST_SPIRIT_HELP": [
+   "(under TXT_KEY_BELIEF_FROST_SPIRIT)",
+   "Beliefs.Description@BELIEF_FROST_SPIRIT"
+  ],
+  "TXT_KEY_BUILDING_ICE_HALL": [
+   "BuildingClasses.Description@BUILDINGCLASS_ICE_HALL",
+   "Buildings.Description@BUILDING_ICE_HALL"
+  ],
+  "TXT_KEY_BUILDING_ICE_HALL_HELP": [
+   "(under TXT_KEY_BUILDING_ICE_HALL)",
+   "Buildings.Help@BUILDING_ICE_HALL"
+  ],
+  "TXT_KEY_BUILDING_ICE_HALL_PEDIA": [
+   "(under TXT_KEY_BUILDING_ICE_HALL)",
+   "Buildings.Civilopedia@BUILDING_ICE_HALL"
+  ],
+  "TXT_KEY_BUILDING_ICE_HALL_QUOTE": [
+   "(under TXT_KEY_BUILDING_ICE_HALL)",
+   "Buildings.Quote@BUILDING_ICE_HALL"
+  ],
+  "TXT_KEY_BUILDING_ICE_HALL_STRATEGY": [
+   "(under TXT_KEY_BUILDING_ICE_HALL)",
+   "Buildings.Strategy@BUILDING_ICE_HALL"
+  ],
+  "TXT_KEY_BUILD_ICE_WELL": [
+   "Builds.Description@BUILD_ICE_WELL"
+  ],
+  "TXT_KEY_BUILD_ICE_WELL_HELP": [
+   "(under TXT_KEY_BUILD_ICE_WELL)",
+   "Builds.Help@BUILD_ICE_WELL"
+  ],
+  "TXT_KEY_BUILD_SNOW_MILL": [
+   "Builds.Description@BUILD_SNOW_MILL"
+  ],
+  "TXT_KEY_BUILD_SNOW_MILL_HELP": [
+   "(under TXT_KEY_BUILD_SNOW_MILL)",
+   "Builds.Help@BUILD_SNOW_MILL"
+  ],
+  "TXT_KEY_CITY_NAME_HYPERBOREA_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_HYPERBOREA"
+  ],
+  "TXT_KEY_CITY_NAME_HYPERBOREA_1": [
+   "Civilization_CityNames.CityName@CIVILIZATION_HYPERBOREA"
+  ],
+  "TXT_KEY_CITY_NAME_HYPERBOREA_2": [
+   "Civilization_CityNames.CityName@CIVILIZATION_HYPERBOREA"
+  ],
+  "TXT_KEY_CIV5_5CAM_HYPERBOREA": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_HYPERBOREA"
+  ],
+  "TXT_KEY_CIV5_5CAM_HYPERBOREA_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_HYPERBOREA)"
+  ],
+  "TXT_KEY_CIV5_5CAM_HYPERBOREA_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_HYPERBOREA)"
+  ],
+  "TXT_KEY_CIVILIZATION_HYPERBOREA_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILIZATION_HYPERBOREA_DESC": [
+   "Civilizations.Description@CIVILIZATION_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILIZATION_HYPERBOREA_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILIZATION_HYPERBOREA_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS": [
+   "Leaders.CivilopediaTag@LEADER_BOREAS"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_BOREAS)",
+   "Leaders.Civilopedia@LEADER_BOREAS"
+  ],
+  "TXT_KEY_CONCEPT_FROST_LORE_TEXT": [
+   "Concepts.Summary@CONCEPT_FROST_LORE"
+  ],
+  "TXT_KEY_CONCEPT_FROST_LORE_TITLE": [
+   "Concepts.Description@CONCEPT_FROST_LORE",
+   "Concepts.Topic@CONCEPT_FROST_LORE"
+  ],
+  "TXT_KEY_CONCEPT_THAW_LORE_TEXT": [
+   "Concepts.Summary@CONCEPT_THAW_LORE"
+  ],
+  "TXT_KEY_CONCEPT_THAW_LORE_TITLE": [
+   "Concepts.Description@CONCEPT_THAW_LORE",
+   "Concepts.Topic@CONCEPT_THAW_LORE"
+  ],
+  "TXT_KEY_ERA_FROST_ERA": [
+   "Eras.Description@ERA_FROST_ERA"
+  ],
+  "TXT_KEY_ERA_FROST_ERA_ABBREV": [
+   "(under TXT_KEY_ERA_FROST_ERA)",
+   "Eras.Abbreviation@ERA_FROST_ERA"
+  ],
+  "TXT_KEY_ERA_FROST_ERA_SHORT": [
+   "(under TXT_KEY_ERA_FROST_ERA)",
+   "Eras.ShortDescription@ERA_FROST_ERA"
+  ],
+  "TXT_KEY_ERA_FROST_ERA_STRATEGY": [
+   "(under TXT_KEY_ERA_FROST_ERA)",
+   "Eras.Strategy@ERA_FROST_ERA"
+  ],
+  "TXT_KEY_ERA_THAW_ERA": [
+   "Eras.Description@ERA_THAW_ERA"
+  ],
+  "TXT_KEY_ERA_THAW_ERA_ABBREV": [
+   "(under TXT_KEY_ERA_THAW_ERA)",
+   "Eras.Abbreviation@ERA_THAW_ERA"
+  ],
+  "TXT_KEY_ERA_THAW_ERA_SHORT": [
+   "(under TXT_KEY_ERA_THAW_ERA)",
+   "Eras.ShortDescription@ERA_THAW_ERA"
+  ],
+  "TXT_KEY_ERA_THAW_ERA_STRATEGY": [
+   "(under TXT_KEY_ERA_THAW_ERA)",
+   "Eras.Strategy@ERA_THAW_ERA"
+  ],
+  "TXT_KEY_GAMESPEED_GLACIAL": [
+   "GameSpeeds.Description@GAMESPEED_GLACIAL"
+  ],
+  "TXT_KEY_GAMESPEED_GLACIAL_HELP": [
+   "(under TXT_KEY_GAMESPEED_GLACIAL)",
+   "GameSpeeds.Help@GAMESPEED_GLACIAL"
+  ],
+  "TXT_KEY_HANDICAP_BLIZZARD": [
+   "HandicapInfos.Description@HANDICAP_BLIZZARD"
+  ],
+  "TXT_KEY_HANDICAP_BLIZZARD_HELP": [
+   "(under TXT_KEY_HANDICAP_BLIZZARD)",
+   "HandicapInfos.Help@HANDICAP_BLIZZARD"
+  ],
+  "TXT_KEY_IMPROVEMENT_ICE_WELL": [
+   "Improvements.Description@IMPROVEMENT_ICE_WELL"
+  ],
+  "TXT_KEY_IMPROVEMENT_ICE_WELL_HELP": [
+   "(under TXT_KEY_IMPROVEMENT_ICE_WELL)",
+   "Improvements.Help@IMPROVEMENT_ICE_WELL"
+  ],
+  "TXT_KEY_IMPROVEMENT_ICE_WELL_PEDIA": [
+   "(under TXT_KEY_IMPROVEMENT_ICE_WELL)",
+   "Improvements.Civilopedia@IMPROVEMENT_ICE_WELL"
+  ],
+  "TXT_KEY_IMPROVEMENT_SNOW_MILL": [
+   "Improvements.Description@IMPROVEMENT_SNOW_MILL"
+  ],
+  "TXT_KEY_IMPROVEMENT_SNOW_MILL_HELP": [
+   "(under TXT_KEY_IMPROVEMENT_SNOW_MILL)",
+   "Improvements.Help@IMPROVEMENT_SNOW_MILL"
+  ],
+  "TXT_KEY_IMPROVEMENT_SNOW_MILL_PEDIA": [
+   "(under TXT_KEY_IMPROVEMENT_SNOW_MILL)",
+   "Improvements.Civilopedia@IMPROVEMENT_SNOW_MILL"
+  ],
+  "TXT_KEY_LEADER_BOREAS": [
+   "Leaders.Description@LEADER_BOREAS"
+  ],
+  "TXT_KEY_LEAGUE_NAME_CITY_ASSEMBLY_SESSION_NUMBER": [
+   "LeagueNames.NameKey@LEAGUE_NAME_CITY_ASSEMBLY_SESSION_NUMBER"
+  ],
+  "TXT_KEY_LEAGUE_PROJECT_SPACE_ELEVATOR": [
+   "LeagueProjects.Description@LEAGUE_PROJECT_SPACE_ELEVATOR",
+   "Processes.Description@LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS",
+   "Resolutions.Description@RESOLUTION_LEAGUE_PROJECT_SPACE_ELEVATOR"
+  ],
+  "TXT_KEY_LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS_HELP": [
+   "(under TXT_KEY_LEAGUE_PROJECT_SPACE_ELEVATOR)",
+   "Processes.Help@LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS",
+   "Processes.Strategy@LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS"
+  ],
+  "TXT_KEY_LEAGUE_PROJECT_SPACE_ELEVATOR_HELP": [
+   "(under TXT_KEY_LEAGUE_PROJECT_SPACE_ELEVATOR)",
+   "LeagueProjects.Help@LEAGUE_PROJECT_SPACE_ELEVATOR"
+  ],
+  "TXT_KEY_LEAGUE_REWARD_TOURIST_BOOM": [
+   "LeagueProjectRewards.Description@LEAGUE_REWARD_TOURIST_BOOM"
+  ],
+  "TXT_KEY_LEAGUE_REWARD_TOURIST_BOOM_HELP": [
+   "(under TXT_KEY_LEAGUE_REWARD_TOURIST_BOOM)",
+   "LeagueProjectRewards.Help@LEAGUE_REWARD_TOURIST_BOOM"
+  ],
+  "TXT_KEY_LEAGUE_SPECIAL_SESSION_LATE_SESSION": [
+   "LeagueSpecialSessions.Description@LEAGUE_SPECIAL_SESSION_LATE_SESSION"
+  ],
+  "TXT_KEY_LEAGUE_SPECIAL_SESSION_LATE_SESSION_HELP": [
+   "(under TXT_KEY_LEAGUE_SPECIAL_SESSION_LATE_SESSION)",
+   "LeagueSpecialSessions.Help@LEAGUE_SPECIAL_SESSION_LATE_SESSION"
+  ],
+  "TXT_KEY_MINOR_CIV_THULE_PORT": [
+   "MinorCivilizations.Description@MINOR_CIV_THULE_PORT",
+   "MinorCivilizations.ShortDescription@MINOR_CIV_THULE_PORT"
+  ],
+  "TXT_KEY_MINOR_CIV_THULE_PORT_ADJ": [
+   "(under TXT_KEY_MINOR_CIV_THULE_PORT)",
+   "MinorCivilizations.Adjective@MINOR_CIV_THULE_PORT"
+  ],
+  "TXT_KEY_MINOR_CIV_THULE_PORT_CITYNAME__1": [
+   "(under TXT_KEY_MINOR_CIV_THULE_PORT)",
+   "MinorCivilization_CityNames.CityName@MINOR_CIV_THULE_PORT"
+  ],
+  "TXT_KEY_MINOR_CIV_THULE_PORT_CITYNAME__2": [
+   "(under TXT_KEY_MINOR_CIV_THULE_PORT)",
+   "MinorCivilization_CityNames.CityName@MINOR_CIV_THULE_PORT"
+  ],
+  "TXT_KEY_MINOR_CIV_THULE_PORT_PEDIA": [
+   "(under TXT_KEY_MINOR_CIV_THULE_PORT)",
+   "MinorCivilizations.Civilopedia@MINOR_CIV_THULE_PORT"
+  ],
+  "TXT_KEY_POLICY_FROST_LAW": [
+   "Policies.Description@POLICY_FROST_LAW"
+  ],
+  "TXT_KEY_POLICY_FROST_LAW_HELP": [
+   "(under TXT_KEY_POLICY_FROST_LAW)",
+   "Policies.Help@POLICY_FROST_LAW"
+  ],
+  "TXT_KEY_POLICY_FROST_LAW_PEDIA": [
+   "(under TXT_KEY_POLICY_FROST_LAW)",
+   "Policies.Civilopedia@POLICY_FROST_LAW"
+  ],
+  "TXT_KEY_POLICY_FROST_LAW_STRATEGY": [
+   "(under TXT_KEY_POLICY_FROST_LAW)",
+   "Policies.Strategy@POLICY_FROST_LAW"
+  ],
+  "TXT_KEY_PROCESS_FROST_FOCUS": [
+   "Processes.Description@PROCESS_FROST_FOCUS"
+  ],
+  "TXT_KEY_PROCESS_FROST_FOCUS_HELP": [
+   "(under TXT_KEY_PROCESS_FROST_FOCUS)",
+   "Processes.Help@PROCESS_FROST_FOCUS"
+  ],
+  "TXT_KEY_PROCESS_FROST_FOCUS_STRATEGY": [
+   "(under TXT_KEY_PROCESS_FROST_FOCUS)",
+   "Processes.Strategy@PROCESS_FROST_FOCUS"
+  ],
+  "TXT_KEY_PROJECT_ICE_DOME": [
+   "Projects.Description@PROJECT_ICE_DOME"
+  ],
+  "TXT_KEY_PROJECT_ICE_DOME_HELP": [
+   "(under TXT_KEY_PROJECT_ICE_DOME)",
+   "Projects.Help@PROJECT_ICE_DOME"
+  ],
+  "TXT_KEY_PROJECT_ICE_DOME_PEDIA": [
+   "(under TXT_KEY_PROJECT_ICE_DOME)",
+   "Projects.Civilopedia@PROJECT_ICE_DOME"
+  ],
+  "TXT_KEY_PROJECT_ICE_DOME_STRATEGY": [
+   "(under TXT_KEY_PROJECT_ICE_DOME)",
+   "Projects.Strategy@PROJECT_ICE_DOME"
+  ],
+  "TXT_KEY_PROMOTION_SNOW_WALKER": [
+   "UnitPromotions.Description@PROMOTION_SNOW_WALKER",
+   "UnitPromotions.PediaEntry@PROMOTION_SNOW_WALKER"
+  ],
+  "TXT_KEY_PROMOTION_SNOW_WALKER_HELP": [
+   "(under TXT_KEY_PROMOTION_SNOW_WALKER)",
+   "UnitPromotions.Help@PROMOTION_SNOW_WALKER"
+  ],
+  "TXT_KEY_RESOLUTION_LEAGUE_PROJECT_SPACE_ELEVATOR_HELP": [
+   "Resolutions.Help@RESOLUTION_LEAGUE_PROJECT_SPACE_ELEVATOR"
+  ],
+  "TXT_KEY_RESOLUTION_LUXURY_TARIFF": [
+   "Resolutions.Description@RESOLUTION_LUXURY_TARIFF"
+  ],
+  "TXT_KEY_RESOLUTION_LUXURY_TARIFF_HELP": [
+   "(under TXT_KEY_RESOLUTION_LUXURY_TARIFF)",
+   "Resolutions.Help@RESOLUTION_LUXURY_TARIFF"
+  ],
+  "TXT_KEY_RESOURCE_ICE_CRYSTAL": [
+   "Resources.Description@RESOURCE_ICE_CRYSTAL"
+  ],
+  "TXT_KEY_RESOURCE_ICE_CRYSTAL_HELP": [
+   "(under TXT_KEY_RESOURCE_ICE_CRYSTAL)",
+   "Resources.Help@RESOURCE_ICE_CRYSTAL"
+  ],
+  "TXT_KEY_RESOURCE_ICE_CRYSTAL_PEDIA": [
+   "(under TXT_KEY_RESOURCE_ICE_CRYSTAL)",
+   "Resources.Civilopedia@RESOURCE_ICE_CRYSTAL"
+  ],
+  "TXT_KEY_SMALLAWARD_GREAT_CITY": [
+   "SmallAwards.Description@SMALLAWARD_GREAT_CITY"
+  ],
+  "TXT_KEY_SMALLAWARD_GREAT_CITY_NOTIFICATION": [
+   "(under TXT_KEY_SMALLAWARD_GREAT_CITY)",
+   "SmallAwards.Notification@SMALLAWARD_GREAT_CITY"
+  ],
+  "TXT_KEY_SMALLAWARD_GREAT_CITY_TEAM_NOTIFICATION": [
+   "(under TXT_KEY_SMALLAWARD_GREAT_CITY)",
+   "SmallAwards.TeamNotification@SMALLAWARD_GREAT_CITY"
+  ],
+  "TXT_KEY_SPY_NAME_HYPERBOREA_0": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_HYPERBOREA"
+  ],
+  "TXT_KEY_SPY_NAME_HYPERBOREA_1": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_HYPERBOREA"
+  ],
+  "TXT_KEY_TECH_ICE_LORE_DESC": [
+   "Technologies.Civilopedia@TECH_ICE_LORE"
+  ],
+  "TXT_KEY_TECH_ICE_LORE_HELP": [
+   "Technologies.Help@TECH_ICE_LORE"
+  ],
+  "TXT_KEY_TECH_ICE_LORE_QUOTE": [
+   "Technologies.Quote@TECH_ICE_LORE"
+  ],
+  "TXT_KEY_TECH_ICE_LORE_TITLE": [
+   "Technologies.Description@TECH_ICE_LORE"
+  ],
+  "TXT_KEY_TRAIT_NORTH_WIND": [
+   "Traits.Description@TRAIT_NORTH_WIND"
+  ],
+  "TXT_KEY_TRAIT_NORTH_WIND_SHORT": [
+   "(under TXT_KEY_TRAIT_NORTH_WIND)",
+   "Traits.ShortDescription@TRAIT_NORTH_WIND"
+  ],
+  "TXT_KEY_UNIT_FROST_ARCHER": [
+   "Units.Description@UNIT_FROST_ARCHER"
+  ],
+  "TXT_KEY_UNIT_FROST_ARCHER_HELP": [
+   "(under TXT_KEY_UNIT_FROST_ARCHER)",
+   "Units.Help@UNIT_FROST_ARCHER"
+  ],
+  "TXT_KEY_UNIT_FROST_ARCHER_PEDIA": [
+   "(under TXT_KEY_UNIT_FROST_ARCHER)",
+   "Units.Civilopedia@UNIT_FROST_ARCHER"
+  ],
+  "TXT_KEY_UNIT_FROST_ARCHER_STRATEGY": [
+   "(under TXT_KEY_UNIT_FROST_ARCHER)",
+   "Units.Strategy@UNIT_FROST_ARCHER"
+  ],
+  "TXT_KEY_UNIT_FROST_ARCHER_UNIQUENAME__1": [
+   "(under TXT_KEY_UNIT_FROST_ARCHER)",
+   "Unit_UniqueNames.UniqueName@UNIT_FROST_ARCHER"
+  ],
+  "TXT_KEY_UNIT_FROST_ARCHER_UNIQUENAME__2": [
+   "(under TXT_KEY_UNIT_FROST_ARCHER)",
+   "Unit_UniqueNames.UniqueName@UNIT_FROST_ARCHER"
+  ],
+  "TXT_KEY_UNIT_ICE_RUNNER": [
+   "UnitClasses.Description@UNITCLASS_ICE_RUNNER",
+   "Units.Description@UNIT_ICE_RUNNER"
+  ],
+  "TXT_KEY_UNIT_ICE_RUNNER_HELP": [
+   "(under TXT_KEY_UNIT_ICE_RUNNER)",
+   "Units.Help@UNIT_ICE_RUNNER"
+  ],
+  "TXT_KEY_UNIT_ICE_RUNNER_PEDIA": [
+   "(under TXT_KEY_UNIT_ICE_RUNNER)",
+   "Units.Civilopedia@UNIT_ICE_RUNNER"
+  ],
+  "TXT_KEY_UNIT_ICE_RUNNER_STRATEGY": [
+   "(under TXT_KEY_UNIT_ICE_RUNNER)",
+   "Units.Strategy@UNIT_ICE_RUNNER"
+  ],
+  "TXT_KEY_VICTORY_CULTURAL_ASCENDANCY": [
+   "Victories.Description@VICTORY_CULTURAL_ASCENDANCY"
+  ],
+  "TXT_KEY_VICTORY_CULTURAL_ASCENDANCY_STATEMENT": [
+   "(under TXT_KEY_VICTORY_CULTURAL_ASCENDANCY)",
+   "Victories.VictoryStatement@VICTORY_CULTURAL_ASCENDANCY"
+  ]
+ },
+ "tables": {
+  "Audio_2DSounds": {
+   "added": [
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_BOREAS_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_CATHERINE_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_BOREAS_WAR",
+     "SoundID": "SND_LEADER_MUSIC_CATHERINE_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    }
+   ]
+  },
+  "Beliefs": {
+   "added": [
+    {
+     "Type": "BELIEF_FROST_SPIRIT",
+     "Description": "«Winter faith.»",
+     "ShortDescription": "«Frost Spirit»",
+     "Pantheon": 1,
+     "Founder": 0,
+     "Follower": 0,
+     "Enhancer": 0,
+     "Reformation": 0,
+     "RequiresPeace": 0,
+     "ConvertsBarbarians": 0,
+     "FaithPurchaseAllGreatPeople": 0,
+     "MinPopulation": 0,
+     "MinFollowers": 0,
+     "MaxDistance": 0,
+     "CityGrowthModifier": 0,
+     "FaithFromKills": 0,
+     "FaithFromDyingUnits": 0,
+     "RiverHappiness": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerFollowingCity": 0,
+     "HappinessPerXPeacefulForeignFollowers": 0,
+     "PlotCultureCostModifier": 0,
+     "CityRangeStrikeModifier": 0,
+     "CombatModifierEnemyCities": 0,
+     "CombatModifierFriendlyCities": 0,
+     "FriendlyHealChange": 0,
+     "CityStateFriendshipModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "WonderProductionModifier": 0,
+     "PlayerHappiness": 0,
+     "PlayerCultureModifier": 0,
+     "GoldPerFollowingCity": 0,
+     "GoldPerXFollowers": 0,
+     "GoldPerFirstCityConversion": 0,
+     "SciencePerOtherReligionFollower": 0,
+     "SpreadDistanceModifier": 0,
+     "SpreadStrengthModifier": 0,
+     "ProphetStrengthModifier": 0,
+     "ProphetCostModifier": 0,
+     "MissionaryStrengthModifier": 0,
+     "MissionaryCostModifier": 0,
+     "FriendlyCityStateSpreadModifier": 0,
+     "GreatPersonExpendedFaith": 0,
+     "CityStateMinimumInfluence": 0,
+     "CityStateInfluenceModifier": 0,
+     "OtherReligionPressureErosion": 0,
+     "SpyPressure": 0,
+     "InquisitorPressureRetention": 0,
+     "FaithBuildingTourism": 0
+    }
+   ]
+  },
+  "BuildFeatures": {
+   "added": [
+    {
+     "BuildType": "BUILD_ICE_WELL",
+     "FeatureType": "FEATURE_JUNGLE",
+     "PrereqTech": "TECH_BRONZE_WORKING",
+     "Time": 700,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_ICE_WELL",
+     "FeatureType": "FEATURE_MARSH",
+     "PrereqTech": "TECH_MASONRY",
+     "Time": 600,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_SNOW_MILL",
+     "FeatureType": "FEATURE_FOREST",
+     "PrereqTech": "TECH_MINING",
+     "Time": 400,
+     "Production": 20,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_SNOW_MILL",
+     "FeatureType": "FEATURE_JUNGLE",
+     "PrereqTech": "TECH_BRONZE_WORKING",
+     "Time": 700,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_SNOW_MILL",
+     "FeatureType": "FEATURE_MARSH",
+     "PrereqTech": "TECH_MASONRY",
+     "Time": 600,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    }
+   ]
+  },
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_ICE_HALL",
+     "Description": "«Ice Hall»",
+     "DefaultBuilding": "BUILDING_ICE_HALL",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": 1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0,
+     "FixtureReward": 1
+    }
+   ]
+  },
+  "Building_ClassesNeededInCity": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "BuildingClassType": "BUILDINGCLASS_BARRACKS"
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 7
+    },
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 4
+    },
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 35
+    },
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 10
+    },
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 20
+    }
+   ]
+  },
+  "Building_FreeUnits": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "UnitType": "UNIT_SCOUT",
+     "NumUnits": 1
+    }
+   ]
+  },
+  "Building_LocalResourceOrs": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "ResourceType": "RESOURCE_HORSE"
+    },
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "ResourceType": "RESOURCE_IRON"
+    }
+   ]
+  },
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "ResourceType": "RESOURCE_IRON",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_SeaPlotYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_SpecialistYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "SpecialistType": "SPECIALIST_ARTIST",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_TechEnhancedYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_TerrainYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "TerrainType": "TERRAIN_SNOW",
+     "YieldType": "YIELD_FAITH",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_YieldModifiers": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ICE_HALL",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 10
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_ICE_HALL",
+     "Description": "«Ice Hall»",
+     "Civilopedia": "«Halls carved from ice.»",
+     "Strategy": "«Build it on a river.»",
+     "Help": "«A hall of ice.»",
+     "Quote": "«\"Cold endures.\" - Boreas»",
+     "GoldMaintenance": 2,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 1,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 1,
+     "NukeImmune": 1,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 150,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 30,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 0,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 1,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_ICE_HALL",
+     "ArtDefineTag": "ART_DEF_BUILDING_HEROIC_EPIC",
+     "EnhancedYieldTech": "TECH_ACOUSTICS",
+     "TechEnhancedTourism": 0,
+     "FreeBuilding": "BUILDINGCLASS_WALLS",
+     "TrainedFreePromotion": "PROMOTION_MORALE",
+     "PrereqTech": "TECH_PHILOSOPHY",
+     "SpecialistType": "SPECIALIST_ARTIST",
+     "SpecialistCount": 1,
+     "GreatWorkSlotType": "GREAT_WORK_SLOT_LITERATURE",
+     "GreatWorkCount": 1,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 0,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "ATLAS_BUILDING_ICE_HALL",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ]
+  },
+  "Builds": {
+   "added": [
+    {
+     "Type": "BUILD_ICE_WELL",
+     "Description": "«Build Ice Well»",
+     "Help": "«Water from ice.»",
+     "DisabledHelp": "",
+     "Recommendation": "",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 96,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Time": 500,
+     "Cost": 30,
+     "CostIncreasePerImprovement": 5,
+     "Kill": 0,
+     "Repair": 0,
+     "RemoveRoute": 0,
+     "Water": 0,
+     "CanBeEmbarked": 1,
+     "PrereqTech": "TECH_MINING",
+     "ImprovementType": "IMPROVEMENT_ICE_WELL",
+     "EntityEvent": "ENTITY_EVENT_BUILD",
+     "IconIndex": 0,
+     "IconAtlas": "ATLAS_IMPROVEMENT_ICE_WELL",
+     "ShowInPedia": 1,
+     "ShowInTechTree": 1
+    },
+    {
+     "Type": "BUILD_SNOW_MILL",
+     "Description": "«Build Snow Mill»",
+     "Help": "«Build a Snow Mill.»",
+     "DisabledHelp": "",
+     "Recommendation": "",
+     "HotKey": "KB_J",
+     "HotKeyAlt": "KB_NUMPAD7",
+     "HotKeyPriority": 1,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 99,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 1,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 1,
+     "Time": 700,
+     "Cost": 0,
+     "CostIncreasePerImprovement": 0,
+     "Kill": 0,
+     "Repair": 0,
+     "RemoveRoute": 0,
+     "Water": 0,
+     "CanBeEmbarked": 0,
+     "ImprovementType": "IMPROVEMENT_SNOW_MILL",
+     "EntityEvent": "ENTITY_EVENT_BUILD",
+     "IconIndex": 21,
+     "IconAtlas": "UNIT_ACTION_ATLAS",
+     "ShowInPedia": 1,
+     "ShowInTechTree": 1
+    }
+   ],
+   "idOrder": [
+    "BUILD_ICE_WELL",
+    "BUILD_SNOW_MILL"
+   ]
+  },
+  "Civilization_CityNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "CityName": "«Borea»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "CityName": "«Thule»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "CityName": "«Ultima»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_HYPERBOREA": [
+     "«Thule»",
+     "«Ultima»",
+     "«Borea»"
+    ]
+   }
+  },
+  "Civilization_FreeBuildingClasses": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    }
+   ]
+  },
+  "Civilization_FreeTechs": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "TechType": "TECH_AGRICULTURE"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "TechType": "TECH_MINING"
+    }
+   ]
+  },
+  "Civilization_FreeUnits": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    }
+   ]
+  },
+  "Civilization_Leaders": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "LeaderheadType": "LEADER_BOREAS"
+    }
+   ]
+  },
+  "Civilization_Religions": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "ReligionType": "RELIGION_TAOISM"
+    }
+   ]
+  },
+  "Civilization_SpyNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "SpyName": "«Aquilo»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "SpyName": "«Skadi»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_HYPERBOREA": [
+     "«Aquilo»",
+     "«Skadi»"
+    ]
+   }
+  },
+  "Civilization_Start_Along_River": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "StartAlongRiver": 1
+    }
+   ]
+  },
+  "Civilization_Start_Region_Avoid": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "RegionType": "REGION_JUNGLE"
+    }
+   ]
+  },
+  "Civilization_Start_Region_Priority": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "RegionType": "REGION_TUNDRA"
+    }
+   ]
+  },
+  "Civilization_UnitClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HYPERBOREA",
+     "UnitClassType": "UNITCLASS_COMPOSITE_BOWMAN",
+     "UnitType": "UNIT_FROST_ARCHER"
+    }
+   ]
+  },
+  "Civilizations": {
+   "added": [
+    {
+     "Type": "CIVILIZATION_HYPERBOREA",
+     "Description": "«Hyperborean Realm»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=A land past the north wind.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«Hyperborea»",
+     "Adjective": "«Hyperborean»",
+     "DefaultPlayerColor": "PLAYERCOLOR_HYPERBOREA",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_RUSSIA",
+     "ArtStyleType": "ARTSTYLE_ASIAN",
+     "ArtStyleSuffix": "_ASIA",
+     "ArtStylePrefix": "ASIAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_HYPERBOREA",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_HYPERBOREA__ALPHA",
+     "MapImage": "MapRussia512.dds",
+     "DawnOfManQuote": "«Beyond the north wind.»",
+     "DawnOfManImage": "FC_AB12CD34_DOM_CivHyperborea.dds",
+     "SoundtrackTag": "Russia"
+    }
+   ]
+  },
+  "Colors": {
+   "added": [
+    {
+     "Type": "COLOR_PLAYER_HYPERBOREA_BACKGROUND",
+     "Red": 0.784,
+     "Green": 0.863,
+     "Blue": 1,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_HYPERBOREA_ICON",
+     "Red": 0.078,
+     "Green": 0.157,
+     "Blue": 0.353,
+     "Alpha": 1
+    }
+   ],
+   "idOrder": [
+    "COLOR_PLAYER_HYPERBOREA_BACKGROUND",
+    "COLOR_PLAYER_HYPERBOREA_ICON"
+   ]
+  },
+  "Concepts": {
+   "added": [
+    {
+     "Type": "CONCEPT_FROST_LORE",
+     "Topic": "«Frost Lore»",
+     "Description": "«Frost Lore»",
+     "Summary": "«Frost Lore»",
+     "Advisor": "ECONOMIC",
+     "CivilopediaHeaderType": "HEADER_CITIES"
+    },
+    {
+     "Type": "CONCEPT_THAW_LORE",
+     "Topic": "«Thaw Lore»",
+     "Description": "«Thaw Lore»",
+     "Summary": "«Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring.»",
+     "Advisor": "SCIENCE",
+     "CivilopediaHeaderType": "HEADER_TERRAIN",
+     "InsertAfter": "CONCEPT_TERRAIN_GRASSLAND",
+     "InsertBefore": "CONCEPT_TERRAIN_HILLS"
+    }
+   ],
+   "idOrder": [
+    "CONCEPT_THAW_LORE",
+    "CONCEPT_FROST_LORE"
+   ]
+  },
+  "Concepts_RelatedConcept": {
+   "added": [
+    {
+     "ConceptType": "CONCEPT_FROST_LORE",
+     "RelatedConcept": "CONCEPT_THAW_LORE"
+    },
+    {
+     "ConceptType": "CONCEPT_THAW_LORE",
+     "RelatedConcept": "CONCEPT_FROST_LORE"
+    }
+   ]
+  },
+  "Era_CitySoundscapes": {
+   "added": [
+    {
+     "EraType": "ERA_FROST_ERA",
+     "CitySizeType": "CITYSIZE_LARGE",
+     "SoundscapeScript": "ASSS_CITY_LATE_LARGE_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "CitySizeType": "CITYSIZE_MEDIUM",
+     "SoundscapeScript": "ASSS_CITY_LATE_SMALL_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "CitySizeType": "CITYSIZE_SMALL",
+     "SoundscapeScript": "ASSS_CITY_LATE_SMALL_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "CitySizeType": "CITYSIZE_LARGE",
+     "SoundscapeScript": "ASSS_CITY_LATE_LARGE_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "CitySizeType": "CITYSIZE_MEDIUM",
+     "SoundscapeScript": "ASSS_CITY_LATE_SMALL_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "CitySizeType": "CITYSIZE_SMALL",
+     "SoundscapeScript": "ASSS_CITY_LATE_SMALL_SELECT_AMB"
+    }
+   ]
+  },
+  "Era_NewEraVOs": {
+   "added": [
+    {
+     "EraType": "ERA_FROST_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_MODERN_ERA01"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_MODERN_ERA02"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_MODERN_ERA03"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_MODERN_ERA04"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA01"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA02"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA03"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA04"
+    }
+   ]
+  },
+  "Era_Soundtracks": {
+   "added": [
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_ANFORTAS_WOUND"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_CHAIRMAN_DANCES"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_CHCONNE"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_CHRISTIAN_ZEAL"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_COMMON_TONES"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_GRAND_PIANOLA_1"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_GRAND_PIANOLA_2"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_HARMONIELEHRE"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_HYMING_SLEWS"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_LOOPS_AND_VERSES"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_MEISTER_ECKHARDT"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_SHAKING_AND_TREMBLING"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_THE_PEOPLE_ARE_HEROES"
+    },
+    {
+     "EraType": "ERA_FROST_ERA",
+     "SoundTrack": "AS2D_TROMBA_LONTANA"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_ANFORTAS_WOUND"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_CHAIRMAN_DANCES"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_CHCONNE"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_CHRISTIAN_ZEAL"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_COMMON_TONES"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_GRAND_PIANOLA_1"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_GRAND_PIANOLA_2"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_HARMONIELEHRE"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_HYMING_SLEWS"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_LOOPS_AND_VERSES"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_MEISTER_ECKHARDT"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_SHAKING_AND_TREMBLING"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_THE_PEOPLE_ARE_HEROES"
+    },
+    {
+     "EraType": "ERA_THAW_ERA",
+     "SoundTrack": "AS2D_TROMBA_LONTANA"
+    }
+   ]
+  },
+  "Eras": {
+   "added": [
+    {
+     "Type": "ERA_FROST_ERA",
+     "Description": "«Frost Era»",
+     "ShortDescription": "«Frost Era»",
+     "Abbreviation": "«Frost Era»",
+     "ArtPrefix": "MODERN",
+     "Strategy": "«Frost Era»",
+     "NoGoodies": 1,
+     "NoBarbUnits": 1,
+     "NoReligion": 1,
+     "FirstSoundtrackFirst": 0,
+     "ResearchAgreementCost": 350,
+     "EmbarkedUnitDefense": 13,
+     "StartingUnitMultiplier": 3,
+     "StartingDefenseUnits": 3,
+     "StartingWorkerUnits": 2,
+     "StartingExploreUnits": 2,
+     "StartingGold": 50,
+     "StartingCulture": 500,
+     "FreePopulation": 3,
+     "LaterEraBuildingConstructMod": 0,
+     "StartPercent": 65,
+     "BuildingMaintenancePercent": 50,
+     "GrowthPercent": 60,
+     "TrainPercent": 25,
+     "ConstructPercent": 30,
+     "CreatePercent": 30,
+     "ResearchPercent": 150,
+     "BuildPercent": 70,
+     "ImprovementPercent": 70,
+     "GreatPeoplePercent": 70,
+     "CulturePercent": 70,
+     "TradeRouteFoodBonusTimes100": 250,
+     "TradeRouteProductionBonusTimes100": 250,
+     "EventChancePerTurn": 8,
+     "SpiesGrantedForPlayer": 1,
+     "SpiesGrantedForEveryone": 0,
+     "FaithCostMultiplier": 300,
+     "DiploEmphasisReligion": 0,
+     "DiploEmphasisLatePolicies": 9,
+     "LeaguePercent": 200,
+     "WarmongerPercent": 100,
+     "SoundtrackSpace": 80,
+     "CityBombardEffectTag": "CITY_BOMBARD_LATE",
+     "AudioUnitVictoryScript": "AS2D_VICTORY_LATE",
+     "AudioUnitDefeatScript": "AS2D_LOSS_LATE"
+    },
+    {
+     "Type": "ERA_THAW_ERA",
+     "Description": "«Thaw Era»",
+     "ShortDescription": "«Thaw Era»",
+     "Abbreviation": "«Thaw Era»",
+     "ArtPrefix": "FUTURE",
+     "Strategy": "«Thaw Era»",
+     "NoGoodies": 1,
+     "NoBarbUnits": 1,
+     "NoReligion": 1,
+     "FirstSoundtrackFirst": 0,
+     "ResearchAgreementCost": 450,
+     "EmbarkedUnitDefense": 20,
+     "StartingUnitMultiplier": 3,
+     "StartingDefenseUnits": 3,
+     "StartingWorkerUnits": 3,
+     "StartingExploreUnits": 2,
+     "StartingGold": 400,
+     "StartingCulture": 600,
+     "FreePopulation": 4,
+     "LaterEraBuildingConstructMod": 0,
+     "StartPercent": 80,
+     "BuildingMaintenancePercent": 40,
+     "GrowthPercent": 50,
+     "TrainPercent": 18,
+     "ConstructPercent": 21,
+     "CreatePercent": 21,
+     "ResearchPercent": 5,
+     "BuildPercent": 60,
+     "ImprovementPercent": 60,
+     "GreatPeoplePercent": 60,
+     "CulturePercent": 60,
+     "TradeRouteFoodBonusTimes100": 350,
+     "TradeRouteProductionBonusTimes100": 350,
+     "EventChancePerTurn": 10,
+     "SpiesGrantedForPlayer": 1,
+     "SpiesGrantedForEveryone": 0,
+     "FaithCostMultiplier": 500,
+     "DiploEmphasisReligion": 0,
+     "DiploEmphasisLatePolicies": 7,
+     "LeaguePercent": 100,
+     "WarmongerPercent": 100,
+     "SoundtrackSpace": 40,
+     "CityBombardEffectTag": "CITY_BOMBARD_LATE",
+     "AudioUnitVictoryScript": "AS2D_VICTORY_LATE",
+     "AudioUnitDefeatScript": "AS2D_LOSS_LATE"
+    }
+   ],
+   "idOrder": [
+    "ERA_FROST_ERA",
+    "ERA_THAW_ERA"
+   ]
+  },
+  "GameSpeed_Turns": {
+   "added": [
+    {
+     "GameSpeedType": "GAMESPEED_GLACIAL",
+     "MonthIncrement": 12,
+     "TurnsPerIncrement": 100
+    },
+    {
+     "GameSpeedType": "GAMESPEED_GLACIAL",
+     "MonthIncrement": 120,
+     "TurnsPerIncrement": 40
+    },
+    {
+     "GameSpeedType": "GAMESPEED_GLACIAL",
+     "MonthIncrement": 180,
+     "TurnsPerIncrement": 90
+    },
+    {
+     "GameSpeedType": "GAMESPEED_GLACIAL",
+     "MonthIncrement": 24,
+     "TurnsPerIncrement": 70
+    },
+    {
+     "GameSpeedType": "GAMESPEED_GLACIAL",
+     "MonthIncrement": 300,
+     "TurnsPerIncrement": 140
+    },
+    {
+     "GameSpeedType": "GAMESPEED_GLACIAL",
+     "MonthIncrement": 6,
+     "TurnsPerIncrement": 220
+    },
+    {
+     "GameSpeedType": "GAMESPEED_GLACIAL",
+     "MonthIncrement": 60,
+     "TurnsPerIncrement": 90
+    }
+   ],
+   "order": {
+    "GAMESPEED_GLACIAL": [
+     {
+      "MonthIncrement": 300,
+      "TurnsPerIncrement": 140
+     },
+     {
+      "MonthIncrement": 180,
+      "TurnsPerIncrement": 90
+     },
+     {
+      "MonthIncrement": 120,
+      "TurnsPerIncrement": 40
+     },
+     {
+      "MonthIncrement": 60,
+      "TurnsPerIncrement": 90
+     },
+     {
+      "MonthIncrement": 24,
+      "TurnsPerIncrement": 70
+     },
+     {
+      "MonthIncrement": 12,
+      "TurnsPerIncrement": 100
+     },
+     {
+      "MonthIncrement": 6,
+      "TurnsPerIncrement": 220
+     }
+    ]
+   }
+  },
+  "GameSpeeds": {
+   "added": [
+    {
+     "Type": "GAMESPEED_GLACIAL",
+     "Description": "«Glacial»",
+     "Help": "«A very long game.»",
+     "DealDuration": 45,
+     "GrowthPercent": 150,
+     "TrainPercent": 150,
+     "ConstructPercent": 150,
+     "CreatePercent": 150,
+     "ResearchPercent": 150,
+     "GoldPercent": 150,
+     "GoldGiftMod": 75,
+     "BuildPercent": 150,
+     "ImprovementPercent": 150,
+     "GreatPeoplePercent": 150,
+     "CulturePercent": 150,
+     "FaithPercent": 150,
+     "BarbPercent": 150,
+     "FeatureProductionPercent": 150,
+     "UnitDiscoverPercent": 150,
+     "UnitHurryPercent": 150,
+     "UnitTradePercent": 150,
+     "GoldenAgePercent": 125,
+     "HurryPercent": 100,
+     "InflationPercent": 20,
+     "InflationOffset": -135,
+     "ReligiousPressureAdjacentCity": 40,
+     "VictoryDelayPercent": 150,
+     "MinorCivElectionFreqMod": 150,
+     "OpinionDurationPercent": 150,
+     "SpyRatePercent": 100,
+     "PeaceDealDuration": 15,
+     "RelationshipDuration": 75,
+     "LeaguePercent": 150,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_GAMESPEED_GLACIAL"
+    }
+   ]
+  },
+  "HandicapInfos": {
+   "added": [
+    {
+     "Type": "HANDICAP_BLIZZARD",
+     "Description": "«Blizzard»",
+     "Help": "«A harder game.»",
+     "StartingLocPercent": 50,
+     "AdvancedStartPointsMod": 85,
+     "StartingPolicyPoints": 0,
+     "HappinessDefault": 9,
+     "ExtraHappinessPerLuxury": 0,
+     "NumCitiesUnhappinessMod": 100,
+     "PopulationUnhappinessMod": 100,
+     "Gold": 0,
+     "GoldFreeUnits": 0,
+     "ProductionFreeUnits": 5,
+     "ProductionFreeUnitsPerCity": 2,
+     "ProductionFreeUnitsPopulationPercent": 50,
+     "RouteCostPercent": 100,
+     "UnitCostPercent": 100,
+     "BuildingCostPercent": 100,
+     "ResearchPercent": 100,
+     "PolicyPercent": 100,
+     "ImprovementCostPercent": 100,
+     "CityProductionNumOptionsConsidered": 2,
+     "TechNumOptionsConsidered": 2,
+     "PolicyNumOptionsConsidered": 2,
+     "InflationPercent": 100,
+     "FreeCulturePerTurn": 0,
+     "AttitudeChange": -1,
+     "NoTechTradeModifier": 40,
+     "TechTradeKnownModifier": 0,
+     "BarbCampGold": 25,
+     "BarbSpawnMod": 0,
+     "BarbarianBonus": 20,
+     "AIBarbarianBonus": 60,
+     "EarliestBarbarianReleaseTurn": 0,
+     "BarbarianLandTargetRange": 6,
+     "BarbarianSeaTargetRange": 15,
+     "StartingDefenseUnits": 0,
+     "StartingWorkerUnits": 0,
+     "StartingExploreUnits": 0,
+     "AIStartingUnitMultiplier": 0,
+     "AIStartingDefenseUnits": 1,
+     "AIStartingWorkerUnits": 0,
+     "AIStartingExploreUnits": 1,
+     "AIDeclareWarProb": 100,
+     "AIWorkRateModifier": 50,
+     "AIUnhappinessPercent": 90,
+     "AIGrowthPercent": 80,
+     "AITrainPercent": 80,
+     "AIWorldTrainPercent": 100,
+     "AIConstructPercent": 75,
+     "AIWorldConstructPercent": 100,
+     "AICreatePercent": 80,
+     "AIWorldCreatePercent": 100,
+     "AIBuildingCostPercent": 80,
+     "AIUnitCostPercent": 75,
+     "AIUnitSupplyPercent": 30,
+     "AIUnitUpgradePercent": 40,
+     "AIInflationPercent": 100,
+     "AIPerEraModifier": -3,
+     "AIAdvancedStartPercent": 135,
+     "AIFreeXP": 10,
+     "AIFreeXPPercent": 25,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_HANDICAP_BLIZZARD"
+    }
+   ]
+  },
+  "IconTextureAtlases": {
+   "added": [
+    {
+     "Atlas": "ATLAS_BUILDING_ICE_HALL",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_BuildingIce_Hall_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_ICE_HALL",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_BuildingIce_Hall_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_ICE_HALL",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_BuildingIce_Hall_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_ICE_HALL",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_BuildingIce_Hall_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_ICE_HALL",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_BuildingIce_Hall_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_ICE_HALL",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_BuildingIce_Hall_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_ICE_HALL",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_BuildingIce_Hall_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_CivHyperborea_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_CivHyperborea_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_CivHyperborea_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_CivHyperborea_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_CivHyperborea_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_CivHyperborea_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_CivHyperborea_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_CivHyperborea__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_AB12CD34_CivHyperborea__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_AB12CD34_CivHyperborea__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_CivHyperborea__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_CivHyperborea__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_CivHyperborea__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_CivHyperborea__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HYPERBOREA__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_CivHyperborea__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_GLACIAL",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_GameSpeedGlacial_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_GLACIAL",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_GameSpeedGlacial_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_GLACIAL",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_GameSpeedGlacial_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_GLACIAL",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_GameSpeedGlacial_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_GLACIAL",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_GameSpeedGlacial_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_GLACIAL",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_GameSpeedGlacial_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_GLACIAL",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_GameSpeedGlacial_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_BLIZZARD",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_HandicapBlizzard_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_BLIZZARD",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_HandicapBlizzard_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_BLIZZARD",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_HandicapBlizzard_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_BLIZZARD",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_HandicapBlizzard_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_BLIZZARD",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_HandicapBlizzard_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_BLIZZARD",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_HandicapBlizzard_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_BLIZZARD",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_HandicapBlizzard_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_ICE_WELL",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_ImprovementIce_Well_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_ICE_WELL",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_ImprovementIce_Well_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_ICE_WELL",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_ImprovementIce_Well_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_ICE_WELL",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_ImprovementIce_Well_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_ICE_WELL",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_ImprovementIce_Well_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_ICE_WELL",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_ImprovementIce_Well_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_ICE_WELL",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_ImprovementIce_Well_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_BOREAS",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_LeaderBoreas_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_BOREAS",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_LeaderBoreas_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_BOREAS",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_LeaderBoreas_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_BOREAS",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_LeaderBoreas_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_BOREAS",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_LeaderBoreas_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_BOREAS",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_LeaderBoreas_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_BOREAS",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_LeaderBoreas_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEAGUE_PROJECT_SPACE_ELEVATOR",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_LeagueProjectSpace_Elevator_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEAGUE_PROJECT_SPACE_ELEVATOR",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_LeagueProjectSpace_Elevator_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEAGUE_PROJECT_SPACE_ELEVATOR",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_LeagueProjectSpace_Elevator_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEAGUE_PROJECT_SPACE_ELEVATOR",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_LeagueProjectSpace_Elevator_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEAGUE_PROJECT_SPACE_ELEVATOR",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_LeagueProjectSpace_Elevator_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEAGUE_PROJECT_SPACE_ELEVATOR",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_LeagueProjectSpace_Elevator_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEAGUE_PROJECT_SPACE_ELEVATOR",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_LeagueProjectSpace_Elevator_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_FROST_LAW",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_PolicyFrost_Law_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_FROST_LAW",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_PolicyFrost_Law_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_FROST_LAW",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_PolicyFrost_Law_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_FROST_LAW",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_PolicyFrost_Law_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_FROST_LAW",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_PolicyFrost_Law_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_FROST_LAW",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_PolicyFrost_Law_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_FROST_LAW",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_PolicyFrost_Law_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROCESS_FROST_FOCUS",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_ProcessFrost_Focus_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROCESS_FROST_FOCUS",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_ProcessFrost_Focus_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROCESS_FROST_FOCUS",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_ProcessFrost_Focus_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROCESS_FROST_FOCUS",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_ProcessFrost_Focus_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROCESS_FROST_FOCUS",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_ProcessFrost_Focus_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROCESS_FROST_FOCUS",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_ProcessFrost_Focus_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROCESS_FROST_FOCUS",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_ProcessFrost_Focus_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_ICE_DOME",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_ProjectIce_Dome_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_ICE_DOME",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_ProjectIce_Dome_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_ICE_DOME",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_ProjectIce_Dome_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_ICE_DOME",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_ProjectIce_Dome_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_ICE_DOME",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_ProjectIce_Dome_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_ICE_DOME",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_ProjectIce_Dome_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_ICE_DOME",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_ProjectIce_Dome_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_SNOW_WALKER",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_PromotionSnow_Walker_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_SNOW_WALKER",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_PromotionSnow_Walker_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_SNOW_WALKER",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_PromotionSnow_Walker_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_SNOW_WALKER",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_PromotionSnow_Walker_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_SNOW_WALKER",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_PromotionSnow_Walker_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_SNOW_WALKER",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_PromotionSnow_Walker_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_SNOW_WALKER",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_PromotionSnow_Walker_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_ICE_CRYSTAL",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_ResourceIce_Crystal_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_ICE_CRYSTAL",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_ResourceIce_Crystal_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_ICE_CRYSTAL",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_ResourceIce_Crystal_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_ICE_CRYSTAL",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_ResourceIce_Crystal_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_ICE_CRYSTAL",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_ResourceIce_Crystal_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_ICE_CRYSTAL",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_ResourceIce_Crystal_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_ICE_CRYSTAL",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_ResourceIce_Crystal_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ICE_LORE",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_TechIce_Lore_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ICE_LORE",
+     "IconSize": 214,
+     "Filename": "FC_AB12CD34_TechIce_Lore_214.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ICE_LORE",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_TechIce_Lore_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ICE_LORE",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_TechIce_Lore_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ICE_LORE",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_TechIce_Lore_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ICE_LORE",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_TechIce_Lore_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_FROST_ARCHER",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_UnitFrost_Archer_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_FROST_ARCHER",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_UnitFrost_Archer_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_FROST_ARCHER",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_UnitFrost_Archer_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_FROST_ARCHER",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_UnitFrost_Archer_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_FROST_ARCHER",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_UnitFrost_Archer_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_FROST_ARCHER",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_UnitFrost_Archer_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_FROST_ARCHER",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_UnitFrost_Archer_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_FROST_ARCHER__FLAG",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_UnitFrost_Archer__Flag_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    }
+   ]
+  },
+  "Improvement_Flavors": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ICE_WELL",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 6
+    }
+   ]
+  },
+  "Improvement_ResourceType_Yields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ICE_WELL",
+     "ResourceType": "RESOURCE_IRON",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvement_ResourceTypes": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ICE_WELL",
+     "ResourceType": "RESOURCE_IRON",
+     "ResourceMakesValid": 1,
+     "ResourceTrade": 1,
+     "DiscoveryRand": 0,
+     "QuantityRequirement": 0
+    }
+   ]
+  },
+  "Improvement_TechYieldChanges": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ICE_WELL",
+     "TechType": "TECH_ENGINEERING",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvement_ValidFeatures": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ICE_WELL",
+     "FeatureType": "FEATURE_FOREST"
+    }
+   ]
+  },
+  "Improvement_ValidTerrains": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ICE_WELL",
+     "TerrainType": "TERRAIN_HILL"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ICE_WELL",
+     "TerrainType": "TERRAIN_SNOW"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ICE_WELL",
+     "TerrainType": "TERRAIN_TUNDRA"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_SNOW_MILL",
+     "TerrainType": "TERRAIN_DESERT"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_SNOW_MILL",
+     "TerrainType": "TERRAIN_GRASS"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_SNOW_MILL",
+     "TerrainType": "TERRAIN_PLAINS"
+    }
+   ]
+  },
+  "Improvement_Yields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ICE_WELL",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvements": {
+   "added": [
+    {
+     "Type": "IMPROVEMENT_ICE_WELL",
+     "Description": "«Ice Well»",
+     "Civilopedia": "«Wells cut in the ice.»",
+     "Help": "«Water from ice.»",
+     "ArtDefineTag": "ART_DEF_IMPROVEMENT_MINE",
+     "SpecificCivRequired": 0,
+     "HillsMakesValid": 1,
+     "FreshWaterMakesValid": 0,
+     "RiverSideMakesValid": 0,
+     "NoFreshWater": 0,
+     "RequiresFlatlands": 0,
+     "RequiresFlatlandsOrFreshWater": 0,
+     "RequiresFeature": 0,
+     "RequiresImprovement": 0,
+     "RemovesResource": 0,
+     "PromptWhenComplete": 0,
+     "Coastal": 0,
+     "Water": 0,
+     "DestroyedWhenPillaged": 0,
+     "DisplacePillager": 0,
+     "BuildableOnResources": 0,
+     "BarbarianCamp": 0,
+     "Goody": 0,
+     "Permanent": 0,
+     "OutsideBorders": 0,
+     "InAdjacentFriendly": 0,
+     "IgnoreOwnership": 0,
+     "OnlyCityStateTerritory": 0,
+     "GraphicalOnly": 0,
+     "CreatedByGreatPerson": 0,
+     "NoTwoAdjacent": 0,
+     "AdjacentLuxury": 0,
+     "AllowsWalkWater": 0,
+     "CultureAdjacentSameType": 0,
+     "TilesPerGoody": 0,
+     "GoodyRange": 0,
+     "FeatureGrowth": 0,
+     "UpgradeTime": 0,
+     "RiverSideUpgradeMod": 0,
+     "CoastalLandUpgradeMod": 0,
+     "HillsUpgradeMod": 0,
+     "FreshWaterUpgradeMod": 0,
+     "DefenseModifier": 15,
+     "NearbyEnemyDamage": 0,
+     "PillageGold": 20,
+     "ResourceExtractionMod": 0,
+     "LuxuryCopiesSiphonedFromMinor": 0,
+     "GoldMaintenance": 0,
+     "CultureBombRadius": 0,
+     "RequiresXAdjacentLand": -1,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_IMPROVEMENT_ICE_WELL"
+    },
+    {
+     "Type": "IMPROVEMENT_SNOW_MILL",
+     "Description": "«Snow Mill»",
+     "Civilopedia": "«Snow Mill»",
+     "Help": "«Snow Mill»",
+     "ArtDefineTag": "ART_DEF_IMPROVEMENT_FARM",
+     "SpecificCivRequired": 0,
+     "HillsMakesValid": 0,
+     "FreshWaterMakesValid": 1,
+     "RiverSideMakesValid": 0,
+     "NoFreshWater": 0,
+     "RequiresFlatlands": 0,
+     "RequiresFlatlandsOrFreshWater": 1,
+     "RequiresFeature": 0,
+     "RequiresImprovement": 0,
+     "RemovesResource": 0,
+     "PromptWhenComplete": 0,
+     "Coastal": 0,
+     "Water": 0,
+     "DestroyedWhenPillaged": 0,
+     "DisplacePillager": 0,
+     "BuildableOnResources": 0,
+     "BarbarianCamp": 0,
+     "Goody": 0,
+     "Permanent": 0,
+     "OutsideBorders": 0,
+     "InAdjacentFriendly": 0,
+     "IgnoreOwnership": 0,
+     "OnlyCityStateTerritory": 0,
+     "GraphicalOnly": 0,
+     "CreatedByGreatPerson": 0,
+     "NoTwoAdjacent": 0,
+     "AdjacentLuxury": 0,
+     "AllowsWalkWater": 0,
+     "CultureAdjacentSameType": 0,
+     "TilesPerGoody": 0,
+     "GoodyRange": 0,
+     "FeatureGrowth": 0,
+     "UpgradeTime": 0,
+     "RiverSideUpgradeMod": 0,
+     "CoastalLandUpgradeMod": 0,
+     "HillsUpgradeMod": 0,
+     "FreshWaterUpgradeMod": 0,
+     "DefenseModifier": 0,
+     "NearbyEnemyDamage": 0,
+     "PillageGold": 18,
+     "ResourceExtractionMod": 0,
+     "LuxuryCopiesSiphonedFromMinor": 0,
+     "GoldMaintenance": 0,
+     "CultureBombRadius": 0,
+     "RequiresXAdjacentLand": -1,
+     "PortraitIndex": 22,
+     "IconAtlas": "TERRAIN_ATLAS"
+    }
+   ],
+   "idOrder": [
+    "IMPROVEMENT_ICE_WELL",
+    "IMPROVEMENT_SNOW_MILL"
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A dome of ice. In the north."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A fast archer."
+    },
+    {
+     "Text": "A hall of ice."
+    },
+    {
+     "Text": "A harder game."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A late session."
+    },
+    {
+     "Text": "A northern port. In the north."
+    },
+    {
+     "Text": "A very long game."
+    },
+    {
+     "Text": "Aquilo"
+    },
+    {
+     "Text": "Archers of the north."
+    },
+    {
+     "Text": "Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Blizzard"
+    },
+    {
+     "Text": "Borea"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Build Ice Well"
+    },
+    {
+     "Text": "Build Snow Mill"
+    },
+    {
+     "Text": "Build a Snow Mill."
+    },
+    {
+     "Text": "Build it on a river."
+    },
+    {
+     "Text": "Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Crystals from the far north."
+    },
+    {
+     "Text": "Cultural Ascendancy"
+    },
+    {
+     "Text": "Culture wins!"
+    },
+    {
+     "Text": "Every member gets the chosen luxury."
+    },
+    {
+     "Text": "Far Thule"
+    },
+    {
+     "Text": "Frost Archer",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Focus"
+    },
+    {
+     "Text": "Frost Law"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Spirit"
+    },
+    {
+     "Text": "Glacial"
+    },
+    {
+     "Text": "Great City"
+    },
+    {
+     "Text": "Halls carved from ice."
+    },
+    {
+     "Text": "Hardy people."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Hyperborean Realm"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Crystal",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Dome"
+    },
+    {
+     "Text": "Ice Hall",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Ice Runner",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Well"
+    },
+    {
+     "Text": "Iceheart"
+    },
+    {
+     "Text": "Late Session"
+    },
+    {
+     "Text": "Laws of winter. In the north."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Learn the ice."
+    },
+    {
+     "Text": "Lore of ice."
+    },
+    {
+     "Text": "Luxury Tariff"
+    },
+    {
+     "Text": "More tourism for 20 turns."
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "Shines."
+    },
+    {
+     "Text": "Shoot first."
+    },
+    {
+     "Text": "Skadi"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Walker"
+    },
+    {
+     "Text": "Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring."
+    },
+    {
+     "Text": "Snowfoot"
+    },
+    {
+     "Text": "Space Elevator"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Lore"
+    },
+    {
+     "Text": "The elevator is finished."
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Thulean"
+    },
+    {
+     "Text": "Tourist Boom"
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Walks on snow."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Wells cut in the ice."
+    },
+    {
+     "Text": "Winter faith."
+    },
+    {
+     "Text": "Your empire has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "\"Cold endures.\" - Boreas"
+    },
+    {
+     "Text": "\"Ice speaks.\" - Boreas"
+    },
+    {
+     "Text": "{@2_CityName} Assembly, session {@1_Ordinal}"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A dome of ice. In the north."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A fast archer."
+    },
+    {
+     "Text": "A hall of ice."
+    },
+    {
+     "Text": "A harder game."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A late session."
+    },
+    {
+     "Text": "A northern port. In the north."
+    },
+    {
+     "Text": "A very long game."
+    },
+    {
+     "Text": "Aquilo"
+    },
+    {
+     "Text": "Archers of the north."
+    },
+    {
+     "Text": "Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Blizzard"
+    },
+    {
+     "Text": "Borea"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Build Ice Well"
+    },
+    {
+     "Text": "Build Snow Mill"
+    },
+    {
+     "Text": "Build a Snow Mill."
+    },
+    {
+     "Text": "Build it on a river."
+    },
+    {
+     "Text": "Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Crystals from the far north."
+    },
+    {
+     "Text": "Cultural Ascendancy"
+    },
+    {
+     "Text": "Culture wins!"
+    },
+    {
+     "Text": "Every member gets the chosen luxury."
+    },
+    {
+     "Text": "Far Thule"
+    },
+    {
+     "Text": "Frost Archer",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Focus"
+    },
+    {
+     "Text": "Frost Law"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Spirit"
+    },
+    {
+     "Text": "Glacial"
+    },
+    {
+     "Text": "Great City"
+    },
+    {
+     "Text": "Halls carved from ice."
+    },
+    {
+     "Text": "Hardy people."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Hyperborean Realm"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Crystal",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Dome"
+    },
+    {
+     "Text": "Ice Hall",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Ice Runner",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Well"
+    },
+    {
+     "Text": "Iceheart"
+    },
+    {
+     "Text": "Late Session"
+    },
+    {
+     "Text": "Laws of winter. In the north."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Learn the ice."
+    },
+    {
+     "Text": "Lore of ice."
+    },
+    {
+     "Text": "Luxury Tariff"
+    },
+    {
+     "Text": "More tourism for 20 turns."
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "Shines."
+    },
+    {
+     "Text": "Shoot first."
+    },
+    {
+     "Text": "Skadi"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Walker"
+    },
+    {
+     "Text": "Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring."
+    },
+    {
+     "Text": "Snowfoot"
+    },
+    {
+     "Text": "Space Elevator"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Lore"
+    },
+    {
+     "Text": "The elevator is finished."
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Thulean"
+    },
+    {
+     "Text": "Tourist Boom"
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Walks on snow."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Wells cut in the ice."
+    },
+    {
+     "Text": "Winter faith."
+    },
+    {
+     "Text": "Your empire has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "\"Cold endures.\" - Boreas"
+    },
+    {
+     "Text": "\"Ice speaks.\" - Boreas"
+    },
+    {
+     "Text": "{@2_CityName} Assembly, session {@1_Ordinal}"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A dome of ice. In the north."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A fast archer."
+    },
+    {
+     "Text": "A hall of ice."
+    },
+    {
+     "Text": "A harder game."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A late session."
+    },
+    {
+     "Text": "A northern port. In the north."
+    },
+    {
+     "Text": "A very long game."
+    },
+    {
+     "Text": "Aquilo"
+    },
+    {
+     "Text": "Archers of the north."
+    },
+    {
+     "Text": "Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Blizzard"
+    },
+    {
+     "Text": "Borea"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Build Ice Well"
+    },
+    {
+     "Text": "Build Snow Mill"
+    },
+    {
+     "Text": "Build a Snow Mill."
+    },
+    {
+     "Text": "Build it on a river."
+    },
+    {
+     "Text": "Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Crystals from the far north."
+    },
+    {
+     "Text": "Cultural Ascendancy"
+    },
+    {
+     "Text": "Culture wins!"
+    },
+    {
+     "Text": "Every member gets the chosen luxury."
+    },
+    {
+     "Text": "Far Thule"
+    },
+    {
+     "Text": "Frost Archer",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Focus"
+    },
+    {
+     "Text": "Frost Law"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Spirit"
+    },
+    {
+     "Text": "Glacial"
+    },
+    {
+     "Text": "Great City"
+    },
+    {
+     "Text": "Halls carved from ice."
+    },
+    {
+     "Text": "Hardy people."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Hyperborean Realm"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Crystal",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Dome"
+    },
+    {
+     "Text": "Ice Hall",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Ice Runner",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Well"
+    },
+    {
+     "Text": "Iceheart"
+    },
+    {
+     "Text": "Late Session"
+    },
+    {
+     "Text": "Laws of winter. In the north."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Learn the ice."
+    },
+    {
+     "Text": "Lore of ice."
+    },
+    {
+     "Text": "Luxury Tariff"
+    },
+    {
+     "Text": "More tourism for 20 turns."
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "Shines."
+    },
+    {
+     "Text": "Shoot first."
+    },
+    {
+     "Text": "Skadi"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Walker"
+    },
+    {
+     "Text": "Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring."
+    },
+    {
+     "Text": "Snowfoot"
+    },
+    {
+     "Text": "Space Elevator"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Lore"
+    },
+    {
+     "Text": "The elevator is finished."
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Thulean"
+    },
+    {
+     "Text": "Tourist Boom"
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Walks on snow."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Wells cut in the ice."
+    },
+    {
+     "Text": "Winter faith."
+    },
+    {
+     "Text": "Your empire has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "\"Cold endures.\" - Boreas"
+    },
+    {
+     "Text": "\"Ice speaks.\" - Boreas"
+    },
+    {
+     "Text": "{@2_CityName} Assembly, session {@1_Ordinal}"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A dome of ice. In the north."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A fast archer."
+    },
+    {
+     "Text": "A hall of ice."
+    },
+    {
+     "Text": "A harder game."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A late session."
+    },
+    {
+     "Text": "A northern port. In the north."
+    },
+    {
+     "Text": "A very long game."
+    },
+    {
+     "Text": "Aquilo"
+    },
+    {
+     "Text": "Archers of the north."
+    },
+    {
+     "Text": "Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Blizzard"
+    },
+    {
+     "Text": "Borea"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Build Ice Well"
+    },
+    {
+     "Text": "Build Snow Mill"
+    },
+    {
+     "Text": "Build a Snow Mill."
+    },
+    {
+     "Text": "Build it on a river."
+    },
+    {
+     "Text": "Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Crystals from the far north."
+    },
+    {
+     "Text": "Cultural Ascendancy"
+    },
+    {
+     "Text": "Culture wins!"
+    },
+    {
+     "Text": "Every member gets the chosen luxury."
+    },
+    {
+     "Text": "Far Thule"
+    },
+    {
+     "Text": "Frost Archer",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Focus"
+    },
+    {
+     "Text": "Frost Law"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Spirit"
+    },
+    {
+     "Text": "Glacial"
+    },
+    {
+     "Text": "Great City"
+    },
+    {
+     "Text": "Halls carved from ice."
+    },
+    {
+     "Text": "Hardy people."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Hyperborean Realm"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Crystal",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Dome"
+    },
+    {
+     "Text": "Ice Hall",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Ice Runner",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Well"
+    },
+    {
+     "Text": "Iceheart"
+    },
+    {
+     "Text": "Late Session"
+    },
+    {
+     "Text": "Laws of winter. In the north."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Learn the ice."
+    },
+    {
+     "Text": "Lore of ice."
+    },
+    {
+     "Text": "Luxury Tariff"
+    },
+    {
+     "Text": "More tourism for 20 turns."
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "Shines."
+    },
+    {
+     "Text": "Shoot first."
+    },
+    {
+     "Text": "Skadi"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Walker"
+    },
+    {
+     "Text": "Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring."
+    },
+    {
+     "Text": "Snowfoot"
+    },
+    {
+     "Text": "Space Elevator"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Lore"
+    },
+    {
+     "Text": "The elevator is finished."
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Thulean"
+    },
+    {
+     "Text": "Tourist Boom"
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Walks on snow."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Wells cut in the ice."
+    },
+    {
+     "Text": "Winter faith."
+    },
+    {
+     "Text": "Your empire has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "\"Cold endures.\" - Boreas"
+    },
+    {
+     "Text": "\"Ice speaks.\" - Boreas"
+    },
+    {
+     "Text": "{@2_CityName} Assembly, session {@1_Ordinal}"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A dome of ice. In the north."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A fast archer."
+    },
+    {
+     "Text": "A hall of ice."
+    },
+    {
+     "Text": "A harder game."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A late session."
+    },
+    {
+     "Text": "A northern port. In the north."
+    },
+    {
+     "Text": "A very long game."
+    },
+    {
+     "Text": "Aquilo"
+    },
+    {
+     "Text": "Archers of the north."
+    },
+    {
+     "Text": "Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Blizzard"
+    },
+    {
+     "Text": "Borea"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Build Ice Well"
+    },
+    {
+     "Text": "Build Snow Mill"
+    },
+    {
+     "Text": "Build a Snow Mill."
+    },
+    {
+     "Text": "Build it on a river."
+    },
+    {
+     "Text": "Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Crystals from the far north."
+    },
+    {
+     "Text": "Cultural Ascendancy"
+    },
+    {
+     "Text": "Culture wins!"
+    },
+    {
+     "Text": "Every member gets the chosen luxury."
+    },
+    {
+     "Text": "Far Thule"
+    },
+    {
+     "Text": "Frost Archer",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Focus"
+    },
+    {
+     "Text": "Frost Law"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Spirit"
+    },
+    {
+     "Text": "Glacial"
+    },
+    {
+     "Text": "Great City"
+    },
+    {
+     "Text": "Halls carved from ice."
+    },
+    {
+     "Text": "Hardy people."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Hyperborean Realm"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Crystal",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Dome"
+    },
+    {
+     "Text": "Ice Hall",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Ice Runner",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Well"
+    },
+    {
+     "Text": "Iceheart"
+    },
+    {
+     "Text": "Late Session"
+    },
+    {
+     "Text": "Laws of winter. In the north."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Learn the ice."
+    },
+    {
+     "Text": "Lore of ice."
+    },
+    {
+     "Text": "Luxury Tariff"
+    },
+    {
+     "Text": "More tourism for 20 turns."
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "Shines."
+    },
+    {
+     "Text": "Shoot first."
+    },
+    {
+     "Text": "Skadi"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Walker"
+    },
+    {
+     "Text": "Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring."
+    },
+    {
+     "Text": "Snowfoot"
+    },
+    {
+     "Text": "Space Elevator"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Lore"
+    },
+    {
+     "Text": "The elevator is finished."
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Thulean"
+    },
+    {
+     "Text": "Tourist Boom"
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Walks on snow."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Wells cut in the ice."
+    },
+    {
+     "Text": "Winter faith."
+    },
+    {
+     "Text": "Your empire has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "\"Cold endures.\" - Boreas"
+    },
+    {
+     "Text": "\"Ice speaks.\" - Boreas"
+    },
+    {
+     "Text": "{@2_CityName} Assembly, session {@1_Ordinal}"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A dome of ice. In the north."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A fast archer."
+    },
+    {
+     "Text": "A hall of ice."
+    },
+    {
+     "Text": "A harder game."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A late session."
+    },
+    {
+     "Text": "A northern port. In the north."
+    },
+    {
+     "Text": "A very long game."
+    },
+    {
+     "Text": "Aquilo"
+    },
+    {
+     "Text": "Archers of the north."
+    },
+    {
+     "Text": "Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Blizzard"
+    },
+    {
+     "Text": "Borea"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Build Ice Well"
+    },
+    {
+     "Text": "Build Snow Mill"
+    },
+    {
+     "Text": "Build a Snow Mill."
+    },
+    {
+     "Text": "Build it on a river."
+    },
+    {
+     "Text": "Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Crystals from the far north."
+    },
+    {
+     "Text": "Cultural Ascendancy"
+    },
+    {
+     "Text": "Culture wins!"
+    },
+    {
+     "Text": "Every member gets the chosen luxury."
+    },
+    {
+     "Text": "Far Thule"
+    },
+    {
+     "Text": "Frost Archer",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Focus"
+    },
+    {
+     "Text": "Frost Law"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Spirit"
+    },
+    {
+     "Text": "Glacial"
+    },
+    {
+     "Text": "Great City"
+    },
+    {
+     "Text": "Halls carved from ice."
+    },
+    {
+     "Text": "Hardy people."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Hyperborean Realm"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Crystal",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Dome"
+    },
+    {
+     "Text": "Ice Hall",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Ice Runner",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Well"
+    },
+    {
+     "Text": "Iceheart"
+    },
+    {
+     "Text": "Late Session"
+    },
+    {
+     "Text": "Laws of winter. In the north."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Learn the ice."
+    },
+    {
+     "Text": "Lore of ice."
+    },
+    {
+     "Text": "Luxury Tariff"
+    },
+    {
+     "Text": "More tourism for 20 turns."
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "Shines."
+    },
+    {
+     "Text": "Shoot first."
+    },
+    {
+     "Text": "Skadi"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Walker"
+    },
+    {
+     "Text": "Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring."
+    },
+    {
+     "Text": "Snowfoot"
+    },
+    {
+     "Text": "Space Elevator"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Lore"
+    },
+    {
+     "Text": "The elevator is finished."
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Thulean"
+    },
+    {
+     "Text": "Tourist Boom"
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Walks on snow."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Wells cut in the ice."
+    },
+    {
+     "Text": "Winter faith."
+    },
+    {
+     "Text": "Your empire has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "\"Cold endures.\" - Boreas"
+    },
+    {
+     "Text": "\"Ice speaks.\" - Boreas"
+    },
+    {
+     "Text": "{@2_CityName} Assembly, session {@1_Ordinal}"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A dome of ice. In the north."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A fast archer."
+    },
+    {
+     "Text": "A hall of ice."
+    },
+    {
+     "Text": "A harder game."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A late session."
+    },
+    {
+     "Text": "A northern port. In the north."
+    },
+    {
+     "Text": "A very long game."
+    },
+    {
+     "Text": "Aquilo"
+    },
+    {
+     "Text": "Archers of the north."
+    },
+    {
+     "Text": "Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Blizzard"
+    },
+    {
+     "Text": "Borea"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Build Ice Well"
+    },
+    {
+     "Text": "Build Snow Mill"
+    },
+    {
+     "Text": "Build a Snow Mill."
+    },
+    {
+     "Text": "Build it on a river."
+    },
+    {
+     "Text": "Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Crystals from the far north."
+    },
+    {
+     "Text": "Cultural Ascendancy"
+    },
+    {
+     "Text": "Culture wins!"
+    },
+    {
+     "Text": "Every member gets the chosen luxury."
+    },
+    {
+     "Text": "Far Thule"
+    },
+    {
+     "Text": "Frost Archer",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Focus"
+    },
+    {
+     "Text": "Frost Law"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Spirit"
+    },
+    {
+     "Text": "Glacial"
+    },
+    {
+     "Text": "Great City"
+    },
+    {
+     "Text": "Halls carved from ice."
+    },
+    {
+     "Text": "Hardy people."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Hyperborean Realm"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Crystal",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Dome"
+    },
+    {
+     "Text": "Ice Hall",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Ice Runner",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Well"
+    },
+    {
+     "Text": "Iceheart"
+    },
+    {
+     "Text": "Late Session"
+    },
+    {
+     "Text": "Laws of winter. In the north."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Learn the ice."
+    },
+    {
+     "Text": "Lore of ice."
+    },
+    {
+     "Text": "Luxury Tariff"
+    },
+    {
+     "Text": "More tourism for 20 turns."
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "Shines."
+    },
+    {
+     "Text": "Shoot first."
+    },
+    {
+     "Text": "Skadi"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Walker"
+    },
+    {
+     "Text": "Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring."
+    },
+    {
+     "Text": "Snowfoot"
+    },
+    {
+     "Text": "Space Elevator"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Lore"
+    },
+    {
+     "Text": "The elevator is finished."
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Thulean"
+    },
+    {
+     "Text": "Tourist Boom"
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Walks on snow."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Wells cut in the ice."
+    },
+    {
+     "Text": "Winter faith."
+    },
+    {
+     "Text": "Your empire has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "\"Cold endures.\" - Boreas"
+    },
+    {
+     "Text": "\"Ice speaks.\" - Boreas"
+    },
+    {
+     "Text": "{@2_CityName} Assembly, session {@1_Ordinal}"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A dome of ice. In the north."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A fast archer."
+    },
+    {
+     "Text": "A hall of ice."
+    },
+    {
+     "Text": "A harder game."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A late session."
+    },
+    {
+     "Text": "A northern port. In the north."
+    },
+    {
+     "Text": "A very long game."
+    },
+    {
+     "Text": "Aquilo"
+    },
+    {
+     "Text": "Archers of the north."
+    },
+    {
+     "Text": "Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Blizzard"
+    },
+    {
+     "Text": "Borea"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Build Ice Well"
+    },
+    {
+     "Text": "Build Snow Mill"
+    },
+    {
+     "Text": "Build a Snow Mill."
+    },
+    {
+     "Text": "Build it on a river."
+    },
+    {
+     "Text": "Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Crystals from the far north."
+    },
+    {
+     "Text": "Cultural Ascendancy"
+    },
+    {
+     "Text": "Culture wins!"
+    },
+    {
+     "Text": "Every member gets the chosen luxury."
+    },
+    {
+     "Text": "Far Thule"
+    },
+    {
+     "Text": "Frost Archer",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Focus"
+    },
+    {
+     "Text": "Frost Law"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Spirit"
+    },
+    {
+     "Text": "Glacial"
+    },
+    {
+     "Text": "Great City"
+    },
+    {
+     "Text": "Halls carved from ice."
+    },
+    {
+     "Text": "Hardy people."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Hyperborean Realm"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Crystal",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Dome"
+    },
+    {
+     "Text": "Ice Hall",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Ice Runner",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Well"
+    },
+    {
+     "Text": "Iceheart"
+    },
+    {
+     "Text": "Late Session"
+    },
+    {
+     "Text": "Laws of winter. In the north."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Learn the ice."
+    },
+    {
+     "Text": "Lore of ice."
+    },
+    {
+     "Text": "Luxury Tariff"
+    },
+    {
+     "Text": "More tourism for 20 turns."
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "Shines."
+    },
+    {
+     "Text": "Shoot first."
+    },
+    {
+     "Text": "Skadi"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Walker"
+    },
+    {
+     "Text": "Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring."
+    },
+    {
+     "Text": "Snowfoot"
+    },
+    {
+     "Text": "Space Elevator"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Lore"
+    },
+    {
+     "Text": "The elevator is finished."
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Thulean"
+    },
+    {
+     "Text": "Tourist Boom"
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Walks on snow."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Wells cut in the ice."
+    },
+    {
+     "Text": "Winter faith."
+    },
+    {
+     "Text": "Your empire has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "\"Cold endures.\" - Boreas"
+    },
+    {
+     "Text": "\"Ice speaks.\" - Boreas"
+    },
+    {
+     "Text": "{@2_CityName} Assembly, session {@1_Ordinal}"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A dome of ice. In the north."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A fast archer."
+    },
+    {
+     "Text": "A hall of ice."
+    },
+    {
+     "Text": "A harder game."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A late session."
+    },
+    {
+     "Text": "A northern port. In the north."
+    },
+    {
+     "Text": "A very long game."
+    },
+    {
+     "Text": "Aquilo"
+    },
+    {
+     "Text": "Archers of the north."
+    },
+    {
+     "Text": "Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Blizzard"
+    },
+    {
+     "Text": "Borea"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Build Ice Well"
+    },
+    {
+     "Text": "Build Snow Mill"
+    },
+    {
+     "Text": "Build a Snow Mill."
+    },
+    {
+     "Text": "Build it on a river."
+    },
+    {
+     "Text": "Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Crystals from the far north."
+    },
+    {
+     "Text": "Cultural Ascendancy"
+    },
+    {
+     "Text": "Culture wins!"
+    },
+    {
+     "Text": "Every member gets the chosen luxury."
+    },
+    {
+     "Text": "Far Thule"
+    },
+    {
+     "Text": "Frost Archer",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Focus"
+    },
+    {
+     "Text": "Frost Law"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Spirit"
+    },
+    {
+     "Text": "Glacial"
+    },
+    {
+     "Text": "Great City"
+    },
+    {
+     "Text": "Halls carved from ice."
+    },
+    {
+     "Text": "Hardy people."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Hyperborean Realm"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Crystal",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Dome"
+    },
+    {
+     "Text": "Ice Hall",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Ice Runner",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Well"
+    },
+    {
+     "Text": "Iceheart"
+    },
+    {
+     "Text": "Late Session"
+    },
+    {
+     "Text": "Laws of winter. In the north."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Learn the ice."
+    },
+    {
+     "Text": "Lore of ice."
+    },
+    {
+     "Text": "Luxury Tariff"
+    },
+    {
+     "Text": "More tourism for 20 turns."
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "Shines."
+    },
+    {
+     "Text": "Shoot first."
+    },
+    {
+     "Text": "Skadi"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Walker"
+    },
+    {
+     "Text": "Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring."
+    },
+    {
+     "Text": "Snowfoot"
+    },
+    {
+     "Text": "Space Elevator"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Lore"
+    },
+    {
+     "Text": "The elevator is finished."
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Thulean"
+    },
+    {
+     "Text": "Tourist Boom"
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Walks on snow."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Wells cut in the ice."
+    },
+    {
+     "Text": "Winter faith."
+    },
+    {
+     "Text": "Your empire has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "\"Cold endures.\" - Boreas"
+    },
+    {
+     "Text": "\"Ice speaks.\" - Boreas"
+    },
+    {
+     "Text": "{@2_CityName} Assembly, session {@1_Ordinal}"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A dome of ice. In the north."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A dome of ice."
+    },
+    {
+     "Text": "A fast archer."
+    },
+    {
+     "Text": "A hall of ice."
+    },
+    {
+     "Text": "A harder game."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A land past the north wind."
+    },
+    {
+     "Text": "A late session."
+    },
+    {
+     "Text": "A northern port. In the north."
+    },
+    {
+     "Text": "A very long game."
+    },
+    {
+     "Text": "Aquilo"
+    },
+    {
+     "Text": "Archers of the north."
+    },
+    {
+     "Text": "Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Blizzard"
+    },
+    {
+     "Text": "Borea"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Build Ice Well"
+    },
+    {
+     "Text": "Build Snow Mill"
+    },
+    {
+     "Text": "Build a Snow Mill."
+    },
+    {
+     "Text": "Build it on a river."
+    },
+    {
+     "Text": "Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Crystals from the far north."
+    },
+    {
+     "Text": "Cultural Ascendancy"
+    },
+    {
+     "Text": "Culture wins!"
+    },
+    {
+     "Text": "Every member gets the chosen luxury."
+    },
+    {
+     "Text": "Far Thule"
+    },
+    {
+     "Text": "Frost Archer",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Era"
+    },
+    {
+     "Text": "Frost Focus"
+    },
+    {
+     "Text": "Frost Law"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Lore"
+    },
+    {
+     "Text": "Frost Spirit"
+    },
+    {
+     "Text": "Glacial"
+    },
+    {
+     "Text": "Great City"
+    },
+    {
+     "Text": "Halls carved from ice."
+    },
+    {
+     "Text": "Hardy people."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Hyperborean Realm"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Crystal",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Dome"
+    },
+    {
+     "Text": "Ice Hall",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Ice Runner",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Runner"
+    },
+    {
+     "Text": "Ice Well"
+    },
+    {
+     "Text": "Iceheart"
+    },
+    {
+     "Text": "Late Session"
+    },
+    {
+     "Text": "Laws of winter. In the north."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Laws of winter."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Learn the ice."
+    },
+    {
+     "Text": "Lore of ice."
+    },
+    {
+     "Text": "Luxury Tariff"
+    },
+    {
+     "Text": "More tourism for 20 turns."
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "Shines."
+    },
+    {
+     "Text": "Shoot first."
+    },
+    {
+     "Text": "Skadi"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Mill"
+    },
+    {
+     "Text": "Snow Walker"
+    },
+    {
+     "Text": "Snow melts.[NEWLINE]Rivers rise.[NEWLINE][NEWLINE]Then spring."
+    },
+    {
+     "Text": "Snowfoot"
+    },
+    {
+     "Text": "Space Elevator"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Era"
+    },
+    {
+     "Text": "Thaw Lore"
+    },
+    {
+     "Text": "The elevator is finished."
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule Port"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Thulean"
+    },
+    {
+     "Text": "Tourist Boom"
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Turns production into gold."
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Walks on snow."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Water from ice."
+    },
+    {
+     "Text": "Wells cut in the ice."
+    },
+    {
+     "Text": "Winter faith."
+    },
+    {
+     "Text": "Your empire has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has a city of size {1_Num}: {2_Num} Victory Points."
+    },
+    {
+     "Text": "\"Cold endures.\" - Boreas"
+    },
+    {
+     "Text": "\"Ice speaks.\" - Boreas"
+    },
+    {
+     "Text": "{@2_CityName} Assembly, session {@1_Ordinal}"
+    }
+   ]
+  },
+  "Leader_Flavors": {
+   "added": [
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 2
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 9
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Leader_MajorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 8
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 2
+    }
+   ]
+  },
+  "Leader_MinorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 9
+    }
+   ]
+  },
+  "Leader_Traits": {
+   "added": [
+    {
+     "LeaderType": "LEADER_BOREAS",
+     "TraitType": "TRAIT_NORTH_WIND"
+    }
+   ]
+  },
+  "Leaders": {
+   "added": [
+    {
+     "Type": "LEADER_BOREAS",
+     "Description": "«Boreas»",
+     "Civilopedia": "«A land past the north wind.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED= | NAME=Boreas | SUBTITLE=Leader of Hyperborea | TEXT_1=A land past the north wind.»",
+     "ArtDefineTag": "Catherine_Scene.xml",
+     "VictoryCompetitiveness": 9,
+     "WonderCompetitiveness": 2,
+     "MinorCivCompetitiveness": 3,
+     "Boldness": 8,
+     "DiploBalance": 4,
+     "WarmongerHate": 9,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 2,
+     "DoFWillingness": 8,
+     "Loyalty": 9,
+     "Neediness": 2,
+     "Forgiveness": 8,
+     "Chattiness": 9,
+     "Meanness": 1,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_BOREAS"
+    }
+   ]
+  },
+  "LeagueNames": {
+   "added": [
+    {
+     "Type": "LEAGUE_NAME_CITY_ASSEMBLY_SESSION_NUMBER",
+     "NameKey": "«{@2_CityName} Assembly, session {@1_Ordinal}»"
+    }
+   ]
+  },
+  "LeagueProjectRewards": {
+   "added": [
+    {
+     "Type": "LEAGUE_REWARD_TOURIST_BOOM",
+     "Description": "«Tourist Boom»",
+     "Help": "«More tourism for 20 turns.»",
+     "Happiness": 0,
+     "FreeSocialPolicies": 1,
+     "CultureBonusTurns": 0,
+     "TourismBonusTurns": 20,
+     "GoldenAgePoints": 0,
+     "CityStateInfluenceBoost": 0,
+     "BaseBeakersTurnsToCount": 0
+    }
+   ]
+  },
+  "LeagueProjects": {
+   "added": [
+    {
+     "Type": "LEAGUE_PROJECT_SPACE_ELEVATOR",
+     "Description": "«Space Elevator»",
+     "Help": "«The elevator is finished.»",
+     "ProjectSplashImage": "FC_AB12CD34_LeagueProject_Space_Elevator.dds",
+     "Process": "LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS",
+     "CostPerPlayer": 850,
+     "RewardTier1": "LEAGUE_PROJECT_REWARD_ISS_1",
+     "RewardTier2": "LEAGUE_PROJECT_REWARD_ISS_2",
+     "RewardTier3": "LEAGUE_PROJECT_REWARD_ISS_3",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEAGUE_PROJECT_SPACE_ELEVATOR"
+    }
+   ]
+  },
+  "LeagueSpecialSessions": {
+   "added": [
+    {
+     "Type": "LEAGUE_SPECIAL_SESSION_LATE_SESSION",
+     "Description": "«Late Session»",
+     "Help": "«A late session.»",
+     "SessionSplashImage": "FC_AB12CD34_LeagueSession_Late_Session.dds",
+     "EraTrigger": "ERA_FUTURE",
+     "ImmediateProposal": "RESOLUTION_CHANGE_LEAGUE_HOST",
+     "RecurringProposal": "RESOLUTION_DIPLOMATIC_VICTORY",
+     "TurnsBetweenSessions": 20,
+     "CivDelegates": 3,
+     "HostDelegates": 2,
+     "CityStateDelegates": 1,
+     "UnitedNations": 0
+    }
+   ]
+  },
+  "MinorCivilization_CityNames": {
+   "added": [
+    {
+     "MinorCivType": "MINOR_CIV_THULE_PORT",
+     "CityName": "«Far Thule»"
+    },
+    {
+     "MinorCivType": "MINOR_CIV_THULE_PORT",
+     "CityName": "«Thule Port»"
+    }
+   ],
+   "order": {
+    "MINOR_CIV_THULE_PORT": [
+     "«Far Thule»",
+     "«Thule Port»"
+    ]
+   }
+  },
+  "MinorCivilization_Flavors": {
+   "added": [
+    {
+     "MinorCivType": "MINOR_CIV_THULE_PORT",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 0
+    },
+    {
+     "MinorCivType": "MINOR_CIV_THULE_PORT",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 0
+    },
+    {
+     "MinorCivType": "MINOR_CIV_THULE_PORT",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 10
+    },
+    {
+     "MinorCivType": "MINOR_CIV_THULE_PORT",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 0
+    }
+   ]
+  },
+  "MinorCivilizations": {
+   "added": [
+    {
+     "Type": "MINOR_CIV_THULE_PORT",
+     "Description": "«Thule Port»",
+     "Civilopedia": "«A northern port. In the north.»",
+     "ShortDescription": "«Thule Port»",
+     "Adjective": "«Thulean»",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_MINOR",
+     "DefaultPlayerColor": "PLAYERCOLOR_MINOR_MIDDLE_BLUE",
+     "ArtStyleType": "ARTSTYLE_EUROPEAN",
+     "ArtStyleSuffix": "_EURO",
+     "ArtStylePrefix": "EUROPEAN",
+     "MinorCivTrait": "MINOR_TRAIT_RELIGIOUS"
+    }
+   ]
+  },
+  "PlayerColors": {
+   "added": [
+    {
+     "Type": "PLAYERCOLOR_HYPERBOREA",
+     "PrimaryColor": "COLOR_PLAYER_HYPERBOREA_ICON",
+     "SecondaryColor": "COLOR_PLAYER_HYPERBOREA_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    }
+   ]
+  },
+  "Policies": {
+   "added": [
+    {
+     "Type": "POLICY_FROST_LAW",
+     "Description": "«Frost Law»",
+     "Civilopedia": "«Laws of winter. In the north.»",
+     "Strategy": "«Laws of winter.»",
+     "Help": "«Laws of winter.»",
+     "PolicyBranchType": "POLICY_BRANCH_LIBERTY",
+     "NumExtraBranches": 0,
+     "CultureCost": 10,
+     "GridX": 4,
+     "GridY": 3,
+     "Level": 0,
+     "PolicyCostModifier": 0,
+     "CulturePerCity": 1,
+     "CulturePerWonder": 0,
+     "CultureWonderMultiplier": 0,
+     "CulturePerTechResearched": 0,
+     "CultureImprovementChange": 0,
+     "CultureFromKills": 0,
+     "CultureFromBarbarianKills": 0,
+     "GoldFromKills": 0,
+     "EmbarkedExtraMoves": 0,
+     "AttackBonusTurns": 0,
+     "GoldenAgeTurns": 10,
+     "GoldenAgeMeterMod": 0,
+     "GoldenAgeDurationMod": 0,
+     "NumFreeTechs": 0,
+     "NumFreePolicies": 0,
+     "NumFreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "StrategicResourceMod": 0,
+     "WonderProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatAdmiralRateModifier": 0,
+     "GreatWriterRateModifier": 0,
+     "GreatArtistRateModifier": 0,
+     "GreatMusicianRateModifier": 0,
+     "GreatMerchantRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "DomesticGreatGeneralRateModifier": 0,
+     "ExtraHappiness": 0,
+     "ExtraHappinessPerCity": 0,
+     "UnhappinessMod": 0,
+     "CityCountUnhappinessMod": 0,
+     "OccupiedPopulationUnhappinessMod": 0,
+     "CapitalUnhappinessMod": 0,
+     "FreeExperience": 0,
+     "WorkerSpeedModifier": 0,
+     "AllFeatureProduction": 0,
+     "ImprovementCostModifier": 0,
+     "ImprovementUpgradeRateModifier": 0,
+     "SpecialistProductionModifier": 0,
+     "SpecialistUpgradeModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "BaseFreeUnits": 0,
+     "BaseFreeMilitaryUnits": 0,
+     "FreeUnitsPopulationPercent": 0,
+     "FreeMilitaryUnitsPopulationPercent": 0,
+     "HappinessPerGarrisonedUnit": 0,
+     "CulturePerGarrisonedUnit": 0,
+     "HappinessPerTradeRoute": 0,
+     "HappinessPerXPopulation": 0,
+     "ExtraHappinessPerLuxury": 0,
+     "UnhappinessFromUnitsMod": 0,
+     "NumExtraBuilders": 0,
+     "PlotGoldCostMod": 0,
+     "PlotCultureCostModifier": 0,
+     "PlotCultureExponentModifier": 0,
+     "NumCitiesPolicyCostDiscount": -33,
+     "GarrisonedCityRangeStrikeModifier": 0,
+     "UnitPurchaseCostModifier": 0,
+     "BuildingPurchaseCostModifier": 0,
+     "CityConnectionTradeRouteGoldModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "FaithCostModifier": 0,
+     "CulturalPlunderMultiplier": 0,
+     "StealTechSlowerModifier": 0,
+     "StealTechFasterModifier": 0,
+     "CatchSpiesModifier": 0,
+     "GoldPerUnit": 0,
+     "GoldPerMilitaryUnit": 0,
+     "RouteGoldMaintenanceMod": 0,
+     "BuildingGoldMaintenanceMod": 0,
+     "UnitGoldMaintenanceMod": 0,
+     "UnitSupplyMod": 0,
+     "UnitUpgradeCostMod": 0,
+     "CityStrengthMod": 0,
+     "CityGrowthMod": 0,
+     "CapitalGrowthMod": 0,
+     "SettlerProductionModifier": 0,
+     "CapitalSettlerProductionModifier": 0,
+     "NewCityExtraPopulation": 0,
+     "FreeFoodBox": 0,
+     "HappyPerMilitaryUnit": 0,
+     "MilitaryFoodProduction": 0,
+     "HappinessToCulture": 0,
+     "HappinessToScience": 0,
+     "NumCitiesFreeCultureBuilding": 0,
+     "NumCitiesFreeFoodBuilding": 0,
+     "HalfSpecialistUnhappiness": 0,
+     "HalfSpecialistFood": 0,
+     "MaxConscript": 0,
+     "UnitSightRangeChange": 0,
+     "WoundedUnitDamageMod": 0,
+     "BarbarianCombatBonus": 0,
+     "AlwaysSeeBarbCamps": 0,
+     "RevealAllCapitals": 0,
+     "FreeSpecialist": 0,
+     "ExpModifier": 0,
+     "ExpInBorderModifier": 0,
+     "MinorQuestFriendshipMod": 0,
+     "MinorGoldFriendshipMod": 0,
+     "MinorFriendshipMinimum": 0,
+     "MinorFriendshipDecayMod": 0,
+     "OtherPlayersMinorFriendshipDecayMod": 0,
+     "CityStateUnitFrequencyModifier": 0,
+     "CommonFoeTourismModifier": 0,
+     "LessHappyTourismModifier": 0,
+     "SharedIdeologyTourismModifier": 0,
+     "LandTradeRouteGoldChange": 0,
+     "SeaTradeRouteGoldChange": 0,
+     "SharedIdeologyTradeGoldChange": 0,
+     "RiggingElectionModifier": 0,
+     "MilitaryUnitGiftExtraInfluence": 0,
+     "ProtectedMinorPerTurnInfluence": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "MinorBullyScoreModifier": 0,
+     "CityStateTradeChange": 0,
+     "ThemingBonusMultiplier": 0,
+     "InternalTradeRouteYieldModifier": 0,
+     "SharedReligionTourismModifier": 0,
+     "TradeRouteTourismModifier": 0,
+     "OpenBordersTourismModifier": 0,
+     "MinorGreatPeopleAllies": 0,
+     "MinorScienceAllies": 0,
+     "MinorResourceBonus": 0,
+     "GarrisonFreeMaintenance": 0,
+     "GoldenAgeCultureBonusDisabled": 0,
+     "SecondReligionPantheon": 0,
+     "AddReformationBelief": 0,
+     "EnablesSSPartHurry": 0,
+     "EnablesSSPartPurchase": 0,
+     "AbleToAnnexCityStates": 0,
+     "OneShot": 0,
+     "IncludesOneShotFreeUnits": 0,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_POLICY_FROST_LAW",
+     "IconAtlasAchieved": "ATLAS_POLICY_FROST_LAW"
+    }
+   ]
+  },
+  "Policy_Flavors": {
+   "added": [
+    {
+     "PolicyType": "POLICY_FROST_LAW",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 10
+    },
+    {
+     "PolicyType": "POLICY_FROST_LAW",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Process_Flavors": {
+   "added": [
+    {
+     "ProcessType": "LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 30
+    },
+    {
+     "ProcessType": "LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 40
+    },
+    {
+     "ProcessType": "LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 50
+    },
+    {
+     "ProcessType": "LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 40
+    },
+    {
+     "ProcessType": "PROCESS_FROST_FOCUS",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 1
+    },
+    {
+     "ProcessType": "PROCESS_FROST_FOCUS",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 4
+    },
+    {
+     "ProcessType": "PROCESS_FROST_FOCUS",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Process_ProductionYields": {
+   "added": [
+    {
+     "ProcessType": "PROCESS_FROST_FOCUS",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 15
+    }
+   ]
+  },
+  "Processes": {
+   "added": [
+    {
+     "Type": "LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS",
+     "Description": "«Space Elevator»",
+     "Help": "«Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed.»",
+     "Strategy": "«Contribute this city's Production to the Space Elevator project. When it is complete, each civilization receives rewards based on how much it contributed.»",
+     "PortraitIndex": 0,
+     "IconAtlas": "INTL_PROJECT_ATLAS_EXP2"
+    },
+    {
+     "Type": "PROCESS_FROST_FOCUS",
+     "Description": "«Frost Focus»",
+     "Help": "«Turns production into gold.»",
+     "Strategy": "«Turns production into gold.»",
+     "TechPrereq": "TECH_EDUCATION",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_PROCESS_FROST_FOCUS"
+    }
+   ],
+   "idOrder": [
+    "PROCESS_FROST_FOCUS",
+    "LEAGUE_PROJECT_SPACE_ELEVATOR_CITY_FOCUS"
+   ]
+  },
+  "Project_Flavors": {
+   "added": [
+    {
+     "ProjectType": "PROJECT_ICE_DOME",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 20
+    },
+    {
+     "ProjectType": "PROJECT_ICE_DOME",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 20
+    }
+   ]
+  },
+  "Projects": {
+   "added": [
+    {
+     "Type": "PROJECT_ICE_DOME",
+     "Description": "«Ice Dome»",
+     "Civilopedia": "«A dome of ice. In the north.»",
+     "Strategy": "«A dome of ice.»",
+     "Help": "«A dome of ice.»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": 1,
+     "Cost": 750,
+     "NukeInterception": 0,
+     "CultureBranchesRequired": 0,
+     "TechShare": 0,
+     "VictoryDelayPercent": 0,
+     "Spaceship": 0,
+     "Religious": 0,
+     "AllowsNukes": 1,
+     "TechPrereq": "TECH_ATOMIC_THEORY",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_PROJECT_ICE_DOME"
+    }
+   ]
+  },
+  "Resolutions": {
+   "added": [
+    {
+     "Type": "RESOLUTION_LEAGUE_PROJECT_SPACE_ELEVATOR",
+     "Description": "«Space Elevator»",
+     "Help": "«Begins the Space Elevator project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed.»",
+     "VoterDecision": "RESOLUTION_DECISION_YES_OR_NO",
+     "ProposerDecision": "RESOLUTION_DECISION_NONE",
+     "TechPrereqAnyMember": "TECH_SATELLITES",
+     "AutomaticProposal": 0,
+     "UniqueType": 0,
+     "NoProposalByPlayer": 0,
+     "QuorumPercent": 0,
+     "LeadersVoteBonusOnFail": 0,
+     "DiplomaticVictory": 0,
+     "ChangeLeagueHost": 0,
+     "OneTimeGold": 0,
+     "OneTimeGoldPercent": 0,
+     "RaiseCityStateInfluenceToNeutral": 0,
+     "LeagueProjectEnabled": "LEAGUE_PROJECT_SPACE_ELEVATOR",
+     "GoldPerTurn": 0,
+     "ResourceQuantity": 0,
+     "EmbargoCityStates": 0,
+     "EmbargoPlayer": 0,
+     "NoResourceHappiness": 0,
+     "UnitMaintenanceGoldPercent": 0,
+     "MemberDiscoveredTechMod": 0,
+     "CulturePerWonder": 0,
+     "CulturePerNaturalWonder": 0,
+     "NoTrainingNuclearWeapons": 0,
+     "VotesForFollowingReligion": 0,
+     "HolyCityTourism": 0,
+     "ReligionSpreadStrengthMod": 0,
+     "VotesForFollowingIdeology": 0,
+     "OtherIdeologyRebellionMod": 0,
+     "ArtsyGreatPersonRateMod": 0,
+     "ScienceyGreatPersonRateMod": 0,
+     "GreatPersonTileImprovementCulture": 0,
+     "LandmarkCulture": 0
+    },
+    {
+     "Type": "RESOLUTION_LUXURY_TARIFF",
+     "Description": "«Luxury Tariff»",
+     "Help": "«Every member gets the chosen luxury.»",
+     "VoterDecision": "RESOLUTION_DECISION_YES_OR_NO",
+     "ProposerDecision": "RESOLUTION_DECISION_ANY_LUXURY_RESOURCE",
+     "AutomaticProposal": 0,
+     "UniqueType": 0,
+     "NoProposalByPlayer": 0,
+     "QuorumPercent": 0,
+     "LeadersVoteBonusOnFail": 0,
+     "DiplomaticVictory": 0,
+     "ChangeLeagueHost": 0,
+     "OneTimeGold": 0,
+     "OneTimeGoldPercent": 0,
+     "RaiseCityStateInfluenceToNeutral": 0,
+     "GoldPerTurn": 0,
+     "ResourceQuantity": 1,
+     "EmbargoCityStates": 0,
+     "EmbargoPlayer": 0,
+     "NoResourceHappiness": 0,
+     "UnitMaintenanceGoldPercent": 0,
+     "MemberDiscoveredTechMod": 0,
+     "CulturePerWonder": 0,
+     "CulturePerNaturalWonder": 0,
+     "NoTrainingNuclearWeapons": 0,
+     "VotesForFollowingReligion": 0,
+     "HolyCityTourism": 0,
+     "ReligionSpreadStrengthMod": 0,
+     "VotesForFollowingIdeology": 0,
+     "OtherIdeologyRebellionMod": 0,
+     "ArtsyGreatPersonRateMod": 0,
+     "ScienceyGreatPersonRateMod": 0,
+     "GreatPersonTileImprovementCulture": 0,
+     "LandmarkCulture": 0
+    }
+   ],
+   "idOrder": [
+    "RESOLUTION_LUXURY_TARIFF",
+    "RESOLUTION_LEAGUE_PROJECT_SPACE_ELEVATOR"
+   ]
+  },
+  "Resource_Flavors": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_ICE_CRYSTAL",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Resource_TerrainBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_ICE_CRYSTAL",
+     "TerrainType": "TERRAIN_SNOW"
+    }
+   ]
+  },
+  "Resource_YieldChanges": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_ICE_CRYSTAL",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Resources": {
+   "added": [
+    {
+     "Type": "RESOURCE_ICE_CRYSTAL",
+     "Description": "«Ice Crystal»",
+     "Civilopedia": "«Crystals from the far north.»",
+     "Help": "«Shines.»",
+     "ResourceClassType": "RESOURCECLASS_LUXURY",
+     "ArtDefineTag": "ART_DEF_RESOURCE_SILVER",
+     "TechCityTrade": "TECH_MINING",
+     "Happiness": 4,
+     "WonderProductionMod": 0,
+     "StartingResourceQuantity": 0,
+     "AITradeModifier": 20,
+     "AIObjective": 3,
+     "PlacementOrder": 4,
+     "ConstAppearance": 50,
+     "MinAreaSize": 3,
+     "MinLatitude": 0,
+     "MaxLatitude": 90,
+     "RandApp1": 25,
+     "RandApp2": 25,
+     "RandApp3": 0,
+     "RandApp4": 0,
+     "Player": 67,
+     "TilesPer": 0,
+     "MinLandPercent": 0,
+     "Unique": 0,
+     "GroupRange": 3,
+     "GroupRand": 15,
+     "ResourceUsage": 2,
+     "PresentOnAllValidPlots": 0,
+     "Area": 0,
+     "Hills": 1,
+     "Flatlands": 0,
+     "NoRiverSide": 0,
+     "Normalize": 0,
+     "OnlyMinorCivs": 0,
+     "IconString": "[ICON_RES_SILVER]",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_RESOURCE_ICE_CRYSTAL"
+    }
+   ]
+  },
+  "SmallAwards": {
+   "added": [
+    {
+     "Type": "SMALLAWARD_GREAT_CITY",
+     "Description": "«Great City»",
+     "Notification": "«Your empire has a city of size {1_Num}: {2_Num} Victory Points.»",
+     "TeamNotification": "«Your team has a city of size {1_Num}: {2_Num} Victory Points.»",
+     "NumVictoryPoints": 2,
+     "NumCities": 0,
+     "CityPopulation": 15
+    }
+   ]
+  },
+  "Technologies": {
+   "added": [
+    {
+     "Type": "TECH_ICE_LORE",
+     "Description": "«Ice Lore»",
+     "Civilopedia": "«Lore of ice.»",
+     "Help": "«Learn the ice.»",
+     "AIWeight": 0,
+     "AITradeModifier": 0,
+     "Cost": 70,
+     "AdvancedStartCost": -1,
+     "Era": "ERA_ANCIENT",
+     "FeatureProductionModifier": 0,
+     "UnitFortificationModifier": 0,
+     "UnitBaseHealModifier": 0,
+     "WorkerSpeedModifier": 0,
+     "FirstFreeTechs": 0,
+     "EmbarkedMoveChange": 0,
+     "InternationalTradeRoutesChange": 0,
+     "InfluenceSpreadModifier": 0,
+     "ExtraVotesPerDiplomat": 0,
+     "EndsGame": 0,
+     "AllowsEmbarking": 0,
+     "AllowsDefensiveEmbarking": 0,
+     "EmbarkedAllWaterPassage": 0,
+     "AllowsBarbarianBoats": 0,
+     "Repeat": 0,
+     "Trade": 0,
+     "Disable": 0,
+     "GoodyTech": 0,
+     "ExtraWaterSeeFrom": 0,
+     "MapCentering": 0,
+     "MapVisible": 0,
+     "MapTrading": 0,
+     "TechTrading": 0,
+     "GoldTrading": 0,
+     "AllowEmbassyTradingAllowed": 0,
+     "OpenBordersTradingAllowed": 0,
+     "DefensivePactTradingAllowed": 0,
+     "ResearchAgreementTradingAllowed": 0,
+     "TradeAgreementTradingAllowed": 0,
+     "PermanentAllianceTradingAllowed": 0,
+     "BridgeBuilding": 0,
+     "WaterWork": 0,
+     "TriggersArchaeologicalSites": 0,
+     "AllowsWorldCongress": 0,
+     "GridX": 1,
+     "GridY": 9,
+     "Quote": "«\"Ice speaks.\" - Boreas»",
+     "PortraitIndex": 0,
+     "ScenarioTechButton": -1,
+     "IconAtlas": "ATLAS_TECH_ICE_LORE"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "TECH_FUTURE_TECH"
+     },
+     "columns": {
+      "EndsGame": [
+       0,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  "Technology_Flavors": {
+   "added": [
+    {
+     "TechType": "TECH_ICE_LORE",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Technology_PrereqTechs": {
+   "added": [
+    {
+     "TechType": "TECH_ICE_LORE",
+     "PrereqTech": "TECH_AGRICULTURE"
+    },
+    {
+     "TechType": "TECH_PHILOSOPHY",
+     "PrereqTech": "TECH_ICE_LORE"
+    }
+   ]
+  },
+  "Trait_FreePromotionUnitCombats": {
+   "added": [
+    {
+     "TraitType": "TRAIT_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_MELEE",
+     "PromotionType": "PROMOTION_SHOCK_1"
+    }
+   ]
+  },
+  "Trait_ImprovementYieldChanges": {
+   "added": [
+    {
+     "TraitType": "TRAIT_NORTH_WIND",
+     "ImprovementType": "IMPROVEMENT_FARM",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Trait_SpecialistYieldChanges": {
+   "added": [
+    {
+     "TraitType": "TRAIT_NORTH_WIND",
+     "SpecialistType": "SPECIALIST_ENGINEER",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Trait_Terrains": {
+   "added": [
+    {
+     "TraitType": "TRAIT_NORTH_WIND",
+     "TerrainType": "TERRAIN_TUNDRA",
+     "StrategicResourceQuantityModifier": 100
+    }
+   ]
+  },
+  "Trait_UnimprovedFeatureYieldChanges": {
+   "added": [
+    {
+     "TraitType": "TRAIT_NORTH_WIND",
+     "FeatureType": "FEATURE_FOREST",
+     "YieldType": "YIELD_FAITH",
+     "Yield": 1
+    }
+   ]
+  },
+  "Traits": {
+   "added": [
+    {
+     "Type": "TRAIT_NORTH_WIND",
+     "Description": "«Hardy people.»",
+     "ShortDescription": "«North Wind»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 0,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 10,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0,
+     "FreeUnit": "UNITCLASS_WORKER",
+     "FreeUnitPrereqTech": "TECH_POTTERY",
+     "FreeBuilding": "BUILDING_MONUMENT"
+    }
+   ]
+  },
+  "UnitClasses": {
+   "added": [
+    {
+     "Type": "UNITCLASS_ICE_RUNNER",
+     "Description": "«Ice Runner»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "InstanceCostModifier": 0,
+     "DefaultUnit": "UNIT_ICE_RUNNER",
+     "FixtureRank": 2
+    }
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_FROST_ARCHER",
+     "SelectionSound": "AS2D_SELECT_ARCHER",
+     "FirstSelectionSound": "AS2D_BIRTH_ARCHER"
+    },
+    {
+     "UnitType": "UNIT_ICE_RUNNER",
+     "SelectionSound": "AS2D_SELECT_SCOUT",
+     "FirstSelectionSound": "AS2D_BIRTH_SCOUT"
+    }
+   ]
+  },
+  "UnitPromotions": {
+   "added": [
+    {
+     "Type": "PROMOTION_SNOW_WALKER",
+     "Description": "«Snow Walker»",
+     "Help": "«Walks on snow.»",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_PROMOTION_SNOW_WALKER",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 2,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Sound": "AS2D_IF_LEVELUP",
+     "CannotBeChosen": 0,
+     "LostWithUpgrade": 0,
+     "NotWithUpgrade": 0,
+     "InstaHeal": 0,
+     "Leader": 0,
+     "Blitz": 0,
+     "Amphib": 0,
+     "River": 0,
+     "EnemyRoute": 0,
+     "RivalTerritory": 0,
+     "MustSetUpToRangedAttack": 0,
+     "RangedSupportFire": 0,
+     "CanMoveAfterAttacking": 0,
+     "AlwaysHeal": 0,
+     "HealOutsideFriendly": 0,
+     "HillsDoubleMove": 0,
+     "RoughTerrainEndsTurn": 0,
+     "IgnoreTerrainCost": 0,
+     "HoveringUnit": 0,
+     "FlatMovementCost": 0,
+     "CanMoveImpassable": 0,
+     "NoCapture": 0,
+     "OnlyDefensive": 0,
+     "NoDefensiveBonus": 0,
+     "NukeImmune": 0,
+     "HiddenNationality": 0,
+     "AlwaysHostile": 0,
+     "NoRevealMap": 0,
+     "Recon": 0,
+     "CanMoveAllTerrain": 0,
+     "FreePillageMoves": 0,
+     "AirSweepCapable": 0,
+     "AllowsEmbarkation": 0,
+     "EmbarkedAllWater": 0,
+     "HealIfDestroyExcludesBarbarians": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "CityAttackOnly": 0,
+     "CaptureDefeatedEnemy": 0,
+     "HealOnPillage": 0,
+     "IgnoreGreatGeneralBenefit": 0,
+     "IgnoreZOC": 0,
+     "HasPostCombatPromotions": 0,
+     "PostCombatPromotionsExclusive": 0,
+     "RangedAttackModifier": 0,
+     "InterceptionCombatModifier": 0,
+     "InterceptionDefenseDamageModifier": 0,
+     "AirSweepCombatModifier": 0,
+     "ExtraAttacks": 0,
+     "ExtraNavalMovement": 0,
+     "VisibilityChange": 0,
+     "MovesChange": 0,
+     "MoveDiscountChange": 0,
+     "RangeChange": 0,
+     "InterceptChanceChange": 0,
+     "NumInterceptionChange": 0,
+     "EvasionChange": 0,
+     "CargoChange": 0,
+     "EnemyHealChange": 0,
+     "NeutralHealChange": 0,
+     "FriendlyHealChange": 0,
+     "SameTileHealChange": 0,
+     "AdjacentTileHealChange": 0,
+     "EnemyDamageChance": 0,
+     "NeutralDamageChance": 0,
+     "EnemyDamage": 0,
+     "NeutralDamage": 0,
+     "CombatPercent": 5,
+     "CityAttack": 0,
+     "CityDefense": 0,
+     "RangedDefenseMod": 0,
+     "HillsAttack": 0,
+     "HillsDefense": 0,
+     "OpenAttack": 0,
+     "OpenRangedAttackMod": 0,
+     "OpenDefense": 0,
+     "RoughAttack": 15,
+     "RoughRangedAttackMod": 0,
+     "RoughDefense": 15,
+     "AttackFortifiedMod": 0,
+     "AttackWoundedMod": 0,
+     "FlankAttackModifier": 0,
+     "NearbyEnemyCombatMod": 0,
+     "NearbyEnemyCombatRange": 0,
+     "UpgradeDiscount": 0,
+     "ExperiencePercent": 0,
+     "AdjacentMod": 0,
+     "AttackMod": 0,
+     "DefenseMod": 0,
+     "DropRange": 0,
+     "GreatGeneral": 0,
+     "GreatAdmiral": 0,
+     "GreatGeneralModifier": 0,
+     "GreatGeneralReceivesMovement": 0,
+     "GreatGeneralCombatModifier": 0,
+     "FriendlyLandsModifier": 0,
+     "FriendlyLandsAttackModifier": 0,
+     "OutsideFriendlyLandsModifier": 0,
+     "HPHealedIfDestroyEnemy": 0,
+     "ExtraWithdrawal": 0,
+     "EmbarkExtraVisibility": 0,
+     "EmbarkDefenseModifier": 0,
+     "CapitalDefenseModifier": 0,
+     "CapitalDefenseFalloff": 0,
+     "CityAttackPlunderModifier": 0,
+     "ReligiousStrengthLossRivalTerritory": 0,
+     "TradeMissionInfluenceModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "GoldenAgeValueFromKills": 0,
+     "Sapper": 0,
+     "HeavyCharge": 0,
+     "PediaType": "PEDIA_MELEE",
+     "PediaEntry": "«Snow Walker»"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "PROMOTION_DRILL_2"
+     },
+     "columns": {
+      "PromotionPrereqOr1": [
+       "PROMOTION_DRILL_1",
+       null
+      ]
+     }
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_FROST_ARCHER",
+     "UnitAIType": "UNITAI_DEFENSE"
+    },
+    {
+     "UnitType": "UNIT_FROST_ARCHER",
+     "UnitAIType": "UNITAI_RANGED"
+    },
+    {
+     "UnitType": "UNIT_ICE_RUNNER",
+     "UnitAIType": "UNITAI_EXPLORE"
+    }
+   ]
+  },
+  "Unit_Builds": {
+   "added": [
+    {
+     "UnitType": "UNIT_WORKBOAT",
+     "BuildType": "BUILD_ICE_WELL"
+    },
+    {
+     "UnitType": "UNIT_WORKER",
+     "BuildType": "BUILD_ICE_WELL"
+    },
+    {
+     "UnitType": "UNIT_WORKER",
+     "BuildType": "BUILD_SNOW_MILL"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_FROST_ARCHER",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 3
+    },
+    {
+     "UnitType": "UNIT_FROST_ARCHER",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 3
+    },
+    {
+     "UnitType": "UNIT_FROST_ARCHER",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 9
+    },
+    {
+     "UnitType": "UNIT_ICE_RUNNER",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 7
+    }
+   ]
+  },
+  "Unit_FreePromotions": {
+   "added": [
+    {
+     "UnitType": "UNIT_FROST_ARCHER",
+     "PromotionType": "PROMOTION_DRILL_1"
+    },
+    {
+     "UnitType": "UNIT_ICE_RUNNER",
+     "PromotionType": "PROMOTION_IGNORE_TERRAIN_COST"
+    }
+   ]
+  },
+  "Unit_UniqueNames": {
+   "added": [
+    {
+     "UnitType": "UNIT_FROST_ARCHER",
+     "UniqueName": "«Iceheart»"
+    },
+    {
+     "UnitType": "UNIT_FROST_ARCHER",
+     "UniqueName": "«Snowfoot»"
+    }
+   ],
+   "order": {
+    "UNIT_FROST_ARCHER": [
+     "«Snowfoot»",
+     "«Iceheart»"
+    ]
+   }
+  },
+  "Unit_YieldFromKills": {
+   "added": [
+    {
+     "UnitType": "UNIT_FROST_ARCHER",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 3
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_FROST_ARCHER",
+     "Description": "«Frost Archer»",
+     "Civilopedia": "«Archers of the north.»",
+     "Strategy": "«Shoot first.»",
+     "Help": "«A fast archer.»",
+     "Combat": 8,
+     "RangedCombat": 13,
+     "Cost": 70,
+     "FaithCost": 150,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 3,
+     "Immobile": 0,
+     "Range": 2,
+     "BaseSightRange": 3,
+     "Class": "UNITCLASS_COMPOSITE_BOWMAN",
+     "CombatClass": "UNITCOMBAT_ARCHER",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_RANGED",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_CONSTRUCTION",
+     "ObsoleteTech": "TECH_GUNPOWDER",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_CROSSBOWMAN",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 20,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 0,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_COMPOSITE_BOWMAN",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "BIPED",
+     "UnitFlagIconOffset": 0,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_UNIT_FROST_ARCHER",
+     "UnitFlagAtlas": "ATLAS_UNIT_FROST_ARCHER__FLAG"
+    },
+    {
+     "Type": "UNIT_ICE_RUNNER",
+     "Description": "«Ice Runner»",
+     "Civilopedia": "«Ice Runner»",
+     "Strategy": "«Ice Runner»",
+     "Help": "«Ice Runner»",
+     "Combat": 5,
+     "RangedCombat": 0,
+     "Cost": 25,
+     "FaithCost": 50,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_ICE_RUNNER",
+     "CombatClass": "UNITCOMBAT_RECON",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_EXPLORE",
+     "Food": 0,
+     "NoBadGoodies": 1,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "ObsoleteTech": "TECH_SCIENTIFIC_THEORY",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_ARCHER",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 10,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 0,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_SCOUT",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "BIPED",
+     "UnitFlagIconOffset": 5,
+     "PortraitIndex": 5,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    }
+   ],
+   "idOrder": [
+    "UNIT_FROST_ARCHER",
+    "UNIT_ICE_RUNNER"
+   ]
+  },
+  "Victories": {
+   "added": [
+    {
+     "Type": "VICTORY_CULTURAL_ASCENDANCY",
+     "Description": "«Cultural Ascendancy»",
+     "VictoryStatement": "«Culture wins!»",
+     "VictoryBackground": "Victory_Cultural.dds",
+     "WinsGame": 0,
+     "TargetScore": 1,
+     "EndScore": 0,
+     "Conquest": 0,
+     "Influential": 1,
+     "DiploVote": 0,
+     "Permanent": 0,
+     "ReligionInAllCities": 0,
+     "FindAllNaturalWonders": 0,
+     "PopulationPercentLead": 0,
+     "LandPercent": 0,
+     "MinLandPercent": 0,
+     "NumCultureCities": 0,
+     "TotalCultureRatio": 0,
+     "VictoryDelayTurns": 0,
+     "Audio": "AS2D_VICTORY_SPEECH_CULTURE_VICTORY"
+    }
+   ]
+  },
+  "VictoryPointAwards": {
+   "added": [
+    {
+     "VictoryType": "VICTORY_CULTURAL_ASCENDANCY",
+     "VictoryPoints": 3
+    }
+   ]
+  }
+ }
+}

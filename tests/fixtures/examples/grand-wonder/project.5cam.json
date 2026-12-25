@@ -1,0 +1,73 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "Sky Garden",
+    "teaser": "Sky Garden, an example mod made with 5CAM.",
+    "description": "Sky Garden, an example mod made with 5CAM.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "75FF1906-29CD-4306-B7E9-A74D267C3346",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": ""
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "building",
+      "row": {
+        "new": "BUILDING_GARDEN",
+        "noCopiedEffects": true
+      },
+      "name": "Sky Garden",
+      "columns": {
+        "Cost": 250,
+        "PrereqTech": "TECH_CALENDAR"
+      },
+      "texts": {
+        "Help": "A wonder of terraced gardens."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "wonder"
+        }
+      },
+      "lists": {
+        "Building_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_CULTURE",
+              "Yield": 3
+            }
+          ]
+        },
+        "Building_ResourceYieldChanges": {
+          "added": [
+            {
+              "ResourceType": "RESOURCE_WINE",
+              "YieldType": "YIELD_CULTURE",
+              "Yield": 2
+            }
+          ]
+        },
+        "Building_FreeUnits": {
+          "added": [
+            {
+              "UnitType": "UNIT_WORKER",
+              "NumUnits": 2
+            }
+          ]
+        }
+      },
+      "dbName": "SKY_GARDEN"
+    }
+  ],
+  "assets": []
+}

@@ -1,0 +1,68 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "Kelp Farm",
+    "teaser": "Kelp Farm, an example mod made with 5CAM.",
+    "description": "Kelp Farm, an example mod made with 5CAM.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "A701D482-C425-47F2-94A0-A1D839047AC4",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": ""
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "improvement",
+      "row": {
+        "new": "IMPROVEMENT_FISHING_BOATS"
+      },
+      "name": "Kelp Farm",
+      "columns": {},
+      "lists": {
+        "Improvement_ValidTerrains": {
+          "added": [
+            {
+              "TerrainType": "TERRAIN_COAST"
+            }
+          ]
+        },
+        "Improvement_Yields": {
+          "added": [
+            {
+              "YieldType": "YIELD_FOOD",
+              "Yield": 1
+            },
+            {
+              "YieldType": "YIELD_PRODUCTION",
+              "Yield": 1
+            }
+          ]
+        }
+      },
+      "texts": {
+        "Help": "Cultivated kelp beds feeding a coastal city."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "everyone"
+        },
+        "builderUnits": [
+          "UNIT_WORKBOAT"
+        ],
+        "prereqTech": "TECH_SAILING",
+        "buildTime": 500
+      },
+      "dbName": "KELP_FARM"
+    }
+  ],
+  "assets": []
+}

@@ -1,0 +1,300 @@
+{
+  "formatVersion": 1,
+  "properties": {
+    "name": "Add-ons saved by format 1",
+    "teaser": "",
+    "description": "",
+    "authors": "5CAM tests",
+    "version": 1,
+    "guid": "5CA00001-0000-4000-8000-000000000001",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "requiresGodsAndKings": false,
+    "requiresBraveNewWorld": true,
+    "typePrefix": "FH"
+  },
+  "components": [
+    {
+      "id": "t1",
+      "kind": "tweak",
+      "name": "Warrior drill",
+      "target": "unit",
+      "targetType": "UNIT_WARRIOR",
+      "changes": {
+        "Combat": 9
+      },
+      "rename": "",
+      "addFreePromotions": [
+        "PROMOTION_DRILL_1",
+        "PROMOTION_DRILL_1"
+      ],
+      "addYieldFromKills": {
+        "YIELD_FAITH": 50,
+        "YIELD_GOLD": 0
+      },
+      "yieldChanges": {},
+      "addFreeUnits": [],
+      "addResourceYieldChanges": [],
+      "addTerrainYieldChanges": [],
+      "addSeaPlotYieldChanges": {},
+      "addSpecialistYieldChanges": [],
+      "addLocalResourceOrs": [],
+      "addRequiresBuildingsInCity": [],
+      "childRows": {
+        "Unit_FreePromotions": {
+          "added": [
+            {
+              "PromotionType": "PROMOTION_MEDIC"
+            }
+          ]
+        },
+        "Unit_Flavors": {
+          "added": [
+            {
+              "FlavorType": "FLAVOR_OFFENSE",
+              "Flavor": 7
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "t2",
+      "kind": "tweak",
+      "name": "Warrior shock",
+      "target": "unit",
+      "targetType": "UNIT_WARRIOR",
+      "changes": {},
+      "rename": "",
+      "addFreePromotions": [
+        "PROMOTION_SHOCK_1"
+      ],
+      "addYieldFromKills": {
+        "YIELD_CULTURE": 25
+      },
+      "yieldChanges": {},
+      "addFreeUnits": [],
+      "addResourceYieldChanges": [],
+      "addTerrainYieldChanges": [],
+      "addSeaPlotYieldChanges": {},
+      "addSpecialistYieldChanges": [],
+      "addLocalResourceOrs": [],
+      "addRequiresBuildingsInCity": []
+    },
+    {
+      "id": "t3",
+      "kind": "tweak",
+      "name": "Jaguar again",
+      "target": "unit",
+      "targetType": "UNIT_AZTEC_JAGUAR",
+      "changes": {},
+      "rename": "",
+      "addFreePromotions": [
+        "PROMOTION_WOODSMAN"
+      ],
+      "addYieldFromKills": {},
+      "yieldChanges": {},
+      "addFreeUnits": [],
+      "addResourceYieldChanges": [],
+      "addTerrainYieldChanges": [],
+      "addSeaPlotYieldChanges": {},
+      "addSpecialistYieldChanges": [],
+      "addLocalResourceOrs": [],
+      "addRequiresBuildingsInCity": []
+    },
+    {
+      "id": "t4",
+      "kind": "tweak",
+      "name": "Pict no faith",
+      "target": "unit",
+      "targetType": "UNIT_CELT_PICTISH_WARRIOR",
+      "changes": {},
+      "rename": "",
+      "addFreePromotions": [],
+      "addYieldFromKills": {
+        "YIELD_FAITH": 0
+      },
+      "yieldChanges": {},
+      "addFreeUnits": [],
+      "addResourceYieldChanges": [],
+      "addTerrainYieldChanges": [],
+      "addSeaPlotYieldChanges": {},
+      "addSpecialistYieldChanges": [],
+      "addLocalResourceOrs": [],
+      "addRequiresBuildingsInCity": []
+    },
+    {
+      "id": "t5",
+      "kind": "tweak",
+      "name": "Mint plus",
+      "target": "building",
+      "targetType": "BUILDING_MINT",
+      "changes": {
+        "Cost": 90
+      },
+      "rename": "",
+      "addFreePromotions": [],
+      "addYieldFromKills": {},
+      "yieldChanges": {
+        "YIELD_GOLD": 3,
+        "YIELD_SCIENCE": 0,
+        "YIELD_CULTURE": 1
+      },
+      "addFreeUnits": [
+        {
+          "unitType": "UNIT_WORKER",
+          "count": 2
+        },
+        {
+          "unitType": "UNIT_WORKER",
+          "count": 1
+        },
+        {
+          "unitType": "UNIT_SCOUT",
+          "count": 1
+        }
+      ],
+      "addResourceYieldChanges": [
+        {
+          "resourceType": "RESOURCE_GOLD",
+          "yieldType": "YIELD_CULTURE",
+          "amount": 2
+        },
+        {
+          "resourceType": "RESOURCE_SILVER",
+          "yieldType": "YIELD_GOLD",
+          "amount": 0
+        },
+        {
+          "resourceType": "RESOURCE_GOLD",
+          "yieldType": "YIELD_GOLD",
+          "amount": 4
+        },
+        {
+          "resourceType": "RESOURCE_GOLD",
+          "yieldType": "YIELD_GOLD",
+          "amount": 0
+        },
+        {
+          "resourceType": "RESOURCE_GEMS",
+          "yieldType": "YIELD_GOLD",
+          "amount": -1
+        }
+      ],
+      "addTerrainYieldChanges": [
+        {
+          "terrainType": "TERRAIN_DESERT",
+          "yieldType": "YIELD_FOOD",
+          "amount": 1
+        },
+        {
+          "terrainType": "TERRAIN_DESERT",
+          "yieldType": "YIELD_FOOD",
+          "amount": 2
+        }
+      ],
+      "addSeaPlotYieldChanges": {
+        "YIELD_FOOD": 1,
+        "YIELD_GOLD": 0
+      },
+      "addSpecialistYieldChanges": [
+        {
+          "specialistType": "SPECIALIST_ENGINEER",
+          "yieldType": "YIELD_PRODUCTION",
+          "amount": 1
+        },
+        {
+          "specialistType": "SPECIALIST_SCIENTIST",
+          "yieldType": "YIELD_SCIENCE",
+          "amount": 0
+        }
+      ],
+      "addLocalResourceOrs": [
+        "RESOURCE_HORSE",
+        "RESOURCE_HORSE",
+        "RESOURCE_GOLD"
+      ],
+      "addRequiresBuildingsInCity": [
+        "BUILDING_MARKET",
+        "BUILDING_LIBRARY",
+        "BUILDING_MARKET"
+      ],
+      "childRows": {
+        "Building_YieldModifiers": {
+          "added": [
+            {
+              "YieldType": "YIELD_GOLD",
+              "Yield": 10
+            }
+          ]
+        },
+        "Building_YieldChanges": {
+          "removed": [
+            {
+              "YieldType": "YIELD_GOLD"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "t6",
+      "kind": "tweak",
+      "name": "Lighthouse no food",
+      "target": "building",
+      "targetType": "BUILDING_LIGHTHOUSE",
+      "changes": {},
+      "rename": "",
+      "addFreePromotions": [],
+      "addYieldFromKills": {},
+      "yieldChanges": {
+        "YIELD_FOOD": 0
+      },
+      "addFreeUnits": [],
+      "addResourceYieldChanges": [],
+      "addTerrainYieldChanges": [],
+      "addSeaPlotYieldChanges": {
+        "YIELD_FOOD": 0
+      },
+      "addSpecialistYieldChanges": [],
+      "addLocalResourceOrs": [],
+      "addRequiresBuildingsInCity": []
+    },
+    {
+      "id": "t7",
+      "kind": "tweak",
+      "name": "Sparse armory",
+      "target": "building",
+      "targetType": "BUILDING_ARMORY",
+      "changes": {},
+      "rename": "",
+      "addRequiresBuildingsInCity": [
+        "BUILDING_FORGE"
+      ]
+    },
+    {
+      "id": "t8",
+      "kind": "tweak",
+      "name": "Golden ages",
+      "target": "defines",
+      "targetType": "",
+      "changes": {
+        "GOLDEN_AGE_LENGTH": 12
+      },
+      "rename": "",
+      "addFreePromotions": [],
+      "addYieldFromKills": {},
+      "yieldChanges": {},
+      "addFreeUnits": [],
+      "addResourceYieldChanges": [],
+      "addTerrainYieldChanges": [],
+      "addSeaPlotYieldChanges": {},
+      "addSpecialistYieldChanges": [],
+      "addLocalResourceOrs": [],
+      "addRequiresBuildingsInCity": []
+    }
+  ],
+  "assets": []
+}

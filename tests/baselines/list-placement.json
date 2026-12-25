@@ -1,0 +1,743 @@
+{
+ "aiLeaning": {
+  "basics": [
+   "AIEconomicStrategy_Player_Flavors @ ",
+   "AIEconomicStrategy_City_Flavors @ "
+  ]
+ },
+ "belief": {
+  "basics": [
+   "Belief_CityYieldChanges @ [what it keeps]",
+   "Belief_HolyCityYieldChanges @ [what it keeps]",
+   "Belief_MaxYieldModifierPerFollower @ [what it keeps]",
+   "Belief_ResourceHappiness @ [what it keeps]",
+   "Belief_ResourceQuantityModifiers @ [what it keeps]",
+   "Belief_YieldChangeAnySpecialist @ [what it keeps]",
+   "Belief_YieldChangeNaturalWonder @ [what it keeps]",
+   "Belief_YieldChangePerForeignCity @ [what it keeps]",
+   "Belief_YieldChangePerXForeignFollowers @ [what it keeps]",
+   "Belief_YieldChangeTradeRoute @ [what it keeps]",
+   "Belief_YieldChangeWorldWonder @ [what it keeps]",
+   "Belief_YieldModifierNaturalWonder @ [what it keeps]"
+  ],
+  "gives": [
+   "Belief_TerrainYieldChanges @ Yields from the map",
+   "Belief_FeatureYieldChanges @ Yields from the map",
+   "Belief_ResourceYieldChanges @ Yields from the map",
+   "Belief_ImprovementYieldChanges @ Yields from the map",
+   "Belief_BuildingClassYieldChanges @ Yields from buildings",
+   "Belief_BuildingClassHappiness @ Yields from buildings",
+   "Belief_BuildingClassTourism @ Yields from buildings"
+  ],
+  "faith": [
+   "Belief_BuildingClassFaithPurchase @ ",
+   "Belief_EraFaithUnitPurchase @ "
+  ]
+ },
+ "building": {
+  "basics": [
+   "Building_AreaYieldModifiers @ [what it keeps]",
+   "Building_BuildingClassHappiness @ [what it keeps]",
+   "Building_BuildingClassYieldChanges @ [what it keeps]",
+   "Building_DomainFreeExperiencePerGreatWork @ [what it keeps]",
+   "Building_FreeSpecialistCounts @ [what it keeps]",
+   "Building_GlobalYieldModifiers @ [what it keeps]",
+   "Building_HurryModifiers @ [what it keeps]",
+   "Building_LakePlotYieldChanges @ [what it keeps]",
+   "Building_LocalResourceAnds @ [what it keeps]",
+   "Building_LockedBuildingClasses @ [what it keeps]",
+   "Building_ResourceCultureChanges @ [what it keeps]",
+   "Building_ResourceFaithChanges @ [what it keeps]",
+   "Building_ResourceQuantity @ [what it keeps]",
+   "Building_ResourceYieldModifiers @ [what it keeps]",
+   "Building_RiverPlotYieldChanges @ [what it keeps]",
+   "Building_TechAndPrereqs @ [what it keeps]",
+   "Building_ThemingBonuses @ [what it keeps]",
+   "Building_UnitCombatFreeExperiences @ [what it keeps]",
+   "Building_YieldChangesPerReligion @ [what it keeps]"
+  ],
+  "gives": [
+   "Building_YieldChanges @ ",
+   "Building_YieldModifiers @ ",
+   "Building_YieldChangesPerPop @ More yields",
+   "Building_SeaPlotYieldChanges @ Yields from worked tiles",
+   "Building_SeaResourceYieldChanges @ Yields from worked tiles",
+   "Building_ResourceYieldChanges @ Yields from worked tiles",
+   "Building_TerrainYieldChanges @ Yields from worked tiles",
+   "Building_FeatureYieldChanges @ Yields from worked tiles",
+   "Building_SpecialistYieldChanges @ ",
+   "Building_TechEnhancedYieldChanges @ Extra yields after a technology"
+  ],
+  "military": [
+   "Building_DomainFreeExperiences @ ",
+   "Building_UnitCombatProductionModifiers @ ",
+   "Building_DomainProductionModifiers @ "
+  ],
+  "where": [
+   "Building_ClassesNeededInCity @ ",
+   "Building_PrereqBuildingClasses @ ",
+   "Building_LocalResourceOrs @ ",
+   "Building_ResourceQuantityRequirements @ ",
+   "Building_Flavors @ Computer players"
+  ],
+  "empire": [
+   "Building_FreeUnits @ "
+  ]
+ },
+ "cityState": {
+  "names": [
+   "MinorCivilization_CityNames @ "
+  ],
+  "ai": [
+   "MinorCivilization_Flavors @ "
+  ]
+ },
+ "civilization": {
+  "ability": [
+   "Trait_ImprovementYieldChanges @ Extra yields",
+   "Trait_UnimprovedFeatureYieldChanges @ Extra yields",
+   "Trait_SpecialistYieldChanges @ Extra yields",
+   "Trait_YieldChanges @ Extra yields",
+   "Trait_YieldModifiers @ Extra yields",
+   "Trait_YieldChangesStrategicResources @ Extra yields",
+   "Trait_YieldChangesNaturalWonder @ Extra yields",
+   "Trait_ExtraYieldThresholds @ Extra yields",
+   "Trait_YieldChangesPerTradePartner @ Extra yields",
+   "Trait_FreePromotionUnitCombats @ Military",
+   "Trait_MovesChangeUnitCombats @ Military",
+   "Trait_MaintenanceModifierUnitCombats @ Military",
+   "Trait_YieldChangesIncomingTradeRoute @ Diplomacy, city-states and spies",
+   "Trait_ResourceQuantityModifiers @ Resources",
+   "Trait_FreeResourceFirstXCities @ Resources",
+   "Trait_Terrains @ Rarely used",
+   "Trait_NoTrain @ Rarely used",
+   "Civilization_DisableTechs @ Rarely used"
+  ],
+  "uniques": [
+   "Civilization_UnitClassOverrides @ ",
+   "Civilization_BuildingClassOverrides @ "
+  ],
+  "cities": [
+   "Civilization_CityNames @ ",
+   "Civilization_SpyNames @ ",
+   "Diplomacy_Responses @ "
+  ],
+  "start": [
+   "Civilization_Start_Along_Ocean @ ",
+   "Civilization_Start_Along_River @ ",
+   "Civilization_Start_Region_Priority @ ",
+   "Civilization_Start_Region_Avoid @ ",
+   "Civilization_FreeBuildingClasses @ ",
+   "Civilization_FreeTechs @ ",
+   "Civilization_FreeUnits @ ",
+   "Civilization_Start_Place_First_Along_Ocean @ Rarely used"
+  ],
+  "ai": [
+   "Civilization_Religions @ ",
+   "Leader_Flavors @ ",
+   "Leader_MajorCivApproachBiases @ ",
+   "Leader_MinorCivApproachBiases @ "
+  ]
+ },
+ "concept": {
+  "related": [
+   "Concepts_RelatedConcept @ "
+  ]
+ },
+ "era": {
+  "rare": [
+   "Era_Soundtracks @ Music and look",
+   "Era_NewEraVOs @ Music and look",
+   "Era_CitySoundscapes @ Music and look"
+  ]
+ },
+ "gameSpeed": {
+  "basics": [
+   "GameSpeed_Turns @ "
+  ]
+ },
+ "goodyHut": {
+  "basics": [
+   "Goody_Handicaps @ "
+  ]
+ },
+ "handicap": {
+  "you": [
+   "HandicapInfo_Goodies @ ",
+   "HandicapInfo_FreeTechs @ "
+  ],
+  "ai": [
+   "HandicapInfo_AIFreeTechs @ "
+  ]
+ },
+ "improvement": {
+  "basics": [
+   "Improvement_ValidTerrains @ ",
+   "Improvement_ValidFeatures @ "
+  ],
+  "gives": [
+   "Improvement_Yields @ ",
+   "Improvement_TechYieldChanges @ ",
+   "Improvement_RiverSideYields @ Extra yields by where it is",
+   "Improvement_HillsYields @ Extra yields by where it is",
+   "Improvement_CoastalLandYields @ Extra yields by where it is",
+   "Improvement_AdjacentMountainYieldChanges @ Extra yields by where it is",
+   "Improvement_AdjacentCityYields @ Extra yields by where it is",
+   "Improvement_RouteYieldChanges @ Extra yields by where it is",
+   "Improvement_TechFreshWaterYieldChanges @ Fresh-water yields from a technology",
+   "Improvement_TechNoFreshWaterYieldChanges @ Fresh-water yields from a technology"
+  ],
+  "build": [
+   "BuildFeatures @ ",
+   "Build_TechTimeChanges @ "
+  ],
+  "rules": [
+   "Improvement_PrereqNatureYields @ Placement rules",
+   "Improvement_YieldPerEra @ Rarely used",
+   "Improvement_ValidImprovements @ Rarely used",
+   "Improvement_Flavors @ Rarely used"
+  ]
+ },
+ "policy": {
+  "basics": [
+   "Policy_BuildingClassCultureChanges @ [what it keeps]",
+   "Policy_BuildingClassTourismModifiers @ [what it keeps]",
+   "Policy_BuildingClassYieldModifiers @ [what it keeps]",
+   "Policy_CapitalYieldModifiers @ [what it keeps]",
+   "Policy_CapitalYieldPerPopChanges @ [what it keeps]",
+   "Policy_CoastalCityYieldChanges @ [what it keeps]",
+   "Policy_Disables @ [what it keeps]",
+   "Policy_FreeItems @ [what it keeps]",
+   "Policy_FreePromotionUnitCombats @ [what it keeps]",
+   "Policy_GreatWorkYieldChanges @ [what it keeps]",
+   "Policy_HurryModifiers @ [what it keeps]",
+   "Policy_ImprovementCultureChanges @ [what it keeps]",
+   "Policy_SpecialistExtraYields @ [what it keeps]",
+   "Policy_TourismOnUnitCreation @ [what it keeps]",
+   "Policy_UnitCombatFreeExperiences @ [what it keeps]",
+   "Policy_UnitCombatProductionModifiers @ [what it keeps]",
+   "Policy_ValidSpecialists @ [what it keeps]",
+   "Policy_YieldModifiers @ [what it keeps]",
+   "Policy_PrereqPolicies @ ",
+   "Policy_PrereqORPolicies @ "
+  ],
+  "gives": [
+   "Policy_BuildingClassHappiness @ Happiness from buildings",
+   "Policy_BuildingClassYieldChanges @ Yields from buildings and tiles",
+   "Policy_CityYieldChanges @ Yields from buildings and tiles",
+   "Policy_CapitalYieldChanges @ Yields from buildings and tiles",
+   "Policy_ImprovementYieldChanges @ Yields from buildings and tiles",
+   "Policy_BuildingClassProductionModifiers @ Faster production of buildings",
+   "Policy_FreeUnitClasses @ Free units and promotions",
+   "Policy_FreePromotions @ Free units and promotions"
+  ],
+  "rare": [
+   "Policy_Flavors @ How much computer players want it"
+  ]
+ },
+ "process": {
+  "basics": [
+   "Process_ProductionYields @ ",
+   "Process_Flavors @ How much computer players want it"
+  ]
+ },
+ "project": {
+  "basics": [
+   "Project_Flavors @ How much computer players want it"
+  ],
+  "who": [
+   "Project_Prereqs @ ",
+   "Project_ResourceQuantityRequirements @ "
+  ]
+ },
+ "promotion": {
+  "basics": [
+   "UnitPromotions_CivilianUnitType @ [what it keeps]",
+   "UnitPromotions_PostCombatRandomPromotion @ [what it keeps]",
+   "UnitPromotions_UnitCombats @ "
+  ],
+  "combat": [
+   "UnitPromotions_UnitCombatMods @ Against a combat type",
+   "UnitPromotions_Domains @ Against land, sea or air units",
+   "UnitPromotions_UnitClasses @ Against one unit",
+   "UnitPromotions_Terrains @ Bonus on a terrain",
+   "UnitPromotions_Features @ Bonus in a forest, jungle or other feature"
+  ]
+ },
+ "resource": {
+  "basics": [
+   "Resource_Flavors @ [what it keeps]",
+   "Resource_QuantityTypes @ "
+  ],
+  "gives": [
+   "Resource_YieldChanges @ ",
+   "Improvement_ResourceTypes @ ",
+   "Improvement_ResourceType_Yields @ "
+  ],
+  "where": [
+   "Resource_TerrainBooleans @ ",
+   "Resource_FeatureBooleans @ ",
+   "Resource_FeatureTerrainBooleans @ "
+  ]
+ },
+ "technology": {
+  "basics": [
+   "Technology_PrereqTechs @ ",
+   "Technology_ORPrereqTechs @ "
+  ],
+  "unlocks": [
+   "Technology_TradeRouteDomainExtraRange @ ",
+   "Technology_FreePromotions @ ",
+   "Technology_DomainExtraMoves @ "
+  ],
+  "rare": [
+   "Technology_Flavors @ How much computer players want it"
+  ]
+ },
+ "tweak:belief": {
+  "basics": [
+   "Belief_BuildingClassFaithPurchase @ Its other lists",
+   "Belief_BuildingClassHappiness @ Its other lists",
+   "Belief_BuildingClassTourism @ Its other lists",
+   "Belief_CityYieldChanges @ Its other lists",
+   "Belief_EraFaithUnitPurchase @ Its other lists",
+   "Belief_FeatureYieldChanges @ Its other lists",
+   "Belief_HolyCityYieldChanges @ Its other lists",
+   "Belief_ImprovementYieldChanges @ Its other lists",
+   "Belief_MaxYieldModifierPerFollower @ Its other lists",
+   "Belief_ResourceHappiness @ Its other lists",
+   "Belief_ResourceQuantityModifiers @ Its other lists",
+   "Belief_ResourceYieldChanges @ Its other lists",
+   "Belief_TerrainYieldChanges @ Its other lists",
+   "Belief_YieldChangeAnySpecialist @ Its other lists",
+   "Belief_YieldChangeNaturalWonder @ Its other lists",
+   "Belief_YieldChangePerForeignCity @ Its other lists",
+   "Belief_YieldChangePerXForeignFollowers @ Its other lists",
+   "Belief_YieldChangeTradeRoute @ Its other lists",
+   "Belief_YieldChangeWorldWonder @ Its other lists",
+   "Belief_YieldModifierNaturalWonder @ Its other lists"
+  ],
+  "gives": [
+   "Belief_BuildingClassYieldChanges @ "
+  ]
+ },
+ "tweak:build": {
+  "basics": [
+   "Build_TechTimeChanges @ "
+  ],
+  "where": [
+   "BuildFeatures @ "
+  ]
+ },
+ "tweak:building": {
+  "basics": [
+   "Building_Flavors @ Its other lists",
+   "Building_TechEnhancedYieldChanges @ Its other lists",
+   "Building_AreaYieldModifiers @ Its other lists",
+   "Building_BuildingClassHappiness @ Its other lists",
+   "Building_BuildingClassYieldChanges @ Its other lists",
+   "Building_DomainFreeExperiencePerGreatWork @ Its other lists",
+   "Building_DomainFreeExperiences @ Its other lists",
+   "Building_DomainProductionModifiers @ Its other lists",
+   "Building_FeatureYieldChanges @ Its other lists",
+   "Building_FreeSpecialistCounts @ Its other lists",
+   "Building_GlobalYieldModifiers @ Its other lists",
+   "Building_HurryModifiers @ Its other lists",
+   "Building_LakePlotYieldChanges @ Its other lists",
+   "Building_LocalResourceAnds @ Its other lists",
+   "Building_LockedBuildingClasses @ Its other lists",
+   "Building_PrereqBuildingClasses @ Its other lists",
+   "Building_ResourceCultureChanges @ Its other lists",
+   "Building_ResourceFaithChanges @ Its other lists",
+   "Building_ResourceQuantity @ Its other lists",
+   "Building_ResourceYieldModifiers @ Its other lists",
+   "Building_RiverPlotYieldChanges @ Its other lists",
+   "Building_SeaResourceYieldChanges @ Its other lists",
+   "Building_TechAndPrereqs @ Its other lists",
+   "Building_ThemingBonuses @ Its other lists",
+   "Building_UnitCombatFreeExperiences @ Its other lists",
+   "Building_UnitCombatProductionModifiers @ Its other lists",
+   "Building_YieldChangesPerPop @ Its other lists",
+   "Building_YieldChangesPerReligion @ Its other lists"
+  ],
+  "gives": [
+   "Building_YieldChanges @ ",
+   "Building_SeaPlotYieldChanges @ ",
+   "Building_ResourceYieldChanges @ ",
+   "Building_TerrainYieldChanges @ ",
+   "Building_SpecialistYieldChanges @ ",
+   "Building_YieldModifiers @ "
+  ],
+  "where": [
+   "Building_LocalResourceOrs @ ",
+   "Building_ClassesNeededInCity @ ",
+   "Building_ResourceQuantityRequirements @ "
+  ],
+  "empire": [
+   "Building_FreeUnits @ "
+  ]
+ },
+ "tweak:citySpecialization": {
+  "basics": [
+   "CitySpecialization_Flavors @ ",
+   "CitySpecialization_TargetYields @ "
+  ]
+ },
+ "tweak:cityState": {
+  "names": [
+   "MinorCivilization_CityNames @ "
+  ],
+  "ai": [
+   "MinorCivilization_Flavors @ "
+  ]
+ },
+ "tweak:cityStrategy": {
+  "basics": [
+   "AICityStrategy_Flavors @ "
+  ],
+  "when": [
+   "AICityStrategy_PersonalityFlavorThresholdMods @ "
+  ]
+ },
+ "tweak:civilization": {
+  "cities": [
+   "Civilization_CityNames @ ",
+   "Civilization_SpyNames @ "
+  ],
+  "uniques": [
+   "Civilization_UnitClassOverrides @ ",
+   "Civilization_BuildingClassOverrides @ "
+  ],
+  "start": [
+   "Civilization_FreeBuildingClasses @ ",
+   "Civilization_FreeTechs @ ",
+   "Civilization_FreeUnits @ ",
+   "Civilization_DisableTechs @ ",
+   "Civilization_Start_Along_Ocean @ ",
+   "Civilization_Start_Along_River @ ",
+   "Civilization_Start_Place_First_Along_Ocean @ ",
+   "Civilization_Start_Region_Priority @ ",
+   "Civilization_Start_Region_Avoid @ ",
+   "Civilization_Religions @ "
+  ]
+ },
+ "tweak:concept": {
+  "related": [
+   "Concepts_RelatedConcept @ "
+  ]
+ },
+ "tweak:economicStrategy": {
+  "basics": [
+   "AIEconomicStrategy_Player_Flavors @ ",
+   "AIEconomicStrategy_City_Flavors @ "
+  ],
+  "when": [
+   "AIEconomicStrategy_PersonalityFlavorThresholdMods @ "
+  ]
+ },
+ "tweak:era": {
+  "rare": [
+   "Era_NewEraVOs @ Music and look"
+  ]
+ },
+ "tweak:feature": {
+  "basics": [
+   "Feature_YieldChanges @ ",
+   "Feature_HillsYieldChanges @ ",
+   "Feature_RiverYieldChanges @ "
+  ],
+  "where": [
+   "Feature_TerrainBooleans @ "
+  ]
+ },
+ "tweak:formation": {
+  "basics": [
+   "MultiUnitFormation_SlotEntries @ "
+  ]
+ },
+ "tweak:gameSpeed": {
+  "basics": [
+   "GameSpeed_Turns @ "
+  ]
+ },
+ "tweak:goodyHut": {
+  "basics": [
+   "Goody_Handicaps @ "
+  ]
+ },
+ "tweak:grandStrategy": {
+  "basics": [
+   "AIGrandStrategy_Flavors @ ",
+   "AIGrandStrategy_FlavorMods @ ",
+   "AIGrandStrategy_Yields @ "
+  ]
+ },
+ "tweak:handicap": {
+  "basics": [
+   "HandicapInfo_FreeTechs @ Its other lists",
+   "HandicapInfo_AIFreeTechs @ Its other lists",
+   "HandicapInfo_Goodies @ Its other lists"
+  ]
+ },
+ "tweak:improvement": {
+  "gives": [
+   "Improvement_Yields @ ",
+   "Improvement_TechYieldChanges @ ",
+   "Improvement_RiverSideYields @ Extra yields by where it is",
+   "Improvement_HillsYields @ Extra yields by where it is",
+   "Improvement_CoastalLandYields @ Extra yields by where it is",
+   "Improvement_AdjacentMountainYieldChanges @ Extra yields by where it is",
+   "Improvement_AdjacentCityYields @ Extra yields by where it is",
+   "Improvement_RouteYieldChanges @ Extra yields by where it is",
+   "Improvement_TechFreshWaterYieldChanges @ Fresh-water yields from a technology",
+   "Improvement_TechNoFreshWaterYieldChanges @ Fresh-water yields from a technology"
+  ],
+  "build": [
+   "Improvement_ValidTerrains @ ",
+   "Improvement_ValidFeatures @ "
+  ],
+  "rules": [
+   "Improvement_PrereqNatureYields @ ",
+   "Improvement_YieldPerEra @ ",
+   "Improvement_ValidImprovements @ ",
+   "Improvement_Flavors @ "
+  ]
+ },
+ "tweak:leader": {
+  "basics": [
+   "Leader_Traits @ "
+  ],
+  "ai": [
+   "Leader_Flavors @ ",
+   "Leader_MajorCivApproachBiases @ ",
+   "Leader_MinorCivApproachBiases @ "
+  ],
+  "speech": [
+   "Diplomacy_Responses @ "
+  ]
+ },
+ "tweak:militaryStrategy": {
+  "basics": [
+   "AIMilitaryStrategy_Player_Flavors @ ",
+   "AIMilitaryStrategy_City_Flavors @ "
+  ],
+  "when": [
+   "AIMilitaryStrategy_PersonalityFlavorThresholdMods @ "
+  ]
+ },
+ "tweak:policy": {
+  "basics": [
+   "Policy_PrereqPolicies @ ",
+   "Policy_PrereqORPolicies @ ",
+   "Policy_BuildingClassCultureChanges @ Its other lists",
+   "Policy_BuildingClassHappiness @ Its other lists",
+   "Policy_BuildingClassProductionModifiers @ Its other lists",
+   "Policy_BuildingClassTourismModifiers @ Its other lists",
+   "Policy_BuildingClassYieldModifiers @ Its other lists",
+   "Policy_CapitalYieldChanges @ Its other lists",
+   "Policy_CapitalYieldModifiers @ Its other lists",
+   "Policy_CapitalYieldPerPopChanges @ Its other lists",
+   "Policy_CityYieldChanges @ Its other lists",
+   "Policy_CoastalCityYieldChanges @ Its other lists",
+   "Policy_Disables @ Its other lists",
+   "Policy_Flavors @ Its other lists",
+   "Policy_FreeItems @ Its other lists",
+   "Policy_FreePromotions @ Its other lists",
+   "Policy_FreePromotionUnitCombats @ Its other lists",
+   "Policy_FreeUnitClasses @ Its other lists",
+   "Policy_GreatWorkYieldChanges @ Its other lists",
+   "Policy_HurryModifiers @ Its other lists",
+   "Policy_ImprovementCultureChanges @ Its other lists",
+   "Policy_ImprovementYieldChanges @ Its other lists",
+   "Policy_SpecialistExtraYields @ Its other lists",
+   "Policy_TourismOnUnitCreation @ Its other lists",
+   "Policy_UnitCombatFreeExperiences @ Its other lists",
+   "Policy_UnitCombatProductionModifiers @ Its other lists",
+   "Policy_ValidSpecialists @ Its other lists",
+   "Policy_YieldModifiers @ Its other lists"
+  ],
+  "gives": [
+   "Policy_BuildingClassYieldChanges @ "
+  ]
+ },
+ "tweak:policyBranch": {
+  "closes": [
+   "PolicyBranch_Disables @ "
+  ]
+ },
+ "tweak:process": {
+  "basics": [
+   "Process_ProductionYields @ ",
+   "Process_Flavors @ "
+  ]
+ },
+ "tweak:project": {
+  "basics": [
+   "Project_Flavors @ "
+  ],
+  "who": [
+   "Project_Prereqs @ ",
+   "Project_ResourceQuantityRequirements @ "
+  ]
+ },
+ "tweak:promotion": {
+  "basics": [
+   "UnitPromotions_CivilianUnitType @ Its other lists",
+   "UnitPromotions_Domains @ Its other lists",
+   "UnitPromotions_Features @ Its other lists",
+   "UnitPromotions_PostCombatRandomPromotion @ Its other lists",
+   "UnitPromotions_Terrains @ Its other lists",
+   "UnitPromotions_UnitClasses @ Its other lists",
+   "UnitPromotions_UnitCombatMods @ Its other lists",
+   "UnitPromotions_UnitCombats @ Its other lists"
+  ]
+ },
+ "tweak:resource": {
+  "basics": [
+   "Resource_Flavors @ Its other lists",
+   "Improvement_ResourceTypes @ Its other lists",
+   "Improvement_ResourceType_Yields @ Its other lists",
+   "Resource_TerrainBooleans @ Its other lists",
+   "Resource_FeatureBooleans @ Its other lists",
+   "Resource_FeatureTerrainBooleans @ Its other lists",
+   "Resource_QuantityTypes @ Its other lists"
+  ],
+  "gives": [
+   "Resource_YieldChanges @ "
+  ]
+ },
+ "tweak:route": {
+  "basics": [
+   "Route_TechMovementChanges @ ",
+   "Route_Yields @ ",
+   "Route_ResourceQuantityRequirements @ "
+  ]
+ },
+ "tweak:specialist": {
+  "basics": [
+   "SpecialistYields @ "
+  ]
+ },
+ "tweak:specialUnit": {
+  "basics": [
+   "SpecialUnit_ProductionTraits @ "
+  ]
+ },
+ "tweak:technology": {
+  "basics": [
+   "Technology_PrereqTechs @ ",
+   "Technology_ORPrereqTechs @ ",
+   "Technology_Flavors @ Its other lists",
+   "Technology_TradeRouteDomainExtraRange @ Its other lists"
+  ],
+  "unlocks": [
+   "Technology_FreePromotions @ ",
+   "Technology_DomainExtraMoves @ "
+  ]
+ },
+ "tweak:terrain": {
+  "basics": [
+   "Terrain_Yields @ ",
+   "Terrain_HillsYieldChanges @ ",
+   "Terrain_RiverYieldChanges @ "
+  ]
+ },
+ "tweak:trait": {
+  "gives": [
+   "Trait_ImprovementYieldChanges @ ",
+   "Trait_SpecialistYieldChanges @ ",
+   "Trait_UnimprovedFeatureYieldChanges @ ",
+   "Trait_YieldChangesPerTradePartner @ ",
+   "Trait_FreePromotionUnitCombats @ ",
+   "Trait_MovesChangeUnitCombats @ ",
+   "Trait_MaintenanceModifierUnitCombats @ ",
+   "Trait_ResourceQuantityModifiers @ ",
+   "Trait_YieldChanges @ ",
+   "Trait_YieldModifiers @ ",
+   "Trait_YieldChangesStrategicResources @ ",
+   "Trait_YieldChangesNaturalWonder @ ",
+   "Trait_YieldChangesIncomingTradeRoute @ ",
+   "Trait_ExtraYieldThresholds @ ",
+   "Trait_FreeResourceFirstXCities @ ",
+   "Trait_NoTrain @ ",
+   "Trait_Terrains @ "
+  ]
+ },
+ "tweak:unit": {
+  "basics": [
+   "Unit_ResourceQuantityRequirements @ ",
+   "Unit_ClassUpgrades @ ",
+   "Unit_Flavors @ Its other lists",
+   "Unit_BuildingClassRequireds @ Its other lists",
+   "Unit_Buildings @ Its other lists",
+   "Unit_GreatPersons @ Its other lists",
+   "Unit_NotAITypes @ Its other lists",
+   "Unit_ProductionModifierBuildings @ Its other lists",
+   "Unit_ProductionTraits @ Its other lists",
+   "Unit_TechTypes @ Its other lists"
+  ],
+  "abilities": [
+   "Unit_FreePromotions @ ",
+   "Unit_YieldFromKills @ ",
+   "Unit_UniqueNames @ "
+  ],
+  "type": [
+   "Unit_AITypes @ ",
+   "Unit_Builds @ "
+  ]
+ },
+ "tweak:unitCombat": {
+  "basics": [
+   "UnitCombat_Promotions @ "
+  ]
+ },
+ "tweak:victory": {
+  "needs": [
+   "BuildingClass_VictoryThresholds @ ",
+   "Project_VictoryThresholds @ "
+  ],
+  "points": [
+   "VictoryPointAwards @ "
+  ]
+ },
+ "unit": {
+  "basics": [
+   "Unit_Buildings @ [what it keeps]",
+   "Unit_GreatPersons @ [what it keeps]",
+   "Unit_NotAITypes @ [what it keeps]",
+   "Unit_ProductionModifierBuildings @ [what it keeps]",
+   "Unit_ProductionTraits @ [what it keeps]",
+   "Unit_TechTypes @ [what it keeps]",
+   "UnitGameplay2DScripts @ [what it keeps]",
+   "Unit_ResourceQuantityRequirements @ ",
+   "Unit_ClassUpgrades @ "
+  ],
+  "abilities": [
+   "Unit_FreePromotions @ ",
+   "Unit_YieldFromKills @ ",
+   "Unit_UniqueNames @ "
+  ],
+  "buying": [
+   "Unit_BuildingClassRequireds @ "
+  ],
+  "type": [
+   "Unit_Flavors @ ",
+   "Unit_AITypes @ ",
+   "Unit_Builds @ "
+  ]
+ },
+ "unitCombat": {
+  "basics": [
+   "UnitCombat_Promotions @ "
+  ]
+ },
+ "victory": {
+  "needs": [
+   "BuildingClass_VictoryThresholds @ ",
+   "Project_VictoryThresholds @ "
+  ],
+  "points": [
+   "VictoryPointAwards @ "
+  ]
+ }
+}

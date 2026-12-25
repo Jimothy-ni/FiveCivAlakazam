@@ -1,0 +1,16 @@
+# Text files are stored and checked out with LF line endings on every OS, so
+# the golden files, the generated civ5db catalogue and the CSV reference data
+# compare byte for byte on a Windows checkout too.
+* text=auto eol=lf
+
+# Binary: never touch line endings.
+*.png binary
+*.woff2 binary
+*.dds binary
+*.ico binary
+*.zip binary
+*.exe binary
+*.AppImage binary
+
+# The copies of the app's style, byte for byte as they came.
+src/renderer/public/house/** -text

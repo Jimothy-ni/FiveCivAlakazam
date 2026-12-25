@@ -1,0 +1,198 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "Candy Canes",
+    "teaser": "A new luxury resource, found on Tundra and Snow.",
+    "description": "Adds the candy canes of Christmas as a new luxury resource worth 4 Happiness. When a new game starts, they are scattered over flat Tundra and Snow without Forest, about two tiles for each civilization in the game, not counting city-states; a map with no cold land has none. They add 1 Food and 1 Gold to their tile. Once you know Calendar, build a Plantation on them, as you would on Sugar or Dyes: it connects them and adds 1 more Gold.[NEWLINE][NEWLINE]On the map they look like Sugar, in the strategic view too. On the normal map, Ctrl+R switches the resource icons on and off, and theirs is a cane.[NEWLINE][NEWLINE]To play, turn it on in the game's Mods menu and start a new game from there. Single player only. Made for fun and not tried in a game yet, so something in it may not work. Goes well with the North Pole mod, where Santa starts near the cold land they lie in, but does not need it. Requires Brave New World.[NEWLINE][NEWLINE]Its text in the game is in English, French, German, Spanish, Italian, Polish, Russian, Japanese, Korean and Traditional Chinese. Only the Mods list stays in English. No native speaker has read the translations.[NEWLINE][NEWLINE]Made with FiveCivAlakazam. You do not need it to play.",
+    "authors": "Jimothy-ni",
+    "version": 1,
+    "guid": "BE817EE3-B9B9-402B-9A1A-8BB9A3C69837",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": false,
+    "supportsHotSeat": false,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "XMAS",
+    "frozenTypePrefix": "XMAS"
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "resource",
+      "row": {
+        "new": "RESOURCE_SUGAR",
+        "noCopiedEffects": true
+      },
+      "name": "Candy Canes",
+      "columns": {
+        "ResourceClassType": "RESOURCECLASS_LUXURY",
+        "Happiness": 4,
+        "TechReveal": null,
+        "TechCityTrade": "TECH_CALENDAR",
+        "OnlyMinorCivs": false,
+        "CivilizationType": null,
+        "PolicyReveal": null,
+        "TechObsolete": null,
+        "Flatlands": true,
+        "Hills": false,
+        "NoRiverSide": false,
+        "MinAreaSize": 3,
+        "MinLatitude": 0,
+        "MaxLatitude": 90
+      },
+      "texts": {
+        "Help": "Found on flat Tundra and Snow without Forest. Requires Calendar and a Plantation to connect.",
+        "Civilopedia": "Candy canes are sticks of boiled sugar, usually white with red stripes and flavored with peppermint, bent at one end into the shape of a hook. While the sugar is still warm it is pulled until it turns white, rolled together with a colored strip, and twisted, which winds the stripe around the stick. The hook must be made before the candy cools.[NEWLINE][NEWLINE]A popular story holds that a choirmaster in Cologne handed out the first ones in 1670 to keep children quiet during a long service, but no record from the time supports it. Sticks of sugar are said to have been hung on Christmas trees in the nineteenth century, and red stripes to have become common around the beginning of the twentieth."
+      },
+      "assets": {
+        "icon": "cane-icon"
+      },
+      "ext": {
+        "scatterPerCivilization": 2
+      },
+      "namePlural": true,
+      "lists": {
+        "Resource_TerrainBooleans": {
+          "added": [
+            {
+              "TerrainType": "TERRAIN_TUNDRA"
+            },
+            {
+              "TerrainType": "TERRAIN_SNOW"
+            }
+          ]
+        },
+        "Resource_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_FOOD",
+              "Yield": 1
+            },
+            {
+              "YieldType": "YIELD_GOLD",
+              "Yield": 1
+            }
+          ]
+        },
+        "Improvement_ResourceTypes": {
+          "added": [
+            {
+              "ImprovementType": "IMPROVEMENT_PLANTATION",
+              "ResourceMakesValid": 1,
+              "ResourceTrade": 1
+            }
+          ]
+        },
+        "Improvement_ResourceType_Yields": {
+          "added": [
+            {
+              "ImprovementType": "IMPROVEMENT_PLANTATION",
+              "YieldType": "YIELD_GOLD",
+              "Yield": 1
+            }
+          ]
+        },
+        "Resource_Flavors": {
+          "added": [
+            {
+              "FlavorType": "FLAVOR_HAPPINESS",
+              "Flavor": 10
+            }
+          ]
+        }
+      },
+      "translations": [
+        {
+          "key": "TXT_KEY_RESOURCE_{ITEM}",
+          "of": "Candy Canes",
+          "words": {
+            "fr_FR": "Cannes de Noël",
+            "de_DE": "Zuckerstangen",
+            "es_ES": "Bastones de caramelo",
+            "it_IT": "Bastoncini di zucchero",
+            "pl_PL": "Laski cukrowe|Lasek cukrowych|Laskom cukrowym|Laski cukrowe|Laskami cukrowymi|Laskach cukrowych",
+            "ru_RU": "Карамельные трости|карамельных тростей|карамельным тростям|карамельные трости|карамельными тростями|карамельных тростях",
+            "ja_JP": "キャンディケイン",
+            "ko_KR": "지팡이 사탕",
+            "zh_Hant_HK": "拐杖糖"
+          },
+          "gender": {
+            "fr_FR": "feminine",
+            "de_DE": "feminine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "neuter",
+            "ru_RU": "feminine"
+          },
+          "plural": {
+            "fr_FR": true,
+            "de_DE": true,
+            "es_ES": true,
+            "it_IT": true,
+            "pl_PL": true,
+            "ru_RU": true
+          }
+        },
+        {
+          "key": "TXT_KEY_RESOURCE_{ITEM}_HELP",
+          "of": "Found on flat Tundra and Snow without Forest. Requires Calendar and a Plantation to connect.",
+          "words": {
+            "fr_FR": "Se trouvent sur les cases plates de toundra et de neige sans forêt. Il faut le calendrier et une plantation pour y accéder.",
+            "de_DE": "Kommen auf flachen Tundra- und Schnee-Geländefeldern ohne Wald vor. Für den Zugang werden der Kalender und eine Plantage benötigt.",
+            "es_ES": "Se encuentran en casillas llanas de Tundra y Nieve sin Bosque. Requieren Calendario y una Plantación para conectarse.",
+            "it_IT": "Si trovano su caselle pianeggianti di Tundra e Neve senza Foresta. Richiedono il Calendario e una Piantagione per essere collegati.",
+            "pl_PL": "Występują na płaskich polach tundry i śniegu bez lasu. Dostęp wymaga kalendarza i plantacji.",
+            "ru_RU": "Встречаются на ровных клетках тундры и снегов без леса. Для доступа нужны календарь и плантация.",
+            "ja_JP": "平坦で森林のないツンドラと氷土で見つかる。利用するには暦と大規模農場が必要。",
+            "ko_KR": "평평하고 숲이 없는 툰드라와 설원에서 발견됩니다. 연결하려면 달력과 재배지가 필요합니다.",
+            "zh_Hant_HK": "分布於平坦且無森林的凍土與雪原。需要曆法與莊園才能取得。"
+          }
+        },
+        {
+          "key": "TXT_KEY_RESOURCE_{ITEM}_PEDIA",
+          "of": "Candy canes are sticks of boiled sugar, usually white with red stripes and flavored with peppermint, bent at one end into the shape of a hook. While the sugar is still warm it is pulled until it turns white, rolled together with a colored strip, and twisted, which winds the stripe around the stick. The hook must be made before the candy cools.\n\nA popular story holds that a choirmaster in Cologne handed out the first ones in 1670 to keep children quiet during a long service, but no record from the time supports it. Sticks of sugar are said to have been hung on Christmas trees in the nineteenth century, and red stripes to have become common around the beginning of the twentieth.",
+          "words": {
+            "fr_FR": "Les cannes de Noël sont des bâtons de sucre cuit, le plus souvent blancs à rayures rouges et parfumés à la menthe poivrée, recourbés en crochet à une extrémité. Tant que le sucre est chaud, on l'étire jusqu'à ce qu'il blanchisse, on le roule avec une bande colorée, puis on le torsade, et la rayure s'enroule autour du bâton. Le crochet doit être formé avant que le sucre ne refroidisse.[NEWLINE][NEWLINE]Une histoire bien connue veut qu'un maître de chœur de Cologne ait distribué les premières en 1670 pour faire tenir les enfants tranquilles pendant un long office, mais aucun document de l'époque ne la confirme. On dit que des bâtons de sucre étaient accrochés aux sapins de Noël au XIXe siècle et que les rayures rouges se sont répandues vers le début du XXe.",
+            "de_DE": "Zuckerstangen sind Stangen aus gekochtem Zucker, meist weiß mit roten Streifen und mit Pfefferminzgeschmack, die an einem Ende zu einem Haken gebogen sind. Solange der Zucker warm ist, wird er gezogen, bis er weiß wird, mit einem farbigen Strang zusammengerollt und verdreht, sodass sich der Streifen um die Stange windet. Der Haken muss gebogen werden, bevor der Zucker abkühlt.[NEWLINE][NEWLINE]Einer beliebten Geschichte zufolge verteilte ein Kölner Chorleiter im Jahr 1670 die ersten, damit die Kinder während eines langen Gottesdienstes still blieben, doch kein Zeugnis aus jener Zeit bestätigt das. Im neunzehnten Jahrhundert sollen Stangen aus Zucker an Weihnachtsbäumen gehangen haben und die roten Streifen etwa zu Beginn des zwanzigsten üblich geworden sein.",
+            "es_ES": "Los bastones de caramelo son barras de azúcar cocido, normalmente blancas con rayas rojas y sabor a menta, curvadas en un extremo en forma de gancho. Mientras el azúcar sigue caliente, se estira hasta que se vuelve blanco, se enrolla con una tira de color y se retuerce, de modo que la raya da vueltas alrededor de la barra. El gancho debe formarse antes de que el caramelo se enfríe.[NEWLINE][NEWLINE]Según una historia muy popular, un maestro de coro de Colonia repartió los primeros en 1670 para que los niños estuvieran callados durante un largo oficio religioso, pero ningún documento de la época lo confirma. Se dice que en el siglo XIX se colgaban barras de azúcar en los árboles de Navidad y que las rayas rojas se hicieron habituales hacia comienzos del XX.",
+            "it_IT": "I bastoncini di zucchero sono stecche di zucchero cotto, di solito bianche a strisce rosse e aromatizzate alla menta piperita, piegate a uncino a un'estremità. Finché è caldo, lo zucchero viene tirato fino a diventare bianco, arrotolato con una striscia colorata e attorcigliato, così che la striscia si avvolga intorno al bastoncino. L'uncino va fatto prima che lo zucchero si raffreddi.[NEWLINE][NEWLINE]Secondo una storia molto diffusa, nel 1670 un maestro di coro di Colonia distribuì i primi per tenere tranquilli i bambini durante una lunga funzione, ma nessun documento dell'epoca lo conferma. Si dice che nell'Ottocento si appendessero stecche di zucchero agli alberi di Natale e che le strisce rosse siano diventate comuni verso l'inizio del Novecento.",
+            "pl_PL": "Laski cukrowe to pałeczki z gotowanego cukru, zwykle białe w czerwone paski i o smaku mięty pieprzowej, zagięte na jednym końcu w haczyk. Dopóki cukier jest ciepły, rozciąga się go, aż zbieleje, zwija razem z kolorowym paskiem i skręca, dzięki czemu pasek owija się wokół laski. Haczyk trzeba uformować, zanim cukier ostygnie.[NEWLINE][NEWLINE]Popularna opowieść głosi, że pierwsze laski rozdał w 1670 roku pewien chórmistrz z Kolonii, by uciszyć dzieci podczas długiego nabożeństwa, ale nie potwierdza tego żaden zapis z tamtych czasów. Podobno w dziewiętnastym wieku pałeczki z cukru wieszano na choinkach, a czerwone paski upowszechniły się mniej więcej na początku dwudziestego.",
+            "ru_RU": "Карамельные трости - это палочки из вареного сахара, обычно белые в красную полоску и с мятным вкусом, загнутые с одного конца крючком. Еще теплый сахар тянут, пока он не побелеет, скатывают вместе с цветной полоской и скручивают, так что полоска обвивает палочку. Согнуть крючок нужно до того, как сахар остынет.[NEWLINE][NEWLINE]Популярная история гласит, что первые трости раздал в 1670 году кельнский хормейстер, чтобы дети сидели тихо во время долгой службы, но ни один документ того времени этого не подтверждает. Считается, что сахарные палочки вешали на рождественские елки в девятнадцатом веке, а красные полоски вошли в обиход примерно в начале двадцатого.",
+            "ja_JP": "キャンディケインは煮詰めた砂糖で作る棒状の飴で、多くは白地に赤い縞が入ったペパーミント味であり、一方の端がかぎ形に曲がっている。砂糖が温かいうちに白くなるまで引き伸ばし、色のついた帯と一緒に巻いてねじると、縞が棒に巻きつく。かぎは飴が冷める前に曲げなければならない。[NEWLINE][NEWLINE]1670年、ケルンの聖歌隊の指揮者が、長い礼拝の間子供たちを静かにさせておくために初めて配ったという話が広く知られているが、それを裏付ける当時の記録はない。19世紀には砂糖の棒がクリスマスツリーに飾られていたといわれ、赤い縞が一般的になったのは20世紀の初め頃とされている。",
+            "ko_KR": "지팡이 사탕은 끓인 설탕으로 만든 막대 모양 사탕으로, 대개 흰 바탕에 빨간 줄무늬가 있고 박하 맛이 나며 한쪽 끝이 갈고리처럼 굽어 있다. 설탕이 따뜻할 때 하얗게 될 때까지 잡아 늘이고 색을 입힌 띠와 함께 말아 비틀면 줄무늬가 막대를 휘감게 된다. 갈고리는 사탕이 식기 전에 구부려야 한다.[NEWLINE][NEWLINE]1670년 쾰른의 한 성가대 지휘자가 긴 예배 동안 아이들을 조용히 시키려고 처음 나누어 주었다는 이야기가 널리 퍼져 있으나, 이를 뒷받침하는 당시의 기록은 없다. 19세기에는 설탕 막대를 크리스마스트리에 매달았다고 하며, 빨간 줄무늬는 20세기 초 무렵에 흔해진 것으로 알려져 있다.",
+            "zh_Hant_HK": "拐杖糖是用熬煮過的糖做成的糖棒，通常是白底紅條紋、帶有薄荷味，一端彎成鉤狀。趁糖還溫熱時將它反覆拉扯直到變白，再與一條有顏色的糖條一起捲起並扭轉，條紋便會纏繞在糖棒上。鉤子必須在糖冷卻之前彎好。[NEWLINE][NEWLINE]有個流傳很廣的故事說，1670年科隆的一位唱詩班指揮為了讓孩子們在漫長的禮拜中保持安靜，發出了第一批拐杖糖，但當時並無任何紀錄可以證實。據說在十九世紀，人們會把糖棒掛在聖誕樹上，而紅色條紋一般認為是在二十世紀初前後才普遍起來的。"
+          }
+        }
+      ],
+      "dbName": "CANDY_CANES"
+    }
+  ],
+  "assets": [
+    {
+      "id": "cane-icon",
+      "fileName": "cane-icon.png",
+      "originalName": "cane-icon.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "cane-glyph",
+      "fileName": "cane-glyph.pack",
+      "originalName": "cane-glyph.png",
+      "width": 0,
+      "height": 0
+    }
+  ],
+  "pack": {
+    "files": [
+      {
+        "sourceAssetId": "cane-glyph",
+        "name": "cane-glyph.png",
+        "purpose": "glyph",
+        "target": "c0"
+      }
+    ]
+  }
+}

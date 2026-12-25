@@ -1,0 +1,2 @@
+ID,Type,Description,PopulationThreshold,MinVoters,CityVoting,CivVoting,SecretaryGeneral,Victory,FreeTrade,NoNukes,DefensivePact,OpenBorders,ForcePeace,ForceNoTrade,ForceWar,AssignCity
+0,VOTE_SECRETARY_GENERAL,TXT_KEY_VOTE_SECRETARY_GENERAL,40,3,0,0,1,0,0,0,0,0,0,0,0,0

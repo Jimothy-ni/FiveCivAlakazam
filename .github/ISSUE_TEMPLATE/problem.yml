@@ -1,0 +1,29 @@
+name: Something is wrong or unclear
+description: 5CAM, or a mod it made, does not do what you expected
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version of 5CAM?
+      description: It is on the start page.
+  - type: dropdown
+    id: system
+    attributes:
+      label: What do you use?
+      options:
+        - Windows
+        - Linux
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything that helps
+      description: >-
+        A picture of the window, a zip of your project folder, or what the game wrote in Database.log. Everyone can see
+        what you attach.

@@ -1,0 +1,62 @@
+{
+  "name": "fivecivalakazam",
+  "version": "0.6.2",
+  "description": "Make Civilization V mods by filling in forms. No programming, and no other modding tool, needed.",
+  "desktopName": "fivecivalakazam.desktop",
+  "author": "Jimothy-ni",
+  "main": "out/main/index.js",
+  "scripts": {
+    "setup": "node scripts/ensure-deps.mjs",
+    "predev": "npm run setup",
+    "dev": "electron-vite dev",
+    "prebuild": "npm run setup",
+    "build": "electron-vite build",
+    "prestart": "npm run setup",
+    "start": "electron-vite preview",
+    "test": "vitest run --maxWorkers 2 --exclude tests/wiring-problems.test.tsx && vitest run tests/wiring-problems.test.tsx --maxWorkers 1",
+    "check:app": "npm run build && node tools/check-app.mjs",
+    "benchmark": "vitest bench --run",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.web.json",
+    "package": "npm run build && electron-builder",
+    "package:dir": "npm run build && electron-builder --dir",
+    "package:win": "npm run build && electron-builder --win",
+    "package:linux": "npm run build && electron-builder --linux",
+    "gen:civ5db": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON tools/generate-civ5db.mjs",
+    "check:civ5db": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON tools/generate-civ5db.mjs --check && node tools/extract-civ5-packages.mjs --check-if-installed && node tools/define-readers.mjs --check",
+    "notices": "node tools/third-party-notices.mjs",
+    "preview:web": "vite --config tools/web-preview/vite.config.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jimothy-ni/FiveCivAlakazam"
+  },
+  "license": "GPL-3.0-or-later",
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@types/pngjs": "^6.0.5",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.2.0",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.0.0",
+    "electron-vite": "^5.0.0",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^17.6.0",
+    "jsdom": "^29.1.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.1",
+    "vite": "^7.3.5",
+    "vitest": "^4.1.8"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  }
+}

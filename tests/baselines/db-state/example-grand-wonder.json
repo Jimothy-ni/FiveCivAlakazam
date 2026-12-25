@@ -1,0 +1,373 @@
+{
+ "baseline": "example-grand-wonder",
+ "project": "Sky Garden",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILDING_SKY_GARDEN": [
+   "BuildingClasses.Description@BUILDINGCLASS_SKY_GARDEN",
+   "Buildings.Description@BUILDING_SKY_GARDEN"
+  ],
+  "TXT_KEY_BUILDING_SKY_GARDEN_HELP": [
+   "(under TXT_KEY_BUILDING_SKY_GARDEN)",
+   "Buildings.Help@BUILDING_SKY_GARDEN"
+  ],
+  "TXT_KEY_BUILDING_SKY_GARDEN_PEDIA": [
+   "(under TXT_KEY_BUILDING_SKY_GARDEN)",
+   "Buildings.Civilopedia@BUILDING_SKY_GARDEN"
+  ],
+  "TXT_KEY_BUILDING_SKY_GARDEN_STRATEGY": [
+   "(under TXT_KEY_BUILDING_SKY_GARDEN)",
+   "Buildings.Strategy@BUILDING_SKY_GARDEN"
+  ]
+ },
+ "tables": {
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_SKY_GARDEN",
+     "Description": "«Sky Garden»",
+     "DefaultBuilding": "BUILDING_SKY_GARDEN",
+     "MaxGlobalInstances": 1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_SKY_GARDEN",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 30
+    }
+   ]
+  },
+  "Building_FreeUnits": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_SKY_GARDEN",
+     "UnitType": "UNIT_WORKER",
+     "NumUnits": 2
+    }
+   ]
+  },
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_SKY_GARDEN",
+     "ResourceType": "RESOURCE_WINE",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_SKY_GARDEN",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 3
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_SKY_GARDEN",
+     "Description": "«Sky Garden»",
+     "Civilopedia": "«A wonder of terraced gardens.»",
+     "Strategy": "«A wonder of terraced gardens.»",
+     "Help": "«A wonder of terraced gardens.»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 1,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 250,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 100,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 25,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_SKY_GARDEN",
+     "ArtDefineTag": "ART_DEF_BUILDING_GARDEN",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_CALENDAR",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 24,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "Sky Garden"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "Sky Garden"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "Sky Garden"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "Sky Garden"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "Sky Garden"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "Sky Garden"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "Sky Garden"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "Sky Garden"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "Sky Garden"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "A wonder of terraced gardens."
+    },
+    {
+     "Text": "Sky Garden"
+    }
+   ]
+  }
+ }
+}

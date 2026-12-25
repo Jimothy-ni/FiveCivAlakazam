@@ -1,0 +1,6440 @@
+{
+ "baseline": "every-kind",
+ "project": "Every Kind",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_AISTRATEGY_WONDER_FEVER_ADVICE": [
+   "AIEconomicStrategies.AdvisorCounsel@AISTRATEGY_WONDER_FEVER"
+  ],
+  "TXT_KEY_BELIEF_APPLE_RITES": [
+   "Beliefs.ShortDescription@BELIEF_APPLE_RITES"
+  ],
+  "TXT_KEY_BELIEF_APPLE_RITES_HELP": [
+   "(under TXT_KEY_BELIEF_APPLE_RITES)",
+   "Beliefs.Description@BELIEF_APPLE_RITES"
+  ],
+  "TXT_KEY_BUILDING_LOST_GALLERY": [
+   "BuildingClasses.Description@BUILDINGCLASS_LOST_GALLERY",
+   "Buildings.Description@BUILDING_LOST_GALLERY"
+  ],
+  "TXT_KEY_BUILDING_LOST_GALLERY_HELP": [
+   "(under TXT_KEY_BUILDING_LOST_GALLERY)",
+   "Buildings.Help@BUILDING_LOST_GALLERY"
+  ],
+  "TXT_KEY_BUILDING_LOST_GALLERY_PEDIA": [
+   "(under TXT_KEY_BUILDING_LOST_GALLERY)",
+   "Buildings.Civilopedia@BUILDING_LOST_GALLERY"
+  ],
+  "TXT_KEY_BUILDING_LOST_GALLERY_STRATEGY": [
+   "(under TXT_KEY_BUILDING_LOST_GALLERY)",
+   "Buildings.Strategy@BUILDING_LOST_GALLERY"
+  ],
+  "TXT_KEY_BUILDING_ORCHARD_HALL": [
+   "Buildings.Description@BUILDING_ORCHARD_HALL"
+  ],
+  "TXT_KEY_BUILDING_ORCHARD_HALL_HELP": [
+   "(under TXT_KEY_BUILDING_ORCHARD_HALL)",
+   "Buildings.Help@BUILDING_ORCHARD_HALL"
+  ],
+  "TXT_KEY_BUILDING_ORCHARD_HALL_PEDIA": [
+   "(under TXT_KEY_BUILDING_ORCHARD_HALL)",
+   "Buildings.Civilopedia@BUILDING_ORCHARD_HALL"
+  ],
+  "TXT_KEY_BUILDING_ORCHARD_HALL_STRATEGY": [
+   "(under TXT_KEY_BUILDING_ORCHARD_HALL)",
+   "Buildings.Strategy@BUILDING_ORCHARD_HALL"
+  ],
+  "TXT_KEY_BUILD_ORCHARD": [
+   "Builds.Description@BUILD_ORCHARD"
+  ],
+  "TXT_KEY_BUILD_ORCHARD_HELP": [
+   "(under TXT_KEY_BUILD_ORCHARD)",
+   "Builds.Help@BUILD_ORCHARD"
+  ],
+  "TXT_KEY_CITY_NAME_AVALON_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_AVALON"
+  ],
+  "TXT_KEY_CITY_NAME_AVALON_1": [
+   "Civilization_CityNames.CityName@CIVILIZATION_AVALON"
+  ],
+  "TXT_KEY_CITY_NAME_AVALON_2": [
+   "Civilization_CityNames.CityName@CIVILIZATION_AVALON"
+  ],
+  "TXT_KEY_CIV5_5CAM_AVALON": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_AVALON"
+  ],
+  "TXT_KEY_CIV5_5CAM_AVALON_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_AVALON)"
+  ],
+  "TXT_KEY_CIV5_5CAM_AVALON_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_AVALON)"
+  ],
+  "TXT_KEY_CIVILIZATION_AVALON_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_AVALON"
+  ],
+  "TXT_KEY_CIVILIZATION_AVALON_DESC": [
+   "Civilizations.Description@CIVILIZATION_AVALON"
+  ],
+  "TXT_KEY_CIVILIZATION_AVALON_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_AVALON"
+  ],
+  "TXT_KEY_CIVILIZATION_AVALON_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_AVALON"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA": [
+   "Leaders.CivilopediaTag@LEADER_MORGANA"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_MORGANA)",
+   "Leaders.Civilopedia@LEADER_MORGANA"
+  ],
+  "TXT_KEY_CONCEPT_ORCHARD_LORE_TEXT": [
+   "Concepts.Summary@CONCEPT_ORCHARD_LORE"
+  ],
+  "TXT_KEY_CONCEPT_ORCHARD_LORE_TITLE": [
+   "Concepts.Description@CONCEPT_ORCHARD_LORE",
+   "Concepts.Topic@CONCEPT_ORCHARD_LORE"
+  ],
+  "TXT_KEY_ERA_MYTH_ERA": [
+   "Eras.Description@ERA_MYTH_ERA"
+  ],
+  "TXT_KEY_ERA_MYTH_ERA_ABBREV": [
+   "(under TXT_KEY_ERA_MYTH_ERA)",
+   "Eras.Abbreviation@ERA_MYTH_ERA"
+  ],
+  "TXT_KEY_ERA_MYTH_ERA_SHORT": [
+   "(under TXT_KEY_ERA_MYTH_ERA)",
+   "Eras.ShortDescription@ERA_MYTH_ERA"
+  ],
+  "TXT_KEY_ERA_MYTH_ERA_STRATEGY": [
+   "(under TXT_KEY_ERA_MYTH_ERA)",
+   "Eras.Strategy@ERA_MYTH_ERA"
+  ],
+  "TXT_KEY_GAMESPEED_LEISURELY": [
+   "GameSpeeds.Description@GAMESPEED_LEISURELY"
+  ],
+  "TXT_KEY_GAMESPEED_LEISURELY_HELP": [
+   "(under TXT_KEY_GAMESPEED_LEISURELY)",
+   "GameSpeeds.Help@GAMESPEED_LEISURELY"
+  ],
+  "TXT_KEY_GOODY_FORTY_FAITH": [
+   "GoodyHuts.ChooseDescription@GOODY_FORTY_FAITH"
+  ],
+  "TXT_KEY_GOODY_FORTY_FAITH_HELP": [
+   "(under TXT_KEY_GOODY_FORTY_FAITH)",
+   "GoodyHuts.Description@GOODY_FORTY_FAITH"
+  ],
+  "TXT_KEY_GREAT_WORK_TABLET_OF_AVALON": [
+   "GreatWorks.Description@GREAT_WORK_TABLET_OF_AVALON"
+  ],
+  "TXT_KEY_GREAT_WORK_TABLET_OF_AVALON_QUOTE": [
+   "(under TXT_KEY_GREAT_WORK_TABLET_OF_AVALON)",
+   "GreatWorks.Quote@GREAT_WORK_TABLET_OF_AVALON"
+  ],
+  "TXT_KEY_HANDICAP_GENTLE": [
+   "HandicapInfos.Description@HANDICAP_GENTLE"
+  ],
+  "TXT_KEY_HANDICAP_GENTLE_HELP": [
+   "(under TXT_KEY_HANDICAP_GENTLE)",
+   "HandicapInfos.Help@HANDICAP_GENTLE"
+  ],
+  "TXT_KEY_IMPROVEMENT_ORCHARD": [
+   "Improvements.Description@IMPROVEMENT_ORCHARD"
+  ],
+  "TXT_KEY_IMPROVEMENT_ORCHARD_HELP": [
+   "(under TXT_KEY_IMPROVEMENT_ORCHARD)",
+   "Improvements.Help@IMPROVEMENT_ORCHARD"
+  ],
+  "TXT_KEY_IMPROVEMENT_ORCHARD_PEDIA": [
+   "(under TXT_KEY_IMPROVEMENT_ORCHARD)",
+   "Improvements.Civilopedia@IMPROVEMENT_ORCHARD"
+  ],
+  "TXT_KEY_LEADER_MORGANA": [
+   "Leaders.Description@LEADER_MORGANA"
+  ],
+  "TXT_KEY_LEAGUE_NAME_NUMBER_MOOT_OF_CITY": [
+   "LeagueNames.NameKey@LEAGUE_NAME_NUMBER_MOOT_OF_CITY"
+  ],
+  "TXT_KEY_LEAGUE_PROJECT_ISLE_GAMES": [
+   "LeagueProjects.Description@LEAGUE_PROJECT_ISLE_GAMES",
+   "Processes.Description@LEAGUE_PROJECT_ISLE_GAMES_CITY_FOCUS",
+   "Resolutions.Description@RESOLUTION_LEAGUE_PROJECT_ISLE_GAMES"
+  ],
+  "TXT_KEY_LEAGUE_PROJECT_ISLE_GAMES_CITY_FOCUS_HELP": [
+   "(under TXT_KEY_LEAGUE_PROJECT_ISLE_GAMES)",
+   "Processes.Help@LEAGUE_PROJECT_ISLE_GAMES_CITY_FOCUS",
+   "Processes.Strategy@LEAGUE_PROJECT_ISLE_GAMES_CITY_FOCUS"
+  ],
+  "TXT_KEY_LEAGUE_PROJECT_ISLE_GAMES_HELP": [
+   "(under TXT_KEY_LEAGUE_PROJECT_ISLE_GAMES)",
+   "LeagueProjects.Help@LEAGUE_PROJECT_ISLE_GAMES"
+  ],
+  "TXT_KEY_LEAGUE_REWARD_APPLES_FOR_ALL": [
+   "LeagueProjectRewards.Description@LEAGUE_REWARD_APPLES_FOR_ALL"
+  ],
+  "TXT_KEY_LEAGUE_REWARD_APPLES_FOR_ALL_HELP": [
+   "(under TXT_KEY_LEAGUE_REWARD_APPLES_FOR_ALL)",
+   "LeagueProjectRewards.Help@LEAGUE_REWARD_APPLES_FOR_ALL"
+  ],
+  "TXT_KEY_LEAGUE_SPECIAL_SESSION_AVALON_SUMMIT": [
+   "LeagueSpecialSessions.Description@LEAGUE_SPECIAL_SESSION_AVALON_SUMMIT"
+  ],
+  "TXT_KEY_LEAGUE_SPECIAL_SESSION_AVALON_SUMMIT_HELP": [
+   "(under TXT_KEY_LEAGUE_SPECIAL_SESSION_AVALON_SUMMIT)",
+   "LeagueSpecialSessions.Help@LEAGUE_SPECIAL_SESSION_AVALON_SUMMIT"
+  ],
+  "TXT_KEY_MINOR_CIV_LYONESSE": [
+   "MinorCivilizations.Description@MINOR_CIV_LYONESSE",
+   "MinorCivilizations.ShortDescription@MINOR_CIV_LYONESSE"
+  ],
+  "TXT_KEY_MINOR_CIV_LYONESSE_ADJ": [
+   "(under TXT_KEY_MINOR_CIV_LYONESSE)",
+   "MinorCivilizations.Adjective@MINOR_CIV_LYONESSE"
+  ],
+  "TXT_KEY_MINOR_CIV_LYONESSE_CITYNAME__1": [
+   "(under TXT_KEY_MINOR_CIV_LYONESSE)",
+   "MinorCivilization_CityNames.CityName@MINOR_CIV_LYONESSE"
+  ],
+  "TXT_KEY_POLICY_HARVEST_LAW": [
+   "Policies.Description@POLICY_HARVEST_LAW"
+  ],
+  "TXT_KEY_POLICY_HARVEST_LAW_HELP": [
+   "(under TXT_KEY_POLICY_HARVEST_LAW)",
+   "Policies.Help@POLICY_HARVEST_LAW"
+  ],
+  "TXT_KEY_POLICY_HARVEST_LAW_PEDIA": [
+   "(under TXT_KEY_POLICY_HARVEST_LAW)",
+   "Policies.Civilopedia@POLICY_HARVEST_LAW"
+  ],
+  "TXT_KEY_POLICY_HARVEST_LAW_STRATEGY": [
+   "(under TXT_KEY_POLICY_HARVEST_LAW)",
+   "Policies.Strategy@POLICY_HARVEST_LAW"
+  ],
+  "TXT_KEY_PROCESS_HARVEST_FOCUS": [
+   "Processes.Description@PROCESS_HARVEST_FOCUS"
+  ],
+  "TXT_KEY_PROCESS_HARVEST_FOCUS_HELP": [
+   "(under TXT_KEY_PROCESS_HARVEST_FOCUS)",
+   "Processes.Help@PROCESS_HARVEST_FOCUS"
+  ],
+  "TXT_KEY_PROCESS_HARVEST_FOCUS_STRATEGY": [
+   "(under TXT_KEY_PROCESS_HARVEST_FOCUS)",
+   "Processes.Strategy@PROCESS_HARVEST_FOCUS"
+  ],
+  "TXT_KEY_PROJECT_GREAT_ORCHARD": [
+   "Projects.Description@PROJECT_GREAT_ORCHARD"
+  ],
+  "TXT_KEY_PROJECT_GREAT_ORCHARD_HELP": [
+   "(under TXT_KEY_PROJECT_GREAT_ORCHARD)",
+   "Projects.Help@PROJECT_GREAT_ORCHARD"
+  ],
+  "TXT_KEY_PROJECT_GREAT_ORCHARD_PEDIA": [
+   "(under TXT_KEY_PROJECT_GREAT_ORCHARD)",
+   "Projects.Civilopedia@PROJECT_GREAT_ORCHARD"
+  ],
+  "TXT_KEY_PROJECT_GREAT_ORCHARD_STRATEGY": [
+   "(under TXT_KEY_PROJECT_GREAT_ORCHARD)",
+   "Projects.Strategy@PROJECT_GREAT_ORCHARD"
+  ],
+  "TXT_KEY_PROMOTION_APPLE_VIGOUR": [
+   "UnitPromotions.Description@PROMOTION_APPLE_VIGOUR",
+   "UnitPromotions.PediaEntry@PROMOTION_APPLE_VIGOUR"
+  ],
+  "TXT_KEY_PROMOTION_APPLE_VIGOUR_HELP": [
+   "(under TXT_KEY_PROMOTION_APPLE_VIGOUR)",
+   "UnitPromotions.Help@PROMOTION_APPLE_VIGOUR"
+  ],
+  "TXT_KEY_RELIGION_WAY_OF_AVALON": [
+   "Religions.Description@RELIGION_WAY_OF_AVALON"
+  ],
+  "TXT_KEY_RELIGION_WAY_OF_AVALON_PEDIA": [
+   "(under TXT_KEY_RELIGION_WAY_OF_AVALON)",
+   "Religions.Civilopedia@RELIGION_WAY_OF_AVALON"
+  ],
+  "TXT_KEY_RESOLUTION_AVALON_ACCORD": [
+   "Resolutions.Description@RESOLUTION_AVALON_ACCORD"
+  ],
+  "TXT_KEY_RESOLUTION_AVALON_ACCORD_HELP": [
+   "(under TXT_KEY_RESOLUTION_AVALON_ACCORD)",
+   "Resolutions.Help@RESOLUTION_AVALON_ACCORD"
+  ],
+  "TXT_KEY_RESOLUTION_LEAGUE_PROJECT_ISLE_GAMES_HELP": [
+   "Resolutions.Help@RESOLUTION_LEAGUE_PROJECT_ISLE_GAMES"
+  ],
+  "TXT_KEY_RESOURCE_MOONSTONE": [
+   "Resources.Description@RESOURCE_MOONSTONE"
+  ],
+  "TXT_KEY_RESOURCE_MOONSTONE_HELP": [
+   "(under TXT_KEY_RESOURCE_MOONSTONE)",
+   "Resources.Help@RESOURCE_MOONSTONE"
+  ],
+  "TXT_KEY_RESOURCE_MOONSTONE_PEDIA": [
+   "(under TXT_KEY_RESOURCE_MOONSTONE)",
+   "Resources.Civilopedia@RESOURCE_MOONSTONE"
+  ],
+  "TXT_KEY_SMALLAWARD_TEN_CITIES_OF_AVALON": [
+   "SmallAwards.Description@SMALLAWARD_TEN_CITIES_OF_AVALON"
+  ],
+  "TXT_KEY_SMALLAWARD_TEN_CITIES_OF_AVALON_NOTIFICATION": [
+   "(under TXT_KEY_SMALLAWARD_TEN_CITIES_OF_AVALON)",
+   "SmallAwards.Notification@SMALLAWARD_TEN_CITIES_OF_AVALON"
+  ],
+  "TXT_KEY_SMALLAWARD_TEN_CITIES_OF_AVALON_TEAM_NOTIFICATION": [
+   "(under TXT_KEY_SMALLAWARD_TEN_CITIES_OF_AVALON)",
+   "SmallAwards.TeamNotification@SMALLAWARD_TEN_CITIES_OF_AVALON"
+  ],
+  "TXT_KEY_SPY_NAME_AVALON_0": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_AVALON"
+  ],
+  "TXT_KEY_TECH_ORCHARDING_DESC": [
+   "Technologies.Civilopedia@TECH_ORCHARDING"
+  ],
+  "TXT_KEY_TECH_ORCHARDING_HELP": [
+   "Technologies.Help@TECH_ORCHARDING"
+  ],
+  "TXT_KEY_TECH_ORCHARDING_QUOTE": [
+   "Technologies.Quote@TECH_ORCHARDING"
+  ],
+  "TXT_KEY_TECH_ORCHARDING_TITLE": [
+   "Technologies.Description@TECH_ORCHARDING"
+  ],
+  "TXT_KEY_TRAIT_ISLE_OF_APPLES": [
+   "Traits.Description@TRAIT_ISLE_OF_APPLES"
+  ],
+  "TXT_KEY_TRAIT_ISLE_OF_APPLES_SHORT": [
+   "(under TXT_KEY_TRAIT_ISLE_OF_APPLES)",
+   "Traits.ShortDescription@TRAIT_ISLE_OF_APPLES"
+  ],
+  "TXT_KEY_UNITCOMBAT_MERCENARIES": [
+   "UnitCombatInfos.Description@UNITCOMBAT_MERCENARIES"
+  ],
+  "TXT_KEY_UNIT_APPLE_GUARD": [
+   "Units.Description@UNIT_APPLE_GUARD"
+  ],
+  "TXT_KEY_UNIT_APPLE_GUARD_HELP": [
+   "(under TXT_KEY_UNIT_APPLE_GUARD)",
+   "Units.Help@UNIT_APPLE_GUARD"
+  ],
+  "TXT_KEY_UNIT_APPLE_GUARD_PEDIA": [
+   "(under TXT_KEY_UNIT_APPLE_GUARD)",
+   "Units.Civilopedia@UNIT_APPLE_GUARD"
+  ],
+  "TXT_KEY_UNIT_APPLE_GUARD_STRATEGY": [
+   "(under TXT_KEY_UNIT_APPLE_GUARD)",
+   "Units.Strategy@UNIT_APPLE_GUARD"
+  ],
+  "TXT_KEY_UNIT_SETTLER_SETTLER_CHANGES_5CAM_NAME": [
+   "Units.Description@UNIT_SETTLER"
+  ],
+  "TXT_KEY_VICTORY_AVALON_VICTORY": [
+   "Victories.Description@VICTORY_AVALON_VICTORY"
+  ],
+  "TXT_KEY_VICTORY_AVALON_VICTORY_STATEMENT": [
+   "(under TXT_KEY_VICTORY_AVALON_VICTORY)",
+   "Victories.VictoryStatement@VICTORY_AVALON_VICTORY"
+  ]
+ },
+ "tables": {
+  "AIEconomicStrategies": {
+   "added": [
+    {
+     "Type": "AISTRATEGY_WONDER_FEVER",
+     "NoMinorCivs": 0,
+     "CheckTriggerTurnCount": 1,
+     "MinimumNumTurnsExecuted": 1,
+     "WeightThreshold": 0,
+     "FirstTurnExecuted": 5,
+     "TechPrereq": "TECH_WRITING",
+     "TechObsolete": "TECH_PRINTING_PRESS",
+     "Advisor": "SCIENCE",
+     "AdvisorCounsel": "«Every nation is building wonders.»",
+     "AdvisorCounselImportance": 3
+    }
+   ]
+  },
+  "AIEconomicStrategy_City_Flavors": {
+   "added": [
+    {
+     "AIEconomicStrategyType": "AISTRATEGY_WONDER_FEVER",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 6
+    }
+   ]
+  },
+  "AIEconomicStrategy_Player_Flavors": {
+   "added": [
+    {
+     "AIEconomicStrategyType": "AISTRATEGY_WONDER_FEVER",
+     "FlavorType": "FLAVOR_APPLE_ORCHARDS",
+     "Flavor": 4
+    },
+    {
+     "AIEconomicStrategyType": "AISTRATEGY_WONDER_FEVER",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": -2
+    },
+    {
+     "AIEconomicStrategyType": "AISTRATEGY_WONDER_FEVER",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 6
+    }
+   ]
+  },
+  "Audio_2DSounds": {
+   "added": [
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_MORGANA_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_BOUDICCA_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 55,
+     "MinVolume": 55,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_MORGANA_WAR",
+     "SoundID": "SND_LEADER_MUSIC_BOUDICCA_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 55,
+     "MinVolume": 55,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    }
+   ]
+  },
+  "Belief_CityYieldChanges": {
+   "added": [
+    {
+     "BeliefType": "BELIEF_APPLE_RITES",
+     "YieldType": "YIELD_FAITH",
+     "Yield": 1
+    }
+   ]
+  },
+  "Belief_ImprovementYieldChanges": {
+   "added": [
+    {
+     "BeliefType": "BELIEF_APPLE_RITES",
+     "ImprovementType": "IMPROVEMENT_CAMP",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Beliefs": {
+   "added": [
+    {
+     "Type": "BELIEF_APPLE_RITES",
+     "Description": "«Apple Rites»",
+     "ShortDescription": "«Apple Rites»",
+     "Pantheon": 1,
+     "Founder": 0,
+     "Follower": 0,
+     "Enhancer": 0,
+     "Reformation": 0,
+     "RequiresPeace": 0,
+     "ConvertsBarbarians": 0,
+     "FaithPurchaseAllGreatPeople": 0,
+     "MinPopulation": 0,
+     "MinFollowers": 0,
+     "MaxDistance": 0,
+     "CityGrowthModifier": 0,
+     "FaithFromKills": 0,
+     "FaithFromDyingUnits": 0,
+     "RiverHappiness": 0,
+     "HappinessPerCity": 1,
+     "HappinessPerFollowingCity": 0,
+     "HappinessPerXPeacefulForeignFollowers": 0,
+     "PlotCultureCostModifier": 0,
+     "CityRangeStrikeModifier": 0,
+     "CombatModifierEnemyCities": 0,
+     "CombatModifierFriendlyCities": 0,
+     "FriendlyHealChange": 0,
+     "CityStateFriendshipModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "WonderProductionModifier": 0,
+     "PlayerHappiness": 0,
+     "PlayerCultureModifier": 0,
+     "GoldPerFollowingCity": 0,
+     "GoldPerXFollowers": 0,
+     "GoldPerFirstCityConversion": 0,
+     "SciencePerOtherReligionFollower": 0,
+     "SpreadDistanceModifier": 0,
+     "SpreadStrengthModifier": 0,
+     "ProphetStrengthModifier": 0,
+     "ProphetCostModifier": 0,
+     "MissionaryStrengthModifier": 0,
+     "MissionaryCostModifier": 0,
+     "FriendlyCityStateSpreadModifier": 0,
+     "GreatPersonExpendedFaith": 0,
+     "CityStateMinimumInfluence": 0,
+     "CityStateInfluenceModifier": 0,
+     "OtherReligionPressureErosion": 0,
+     "SpyPressure": 0,
+     "InquisitorPressureRetention": 0,
+     "FaithBuildingTourism": 0
+    }
+   ]
+  },
+  "BuildFeatures": {
+   "added": [
+    {
+     "BuildType": "BUILD_ORCHARD",
+     "FeatureType": "FEATURE_FOREST",
+     "PrereqTech": "TECH_MINING",
+     "Time": 400,
+     "Production": 20,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_ORCHARD",
+     "FeatureType": "FEATURE_JUNGLE",
+     "PrereqTech": "TECH_BRONZE_WORKING",
+     "Time": 700,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_ORCHARD",
+     "FeatureType": "FEATURE_MARSH",
+     "PrereqTech": "TECH_MASONRY",
+     "Time": 600,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    }
+   ]
+  },
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_LOST_GALLERY",
+     "Description": "«Lost Gallery»",
+     "DefaultBuilding": "BUILDING_LOST_GALLERY",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    }
+   ]
+  },
+  "Building_ClassesNeededInCity": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LOST_GALLERY",
+     "BuildingClassType": "BUILDINGCLASS_MONUMENT"
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LOST_GALLERY",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 20
+    },
+    {
+     "BuildingType": "BUILDING_LOST_GALLERY",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 2
+    },
+    {
+     "BuildingType": "BUILDING_ORCHARD_HALL",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_ORCHARD_HALL",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 18
+    },
+    {
+     "BuildingType": "BUILDING_ORCHARD_HALL",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_ORCHARD_HALL",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_ORCHARD_HALL",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_ORCHARD_HALL",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ORCHARD_HALL",
+     "ResourceType": "RESOURCE_BANANA",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_ORCHARD_HALL",
+     "ResourceType": "RESOURCE_DEER",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_ORCHARD_HALL",
+     "ResourceType": "RESOURCE_WHEAT",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LOST_GALLERY",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_ORCHARD_HALL",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 3
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_LOST_GALLERY",
+     "Description": "«Lost Gallery»",
+     "Civilopedia": "«Lost Gallery»",
+     "Strategy": "«Lost Gallery»",
+     "Help": "«Lost Gallery»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 1,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": -1,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 0,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_LOST_GALLERY",
+     "ArtDefineTag": "COLESSEUM",
+     "TechEnhancedTourism": 0,
+     "SpecialistCount": 0,
+     "GreatWorkSlotType": "GREAT_WORK_SLOT_ART_ARTIFACT",
+     "GreatWorkCount": 2,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 0,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "EXPANSION_BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    },
+    {
+     "Type": "BUILDING_ORCHARD_HALL",
+     "Description": "«Orchard Hall»",
+     "Civilopedia": "«Orchard Hall»",
+     "Strategy": "«Orchard Hall»",
+     "Help": "«Orchard Hall»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 50,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": -1,
+     "ConquestProb": 66,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 1,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_GRANARY",
+     "ArtDefineTag": "ART_DEF_BUILDING_GRANARY",
+     "FreeStartEra": "ERA_RENAISSANCE",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_POTTERY",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 0,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ],
+   "idOrder": [
+    "BUILDING_ORCHARD_HALL",
+    "BUILDING_LOST_GALLERY"
+   ]
+  },
+  "Builds": {
+   "added": [
+    {
+     "Type": "BUILD_ORCHARD",
+     "Description": "«Build Orchard»",
+     "Help": "«Build an Orchard.»",
+     "DisabledHelp": "",
+     "Recommendation": "",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 97,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Time": 700,
+     "Cost": 0,
+     "CostIncreasePerImprovement": 0,
+     "Kill": 0,
+     "Repair": 0,
+     "RemoveRoute": 0,
+     "Water": 0,
+     "CanBeEmbarked": 0,
+     "ImprovementType": "IMPROVEMENT_ORCHARD",
+     "EntityEvent": "ENTITY_EVENT_BUILD",
+     "IconIndex": 21,
+     "IconAtlas": "UNIT_ACTION_ATLAS",
+     "ShowInPedia": 1,
+     "ShowInTechTree": 1
+    }
+   ]
+  },
+  "Civilization_BuildingClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "BuildingClassType": "BUILDINGCLASS_GRANARY",
+     "BuildingType": "BUILDING_ORCHARD_HALL"
+    }
+   ]
+  },
+  "Civilization_CityNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "CityName": "«Avalon»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "CityName": "«Glaston»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "CityName": "«Ynys»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_AVALON": [
+     "«Avalon»",
+     "«Glaston»",
+     "«Ynys»"
+    ]
+   }
+  },
+  "Civilization_FreeBuildingClasses": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    }
+   ]
+  },
+  "Civilization_FreeTechs": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "TechType": "TECH_AGRICULTURE"
+    }
+   ]
+  },
+  "Civilization_FreeUnits": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    }
+   ]
+  },
+  "Civilization_Leaders": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "LeaderheadType": "LEADER_MORGANA"
+    }
+   ]
+  },
+  "Civilization_SpyNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "SpyName": "«Gwen»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_AVALON": [
+     "«Gwen»"
+    ]
+   }
+  },
+  "Civilization_Start_Along_Ocean": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "StartAlongOcean": 1
+    }
+   ]
+  },
+  "Civilization_UnitClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "UnitClassType": "UNITCLASS_SPEARMAN",
+     "UnitType": "UNIT_APPLE_GUARD"
+    }
+   ]
+  },
+  "Civilizations": {
+   "added": [
+    {
+     "Type": "CIVILIZATION_AVALON",
+     "Description": "«Avalon Empire»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=Avalon awaits its history.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«Avalon»",
+     "Adjective": "«Avalonian»",
+     "DefaultPlayerColor": "PLAYERCOLOR_AVALON",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_ROME",
+     "ArtStyleType": "ARTSTYLE_EUROPEAN",
+     "ArtStyleSuffix": "_EURO",
+     "ArtStylePrefix": "EUROPEAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_AVALON",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_AVALON__ALPHA",
+     "MapImage": "MapCelts512.dds",
+     "DawnOfManQuote": "«Morgana, the people of Avalon look to you to guide them to glory.»",
+     "DawnOfManImage": "DOM_Boudicca.dds",
+     "SoundtrackTag": "ENGLAND"
+    }
+   ]
+  },
+  "Colors": {
+   "added": [
+    {
+     "Type": "COLOR_PLAYER_AVALON_BACKGROUND",
+     "Red": 0.118,
+     "Green": 0.235,
+     "Blue": 0.51,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_AVALON_ICON",
+     "Red": 0.922,
+     "Green": 0.922,
+     "Blue": 0.922,
+     "Alpha": 1
+    }
+   ],
+   "idOrder": [
+    "COLOR_PLAYER_AVALON_BACKGROUND",
+    "COLOR_PLAYER_AVALON_ICON"
+   ]
+  },
+  "Concepts": {
+   "added": [
+    {
+     "Type": "CONCEPT_ORCHARD_LORE",
+     "Topic": "«Orchard Lore»",
+     "Description": "«Orchard Lore»",
+     "Summary": "«Apples grow here.»",
+     "Advisor": "ECONOMIC",
+     "CivilopediaHeaderType": "HEADER_CITIES"
+    }
+   ]
+  },
+  "Concepts_RelatedConcept": {
+   "added": [
+    {
+     "ConceptType": "CONCEPT_FOUNDING_CITIES",
+     "RelatedConcept": "CONCEPT_ORCHARD_LORE"
+    },
+    {
+     "ConceptType": "CONCEPT_ORCHARD_LORE",
+     "RelatedConcept": "CONCEPT_FOUNDING_CITIES"
+    }
+   ]
+  },
+  "Era_CitySoundscapes": {
+   "added": [
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "CitySizeType": "CITYSIZE_LARGE",
+     "SoundscapeScript": "ASSS_CITY_LATE_LARGE_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "CitySizeType": "CITYSIZE_MEDIUM",
+     "SoundscapeScript": "ASSS_CITY_LATE_SMALL_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "CitySizeType": "CITYSIZE_SMALL",
+     "SoundscapeScript": "ASSS_CITY_LATE_SMALL_SELECT_AMB"
+    }
+   ]
+  },
+  "Era_NewEraVOs": {
+   "added": [
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA01"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA02"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA03"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA04"
+    }
+   ]
+  },
+  "Era_Soundtracks": {
+   "added": [
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_ANFORTAS_WOUND"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_CHAIRMAN_DANCES"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_CHCONNE"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_CHRISTIAN_ZEAL"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_COMMON_TONES"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_GRAND_PIANOLA_1"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_GRAND_PIANOLA_2"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_HARMONIELEHRE"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_HYMING_SLEWS"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_LOOPS_AND_VERSES"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_MEISTER_ECKHARDT"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_SHAKING_AND_TREMBLING"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_THE_PEOPLE_ARE_HEROES"
+    },
+    {
+     "EraType": "ERA_MYTH_ERA",
+     "SoundTrack": "AS2D_TROMBA_LONTANA"
+    }
+   ]
+  },
+  "Eras": {
+   "added": [
+    {
+     "Type": "ERA_MYTH_ERA",
+     "Description": "«Myth Era»",
+     "ShortDescription": "«Myth Era»",
+     "Abbreviation": "«Myth Era»",
+     "ArtPrefix": "FUTURE",
+     "Strategy": "«Myth Era»",
+     "NoGoodies": 1,
+     "NoBarbUnits": 1,
+     "NoReligion": 1,
+     "FirstSoundtrackFirst": 0,
+     "ResearchAgreementCost": 450,
+     "EmbarkedUnitDefense": 20,
+     "StartingUnitMultiplier": 3,
+     "StartingDefenseUnits": 3,
+     "StartingWorkerUnits": 3,
+     "StartingExploreUnits": 2,
+     "StartingGold": 400,
+     "StartingCulture": 600,
+     "FreePopulation": 4,
+     "LaterEraBuildingConstructMod": 0,
+     "StartPercent": 80,
+     "BuildingMaintenancePercent": 40,
+     "GrowthPercent": 50,
+     "TrainPercent": 18,
+     "ConstructPercent": 21,
+     "CreatePercent": 21,
+     "ResearchPercent": 120,
+     "BuildPercent": 60,
+     "ImprovementPercent": 60,
+     "GreatPeoplePercent": 60,
+     "CulturePercent": 60,
+     "TradeRouteFoodBonusTimes100": 350,
+     "TradeRouteProductionBonusTimes100": 350,
+     "EventChancePerTurn": 10,
+     "SpiesGrantedForPlayer": 1,
+     "SpiesGrantedForEveryone": 0,
+     "FaithCostMultiplier": 500,
+     "DiploEmphasisReligion": 0,
+     "DiploEmphasisLatePolicies": 7,
+     "LeaguePercent": 100,
+     "WarmongerPercent": 100,
+     "SoundtrackSpace": 40,
+     "CityBombardEffectTag": "CITY_BOMBARD_LATE",
+     "AudioUnitVictoryScript": "AS2D_VICTORY_LATE",
+     "AudioUnitDefeatScript": "AS2D_LOSS_LATE"
+    }
+   ]
+  },
+  "Flavors": {
+   "added": [
+    {
+     "Type": "FLAVOR_APPLE_ORCHARDS"
+    }
+   ]
+  },
+  "GameSpeed_Turns": {
+   "added": [
+    {
+     "GameSpeedType": "GAMESPEED_LEISURELY",
+     "MonthIncrement": 1,
+     "TurnsPerIncrement": 156
+    },
+    {
+     "GameSpeedType": "GAMESPEED_LEISURELY",
+     "MonthIncrement": 12,
+     "TurnsPerIncrement": 10
+    },
+    {
+     "GameSpeedType": "GAMESPEED_LEISURELY",
+     "MonthIncrement": 12,
+     "TurnsPerIncrement": 129
+    },
+    {
+     "GameSpeedType": "GAMESPEED_LEISURELY",
+     "MonthIncrement": 120,
+     "TurnsPerIncrement": 300
+    },
+    {
+     "GameSpeedType": "GAMESPEED_LEISURELY",
+     "MonthIncrement": 180,
+     "TurnsPerIncrement": 100
+    },
+    {
+     "GameSpeedType": "GAMESPEED_LEISURELY",
+     "MonthIncrement": 24,
+     "TurnsPerIncrement": 201
+    },
+    {
+     "GameSpeedType": "GAMESPEED_LEISURELY",
+     "MonthIncrement": 6,
+     "TurnsPerIncrement": 180
+    },
+    {
+     "GameSpeedType": "GAMESPEED_LEISURELY",
+     "MonthIncrement": 60,
+     "TurnsPerIncrement": 170
+    }
+   ],
+   "order": {
+    "GAMESPEED_LEISURELY": [
+     {
+      "MonthIncrement": 180,
+      "TurnsPerIncrement": 100
+     },
+     {
+      "MonthIncrement": 120,
+      "TurnsPerIncrement": 300
+     },
+     {
+      "MonthIncrement": 60,
+      "TurnsPerIncrement": 170
+     },
+     {
+      "MonthIncrement": 24,
+      "TurnsPerIncrement": 201
+     },
+     {
+      "MonthIncrement": 12,
+      "TurnsPerIncrement": 129
+     },
+     {
+      "MonthIncrement": 6,
+      "TurnsPerIncrement": 180
+     },
+     {
+      "MonthIncrement": 12,
+      "TurnsPerIncrement": 10
+     },
+     {
+      "MonthIncrement": 1,
+      "TurnsPerIncrement": 156
+     }
+    ]
+   }
+  },
+  "GameSpeeds": {
+   "added": [
+    {
+     "Type": "GAMESPEED_LEISURELY",
+     "Description": "«Leisurely»",
+     "Help": "«Leisurely»",
+     "DealDuration": 90,
+     "GrowthPercent": 200,
+     "TrainPercent": 300,
+     "ConstructPercent": 300,
+     "CreatePercent": 300,
+     "ResearchPercent": 300,
+     "GoldPercent": 300,
+     "GoldGiftMod": 67,
+     "BuildPercent": 300,
+     "ImprovementPercent": 300,
+     "GreatPeoplePercent": 300,
+     "CulturePercent": 300,
+     "FaithPercent": 300,
+     "BarbPercent": 400,
+     "FeatureProductionPercent": 300,
+     "UnitDiscoverPercent": 300,
+     "UnitHurryPercent": 300,
+     "UnitTradePercent": 300,
+     "GoldenAgePercent": 200,
+     "HurryPercent": 100,
+     "InflationPercent": 10,
+     "InflationOffset": -270,
+     "ReligiousPressureAdjacentCity": 20,
+     "VictoryDelayPercent": 300,
+     "MinorCivElectionFreqMod": 300,
+     "OpinionDurationPercent": 300,
+     "SpyRatePercent": 100,
+     "PeaceDealDuration": 30,
+     "RelationshipDuration": 150,
+     "LeaguePercent": 300,
+     "PortraitIndex": 0,
+     "IconAtlas": "GAMESPEED_ATLAS"
+    }
+   ]
+  },
+  "GoodyHuts": {
+   "added": [
+    {
+     "Type": "GOODY_FORTY_FAITH",
+     "Description": "«The ruins hold 40 Faith!»",
+     "ChooseDescription": "«Forty Faith»",
+     "Sound": "AS2D_GOODY_GOLD",
+     "Gold": 0,
+     "NumGoldRandRolls": 0,
+     "GoldRandAmount": 11,
+     "MapOffset": 0,
+     "MapRange": 0,
+     "MapProb": 0,
+     "Experience": 0,
+     "Healing": 0,
+     "DamagePrereq": 0,
+     "Population": 0,
+     "Culture": 0,
+     "Faith": 40,
+     "ProphetPercent": 0,
+     "RevealNearbyBarbariansRange": 0,
+     "Tech": 0,
+     "RevealUnknownResource": 0,
+     "UpgradeUnit": 0,
+     "PantheonFaith": 0,
+     "Bad": 0,
+     "BarbarianUnitProb": 0,
+     "MinBarbarians": 0
+    }
+   ]
+  },
+  "GreatWorks": {
+   "added": [
+    {
+     "Type": "GREAT_WORK_TABLET_OF_AVALON",
+     "Description": "«Tablet of Avalon»",
+     "GreatWorkClassType": "GREAT_WORK_LITERATURE",
+     "Image": "GreatWriter_Background.dds",
+     "Audio": "",
+     "Quote": "«Here the apples never fail.»",
+     "ArchaeologyOnly": 1
+    }
+   ]
+  },
+  "HandicapInfo_FreeTechs": {
+   "added": [
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "TechType": "TECH_POTTERY"
+    }
+   ]
+  },
+  "HandicapInfo_Goodies": {
+   "added": [
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_CULTURE"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_FORTY_FAITH"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_GOLD"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_MAP"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_PANTHEON_FAITH"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_POPULATION"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_PROPHET_FAITH"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_REVEAL_NEARBY_BARBS"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_SETTLER"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_TECH"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_UPGRADE_UNIT"
+    },
+    {
+     "HandicapType": "HANDICAP_GENTLE",
+     "GoodyType": "GOODY_WORKER"
+    },
+    {
+     "HandicapType": "HANDICAP_PRINCE",
+     "GoodyType": "GOODY_FORTY_FAITH"
+    }
+   ]
+  },
+  "HandicapInfos": {
+   "added": [
+    {
+     "Type": "HANDICAP_GENTLE",
+     "Description": "«Gentle»",
+     "Help": "«Gentle»",
+     "StartingLocPercent": 50,
+     "AdvancedStartPointsMod": 150,
+     "StartingPolicyPoints": 0,
+     "HappinessDefault": 12,
+     "ExtraHappinessPerLuxury": 1,
+     "NumCitiesUnhappinessMod": 40,
+     "PopulationUnhappinessMod": 40,
+     "Gold": 0,
+     "GoldFreeUnits": 0,
+     "ProductionFreeUnits": 10,
+     "ProductionFreeUnitsPerCity": 3,
+     "ProductionFreeUnitsPopulationPercent": 50,
+     "RouteCostPercent": 34,
+     "UnitCostPercent": 50,
+     "BuildingCostPercent": 50,
+     "ResearchPercent": 90,
+     "PolicyPercent": 50,
+     "ImprovementCostPercent": 100,
+     "CityProductionNumOptionsConsidered": 10,
+     "TechNumOptionsConsidered": 10,
+     "PolicyNumOptionsConsidered": 10,
+     "InflationPercent": 100,
+     "FreeCulturePerTurn": 0,
+     "AttitudeChange": 2,
+     "NoTechTradeModifier": 100,
+     "TechTradeKnownModifier": -100,
+     "BarbCampGold": 50,
+     "BarbSpawnMod": 8,
+     "BarbarianBonus": 70,
+     "AIBarbarianBonus": 75,
+     "EarliestBarbarianReleaseTurn": 10000,
+     "BarbarianLandTargetRange": 2,
+     "BarbarianSeaTargetRange": 4,
+     "StartingDefenseUnits": 0,
+     "StartingWorkerUnits": 0,
+     "StartingExploreUnits": 0,
+     "AIStartingUnitMultiplier": 0,
+     "AIStartingDefenseUnits": 0,
+     "AIStartingWorkerUnits": 0,
+     "AIStartingExploreUnits": 0,
+     "AIDeclareWarProb": 0,
+     "AIWorkRateModifier": 0,
+     "AIUnhappinessPercent": 100,
+     "AIGrowthPercent": 160,
+     "AITrainPercent": 175,
+     "AIWorldTrainPercent": 160,
+     "AIConstructPercent": 160,
+     "AIWorldConstructPercent": 160,
+     "AICreatePercent": 160,
+     "AIWorldCreatePercent": 160,
+     "AIBuildingCostPercent": 100,
+     "AIUnitCostPercent": 100,
+     "AIUnitSupplyPercent": 0,
+     "AIUnitUpgradePercent": 50,
+     "AIInflationPercent": 100,
+     "AIPerEraModifier": 0,
+     "AIAdvancedStartPercent": 100,
+     "AIFreeXP": 0,
+     "AIFreeXPPercent": 0,
+     "PortraitIndex": 0,
+     "IconAtlas": "DIFFICULTY_ATLAS"
+    }
+   ]
+  },
+  "IconTextureAtlases": {
+   "added": [
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_CivAvalon_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_CivAvalon_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_CivAvalon_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_CivAvalon_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_CivAvalon_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_CivAvalon_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_CivAvalon_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_CivAvalon__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_AB12CD34_CivAvalon__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_AB12CD34_CivAvalon__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_CivAvalon__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_CivAvalon__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_CivAvalon__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_CivAvalon__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_AVALON__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_CivAvalon__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_MORGANA",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_LeaderMorgana_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_MORGANA",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_LeaderMorgana_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_MORGANA",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_LeaderMorgana_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_MORGANA",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_LeaderMorgana_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_MORGANA",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_LeaderMorgana_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_MORGANA",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_LeaderMorgana_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_MORGANA",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_LeaderMorgana_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_AVALON",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_Avalon_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_AVALON",
+     "IconSize": 16,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_Avalon_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_AVALON",
+     "IconSize": 24,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_Avalon_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_AVALON",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_Avalon_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_AVALON",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_Avalon_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_AVALON",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_Avalon_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_AVALON",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_Avalon_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ORCHARDING",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_TechOrcharding_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ORCHARDING",
+     "IconSize": 214,
+     "Filename": "FC_AB12CD34_TechOrcharding_214.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ORCHARDING",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_TechOrcharding_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ORCHARDING",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_TechOrcharding_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ORCHARDING",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_TechOrcharding_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ORCHARDING",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_TechOrcharding_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    }
+   ]
+  },
+  "Improvement_ResourceTypes": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_MINE",
+     "ResourceType": "RESOURCE_MOONSTONE",
+     "ResourceMakesValid": 1,
+     "ResourceTrade": 1,
+     "DiscoveryRand": 0,
+     "QuantityRequirement": 0
+    }
+   ]
+  },
+  "Improvement_ValidTerrains": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ORCHARD",
+     "TerrainType": "TERRAIN_DESERT"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ORCHARD",
+     "TerrainType": "TERRAIN_GRASS"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ORCHARD",
+     "TerrainType": "TERRAIN_PLAINS"
+    }
+   ]
+  },
+  "Improvement_Yields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ORCHARD",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ORCHARD",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvements": {
+   "added": [
+    {
+     "Type": "IMPROVEMENT_ORCHARD",
+     "Description": "«Orchard»",
+     "Civilopedia": "«Orchard»",
+     "Help": "«Orchard»",
+     "ArtDefineTag": "ART_DEF_IMPROVEMENT_FARM",
+     "SpecificCivRequired": 1,
+     "CivilizationType": "CIVILIZATION_AVALON",
+     "HillsMakesValid": 0,
+     "FreshWaterMakesValid": 1,
+     "RiverSideMakesValid": 0,
+     "NoFreshWater": 0,
+     "RequiresFlatlands": 0,
+     "RequiresFlatlandsOrFreshWater": 1,
+     "RequiresFeature": 0,
+     "RequiresImprovement": 0,
+     "RemovesResource": 0,
+     "PromptWhenComplete": 0,
+     "Coastal": 0,
+     "Water": 0,
+     "DestroyedWhenPillaged": 0,
+     "DisplacePillager": 0,
+     "BuildableOnResources": 0,
+     "BarbarianCamp": 0,
+     "Goody": 0,
+     "Permanent": 0,
+     "OutsideBorders": 0,
+     "InAdjacentFriendly": 0,
+     "IgnoreOwnership": 0,
+     "OnlyCityStateTerritory": 0,
+     "GraphicalOnly": 0,
+     "CreatedByGreatPerson": 0,
+     "NoTwoAdjacent": 0,
+     "AdjacentLuxury": 0,
+     "AllowsWalkWater": 0,
+     "CultureAdjacentSameType": 0,
+     "TilesPerGoody": 0,
+     "GoodyRange": 0,
+     "FeatureGrowth": 0,
+     "UpgradeTime": 0,
+     "RiverSideUpgradeMod": 0,
+     "CoastalLandUpgradeMod": 0,
+     "HillsUpgradeMod": 0,
+     "FreshWaterUpgradeMod": 0,
+     "DefenseModifier": 0,
+     "NearbyEnemyDamage": 0,
+     "PillageGold": 15,
+     "ResourceExtractionMod": 0,
+     "LuxuryCopiesSiphonedFromMinor": 0,
+     "GoldMaintenance": 0,
+     "CultureBombRadius": 0,
+     "RequiresXAdjacentLand": -1,
+     "PortraitIndex": 22,
+     "IconAtlas": "TERRAIN_ATLAS"
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Apple Guard (de)"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Rites (de)"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Vigour (de)"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apples for All (de)"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples grow here."
+    },
+    {
+     "Text": "Avalon Accord (de)"
+    },
+    {
+     "Text": "Avalon Empire (de)"
+    },
+    {
+     "Text": "Avalon Summit (de)"
+    },
+    {
+     "Text": "Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2."
+    },
+    {
+     "Text": "Avalon Victory (de)"
+    },
+    {
+     "Text": "Avalon awaits its history."
+    },
+    {
+     "Text": "Avalon rises!"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalonian"
+    },
+    {
+     "Text": "Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Every member gets +2 Gold each turn."
+    },
+    {
+     "Text": "Every nation is building wonders. (de)"
+    },
+    {
+     "Text": "Forty Faith (de)"
+    },
+    {
+     "Text": "Gentle (de)"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Glaston"
+    },
+    {
+     "Text": "Great Orchard (de)"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Gwen"
+    },
+    {
+     "Text": "Harvest Focus (de)"
+    },
+    {
+     "Text": "Harvest Law (de)"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Here the apples never fail."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homesteader (de)"
+    },
+    {
+     "Text": "Isle Games (de)"
+    },
+    {
+     "Text": "Isle of Apples"
+    },
+    {
+     "Text": "Leader of Avalon"
+    },
+    {
+     "Text": "Leisurely (de)"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Lost Gallery (de)"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lyonesse (de)"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonessian"
+    },
+    {
+     "Text": "Mercenaries (de)"
+    },
+    {
+     "Text": "Moonstone (de)"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "More food."
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana, leader of Avalon."
+    },
+    {
+     "Text": "Morgana, the people of Avalon look to you to guide them to glory."
+    },
+    {
+     "Text": "Myth Era (de)"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Orchard (de)"
+    },
+    {
+     "Text": "Orchard Hall (de)"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Lore (de)"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orcharding (de)"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Tablet of Avalon (de)"
+    },
+    {
+     "Text": "Ten Cities of Avalon (de)"
+    },
+    {
+     "Text": "The Isle Games has been completed."
+    },
+    {
+     "Text": "The faith of the isle."
+    },
+    {
+     "Text": "The ruins hold 40 Faith!"
+    },
+    {
+     "Text": "Way of Avalon (de)"
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "Ynys"
+    },
+    {
+     "Text": "Your empire has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName} (de)"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples grow here."
+    },
+    {
+     "Text": "Avalon Accord"
+    },
+    {
+     "Text": "Avalon Empire"
+    },
+    {
+     "Text": "Avalon Summit"
+    },
+    {
+     "Text": "Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2."
+    },
+    {
+     "Text": "Avalon Victory"
+    },
+    {
+     "Text": "Avalon awaits its history."
+    },
+    {
+     "Text": "Avalon rises!"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalonian"
+    },
+    {
+     "Text": "Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Every member gets +2 Gold each turn."
+    },
+    {
+     "Text": "Every nation is building wonders."
+    },
+    {
+     "Text": "Forty Faith"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Glaston"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Gwen"
+    },
+    {
+     "Text": "Harvest Focus"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Here the apples never fail."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homesteader"
+    },
+    {
+     "Text": "Isle Games"
+    },
+    {
+     "Text": "Isle of Apples"
+    },
+    {
+     "Text": "Leader of Avalon"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonessian"
+    },
+    {
+     "Text": "Mercenaries"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "More food."
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana, leader of Avalon."
+    },
+    {
+     "Text": "Morgana, the people of Avalon look to you to guide them to glory."
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Lore"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Tablet of Avalon"
+    },
+    {
+     "Text": "Ten Cities of Avalon"
+    },
+    {
+     "Text": "The Isle Games has been completed."
+    },
+    {
+     "Text": "The faith of the isle."
+    },
+    {
+     "Text": "The ruins hold 40 Faith!"
+    },
+    {
+     "Text": "Way of Avalon"
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "Ynys"
+    },
+    {
+     "Text": "Your empire has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Apple Guard (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Rites (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Vigour (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apples for All (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples grow here."
+    },
+    {
+     "Text": "Avalon Accord (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Avalon Empire (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Avalon Summit (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2."
+    },
+    {
+     "Text": "Avalon Victory (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Avalon awaits its history."
+    },
+    {
+     "Text": "Avalon rises!"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalonian"
+    },
+    {
+     "Text": "Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Every member gets +2 Gold each turn."
+    },
+    {
+     "Text": "Every nation is building wonders. (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Forty Faith (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Gentle (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Glaston"
+    },
+    {
+     "Text": "Great Orchard (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Gwen"
+    },
+    {
+     "Text": "Harvest Focus (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Harvest Law (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Here the apples never fail."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homesteader (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Isle Games (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Isle of Apples"
+    },
+    {
+     "Text": "Leader of Avalon"
+    },
+    {
+     "Text": "Leisurely (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Lost Gallery (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lyonesse (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonessian"
+    },
+    {
+     "Text": "Mercenaries (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Moonstone (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "More food."
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana, leader of Avalon."
+    },
+    {
+     "Text": "Morgana, the people of Avalon look to you to guide them to glory."
+    },
+    {
+     "Text": "Myth Era (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Orchard (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Orchard Hall (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Lore (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orcharding (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Tablet of Avalon (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Ten Cities of Avalon (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "The Isle Games has been completed."
+    },
+    {
+     "Text": "The faith of the isle."
+    },
+    {
+     "Text": "The ruins hold 40 Faith!"
+    },
+    {
+     "Text": "Way of Avalon (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "Ynys"
+    },
+    {
+     "Text": "Your empire has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName} (fr)",
+     "Gender": "feminine:vowel",
+     "Plurality": "2"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples grow here."
+    },
+    {
+     "Text": "Avalon Accord"
+    },
+    {
+     "Text": "Avalon Empire"
+    },
+    {
+     "Text": "Avalon Summit"
+    },
+    {
+     "Text": "Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2."
+    },
+    {
+     "Text": "Avalon Victory"
+    },
+    {
+     "Text": "Avalon awaits its history."
+    },
+    {
+     "Text": "Avalon rises!"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalonian"
+    },
+    {
+     "Text": "Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Every member gets +2 Gold each turn."
+    },
+    {
+     "Text": "Every nation is building wonders."
+    },
+    {
+     "Text": "Forty Faith"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Glaston"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Gwen"
+    },
+    {
+     "Text": "Harvest Focus"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Here the apples never fail."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homesteader"
+    },
+    {
+     "Text": "Isle Games"
+    },
+    {
+     "Text": "Isle of Apples"
+    },
+    {
+     "Text": "Leader of Avalon"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonessian"
+    },
+    {
+     "Text": "Mercenaries"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "More food."
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana, leader of Avalon."
+    },
+    {
+     "Text": "Morgana, the people of Avalon look to you to guide them to glory."
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Lore"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Tablet of Avalon"
+    },
+    {
+     "Text": "Ten Cities of Avalon"
+    },
+    {
+     "Text": "The Isle Games has been completed."
+    },
+    {
+     "Text": "The faith of the isle."
+    },
+    {
+     "Text": "The ruins hold 40 Faith!"
+    },
+    {
+     "Text": "Way of Avalon"
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "Ynys"
+    },
+    {
+     "Text": "Your empire has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples grow here."
+    },
+    {
+     "Text": "Avalon Accord"
+    },
+    {
+     "Text": "Avalon Empire"
+    },
+    {
+     "Text": "Avalon Summit"
+    },
+    {
+     "Text": "Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2."
+    },
+    {
+     "Text": "Avalon Victory"
+    },
+    {
+     "Text": "Avalon awaits its history."
+    },
+    {
+     "Text": "Avalon rises!"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalonian"
+    },
+    {
+     "Text": "Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Every member gets +2 Gold each turn."
+    },
+    {
+     "Text": "Every nation is building wonders."
+    },
+    {
+     "Text": "Forty Faith"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Glaston"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Gwen"
+    },
+    {
+     "Text": "Harvest Focus"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Here the apples never fail."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homesteader"
+    },
+    {
+     "Text": "Isle Games"
+    },
+    {
+     "Text": "Isle of Apples"
+    },
+    {
+     "Text": "Leader of Avalon"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonessian"
+    },
+    {
+     "Text": "Mercenaries"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "More food."
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana, leader of Avalon."
+    },
+    {
+     "Text": "Morgana, the people of Avalon look to you to guide them to glory."
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Lore"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Tablet of Avalon"
+    },
+    {
+     "Text": "Ten Cities of Avalon"
+    },
+    {
+     "Text": "The Isle Games has been completed."
+    },
+    {
+     "Text": "The faith of the isle."
+    },
+    {
+     "Text": "The ruins hold 40 Faith!"
+    },
+    {
+     "Text": "Way of Avalon"
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "Ynys"
+    },
+    {
+     "Text": "Your empire has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples grow here."
+    },
+    {
+     "Text": "Avalon Accord"
+    },
+    {
+     "Text": "Avalon Empire"
+    },
+    {
+     "Text": "Avalon Summit"
+    },
+    {
+     "Text": "Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2."
+    },
+    {
+     "Text": "Avalon Victory"
+    },
+    {
+     "Text": "Avalon awaits its history."
+    },
+    {
+     "Text": "Avalon rises!"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalonian"
+    },
+    {
+     "Text": "Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Every member gets +2 Gold each turn."
+    },
+    {
+     "Text": "Every nation is building wonders."
+    },
+    {
+     "Text": "Forty Faith"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Glaston"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Gwen"
+    },
+    {
+     "Text": "Harvest Focus"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Here the apples never fail."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homesteader"
+    },
+    {
+     "Text": "Isle Games"
+    },
+    {
+     "Text": "Isle of Apples"
+    },
+    {
+     "Text": "Leader of Avalon"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonessian"
+    },
+    {
+     "Text": "Mercenaries"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "More food."
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana, leader of Avalon."
+    },
+    {
+     "Text": "Morgana, the people of Avalon look to you to guide them to glory."
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Lore"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Tablet of Avalon"
+    },
+    {
+     "Text": "Ten Cities of Avalon"
+    },
+    {
+     "Text": "The Isle Games has been completed."
+    },
+    {
+     "Text": "The faith of the isle."
+    },
+    {
+     "Text": "The ruins hold 40 Faith!"
+    },
+    {
+     "Text": "Way of Avalon"
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "Ynys"
+    },
+    {
+     "Text": "Your empire has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples grow here."
+    },
+    {
+     "Text": "Avalon Accord"
+    },
+    {
+     "Text": "Avalon Empire"
+    },
+    {
+     "Text": "Avalon Summit"
+    },
+    {
+     "Text": "Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2."
+    },
+    {
+     "Text": "Avalon Victory"
+    },
+    {
+     "Text": "Avalon awaits its history."
+    },
+    {
+     "Text": "Avalon rises!"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalonian"
+    },
+    {
+     "Text": "Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Every member gets +2 Gold each turn."
+    },
+    {
+     "Text": "Every nation is building wonders."
+    },
+    {
+     "Text": "Forty Faith"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Glaston"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Gwen"
+    },
+    {
+     "Text": "Harvest Focus"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Here the apples never fail."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homesteader"
+    },
+    {
+     "Text": "Isle Games"
+    },
+    {
+     "Text": "Isle of Apples"
+    },
+    {
+     "Text": "Leader of Avalon"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonessian"
+    },
+    {
+     "Text": "Mercenaries"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "More food."
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana, leader of Avalon."
+    },
+    {
+     "Text": "Morgana, the people of Avalon look to you to guide them to glory."
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Lore"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Tablet of Avalon"
+    },
+    {
+     "Text": "Ten Cities of Avalon"
+    },
+    {
+     "Text": "The Isle Games has been completed."
+    },
+    {
+     "Text": "The faith of the isle."
+    },
+    {
+     "Text": "The ruins hold 40 Faith!"
+    },
+    {
+     "Text": "Way of Avalon"
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "Ynys"
+    },
+    {
+     "Text": "Your empire has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples grow here."
+    },
+    {
+     "Text": "Avalon Accord"
+    },
+    {
+     "Text": "Avalon Empire"
+    },
+    {
+     "Text": "Avalon Summit"
+    },
+    {
+     "Text": "Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2."
+    },
+    {
+     "Text": "Avalon Victory"
+    },
+    {
+     "Text": "Avalon awaits its history."
+    },
+    {
+     "Text": "Avalon rises!"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalonian"
+    },
+    {
+     "Text": "Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Every member gets +2 Gold each turn."
+    },
+    {
+     "Text": "Every nation is building wonders."
+    },
+    {
+     "Text": "Forty Faith"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Glaston"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Gwen"
+    },
+    {
+     "Text": "Harvest Focus"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Here the apples never fail."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homesteader"
+    },
+    {
+     "Text": "Isle Games"
+    },
+    {
+     "Text": "Isle of Apples"
+    },
+    {
+     "Text": "Leader of Avalon"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonessian"
+    },
+    {
+     "Text": "Mercenaries"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "More food."
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana, leader of Avalon."
+    },
+    {
+     "Text": "Morgana, the people of Avalon look to you to guide them to glory."
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Lore"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Tablet of Avalon"
+    },
+    {
+     "Text": "Ten Cities of Avalon"
+    },
+    {
+     "Text": "The Isle Games has been completed."
+    },
+    {
+     "Text": "The faith of the isle."
+    },
+    {
+     "Text": "The ruins hold 40 Faith!"
+    },
+    {
+     "Text": "Way of Avalon"
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "Ynys"
+    },
+    {
+     "Text": "Your empire has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples grow here."
+    },
+    {
+     "Text": "Avalon Accord"
+    },
+    {
+     "Text": "Avalon Empire"
+    },
+    {
+     "Text": "Avalon Summit"
+    },
+    {
+     "Text": "Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2."
+    },
+    {
+     "Text": "Avalon Victory"
+    },
+    {
+     "Text": "Avalon awaits its history."
+    },
+    {
+     "Text": "Avalon rises!"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalonian"
+    },
+    {
+     "Text": "Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Every member gets +2 Gold each turn."
+    },
+    {
+     "Text": "Every nation is building wonders."
+    },
+    {
+     "Text": "Forty Faith"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Glaston"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Gwen"
+    },
+    {
+     "Text": "Harvest Focus"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Here the apples never fail."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homesteader"
+    },
+    {
+     "Text": "Isle Games"
+    },
+    {
+     "Text": "Isle of Apples"
+    },
+    {
+     "Text": "Leader of Avalon"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonessian"
+    },
+    {
+     "Text": "Mercenaries"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "More food."
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana, leader of Avalon."
+    },
+    {
+     "Text": "Morgana, the people of Avalon look to you to guide them to glory."
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Lore"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Tablet of Avalon"
+    },
+    {
+     "Text": "Ten Cities of Avalon"
+    },
+    {
+     "Text": "The Isle Games has been completed."
+    },
+    {
+     "Text": "The faith of the isle."
+    },
+    {
+     "Text": "The ruins hold 40 Faith!"
+    },
+    {
+     "Text": "Way of Avalon"
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "Ynys"
+    },
+    {
+     "Text": "Your empire has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Guard"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Rites"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apple Vigour"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples for All"
+    },
+    {
+     "Text": "Apples grow here."
+    },
+    {
+     "Text": "Avalon Accord"
+    },
+    {
+     "Text": "Avalon Empire"
+    },
+    {
+     "Text": "Avalon Summit"
+    },
+    {
+     "Text": "Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2."
+    },
+    {
+     "Text": "Avalon Victory"
+    },
+    {
+     "Text": "Avalon awaits its history."
+    },
+    {
+     "Text": "Avalon rises!"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalon"
+    },
+    {
+     "Text": "Avalonian"
+    },
+    {
+     "Text": "Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed."
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed."
+    },
+    {
+     "Text": "Every member gets +2 Gold each turn."
+    },
+    {
+     "Text": "Every nation is building wonders."
+    },
+    {
+     "Text": "Forty Faith"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Gentle"
+    },
+    {
+     "Text": "Glaston"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Great Orchard"
+    },
+    {
+     "Text": "Gwen"
+    },
+    {
+     "Text": "Harvest Focus"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Harvest Law"
+    },
+    {
+     "Text": "Here the apples never fail."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homesteader"
+    },
+    {
+     "Text": "Isle Games"
+    },
+    {
+     "Text": "Isle of Apples"
+    },
+    {
+     "Text": "Leader of Avalon"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Leisurely"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lost Gallery"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonesse"
+    },
+    {
+     "Text": "Lyonessian"
+    },
+    {
+     "Text": "Mercenaries"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "Moonstone"
+    },
+    {
+     "Text": "More food."
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana"
+    },
+    {
+     "Text": "Morgana, leader of Avalon."
+    },
+    {
+     "Text": "Morgana, the people of Avalon look to you to guide them to glory."
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Myth Era"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Hall"
+    },
+    {
+     "Text": "Orchard Lore"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Orcharding"
+    },
+    {
+     "Text": "Tablet of Avalon"
+    },
+    {
+     "Text": "Ten Cities of Avalon"
+    },
+    {
+     "Text": "The Isle Games has been completed."
+    },
+    {
+     "Text": "The faith of the isle."
+    },
+    {
+     "Text": "The ruins hold 40 Faith!"
+    },
+    {
+     "Text": "Way of Avalon"
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "While a city works on it, the city builds nothing and turns 20% of its Production into Food."
+    },
+    {
+     "Text": "Ynys"
+    },
+    {
+     "Text": "Your empire has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "Your team has {1_Num} cities: {2_Num} Victory Points."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Leader_Flavors": {
+   "added": [
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 8
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Leader_MajorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_MinorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_Traits": {
+   "added": [
+    {
+     "LeaderType": "LEADER_MORGANA",
+     "TraitType": "TRAIT_ISLE_OF_APPLES"
+    }
+   ]
+  },
+  "Leaders": {
+   "added": [
+    {
+     "Type": "LEADER_MORGANA",
+     "Description": "«Morgana»",
+     "Civilopedia": "«Morgana, leader of Avalon.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED= | NAME=Morgana | SUBTITLE=Leader of Avalon | TEXT_1=Morgana, leader of Avalon.»",
+     "ArtDefineTag": "Celts_Boudicca_Scene.xml",
+     "VictoryCompetitiveness": 6,
+     "WonderCompetitiveness": 6,
+     "MinorCivCompetitiveness": 5,
+     "Boldness": 8,
+     "DiploBalance": 6,
+     "WarmongerHate": 6,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 5,
+     "DoFWillingness": 6,
+     "Loyalty": 6,
+     "Neediness": 5,
+     "Forgiveness": 5,
+     "Chattiness": 5,
+     "Meanness": 5,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_MORGANA"
+    }
+   ]
+  },
+  "LeagueNames": {
+   "added": [
+    {
+     "Type": "LEAGUE_NAME_NUMBER_MOOT_OF_CITY",
+     "NameKey": "«{@1_Ordinal} Moot of {@2_CityName}»"
+    }
+   ]
+  },
+  "LeagueProjectRewards": {
+   "added": [
+    {
+     "Type": "LEAGUE_REWARD_APPLES_FOR_ALL",
+     "Description": "«Apples for All»",
+     "Help": "«Apples for All»",
+     "Happiness": 2,
+     "FreeSocialPolicies": 0,
+     "CultureBonusTurns": 0,
+     "TourismBonusTurns": 0,
+     "GoldenAgePoints": 0,
+     "CityStateInfluenceBoost": 0,
+     "BaseBeakersTurnsToCount": 0
+    }
+   ]
+  },
+  "LeagueProjects": {
+   "added": [
+    {
+     "Type": "LEAGUE_PROJECT_ISLE_GAMES",
+     "Description": "«Isle Games»",
+     "Help": "«The Isle Games has been completed.»",
+     "ProjectSplashImage": "International_WorldsFair_939x614.dds",
+     "Process": "LEAGUE_PROJECT_ISLE_GAMES_CITY_FOCUS",
+     "CostPerPlayer": 300,
+     "RewardTier1": "LEAGUE_PROJECT_REWARD_WORLD_FAIR_1",
+     "RewardTier2": "LEAGUE_PROJECT_REWARD_WORLD_FAIR_2",
+     "RewardTier3": "LEAGUE_REWARD_APPLES_FOR_ALL",
+     "PortraitIndex": 0,
+     "IconAtlas": "INTL_PROJECT_ATLAS_EXP2"
+    }
+   ]
+  },
+  "LeagueSpecialSessions": {
+   "added": [
+    {
+     "Type": "LEAGUE_SPECIAL_SESSION_AVALON_SUMMIT",
+     "Description": "«Avalon Summit»",
+     "Help": "«Avalon Summit: the World Congress is now the United Nations. From now on it meets every 10 turns. Each Civilization has 5 Delegates, the host has 2 more, and each City-State ally gives 2.»",
+     "SessionSplashImage": "WonderConceptUN.dds",
+     "EraTrigger": "ERA_FUTURE",
+     "ImmediateProposal": "RESOLUTION_CHANGE_LEAGUE_HOST",
+     "RecurringProposal": "RESOLUTION_DIPLOMATIC_VICTORY",
+     "TurnsBetweenSessions": 10,
+     "CivDelegates": 5,
+     "HostDelegates": 2,
+     "CityStateDelegates": 2,
+     "UnitedNations": 1
+    }
+   ]
+  },
+  "MinorCivilization_CityNames": {
+   "added": [
+    {
+     "MinorCivType": "MINOR_CIV_LYONESSE",
+     "CityName": "«Lyonesse»"
+    }
+   ],
+   "order": {
+    "MINOR_CIV_LYONESSE": [
+     "«Lyonesse»"
+    ]
+   }
+  },
+  "MinorCivilization_Flavors": {
+   "added": [
+    {
+     "MinorCivType": "MINOR_CIV_LYONESSE",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 0
+    },
+    {
+     "MinorCivType": "MINOR_CIV_LYONESSE",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 8
+    },
+    {
+     "MinorCivType": "MINOR_CIV_LYONESSE",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 8
+    },
+    {
+     "MinorCivType": "MINOR_CIV_LYONESSE",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 0
+    },
+    {
+     "MinorCivType": "MINOR_CIV_LYONESSE",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 0
+    }
+   ]
+  },
+  "MinorCivilizations": {
+   "added": [
+    {
+     "Type": "MINOR_CIV_LYONESSE",
+     "Description": "«Lyonesse»",
+     "ShortDescription": "«Lyonesse»",
+     "Adjective": "«Lyonessian»",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_MINOR",
+     "DefaultPlayerColor": "PLAYERCOLOR_MINOR_CYAN",
+     "ArtStyleType": "ARTSTYLE_EUROPEAN",
+     "ArtStyleSuffix": "_EURO",
+     "ArtStylePrefix": "EUROPEAN",
+     "MinorCivTrait": "MINOR_TRAIT_MARITIME"
+    }
+   ]
+  },
+  "PlayerColors": {
+   "added": [
+    {
+     "Type": "PLAYERCOLOR_AVALON",
+     "PrimaryColor": "COLOR_PLAYER_AVALON_ICON",
+     "SecondaryColor": "COLOR_PLAYER_AVALON_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    }
+   ]
+  },
+  "Policies": {
+   "added": [
+    {
+     "Type": "POLICY_HARVEST_LAW",
+     "Description": "«Harvest Law»",
+     "Civilopedia": "«Harvest Law»",
+     "Strategy": "«Harvest Law»",
+     "Help": "«Harvest Law»",
+     "PolicyBranchType": "POLICY_BRANCH_TRADITION",
+     "NumExtraBranches": 0,
+     "CultureCost": 10,
+     "GridX": 2,
+     "GridY": 1,
+     "Level": 0,
+     "PolicyCostModifier": 0,
+     "CulturePerCity": 1,
+     "CulturePerWonder": 0,
+     "CultureWonderMultiplier": 0,
+     "CulturePerTechResearched": 0,
+     "CultureImprovementChange": 0,
+     "CultureFromKills": 0,
+     "CultureFromBarbarianKills": 0,
+     "GoldFromKills": 0,
+     "EmbarkedExtraMoves": 0,
+     "AttackBonusTurns": 0,
+     "GoldenAgeTurns": 0,
+     "GoldenAgeMeterMod": 0,
+     "GoldenAgeDurationMod": 0,
+     "NumFreeTechs": 0,
+     "NumFreePolicies": 0,
+     "NumFreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "StrategicResourceMod": 0,
+     "WonderProductionModifier": 15,
+     "BuildingProductionModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatAdmiralRateModifier": 0,
+     "GreatWriterRateModifier": 0,
+     "GreatArtistRateModifier": 0,
+     "GreatMusicianRateModifier": 0,
+     "GreatMerchantRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "DomesticGreatGeneralRateModifier": 0,
+     "ExtraHappiness": 0,
+     "ExtraHappinessPerCity": 0,
+     "UnhappinessMod": 0,
+     "CityCountUnhappinessMod": 0,
+     "OccupiedPopulationUnhappinessMod": 0,
+     "CapitalUnhappinessMod": 0,
+     "FreeExperience": 0,
+     "WorkerSpeedModifier": 0,
+     "AllFeatureProduction": 0,
+     "ImprovementCostModifier": 0,
+     "ImprovementUpgradeRateModifier": 0,
+     "SpecialistProductionModifier": 0,
+     "SpecialistUpgradeModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "BaseFreeUnits": 0,
+     "BaseFreeMilitaryUnits": 0,
+     "FreeUnitsPopulationPercent": 0,
+     "FreeMilitaryUnitsPopulationPercent": 0,
+     "HappinessPerGarrisonedUnit": 0,
+     "CulturePerGarrisonedUnit": 0,
+     "HappinessPerTradeRoute": 0,
+     "HappinessPerXPopulation": 10,
+     "ExtraHappinessPerLuxury": 0,
+     "UnhappinessFromUnitsMod": 0,
+     "NumExtraBuilders": 0,
+     "PlotGoldCostMod": 0,
+     "PlotCultureCostModifier": 0,
+     "PlotCultureExponentModifier": 0,
+     "NumCitiesPolicyCostDiscount": 0,
+     "GarrisonedCityRangeStrikeModifier": 0,
+     "UnitPurchaseCostModifier": 0,
+     "BuildingPurchaseCostModifier": 0,
+     "CityConnectionTradeRouteGoldModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "FaithCostModifier": 0,
+     "CulturalPlunderMultiplier": 0,
+     "StealTechSlowerModifier": 0,
+     "StealTechFasterModifier": 0,
+     "CatchSpiesModifier": 0,
+     "GoldPerUnit": 0,
+     "GoldPerMilitaryUnit": 0,
+     "RouteGoldMaintenanceMod": 0,
+     "BuildingGoldMaintenanceMod": 0,
+     "UnitGoldMaintenanceMod": 0,
+     "UnitSupplyMod": 0,
+     "UnitUpgradeCostMod": 0,
+     "CityStrengthMod": 0,
+     "CityGrowthMod": 0,
+     "CapitalGrowthMod": 0,
+     "SettlerProductionModifier": 0,
+     "CapitalSettlerProductionModifier": 0,
+     "NewCityExtraPopulation": 0,
+     "FreeFoodBox": 0,
+     "HappyPerMilitaryUnit": 0,
+     "MilitaryFoodProduction": 0,
+     "HappinessToCulture": 0,
+     "HappinessToScience": 0,
+     "NumCitiesFreeCultureBuilding": 0,
+     "NumCitiesFreeFoodBuilding": 0,
+     "HalfSpecialistUnhappiness": 0,
+     "HalfSpecialistFood": 0,
+     "MaxConscript": 0,
+     "UnitSightRangeChange": 0,
+     "WoundedUnitDamageMod": 0,
+     "BarbarianCombatBonus": 0,
+     "AlwaysSeeBarbCamps": 0,
+     "RevealAllCapitals": 0,
+     "FreeSpecialist": 0,
+     "ExpModifier": 0,
+     "ExpInBorderModifier": 0,
+     "MinorQuestFriendshipMod": 0,
+     "MinorGoldFriendshipMod": 0,
+     "MinorFriendshipMinimum": 0,
+     "MinorFriendshipDecayMod": 0,
+     "OtherPlayersMinorFriendshipDecayMod": 0,
+     "CityStateUnitFrequencyModifier": 0,
+     "CommonFoeTourismModifier": 0,
+     "LessHappyTourismModifier": 0,
+     "SharedIdeologyTourismModifier": 0,
+     "LandTradeRouteGoldChange": 0,
+     "SeaTradeRouteGoldChange": 0,
+     "SharedIdeologyTradeGoldChange": 0,
+     "RiggingElectionModifier": 0,
+     "MilitaryUnitGiftExtraInfluence": 0,
+     "ProtectedMinorPerTurnInfluence": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "MinorBullyScoreModifier": 0,
+     "CityStateTradeChange": 0,
+     "ThemingBonusMultiplier": 0,
+     "InternalTradeRouteYieldModifier": 0,
+     "SharedReligionTourismModifier": 0,
+     "TradeRouteTourismModifier": 0,
+     "OpenBordersTourismModifier": 0,
+     "MinorGreatPeopleAllies": 0,
+     "MinorScienceAllies": 0,
+     "MinorResourceBonus": 0,
+     "GarrisonFreeMaintenance": 0,
+     "GoldenAgeCultureBonusDisabled": 0,
+     "SecondReligionPantheon": 0,
+     "AddReformationBelief": 0,
+     "EnablesSSPartHurry": 0,
+     "EnablesSSPartPurchase": 0,
+     "AbleToAnnexCityStates": 0,
+     "OneShot": 0,
+     "IncludesOneShotFreeUnits": 0,
+     "PortraitIndex": 55,
+     "IconAtlas": "POLICY_ATLAS",
+     "IconAtlasAchieved": "POLICY_A_ATLAS"
+    }
+   ]
+  },
+  "Policy_Flavors": {
+   "added": [
+    {
+     "PolicyType": "POLICY_HARVEST_LAW",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 6
+    },
+    {
+     "PolicyType": "POLICY_HARVEST_LAW",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 20
+    }
+   ]
+  },
+  "Process_Flavors": {
+   "added": [
+    {
+     "ProcessType": "LEAGUE_PROJECT_ISLE_GAMES_CITY_FOCUS",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 60
+    },
+    {
+     "ProcessType": "LEAGUE_PROJECT_ISLE_GAMES_CITY_FOCUS",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 30
+    },
+    {
+     "ProcessType": "PROCESS_HARVEST_FOCUS",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "ProcessType": "PROCESS_HARVEST_FOCUS",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Process_ProductionYields": {
+   "added": [
+    {
+     "ProcessType": "PROCESS_HARVEST_FOCUS",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 20
+    }
+   ]
+  },
+  "Processes": {
+   "added": [
+    {
+     "Type": "LEAGUE_PROJECT_ISLE_GAMES_CITY_FOCUS",
+     "Description": "«Isle Games»",
+     "Help": "«Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed.»",
+     "Strategy": "«Contribute this city's Production to the Isle Games project. When it is complete, each civilization receives rewards based on how much it contributed.»",
+     "PortraitIndex": 0,
+     "IconAtlas": "INTL_PROJECT_ATLAS_EXP2"
+    },
+    {
+     "Type": "PROCESS_HARVEST_FOCUS",
+     "Description": "«Harvest Focus»",
+     "Help": "«While a city works on it, the city builds nothing and turns 20% of its Production into Food.»",
+     "Strategy": "«While a city works on it, the city builds nothing and turns 20% of its Production into Food.»",
+     "TechPrereq": "TECH_POTTERY",
+     "PortraitIndex": 8,
+     "IconAtlas": "CITIZEN_ATLAS"
+    }
+   ],
+   "idOrder": [
+    "PROCESS_HARVEST_FOCUS",
+    "LEAGUE_PROJECT_ISLE_GAMES_CITY_FOCUS"
+   ]
+  },
+  "Project_Flavors": {
+   "added": [
+    {
+     "ProjectType": "PROJECT_GREAT_ORCHARD",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 25
+    },
+    {
+     "ProjectType": "PROJECT_GREAT_ORCHARD",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 0
+    },
+    {
+     "ProjectType": "PROJECT_GREAT_ORCHARD",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Projects": {
+   "added": [
+    {
+     "Type": "PROJECT_GREAT_ORCHARD",
+     "Description": "«Great Orchard»",
+     "Civilopedia": "«Great Orchard»",
+     "Strategy": "«Great Orchard»",
+     "Help": "«Great Orchard»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": 1,
+     "Cost": 900,
+     "NukeInterception": 0,
+     "CultureBranchesRequired": 0,
+     "TechShare": 0,
+     "VictoryDelayPercent": 0,
+     "Spaceship": 0,
+     "Religious": 0,
+     "AllowsNukes": 0,
+     "VictoryPrereq": "VICTORY_SPACE_RACE",
+     "TechPrereq": "TECH_ROCKETRY",
+     "PortraitIndex": 33,
+     "IconAtlas": "BW_ATLAS_2"
+    }
+   ]
+  },
+  "Religions": {
+   "added": [
+    {
+     "Type": "RELIGION_WAY_OF_AVALON",
+     "Description": "«Way of Avalon»",
+     "Civilopedia": "«The faith of the isle.»",
+     "EarliestFoundDate": -1,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_RELIGION_WAY_OF_AVALON",
+     "IconString": "[ICON_RELIGION]"
+    }
+   ]
+  },
+  "Resolutions": {
+   "added": [
+    {
+     "Type": "RESOLUTION_AVALON_ACCORD",
+     "Description": "«Avalon Accord»",
+     "Help": "«Every member gets +2 Gold each turn.»",
+     "VoterDecision": "RESOLUTION_DECISION_YES_OR_NO",
+     "ProposerDecision": "RESOLUTION_DECISION_NONE",
+     "AutomaticProposal": 0,
+     "UniqueType": 0,
+     "NoProposalByPlayer": 0,
+     "QuorumPercent": 0,
+     "LeadersVoteBonusOnFail": 0,
+     "DiplomaticVictory": 0,
+     "ChangeLeagueHost": 0,
+     "OneTimeGold": 0,
+     "OneTimeGoldPercent": 0,
+     "RaiseCityStateInfluenceToNeutral": 0,
+     "GoldPerTurn": 2,
+     "ResourceQuantity": 0,
+     "EmbargoCityStates": 0,
+     "EmbargoPlayer": 0,
+     "NoResourceHappiness": 0,
+     "UnitMaintenanceGoldPercent": 0,
+     "MemberDiscoveredTechMod": 0,
+     "CulturePerWonder": 0,
+     "CulturePerNaturalWonder": 0,
+     "NoTrainingNuclearWeapons": 0,
+     "VotesForFollowingReligion": 0,
+     "HolyCityTourism": 0,
+     "ReligionSpreadStrengthMod": 0,
+     "VotesForFollowingIdeology": 0,
+     "OtherIdeologyRebellionMod": 0,
+     "ArtsyGreatPersonRateMod": 0,
+     "ScienceyGreatPersonRateMod": 0,
+     "GreatPersonTileImprovementCulture": 0,
+     "LandmarkCulture": 0
+    },
+    {
+     "Type": "RESOLUTION_LEAGUE_PROJECT_ISLE_GAMES",
+     "Description": "«Isle Games»",
+     "Help": "«Begins the Isle Games project. Once underway, Civilizations can contribute Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed.»",
+     "VoterDecision": "RESOLUTION_DECISION_YES_OR_NO",
+     "ProposerDecision": "RESOLUTION_DECISION_NONE",
+     "AutomaticProposal": 0,
+     "UniqueType": 0,
+     "NoProposalByPlayer": 0,
+     "QuorumPercent": 0,
+     "LeadersVoteBonusOnFail": 0,
+     "DiplomaticVictory": 0,
+     "ChangeLeagueHost": 0,
+     "OneTimeGold": 0,
+     "OneTimeGoldPercent": 0,
+     "RaiseCityStateInfluenceToNeutral": 0,
+     "LeagueProjectEnabled": "LEAGUE_PROJECT_ISLE_GAMES",
+     "GoldPerTurn": 0,
+     "ResourceQuantity": 0,
+     "EmbargoCityStates": 0,
+     "EmbargoPlayer": 0,
+     "NoResourceHappiness": 0,
+     "UnitMaintenanceGoldPercent": 0,
+     "MemberDiscoveredTechMod": 0,
+     "CulturePerWonder": 0,
+     "CulturePerNaturalWonder": 0,
+     "NoTrainingNuclearWeapons": 0,
+     "VotesForFollowingReligion": 0,
+     "HolyCityTourism": 0,
+     "ReligionSpreadStrengthMod": 0,
+     "VotesForFollowingIdeology": 0,
+     "OtherIdeologyRebellionMod": 0,
+     "ArtsyGreatPersonRateMod": 0,
+     "ScienceyGreatPersonRateMod": 0,
+     "GreatPersonTileImprovementCulture": 0,
+     "LandmarkCulture": 0
+    }
+   ],
+   "idOrder": [
+    "RESOLUTION_AVALON_ACCORD",
+    "RESOLUTION_LEAGUE_PROJECT_ISLE_GAMES"
+   ]
+  },
+  "Resource_FeatureBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_MOONSTONE",
+     "FeatureType": "FEATURE_JUNGLE"
+    }
+   ]
+  },
+  "Resource_FeatureTerrainBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_MOONSTONE",
+     "TerrainType": "TERRAIN_GRASS"
+    },
+    {
+     "ResourceType": "RESOURCE_MOONSTONE",
+     "TerrainType": "TERRAIN_PLAINS"
+    }
+   ]
+  },
+  "Resource_Flavors": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_MOONSTONE",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Resource_TerrainBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_MOONSTONE",
+     "TerrainType": "TERRAIN_DESERT"
+    },
+    {
+     "ResourceType": "RESOURCE_MOONSTONE",
+     "TerrainType": "TERRAIN_GRASS"
+    },
+    {
+     "ResourceType": "RESOURCE_MOONSTONE",
+     "TerrainType": "TERRAIN_PLAINS"
+    },
+    {
+     "ResourceType": "RESOURCE_MOONSTONE",
+     "TerrainType": "TERRAIN_TUNDRA"
+    }
+   ]
+  },
+  "Resource_YieldChanges": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_MOONSTONE",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Resources": {
+   "added": [
+    {
+     "Type": "RESOURCE_MOONSTONE",
+     "Description": "«Moonstone»",
+     "Civilopedia": "«Moonstone»",
+     "Help": "«Moonstone»",
+     "ResourceClassType": "RESOURCECLASS_LUXURY",
+     "ArtDefineTag": "ART_DEF_RESOURCE_GEMS",
+     "AltArtDefineTag": "ART_DEF_RESOURCE_GEMS",
+     "TechCityTrade": "TECH_MINING",
+     "Happiness": 5,
+     "WonderProductionMod": 0,
+     "StartingResourceQuantity": 0,
+     "AITradeModifier": 0,
+     "AIObjective": 0,
+     "PlacementOrder": 4,
+     "ConstAppearance": 50,
+     "MinAreaSize": 3,
+     "MinLatitude": 0,
+     "MaxLatitude": 90,
+     "RandApp1": 25,
+     "RandApp2": 25,
+     "RandApp3": 0,
+     "RandApp4": 0,
+     "Player": 67,
+     "TilesPer": 0,
+     "MinLandPercent": 0,
+     "Unique": 4,
+     "GroupRange": 0,
+     "GroupRand": 0,
+     "ResourceUsage": 2,
+     "PresentOnAllValidPlots": 0,
+     "Area": 0,
+     "Hills": 1,
+     "Flatlands": 0,
+     "NoRiverSide": 0,
+     "Normalize": 0,
+     "OnlyMinorCivs": 0,
+     "IconString": "[ICON_RES_GEMS]",
+     "PortraitIndex": 13,
+     "IconAtlas": "RESOURCE_ATLAS"
+    }
+   ]
+  },
+  "SHARED_OPTIONS": {
+   "createdByMod": true,
+   "added": [
+    {
+     "Type": "OPTION_FAST_START",
+     "Value": 1
+    }
+   ]
+  },
+  "SmallAwards": {
+   "added": [
+    {
+     "Type": "SMALLAWARD_TEN_CITIES_OF_AVALON",
+     "Description": "«Ten Cities of Avalon»",
+     "Notification": "«Your empire has {1_Num} cities: {2_Num} Victory Points.»",
+     "TeamNotification": "«Your team has {1_Num} cities: {2_Num} Victory Points.»",
+     "NumVictoryPoints": 5,
+     "NumCities": 10,
+     "CityPopulation": 0
+    }
+   ]
+  },
+  "Technologies": {
+   "added": [
+    {
+     "Type": "TECH_ORCHARDING",
+     "Description": "«Orcharding»",
+     "Civilopedia": "«Orcharding»",
+     "Help": "«Orcharding»",
+     "AIWeight": 0,
+     "AITradeModifier": 0,
+     "Cost": 60,
+     "AdvancedStartCost": -1,
+     "Era": "ERA_ANCIENT",
+     "FeatureProductionModifier": 0,
+     "UnitFortificationModifier": 0,
+     "UnitBaseHealModifier": 0,
+     "WorkerSpeedModifier": 0,
+     "FirstFreeTechs": 0,
+     "EmbarkedMoveChange": 0,
+     "InternationalTradeRoutesChange": 0,
+     "InfluenceSpreadModifier": 0,
+     "ExtraVotesPerDiplomat": 0,
+     "EndsGame": 0,
+     "AllowsEmbarking": 0,
+     "AllowsDefensiveEmbarking": 0,
+     "EmbarkedAllWaterPassage": 0,
+     "AllowsBarbarianBoats": 0,
+     "Repeat": 0,
+     "Trade": 0,
+     "Disable": 0,
+     "GoodyTech": 0,
+     "ExtraWaterSeeFrom": 0,
+     "MapCentering": 0,
+     "MapVisible": 0,
+     "MapTrading": 0,
+     "TechTrading": 0,
+     "GoldTrading": 0,
+     "AllowEmbassyTradingAllowed": 0,
+     "OpenBordersTradingAllowed": 0,
+     "DefensivePactTradingAllowed": 0,
+     "ResearchAgreementTradingAllowed": 0,
+     "TradeAgreementTradingAllowed": 0,
+     "PermanentAllianceTradingAllowed": 0,
+     "BridgeBuilding": 0,
+     "WaterWork": 0,
+     "TriggersArchaeologicalSites": 0,
+     "AllowsWorldCongress": 0,
+     "GridX": 2,
+     "GridY": 5,
+     "Quote": "«Orcharding»",
+     "PortraitIndex": 0,
+     "ScenarioTechButton": -1,
+     "IconAtlas": "ATLAS_TECH_ORCHARDING"
+    }
+   ]
+  },
+  "Technology_PrereqTechs": {
+   "added": [
+    {
+     "TechType": "TECH_ORCHARDING",
+     "PrereqTech": "TECH_ANIMAL_HUSBANDRY"
+    }
+   ]
+  },
+  "Traits": {
+   "added": [
+    {
+     "Type": "TRAIT_ISLE_OF_APPLES",
+     "Description": "«More food.»",
+     "ShortDescription": "«Isle of Apples»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 0,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 15,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0
+    }
+   ]
+  },
+  "UnitCombatInfos": {
+   "added": [
+    {
+     "Type": "UNITCOMBAT_MERCENARIES",
+     "Description": "«Mercenaries»"
+    }
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_APPLE_GUARD",
+     "SelectionSound": "AS2D_SELECT_PIKEMAN",
+     "FirstSelectionSound": "AS2D_BIRTH_PIKEMAN"
+    }
+   ]
+  },
+  "UnitPromotions": {
+   "added": [
+    {
+     "Type": "PROMOTION_APPLE_VIGOUR",
+     "Description": "«Apple Vigour»",
+     "Help": "«Apple Vigour»",
+     "PortraitIndex": 59,
+     "IconAtlas": "ABILITY_ATLAS",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 0,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Sound": "AS2D_IF_LEVELUP",
+     "CannotBeChosen": 0,
+     "LostWithUpgrade": 0,
+     "NotWithUpgrade": 0,
+     "InstaHeal": 0,
+     "Leader": 0,
+     "Blitz": 0,
+     "Amphib": 0,
+     "River": 0,
+     "EnemyRoute": 0,
+     "RivalTerritory": 0,
+     "MustSetUpToRangedAttack": 0,
+     "RangedSupportFire": 0,
+     "CanMoveAfterAttacking": 0,
+     "AlwaysHeal": 0,
+     "HealOutsideFriendly": 0,
+     "HillsDoubleMove": 0,
+     "RoughTerrainEndsTurn": 0,
+     "IgnoreTerrainCost": 0,
+     "HoveringUnit": 0,
+     "FlatMovementCost": 0,
+     "CanMoveImpassable": 0,
+     "NoCapture": 0,
+     "OnlyDefensive": 0,
+     "NoDefensiveBonus": 0,
+     "NukeImmune": 0,
+     "HiddenNationality": 0,
+     "AlwaysHostile": 0,
+     "NoRevealMap": 0,
+     "Recon": 0,
+     "CanMoveAllTerrain": 0,
+     "FreePillageMoves": 0,
+     "AirSweepCapable": 0,
+     "AllowsEmbarkation": 0,
+     "EmbarkedAllWater": 0,
+     "HealIfDestroyExcludesBarbarians": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "CityAttackOnly": 0,
+     "CaptureDefeatedEnemy": 0,
+     "HealOnPillage": 0,
+     "IgnoreGreatGeneralBenefit": 0,
+     "IgnoreZOC": 0,
+     "HasPostCombatPromotions": 0,
+     "PostCombatPromotionsExclusive": 0,
+     "RangedAttackModifier": 0,
+     "InterceptionCombatModifier": 0,
+     "InterceptionDefenseDamageModifier": 0,
+     "AirSweepCombatModifier": 0,
+     "ExtraAttacks": 0,
+     "ExtraNavalMovement": 0,
+     "VisibilityChange": 0,
+     "MovesChange": 0,
+     "MoveDiscountChange": 0,
+     "RangeChange": 0,
+     "InterceptChanceChange": 0,
+     "NumInterceptionChange": 0,
+     "EvasionChange": 0,
+     "CargoChange": 0,
+     "EnemyHealChange": 0,
+     "NeutralHealChange": 0,
+     "FriendlyHealChange": 0,
+     "SameTileHealChange": 0,
+     "AdjacentTileHealChange": 0,
+     "EnemyDamageChance": 0,
+     "NeutralDamageChance": 0,
+     "EnemyDamage": 0,
+     "NeutralDamage": 0,
+     "CombatPercent": 10,
+     "CityAttack": 0,
+     "CityDefense": 0,
+     "RangedDefenseMod": 0,
+     "HillsAttack": 0,
+     "HillsDefense": 0,
+     "OpenAttack": 0,
+     "OpenRangedAttackMod": 0,
+     "OpenDefense": 0,
+     "RoughAttack": 0,
+     "RoughRangedAttackMod": 0,
+     "RoughDefense": 0,
+     "AttackFortifiedMod": 0,
+     "AttackWoundedMod": 0,
+     "FlankAttackModifier": 0,
+     "NearbyEnemyCombatMod": 0,
+     "NearbyEnemyCombatRange": 0,
+     "UpgradeDiscount": 0,
+     "ExperiencePercent": 0,
+     "AdjacentMod": 0,
+     "AttackMod": 0,
+     "DefenseMod": 0,
+     "DropRange": 0,
+     "GreatGeneral": 0,
+     "GreatAdmiral": 0,
+     "GreatGeneralModifier": 0,
+     "GreatGeneralReceivesMovement": 0,
+     "GreatGeneralCombatModifier": 0,
+     "FriendlyLandsModifier": 0,
+     "FriendlyLandsAttackModifier": 0,
+     "OutsideFriendlyLandsModifier": 0,
+     "HPHealedIfDestroyEnemy": 0,
+     "ExtraWithdrawal": 0,
+     "EmbarkExtraVisibility": 0,
+     "EmbarkDefenseModifier": 0,
+     "CapitalDefenseModifier": 0,
+     "CapitalDefenseFalloff": 0,
+     "CityAttackPlunderModifier": 0,
+     "ReligiousStrengthLossRivalTerritory": 0,
+     "TradeMissionInfluenceModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "GoldenAgeValueFromKills": 0,
+     "Sapper": 0,
+     "HeavyCharge": 0,
+     "PediaType": "PEDIA_ATTRIBUTES",
+     "PediaEntry": "«Apple Vigour»"
+    }
+   ]
+  },
+  "UnitPromotions_UnitCombats": {
+   "added": [
+    {
+     "PromotionType": "PROMOTION_ADJACENT_BONUS",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_ALLWATER_EMBARKATION",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_ALTITUDE_TRAINING",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_AMBUSH_1",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_AMPHIBIOUS",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_APPLE_VIGOUR",
+     "UnitCombatType": "UNITCOMBAT_MELEE"
+    },
+    {
+     "PromotionType": "PROMOTION_BLITZ",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_COVER_1",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_COVER_2",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_DEFENSIVE_EMBARKATION",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_1",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_2",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_3",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_EMBARKATION",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_FASTER_HEAL",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_FORMATION_1",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_HIMEJI_CASTLE",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_HOMELAND_GUARDIAN_BOOGALOO",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_INSTA_HEAL",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_MARCH",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_MEDIC",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_MEDIC_II",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_MORALE",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_NATIONALISM",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_SHOCK_1",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_SHOCK_2",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_SHOCK_3",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_SIEGE",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_STATUE_ZEUS",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    },
+    {
+     "PromotionType": "PROMOTION_WOODSMAN",
+     "UnitCombatType": "UNITCOMBAT_MERCENARIES"
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_APPLE_GUARD",
+     "UnitAIType": "UNITAI_COUNTER"
+    },
+    {
+     "UnitType": "UNIT_APPLE_GUARD",
+     "UnitAIType": "UNITAI_DEFENSE"
+    },
+    {
+     "UnitType": "UNIT_APPLE_GUARD",
+     "UnitAIType": "UNITAI_EXPLORE"
+    }
+   ]
+  },
+  "Unit_Builds": {
+   "added": [
+    {
+     "UnitType": "UNIT_WORKER",
+     "BuildType": "BUILD_ORCHARD"
+    }
+   ]
+  },
+  "Unit_ClassUpgrades": {
+   "added": [
+    {
+     "UnitType": "UNIT_APPLE_GUARD",
+     "UnitClassType": "UNITCLASS_PIKEMAN"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_APPLE_GUARD",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 4
+    },
+    {
+     "UnitType": "UNIT_APPLE_GUARD",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 2
+    }
+   ]
+  },
+  "Unit_FreePromotions": {
+   "added": [
+    {
+     "UnitType": "UNIT_APPLE_GUARD",
+     "PromotionType": "PROMOTION_ANTI_MOUNTED_I"
+    },
+    {
+     "UnitType": "UNIT_APPLE_GUARD",
+     "PromotionType": "PROMOTION_SHOCK_1"
+    },
+    {
+     "UnitType": "UNIT_SETTLER",
+     "PromotionType": "PROMOTION_SHOCK_1"
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_APPLE_GUARD",
+     "Description": "«Apple Guard»",
+     "Civilopedia": "«Apple Guard»",
+     "Strategy": "«Apple Guard»",
+     "Help": "«Apple Guard»",
+     "Combat": 12,
+     "RangedCombat": 0,
+     "Cost": 56,
+     "FaithCost": 112,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_SPEARMAN",
+     "CombatClass": "UNITCOMBAT_MELEE",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_COUNTER",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_BRONZE_WORKING",
+     "ObsoleteTech": "TECH_CIVIL_SERVICE",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_PIKEMAN",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 15,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 2,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_SPEARMAN",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "BIPED",
+     "UnitFlagIconOffset": 9,
+     "PortraitIndex": 9,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "UNIT_SETTLER"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_UNIT_SETTLER",
+       "«Homesteader»"
+      ],
+      "Moves": [
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  "Victories": {
+   "added": [
+    {
+     "Type": "VICTORY_AVALON_VICTORY",
+     "Description": "«Avalon Victory»",
+     "VictoryStatement": "«Avalon rises!»",
+     "VictoryBackground": "Victory_Scientific.dds",
+     "WinsGame": 1,
+     "TargetScore": 0,
+     "EndScore": 0,
+     "Conquest": 0,
+     "Influential": 0,
+     "DiploVote": 0,
+     "Permanent": 0,
+     "ReligionInAllCities": 0,
+     "FindAllNaturalWonders": 0,
+     "PopulationPercentLead": 20,
+     "LandPercent": 0,
+     "MinLandPercent": 0,
+     "NumCultureCities": 0,
+     "TotalCultureRatio": 0,
+     "VictoryDelayTurns": 0,
+     "Audio": "AS2D_VICTORY_SPEECH_SCIENCE_VICTORY"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,4198 @@
+{
+ "baseline": "sounds-and-maps",
+ "project": "Sounds And Maps",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILD_SAM_ORCHARD": [
+   "Builds.Description@BUILD_SAM_ORCHARD"
+  ],
+  "TXT_KEY_BUILD_SAM_ORCHARD_HELP": [
+   "(under TXT_KEY_BUILD_SAM_ORCHARD)",
+   "Builds.Help@BUILD_SAM_ORCHARD"
+  ],
+  "TXT_KEY_CITY_NAME_SAM_ATLANTIS_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_SAM_ATLANTIS"
+  ],
+  "TXT_KEY_CITY_NAME_SAM_LEMURIA_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_SAM_LEMURIA"
+  ],
+  "TXT_KEY_CIV5_5CAM_SAM_ATLANTIS": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_SAM_ATLANTIS"
+  ],
+  "TXT_KEY_CIV5_5CAM_SAM_ATLANTIS_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_SAM_ATLANTIS)"
+  ],
+  "TXT_KEY_CIV5_5CAM_SAM_ATLANTIS_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_SAM_ATLANTIS)"
+  ],
+  "TXT_KEY_CIV5_5CAM_SAM_LEMURIA": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_SAM_LEMURIA"
+  ],
+  "TXT_KEY_CIV5_5CAM_SAM_LEMURIA_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_SAM_LEMURIA)"
+  ],
+  "TXT_KEY_CIV5_5CAM_SAM_LEMURIA_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_SAM_LEMURIA)"
+  ],
+  "TXT_KEY_CIVILIZATION_SAM_ATLANTIS_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_SAM_ATLANTIS"
+  ],
+  "TXT_KEY_CIVILIZATION_SAM_ATLANTIS_DESC": [
+   "Civilizations.Description@CIVILIZATION_SAM_ATLANTIS"
+  ],
+  "TXT_KEY_CIVILIZATION_SAM_ATLANTIS_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_SAM_ATLANTIS"
+  ],
+  "TXT_KEY_CIVILIZATION_SAM_ATLANTIS_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_SAM_ATLANTIS"
+  ],
+  "TXT_KEY_CIVILIZATION_SAM_LEMURIA_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_SAM_LEMURIA"
+  ],
+  "TXT_KEY_CIVILIZATION_SAM_LEMURIA_DESC": [
+   "Civilizations.Description@CIVILIZATION_SAM_LEMURIA"
+  ],
+  "TXT_KEY_CIVILIZATION_SAM_LEMURIA_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_SAM_LEMURIA"
+  ],
+  "TXT_KEY_CIVILIZATION_SAM_LEMURIA_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_SAM_LEMURIA"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU": [
+   "Leaders.CivilopediaTag@LEADER_SAM_MU"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_MU)",
+   "Leaders.Civilopedia@LEADER_SAM_MU"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON": [
+   "Leaders.CivilopediaTag@LEADER_SAM_POSEIDON"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_SAM_POSEIDON)",
+   "Leaders.Civilopedia@LEADER_SAM_POSEIDON"
+  ],
+  "TXT_KEY_IMPROVEMENT_SAM_ORCHARD": [
+   "Improvements.Description@IMPROVEMENT_SAM_ORCHARD"
+  ],
+  "TXT_KEY_IMPROVEMENT_SAM_ORCHARD_HELP": [
+   "(under TXT_KEY_IMPROVEMENT_SAM_ORCHARD)",
+   "Improvements.Help@IMPROVEMENT_SAM_ORCHARD"
+  ],
+  "TXT_KEY_IMPROVEMENT_SAM_ORCHARD_PEDIA": [
+   "(under TXT_KEY_IMPROVEMENT_SAM_ORCHARD)",
+   "Improvements.Civilopedia@IMPROVEMENT_SAM_ORCHARD"
+  ],
+  "TXT_KEY_LEADER_SAM_MU": [
+   "Leaders.Description@LEADER_SAM_MU"
+  ],
+  "TXT_KEY_LEADER_SAM_POSEIDON": [
+   "Leaders.Description@LEADER_SAM_POSEIDON"
+  ],
+  "TXT_KEY_SPY_NAME_SAM_ATLANTIS_DEFAULT": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_SAM_ATLANTIS"
+  ],
+  "TXT_KEY_SPY_NAME_SAM_LEMURIA_DEFAULT": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_SAM_LEMURIA"
+  ],
+  "TXT_KEY_TRAIT_SAM_ATLANTIS_TRAIT": [
+   "Traits.Description@TRAIT_SAM_ATLANTIS_TRAIT"
+  ],
+  "TXT_KEY_TRAIT_SAM_ATLANTIS_TRAIT_SHORT": [
+   "(under TXT_KEY_TRAIT_SAM_ATLANTIS_TRAIT)",
+   "Traits.ShortDescription@TRAIT_SAM_ATLANTIS_TRAIT"
+  ],
+  "TXT_KEY_TRAIT_SAM_LEMURIA_TRAIT": [
+   "Traits.Description@TRAIT_SAM_LEMURIA_TRAIT"
+  ],
+  "TXT_KEY_TRAIT_SAM_LEMURIA_TRAIT_SHORT": [
+   "(under TXT_KEY_TRAIT_SAM_LEMURIA_TRAIT)",
+   "Traits.ShortDescription@TRAIT_SAM_LEMURIA_TRAIT"
+  ],
+  "TXT_KEY_UNIT_SAM_WOLF": [
+   "UnitClasses.Description@UNITCLASS_SAM_WOLF",
+   "Units.Description@UNIT_SAM_WOLF"
+  ],
+  "TXT_KEY_UNIT_SAM_WOLF_HELP": [
+   "(under TXT_KEY_UNIT_SAM_WOLF)",
+   "Units.Help@UNIT_SAM_WOLF"
+  ],
+  "TXT_KEY_UNIT_SAM_WOLF_PEDIA": [
+   "(under TXT_KEY_UNIT_SAM_WOLF)",
+   "Units.Civilopedia@UNIT_SAM_WOLF"
+  ],
+  "TXT_KEY_UNIT_SAM_WOLF_STRATEGY": [
+   "(under TXT_KEY_UNIT_SAM_WOLF)",
+   "Units.Strategy@UNIT_SAM_WOLF"
+  ]
+ },
+ "tables": {
+  "Audio_2DSounds": {
+   "added": [
+    {
+     "ScriptID": "AS2D_5CAM_AMBIENCE_AB12CD34_FEATURE_JUNGLE",
+     "SoundID": "SND_5CAM_AMBIENCE_AB12CD34_FEATURE_JUNGLE",
+     "SoundType": "GAME_AMBIENCE",
+     "MaxVolume": 65,
+     "MinVolume": 65,
+     "Looping": 1,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_5CAM_AMBIENCE_AB12CD34_IMPROVEMENT_FARM",
+     "SoundID": "SND_5CAM_AMBIENCE_AB12CD34_IMPROVEMENT_FARM",
+     "SoundType": "GAME_AMBIENCE",
+     "MaxVolume": 65,
+     "MinVolume": 65,
+     "Looping": 1,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_5CAM_AMBIENCE_AB12CD34_TERRAIN_GRASS",
+     "SoundID": "SND_5CAM_AMBIENCE_AB12CD34_TERRAIN_GRASS",
+     "SoundType": "GAME_AMBIENCE",
+     "MaxVolume": 65,
+     "MinVolume": 65,
+     "Looping": 1,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_5CAM_AMBIENCE_IMPROVEMENT_SAM_ORCHARD",
+     "SoundID": "SND_5CAM_AMBIENCE_IMPROVEMENT_SAM_ORCHARD",
+     "SoundType": "GAME_AMBIENCE",
+     "MaxVolume": 65,
+     "MinVolume": 65,
+     "Looping": 1,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_5CAM_AMBIENCE_SOUND_AB12CD34_FEATURE_FOREST",
+     "SoundID": "SND_5CAM_AMBIENCE_SOUND_AB12CD34_FEATURE_FOREST",
+     "SoundType": "GAME_AMBIENCE",
+     "MaxVolume": 50,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_5CAM_AMBIENCE_SOUND_AB12CD34_TERRAIN_GRASS",
+     "SoundID": "SND_5CAM_AMBIENCE_SOUND_AB12CD34_TERRAIN_GRASS",
+     "SoundType": "GAME_AMBIENCE",
+     "MaxVolume": 50,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_5CAM_AMBIENCE_SOUND_IMPROVEMENT_SAM_ORCHARD",
+     "SoundID": "SND_5CAM_AMBIENCE_SOUND_IMPROVEMENT_SAM_ORCHARD",
+     "SoundType": "GAME_AMBIENCE",
+     "MaxVolume": 50,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_5CAM_BIRTH_UNIT_SAM_WOLF",
+     "SoundID": "SND_5CAM_BIRTH_UNIT_SAM_WOLF",
+     "SoundType": "GAME_SFX",
+     "MaxVolume": 50,
+     "MinVolume": 50,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_5CAM_SELECT_AB12CD34_UNIT_WARRIOR",
+     "SoundID": "SND_5CAM_SELECT_AB12CD34_UNIT_WARRIOR",
+     "SoundType": "GAME_SFX",
+     "MaxVolume": 75,
+     "MinVolume": 75,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_5CAM_SELECT_UNIT_SAM_WOLF",
+     "SoundID": "SND_5CAM_SELECT_UNIT_SAM_WOLF",
+     "SoundType": "GAME_SFX",
+     "MaxVolume": 75,
+     "MinVolume": 75,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_AMBIENCE_LEADER_ALEXANDER_AMBIENCE",
+     "SoundID": "SND_FC_AB12CD34_AMBIENCE_LEADER_ALEXANDER_AMBIENCE",
+     "SoundType": "GAME_SFX",
+     "MaxVolume": 25,
+     "MinVolume": 25,
+     "Looping": 1,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_AMBIENCE_LEADER_SAM_POSEIDON_AMBIENCE",
+     "SoundID": "SND_AMBIENCE_LEADER_SAM_POSEIDON_AMBIENCE",
+     "SoundType": "GAME_SFX",
+     "MaxVolume": 25,
+     "MinVolume": 25,
+     "Looping": 1,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_SAM_MU_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_ALEXANDER_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_SAM_MU_WAR",
+     "SoundID": "SND_LEADER_MUSIC_ALEXANDER_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_SAM_POSEIDON_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_ALEXANDER_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_SAM_POSEIDON_WAR",
+     "SoundID": "SND_LEADER_MUSIC_ALEXANDER_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_SPEECH_SAM_ATLANTIS_GREETING",
+     "SoundID": "SND_AB12CD34_AS2D_LEADER_SPEECH_SAM_ATLANTIS_GREETING",
+     "SoundType": "GAME_SPEECH",
+     "MaxVolume": 95,
+     "MinVolume": 95,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "SONG_AB12CD34_SAM_ATLANTIS_PEACE_1",
+     "SoundID": "SND_AB12CD34_SAM_ATLANTIS_PEACE_1",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "SONG_AB12CD34_SAM_ATLANTIS_WAR_1",
+     "SoundID": "SND_AB12CD34_SAM_ATLANTIS_WAR_1",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "SONG_AB12CD34_SAM_LEMURIA_PEACE_1",
+     "SoundID": "SND_AB12CD34_SAM_LEMURIA_PEACE_1",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "SONG_AB12CD34_SAM_LEMURIA_WAR_1",
+     "SoundID": "SND_AB12CD34_SAM_LEMURIA_WAR_1",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "SONG_AZTEC_PEACE_48",
+     "SoundID": "SND_AB12CD34_AZTEC_PEACE_48",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "SONG_AZTEC_PEACE_8",
+     "SoundID": "SND_AB12CD34_AZTEC_PEACE_8",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    }
+   ]
+  },
+  "Audio_3DSounds": {
+   "added": [
+    {
+     "ScriptID": "AS3D_UNIT_SAM_WOLF_ATTACK_VOX",
+     "SoundID": "SND_AB12CD34_AS3D_UNIT_SAM_WOLF_ATTACK_VOX",
+     "SoundType": "GAME_SFX",
+     "MaxVolume": 60,
+     "MinVolume": 35,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 0,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "StartPosition": "None",
+     "EndPosition": "None",
+     "Channel": "None",
+     "MinVelocity": 0,
+     "MaxVelocity": 0,
+     "DistanceFromListener": 1,
+     "MinDistance": 64,
+     "CutoffDistance": 256
+    }
+   ]
+  },
+  "Audio_SoundScapeElementScripts": {
+   "added": [
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_FEATURE_FOREST",
+     "SoundScapeIndex": 0,
+     "ScriptIndex": 0,
+     "ScriptID": "AS2D_5CAM_AMBIENCE_SOUND_AB12CD34_FEATURE_FOREST"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_FEATURE_FOREST",
+     "SoundScapeIndex": 1,
+     "ScriptIndex": 0,
+     "ScriptID": "AS2D_AMBIENCE_FOREST_BED"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "SoundScapeIndex": 0,
+     "ScriptIndex": 0,
+     "ScriptID": "AS2D_5CAM_AMBIENCE_AB12CD34_FEATURE_JUNGLE"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "SoundScapeIndex": 1,
+     "ScriptIndex": 0,
+     "ScriptID": "AS2D_AMBIENCE_JUNGLE_BIRD"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "SoundScapeIndex": 1,
+     "ScriptIndex": 1,
+     "ScriptID": "AS2D_AMBIENCE_JUNGLE_BIRD2"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "SoundScapeIndex": 1,
+     "ScriptIndex": 2,
+     "ScriptID": "AS2D_AMBIENCE_BIRD_JUNGLE_CHIRP"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "SoundScapeIndex": 1,
+     "ScriptIndex": 3,
+     "ScriptID": "AS2D_AMBIENCE_JUNGLE_ANIMAL_SING"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "SoundScapeIndex": 1,
+     "ScriptIndex": 4,
+     "ScriptID": "AS2D_AMBIENCE_MONKEY_JUNGLE"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "SoundScapeIndex": 1,
+     "ScriptIndex": 5,
+     "ScriptID": "AS2D_AMBIENCE_JUNGLE_FROG"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "SoundScapeIndex": 1,
+     "ScriptIndex": 6,
+     "ScriptID": "AS2D_AMBIENCE_JUNGLE_BIRD_SQUAWK"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_IMPROVEMENT_FARM",
+     "SoundScapeIndex": 0,
+     "ScriptIndex": 0,
+     "ScriptID": "AS2D_5CAM_AMBIENCE_AB12CD34_IMPROVEMENT_FARM"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_TERRAIN_GRASS",
+     "SoundScapeIndex": 0,
+     "ScriptIndex": 0,
+     "ScriptID": "AS2D_5CAM_AMBIENCE_AB12CD34_TERRAIN_GRASS"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_AB12CD34_TERRAIN_GRASS",
+     "SoundScapeIndex": 1,
+     "ScriptIndex": 0,
+     "ScriptID": "AS2D_5CAM_AMBIENCE_SOUND_AB12CD34_TERRAIN_GRASS"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_IMPROVEMENT_SAM_ORCHARD",
+     "SoundScapeIndex": 0,
+     "ScriptIndex": 0,
+     "ScriptID": "AS2D_5CAM_AMBIENCE_IMPROVEMENT_SAM_ORCHARD"
+    },
+    {
+     "SoundScapeScriptID": "ASSS_5CAM_IMPROVEMENT_SAM_ORCHARD",
+     "SoundScapeIndex": 1,
+     "ScriptIndex": 0,
+     "ScriptID": "AS2D_5CAM_AMBIENCE_SOUND_IMPROVEMENT_SAM_ORCHARD"
+    }
+   ]
+  },
+  "Audio_SoundScapeElements": {
+   "columnsBefore": [
+    "ScriptID",
+    "SoundScapeIndex",
+    "ScriptType",
+    "MinTimeMustNotPlayAgain",
+    "MaxTimeMustNotPlayAgain",
+    "IsSoundBed"
+   ],
+   "columnsAfter": [
+    "ScriptID",
+    "SoundScapeIndex",
+    "ScriptType",
+    "MinTimeMustNotPlayAgain",
+    "MaxTimeMustNotPlayAgain",
+    "IsSoundBed",
+    "IsBed"
+   ],
+   "added": [
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_FEATURE_FOREST",
+     "SoundScapeIndex": 0,
+     "ScriptType": "2D",
+     "MinTimeMustNotPlayAgain": 4000,
+     "MaxTimeMustNotPlayAgain": 10000,
+     "IsBed": 0
+    },
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_FEATURE_FOREST",
+     "SoundScapeIndex": 1,
+     "ScriptType": "2D",
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsSoundBed": 1,
+     "IsBed": 1
+    },
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "SoundScapeIndex": 0,
+     "ScriptType": "2D",
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsSoundBed": 1,
+     "IsBed": 1
+    },
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "SoundScapeIndex": 1,
+     "ScriptType": "2D",
+     "MinTimeMustNotPlayAgain": 5000,
+     "MaxTimeMustNotPlayAgain": 10000,
+     "IsBed": 0
+    },
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_IMPROVEMENT_FARM",
+     "SoundScapeIndex": 0,
+     "ScriptType": "2D",
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsSoundBed": 1,
+     "IsBed": 1
+    },
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_TERRAIN_GRASS",
+     "SoundScapeIndex": 0,
+     "ScriptType": "2D",
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsSoundBed": 1,
+     "IsBed": 1
+    },
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_TERRAIN_GRASS",
+     "SoundScapeIndex": 1,
+     "ScriptType": "2D",
+     "MinTimeMustNotPlayAgain": 4000,
+     "MaxTimeMustNotPlayAgain": 10000,
+     "IsBed": 0
+    },
+    {
+     "ScriptID": "ASSS_5CAM_IMPROVEMENT_SAM_ORCHARD",
+     "SoundScapeIndex": 0,
+     "ScriptType": "2D",
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsSoundBed": 1,
+     "IsBed": 1
+    },
+    {
+     "ScriptID": "ASSS_5CAM_IMPROVEMENT_SAM_ORCHARD",
+     "SoundScapeIndex": 1,
+     "ScriptType": "2D",
+     "MinTimeMustNotPlayAgain": 4000,
+     "MaxTimeMustNotPlayAgain": 10000,
+     "IsBed": 0
+    }
+   ]
+  },
+  "Audio_SoundScapes": {
+   "added": [
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_FEATURE_FOREST",
+     "MinVolume": 40,
+     "MaxVolume": 40,
+     "MinGridDistance": 3,
+     "MaxGridDistance": 5,
+     "Priority": 6
+    },
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE",
+     "MinVolume": 40,
+     "MaxVolume": 40,
+     "MinGridDistance": 3,
+     "MaxGridDistance": 5,
+     "Priority": 6
+    },
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_IMPROVEMENT_FARM",
+     "MinVolume": 40,
+     "MaxVolume": 40,
+     "MinGridDistance": 3,
+     "MaxGridDistance": 5,
+     "Priority": 6
+    },
+    {
+     "ScriptID": "ASSS_5CAM_AB12CD34_TERRAIN_GRASS",
+     "MinVolume": 30,
+     "MaxVolume": 30,
+     "MinGridDistance": 3,
+     "MaxGridDistance": 5,
+     "Priority": 1
+    },
+    {
+     "ScriptID": "ASSS_5CAM_IMPROVEMENT_SAM_ORCHARD",
+     "MinVolume": 40,
+     "MaxVolume": 40,
+     "MinGridDistance": 3,
+     "MaxGridDistance": 5,
+     "Priority": 6
+    }
+   ]
+  },
+  "Audio_Sounds": {
+   "added": [
+    {
+     "SoundID": "SND_5CAM_AMBIENCE_AB12CD34_FEATURE_JUNGLE",
+     "FileName": "FC_AB12CD34_AMBIENCE_AB12CD34_FEATURE_JUNGLE",
+     "LoadType": "Resident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_5CAM_AMBIENCE_AB12CD34_IMPROVEMENT_FARM",
+     "FileName": "FC_AB12CD34_AMBIENCE_AB12CD34_IMPROVEMENT_FARM",
+     "LoadType": "Resident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_5CAM_AMBIENCE_AB12CD34_TERRAIN_GRASS",
+     "FileName": "FC_AB12CD34_AMBIENCE_AB12CD34_TERRAIN_GRASS",
+     "LoadType": "Resident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_5CAM_AMBIENCE_IMPROVEMENT_SAM_ORCHARD",
+     "FileName": "FC_AB12CD34_AMBIENCE_IMPROVEMENT_SAM_ORCHARD",
+     "LoadType": "Resident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_5CAM_AMBIENCE_SOUND_AB12CD34_FEATURE_FOREST",
+     "FileName": "FC_AB12CD34_AMBIENCE_SOUND_AB12CD34_FEATURE_FOREST",
+     "LoadType": "DynamicResident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_5CAM_AMBIENCE_SOUND_AB12CD34_TERRAIN_GRASS",
+     "FileName": "FC_AB12CD34_AMBIENCE_SOUND_AB12CD34_TERRAIN_GRASS",
+     "LoadType": "DynamicResident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_5CAM_AMBIENCE_SOUND_IMPROVEMENT_SAM_ORCHARD",
+     "FileName": "FC_AB12CD34_AMBIENCE_SOUND_IMPROVEMENT_SAM_ORCHARD",
+     "LoadType": "DynamicResident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_5CAM_BIRTH_UNIT_SAM_WOLF",
+     "FileName": "FC_AB12CD34_BIRTH_UNIT_SAM_WOLF",
+     "LoadType": "DynamicResident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_5CAM_SELECT_AB12CD34_UNIT_WARRIOR",
+     "FileName": "FC_AB12CD34_SELECT_AB12CD34_UNIT_WARRIOR",
+     "LoadType": "DynamicResident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_5CAM_SELECT_UNIT_SAM_WOLF",
+     "FileName": "FC_AB12CD34_SELECT_UNIT_SAM_WOLF",
+     "LoadType": "DynamicResident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_AB12CD34_AS2D_LEADER_SPEECH_SAM_ATLANTIS_GREETING",
+     "FileName": "FC_AB12CD34_GREETING",
+     "LoadType": "DynamicResident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_AB12CD34_AS3D_UNIT_SAM_WOLF_ATTACK_VOX",
+     "FileName": "FC_AB12CD34_WOLF_ATTACK",
+     "LoadType": "DynamicResident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_AB12CD34_AZTEC_PEACE_48",
+     "FileName": "FC_AB12CD34_ENGLAND_FLUTES",
+     "LoadType": "Streamed",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_AB12CD34_AZTEC_PEACE_8",
+     "FileName": "FC_AB12CD34_ENGLAND_DRUMS",
+     "LoadType": "Streamed",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_AB12CD34_SAM_ATLANTIS_PEACE_1",
+     "FileName": "FC_AB12CD34_ATLANTIS_CALM",
+     "LoadType": "Streamed",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_AB12CD34_SAM_ATLANTIS_WAR_1",
+     "FileName": "FC_AB12CD34_ATLANTIS_STORM",
+     "LoadType": "Streamed",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_AB12CD34_SAM_LEMURIA_PEACE_1",
+     "FileName": "FC_AB12CD34_LEMURIA_CALM",
+     "LoadType": "Streamed",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_AB12CD34_SAM_LEMURIA_WAR_1",
+     "FileName": "FC_AB12CD34_LEMURIA_STORM",
+     "LoadType": "Streamed",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_AMBIENCE_LEADER_SAM_POSEIDON_AMBIENCE",
+     "FileName": "FC_AB12CD34_AMBIENCE_LEADER_SAM_POSEIDON_AMBIENCE",
+     "LoadType": "DynamicResident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    },
+    {
+     "SoundID": "SND_FC_AB12CD34_AMBIENCE_LEADER_ALEXANDER_AMBIENCE",
+     "FileName": "FC_AB12CD34_AMBIENCE_LEADER_ALEXANDER_AMBIENCE",
+     "LoadType": "DynamicResident",
+     "OnlyLoadOneVariationEachTime": 0,
+     "DontCache": 0
+    }
+   ]
+  },
+  "BuildFeatures": {
+   "added": [
+    {
+     "BuildType": "BUILD_SAM_ORCHARD",
+     "FeatureType": "FEATURE_FOREST",
+     "PrereqTech": "TECH_MINING",
+     "Time": 400,
+     "Production": 20,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_SAM_ORCHARD",
+     "FeatureType": "FEATURE_JUNGLE",
+     "PrereqTech": "TECH_BRONZE_WORKING",
+     "Time": 700,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_SAM_ORCHARD",
+     "FeatureType": "FEATURE_MARSH",
+     "PrereqTech": "TECH_MASONRY",
+     "Time": 600,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    }
+   ]
+  },
+  "Builds": {
+   "added": [
+    {
+     "Type": "BUILD_SAM_ORCHARD",
+     "Description": "«Build Orchard»",
+     "Help": "«Build an Orchard.»",
+     "DisabledHelp": "",
+     "Recommendation": "",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 97,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Time": 700,
+     "Cost": 0,
+     "CostIncreasePerImprovement": 0,
+     "Kill": 0,
+     "Repair": 0,
+     "RemoveRoute": 0,
+     "Water": 0,
+     "CanBeEmbarked": 0,
+     "ImprovementType": "IMPROVEMENT_SAM_ORCHARD",
+     "EntityEvent": "ENTITY_EVENT_BUILD",
+     "IconIndex": 21,
+     "IconAtlas": "UNIT_ACTION_ATLAS",
+     "ShowInPedia": 1,
+     "ShowInTechTree": 1
+    }
+   ]
+  },
+  "Civilization_CityNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_SAM_ATLANTIS",
+     "CityName": "«Atlantis»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_SAM_LEMURIA",
+     "CityName": "«Lemuria»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_SAM_ATLANTIS": [
+     "«Atlantis»"
+    ],
+    "CIVILIZATION_SAM_LEMURIA": [
+     "«Lemuria»"
+    ]
+   }
+  },
+  "Civilization_FreeBuildingClasses": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_SAM_ATLANTIS",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_SAM_LEMURIA",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    }
+   ]
+  },
+  "Civilization_FreeTechs": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_SAM_ATLANTIS",
+     "TechType": "TECH_AGRICULTURE"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_SAM_LEMURIA",
+     "TechType": "TECH_AGRICULTURE"
+    }
+   ]
+  },
+  "Civilization_FreeUnits": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_SAM_ATLANTIS",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    },
+    {
+     "CivilizationType": "CIVILIZATION_SAM_LEMURIA",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    }
+   ]
+  },
+  "Civilization_Leaders": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_SAM_ATLANTIS",
+     "LeaderheadType": "LEADER_SAM_POSEIDON"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_SAM_LEMURIA",
+     "LeaderheadType": "LEADER_SAM_MU"
+    }
+   ]
+  },
+  "Civilization_SpyNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_SAM_ATLANTIS",
+     "SpyName": "«Agent»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_SAM_LEMURIA",
+     "SpyName": "«Agent»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_SAM_ATLANTIS": [
+     "«Agent»"
+    ],
+    "CIVILIZATION_SAM_LEMURIA": [
+     "«Agent»"
+    ]
+   }
+  },
+  "Civilizations": {
+   "added": [
+    {
+     "Type": "CIVILIZATION_SAM_ATLANTIS",
+     "Description": "«Atlantis Empire»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=Atlantis awaits its history.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«Atlantis»",
+     "Adjective": "«Atlantis»",
+     "DefaultPlayerColor": "PLAYERCOLOR_SAM_ATLANTIS",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_GREECE",
+     "ArtStyleType": "ARTSTYLE_GRECO_ROMAN",
+     "ArtStyleSuffix": "_MED",
+     "ArtStylePrefix": "MEDITERRANEAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS__ALPHA",
+     "MapImage": "MapMacedonia512.dds",
+     "DawnOfManQuote": "«Poseidon, the people of Atlantis look to you to guide them to glory.»",
+     "DawnOfManImage": "DOM_Alex.dds",
+     "SoundtrackTag": "AB12CD34_SAM_ATLANTIS"
+    },
+    {
+     "Type": "CIVILIZATION_SAM_LEMURIA",
+     "Description": "«Lemuria Empire»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=Lemuria awaits its history.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«Lemuria»",
+     "Adjective": "«Lemuria»",
+     "DefaultPlayerColor": "PLAYERCOLOR_SAM_LEMURIA",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_GREECE",
+     "ArtStyleType": "ARTSTYLE_GRECO_ROMAN",
+     "ArtStyleSuffix": "_MED",
+     "ArtStylePrefix": "MEDITERRANEAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_SAM_LEMURIA",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_SAM_LEMURIA__ALPHA",
+     "MapImage": "MapMacedonia512.dds",
+     "DawnOfManQuote": "«Mu, the people of Lemuria look to you to guide them to glory.»",
+     "DawnOfManImage": "DOM_Alex.dds",
+     "SoundtrackTag": "AB12CD34_SAM_LEMURIA"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "CIVILIZATION_ENGLAND"
+     },
+     "columns": {
+      "SoundtrackTag": [
+       null,
+       "AZTEC"
+      ]
+     }
+    }
+   ],
+   "idOrder": [
+    "CIVILIZATION_SAM_ATLANTIS",
+    "CIVILIZATION_SAM_LEMURIA"
+   ]
+  },
+  "Colors": {
+   "added": [
+    {
+     "Type": "COLOR_PLAYER_SAM_ATLANTIS_BACKGROUND",
+     "Red": 0.118,
+     "Green": 0.235,
+     "Blue": 0.51,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_SAM_ATLANTIS_ICON",
+     "Red": 0.922,
+     "Green": 0.922,
+     "Blue": 0.922,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_SAM_LEMURIA_BACKGROUND",
+     "Red": 0.118,
+     "Green": 0.235,
+     "Blue": 0.51,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_SAM_LEMURIA_ICON",
+     "Red": 0.922,
+     "Green": 0.922,
+     "Blue": 0.922,
+     "Alpha": 1
+    }
+   ],
+   "idOrder": [
+    "COLOR_PLAYER_SAM_ATLANTIS_BACKGROUND",
+    "COLOR_PLAYER_SAM_ATLANTIS_ICON",
+    "COLOR_PLAYER_SAM_LEMURIA_BACKGROUND",
+    "COLOR_PLAYER_SAM_LEMURIA_ICON"
+   ]
+  },
+  "Features": {
+   "changed": [
+    {
+     "key": {
+      "Type": "FEATURE_FOREST"
+     },
+     "columns": {
+      "WorldSoundscapeAudioScript": [
+       "ASSS_AMBIENCE_FOREST",
+       "ASSS_5CAM_AB12CD34_FEATURE_FOREST"
+      ]
+     }
+    },
+    {
+     "key": {
+      "Type": "FEATURE_JUNGLE"
+     },
+     "columns": {
+      "WorldSoundscapeAudioScript": [
+       "ASSS_AMBIENCE_JUNGLE",
+       "ASSS_5CAM_AB12CD34_FEATURE_JUNGLE"
+      ]
+     }
+    }
+   ]
+  },
+  "IconTextureAtlases": {
+   "added": [
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_CivAtlantis_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_CivAtlantis_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_CivAtlantis_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_CivAtlantis_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_CivAtlantis_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_CivAtlantis_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_CivAtlantis_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_ATLANTIS__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_CivLemuria_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_CivLemuria_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_CivLemuria_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_CivLemuria_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_CivLemuria_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_CivLemuria_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_CivLemuria_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_CivLemuria__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_AB12CD34_CivLemuria__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_AB12CD34_CivLemuria__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_CivLemuria__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_CivLemuria__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_CivLemuria__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_CivLemuria__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_SAM_LEMURIA__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_CivLemuria__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_MU",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_LeaderMu_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_MU",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_LeaderMu_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_MU",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_LeaderMu_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_MU",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_LeaderMu_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_MU",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_LeaderMu_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_MU",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_LeaderMu_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_MU",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_LeaderMu_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_POSEIDON",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_LeaderPoseidon_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_POSEIDON",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_LeaderPoseidon_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_POSEIDON",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_LeaderPoseidon_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_POSEIDON",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_LeaderPoseidon_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_POSEIDON",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_LeaderPoseidon_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_POSEIDON",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_LeaderPoseidon_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_SAM_POSEIDON",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_LeaderPoseidon_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    }
+   ]
+  },
+  "Improvement_ValidTerrains": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_SAM_ORCHARD",
+     "TerrainType": "TERRAIN_DESERT"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_SAM_ORCHARD",
+     "TerrainType": "TERRAIN_GRASS"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_SAM_ORCHARD",
+     "TerrainType": "TERRAIN_PLAINS"
+    }
+   ]
+  },
+  "Improvements": {
+   "added": [
+    {
+     "Type": "IMPROVEMENT_SAM_ORCHARD",
+     "Description": "«Orchard»",
+     "Civilopedia": "«Orchard»",
+     "Help": "«Orchard»",
+     "ArtDefineTag": "ART_DEF_IMPROVEMENT_FARM",
+     "WorldSoundscapeAudioScript": "ASSS_5CAM_IMPROVEMENT_SAM_ORCHARD",
+     "SpecificCivRequired": 0,
+     "HillsMakesValid": 0,
+     "FreshWaterMakesValid": 1,
+     "RiverSideMakesValid": 0,
+     "NoFreshWater": 0,
+     "RequiresFlatlands": 0,
+     "RequiresFlatlandsOrFreshWater": 1,
+     "RequiresFeature": 0,
+     "RequiresImprovement": 0,
+     "RemovesResource": 0,
+     "PromptWhenComplete": 0,
+     "Coastal": 0,
+     "Water": 0,
+     "DestroyedWhenPillaged": 0,
+     "DisplacePillager": 0,
+     "BuildableOnResources": 0,
+     "BarbarianCamp": 0,
+     "Goody": 0,
+     "Permanent": 0,
+     "OutsideBorders": 0,
+     "InAdjacentFriendly": 0,
+     "IgnoreOwnership": 0,
+     "OnlyCityStateTerritory": 0,
+     "GraphicalOnly": 0,
+     "CreatedByGreatPerson": 0,
+     "NoTwoAdjacent": 0,
+     "AdjacentLuxury": 0,
+     "AllowsWalkWater": 0,
+     "CultureAdjacentSameType": 0,
+     "TilesPerGoody": 0,
+     "GoodyRange": 0,
+     "FeatureGrowth": 0,
+     "UpgradeTime": 0,
+     "RiverSideUpgradeMod": 0,
+     "CoastalLandUpgradeMod": 0,
+     "HillsUpgradeMod": 0,
+     "FreshWaterUpgradeMod": 0,
+     "DefenseModifier": 0,
+     "NearbyEnemyDamage": 0,
+     "PillageGold": 18,
+     "ResourceExtractionMod": 0,
+     "LuxuryCopiesSiphonedFromMinor": 0,
+     "GoldMaintenance": 0,
+     "CultureBombRadius": 0,
+     "RequiresXAdjacentLand": -1,
+     "PortraitIndex": 22,
+     "IconAtlas": "TERRAIN_ATLAS"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "IMPROVEMENT_FARM"
+     },
+     "columns": {
+      "WorldSoundscapeAudioScript": [
+       null,
+       "ASSS_5CAM_AB12CD34_IMPROVEMENT_FARM"
+      ]
+     }
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis's Ability"
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Leader of Lemuria"
+    },
+    {
+     "Text": "Lemuria Empire"
+    },
+    {
+     "Text": "Lemuria awaits its history."
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria's Ability"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu, leader of Lemuria."
+    },
+    {
+     "Text": "Mu, the people of Lemuria look to you to guide them to glory."
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon, leader of Atlantis."
+    },
+    {
+     "Text": "Poseidon, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "The unique ability of Atlantis."
+    },
+    {
+     "Text": "The unique ability of Lemuria."
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis's Ability"
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Leader of Lemuria"
+    },
+    {
+     "Text": "Lemuria Empire"
+    },
+    {
+     "Text": "Lemuria awaits its history."
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria's Ability"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu, leader of Lemuria."
+    },
+    {
+     "Text": "Mu, the people of Lemuria look to you to guide them to glory."
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon, leader of Atlantis."
+    },
+    {
+     "Text": "Poseidon, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "The unique ability of Atlantis."
+    },
+    {
+     "Text": "The unique ability of Lemuria."
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis's Ability"
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Leader of Lemuria"
+    },
+    {
+     "Text": "Lemuria Empire"
+    },
+    {
+     "Text": "Lemuria awaits its history."
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria's Ability"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu, leader of Lemuria."
+    },
+    {
+     "Text": "Mu, the people of Lemuria look to you to guide them to glory."
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon, leader of Atlantis."
+    },
+    {
+     "Text": "Poseidon, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "The unique ability of Atlantis."
+    },
+    {
+     "Text": "The unique ability of Lemuria."
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis's Ability"
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Leader of Lemuria"
+    },
+    {
+     "Text": "Lemuria Empire"
+    },
+    {
+     "Text": "Lemuria awaits its history."
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria's Ability"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu, leader of Lemuria."
+    },
+    {
+     "Text": "Mu, the people of Lemuria look to you to guide them to glory."
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon, leader of Atlantis."
+    },
+    {
+     "Text": "Poseidon, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "The unique ability of Atlantis."
+    },
+    {
+     "Text": "The unique ability of Lemuria."
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis's Ability"
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Leader of Lemuria"
+    },
+    {
+     "Text": "Lemuria Empire"
+    },
+    {
+     "Text": "Lemuria awaits its history."
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria's Ability"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu, leader of Lemuria."
+    },
+    {
+     "Text": "Mu, the people of Lemuria look to you to guide them to glory."
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon, leader of Atlantis."
+    },
+    {
+     "Text": "Poseidon, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "The unique ability of Atlantis."
+    },
+    {
+     "Text": "The unique ability of Lemuria."
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis's Ability"
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Leader of Lemuria"
+    },
+    {
+     "Text": "Lemuria Empire"
+    },
+    {
+     "Text": "Lemuria awaits its history."
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria's Ability"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu, leader of Lemuria."
+    },
+    {
+     "Text": "Mu, the people of Lemuria look to you to guide them to glory."
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon, leader of Atlantis."
+    },
+    {
+     "Text": "Poseidon, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "The unique ability of Atlantis."
+    },
+    {
+     "Text": "The unique ability of Lemuria."
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis's Ability"
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Leader of Lemuria"
+    },
+    {
+     "Text": "Lemuria Empire"
+    },
+    {
+     "Text": "Lemuria awaits its history."
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria's Ability"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu, leader of Lemuria."
+    },
+    {
+     "Text": "Mu, the people of Lemuria look to you to guide them to glory."
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon, leader of Atlantis."
+    },
+    {
+     "Text": "Poseidon, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "The unique ability of Atlantis."
+    },
+    {
+     "Text": "The unique ability of Lemuria."
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis's Ability"
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Leader of Lemuria"
+    },
+    {
+     "Text": "Lemuria Empire"
+    },
+    {
+     "Text": "Lemuria awaits its history."
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria's Ability"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu, leader of Lemuria."
+    },
+    {
+     "Text": "Mu, the people of Lemuria look to you to guide them to glory."
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon, leader of Atlantis."
+    },
+    {
+     "Text": "Poseidon, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "The unique ability of Atlantis."
+    },
+    {
+     "Text": "The unique ability of Lemuria."
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis's Ability"
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Leader of Lemuria"
+    },
+    {
+     "Text": "Lemuria Empire"
+    },
+    {
+     "Text": "Lemuria awaits its history."
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria's Ability"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu, leader of Lemuria."
+    },
+    {
+     "Text": "Mu, the people of Lemuria look to you to guide them to glory."
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon, leader of Atlantis."
+    },
+    {
+     "Text": "Poseidon, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "The unique ability of Atlantis."
+    },
+    {
+     "Text": "The unique ability of Lemuria."
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis's Ability"
+    },
+    {
+     "Text": "Build Orchard"
+    },
+    {
+     "Text": "Build an Orchard."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Leader of Lemuria"
+    },
+    {
+     "Text": "Lemuria Empire"
+    },
+    {
+     "Text": "Lemuria awaits its history."
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria"
+    },
+    {
+     "Text": "Lemuria's Ability"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu"
+    },
+    {
+     "Text": "Mu, leader of Lemuria."
+    },
+    {
+     "Text": "Mu, the people of Lemuria look to you to guide them to glory."
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Orchard"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon"
+    },
+    {
+     "Text": "Poseidon, leader of Atlantis."
+    },
+    {
+     "Text": "Poseidon, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "The unique ability of Atlantis."
+    },
+    {
+     "Text": "The unique ability of Lemuria."
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    },
+    {
+     "Text": "Wolf"
+    }
+   ]
+  },
+  "Leader_Flavors": {
+   "added": [
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Leader_MajorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_MinorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_Traits": {
+   "added": [
+    {
+     "LeaderType": "LEADER_SAM_MU",
+     "TraitType": "TRAIT_SAM_LEMURIA_TRAIT"
+    },
+    {
+     "LeaderType": "LEADER_SAM_POSEIDON",
+     "TraitType": "TRAIT_SAM_ATLANTIS_TRAIT"
+    }
+   ]
+  },
+  "Leaders": {
+   "added": [
+    {
+     "Type": "LEADER_SAM_MU",
+     "Description": "«Mu»",
+     "Civilopedia": "«Mu, leader of Lemuria.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED= | NAME=Mu | SUBTITLE=Leader of Lemuria | TEXT_1=Mu, leader of Lemuria.»",
+     "ArtDefineTag": "Alexander_Scene.xml",
+     "VictoryCompetitiveness": 6,
+     "WonderCompetitiveness": 6,
+     "MinorCivCompetitiveness": 5,
+     "Boldness": 6,
+     "DiploBalance": 6,
+     "WarmongerHate": 6,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 5,
+     "DoFWillingness": 6,
+     "Loyalty": 6,
+     "Neediness": 5,
+     "Forgiveness": 5,
+     "Chattiness": 5,
+     "Meanness": 5,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_SAM_MU"
+    },
+    {
+     "Type": "LEADER_SAM_POSEIDON",
+     "Description": "«Poseidon»",
+     "Civilopedia": "«Poseidon, leader of Atlantis.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED= | NAME=Poseidon | SUBTITLE=Leader of Atlantis | TEXT_1=Poseidon, leader of Atlantis.»",
+     "ArtDefineTag": "Alexander_Scene.xml",
+     "VictoryCompetitiveness": 6,
+     "WonderCompetitiveness": 6,
+     "MinorCivCompetitiveness": 5,
+     "Boldness": 6,
+     "DiploBalance": 6,
+     "WarmongerHate": 6,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 5,
+     "DoFWillingness": 6,
+     "Loyalty": 6,
+     "Neediness": 5,
+     "Forgiveness": 5,
+     "Chattiness": 5,
+     "Meanness": 5,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_SAM_POSEIDON"
+    }
+   ],
+   "idOrder": [
+    "LEADER_SAM_POSEIDON",
+    "LEADER_SAM_MU"
+   ]
+  },
+  "PlayerColors": {
+   "added": [
+    {
+     "Type": "PLAYERCOLOR_SAM_ATLANTIS",
+     "PrimaryColor": "COLOR_PLAYER_SAM_ATLANTIS_ICON",
+     "SecondaryColor": "COLOR_PLAYER_SAM_ATLANTIS_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    },
+    {
+     "Type": "PLAYERCOLOR_SAM_LEMURIA",
+     "PrimaryColor": "COLOR_PLAYER_SAM_LEMURIA_ICON",
+     "SecondaryColor": "COLOR_PLAYER_SAM_LEMURIA_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    }
+   ],
+   "idOrder": [
+    "PLAYERCOLOR_SAM_ATLANTIS",
+    "PLAYERCOLOR_SAM_LEMURIA"
+   ]
+  },
+  "Terrains": {
+   "changed": [
+    {
+     "key": {
+      "Type": "TERRAIN_GRASS"
+     },
+     "columns": {
+      "WorldSoundscapeAudioScript": [
+       "ASSS_AMBIENCE_GRASSLANDS",
+       "ASSS_5CAM_AB12CD34_TERRAIN_GRASS"
+      ]
+     }
+    }
+   ]
+  },
+  "Traits": {
+   "added": [
+    {
+     "Type": "TRAIT_SAM_ATLANTIS_TRAIT",
+     "Description": "«The unique ability of Atlantis.»",
+     "ShortDescription": "«Atlantis's Ability»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 0,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 0,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0
+    },
+    {
+     "Type": "TRAIT_SAM_LEMURIA_TRAIT",
+     "Description": "«The unique ability of Lemuria.»",
+     "ShortDescription": "«Lemuria's Ability»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 0,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 0,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0
+    }
+   ],
+   "idOrder": [
+    "TRAIT_SAM_ATLANTIS_TRAIT",
+    "TRAIT_SAM_LEMURIA_TRAIT"
+   ]
+  },
+  "UnitClasses": {
+   "added": [
+    {
+     "Type": "UNITCLASS_SAM_WOLF",
+     "Description": "«Wolf»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "InstanceCostModifier": 0,
+     "DefaultUnit": "UNIT_SAM_WOLF"
+    }
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_SAM_WOLF",
+     "SelectionSound": "AS2D_5CAM_SELECT_UNIT_SAM_WOLF",
+     "FirstSelectionSound": "AS2D_5CAM_BIRTH_UNIT_SAM_WOLF"
+    },
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "SelectionSound": "AS2D_5CAM_SELECT_AB12CD34_UNIT_WARRIOR",
+     "FirstSelectionSound": "AS2D_BIRTH_WARRIER"
+    }
+   ],
+   "removed": [
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "SelectionSound": "AS2D_SELECT_WARRIER",
+     "FirstSelectionSound": "AS2D_BIRTH_WARRIER"
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_SAM_WOLF",
+     "UnitAIType": "UNITAI_ATTACK"
+    },
+    {
+     "UnitType": "UNIT_SAM_WOLF",
+     "UnitAIType": "UNITAI_DEFENSE"
+    }
+   ]
+  },
+  "Unit_Builds": {
+   "added": [
+    {
+     "UnitType": "UNIT_WORKER",
+     "BuildType": "BUILD_SAM_ORCHARD"
+    }
+   ]
+  },
+  "Unit_ClassUpgrades": {
+   "added": [
+    {
+     "UnitType": "UNIT_SAM_WOLF",
+     "UnitClassType": "UNITCLASS_LONGSWORDSMAN"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_SAM_WOLF",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 6
+    },
+    {
+     "UnitType": "UNIT_SAM_WOLF",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 6
+    }
+   ]
+  },
+  "Unit_ResourceQuantityRequirements": {
+   "added": [
+    {
+     "UnitType": "UNIT_SAM_WOLF",
+     "ResourceType": "RESOURCE_IRON",
+     "Cost": 1
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_SAM_WOLF",
+     "Description": "«Wolf»",
+     "Civilopedia": "«Wolf»",
+     "Strategy": "«Wolf»",
+     "Help": "«Wolf»",
+     "Combat": 14,
+     "RangedCombat": 0,
+     "Cost": 75,
+     "FaithCost": 150,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_SAM_WOLF",
+     "CombatClass": "UNITCOMBAT_MELEE",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_IRON_WORKING",
+     "ObsoleteTech": "TECH_STEEL",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_LONGSWORDSMAN",
+     "HurryCostModifier": 20,
+     "AdvancedStartCost": 20,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 1,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_SWORDSMAN",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "HEAVY_BIPED",
+     "UnitFlagIconOffset": 14,
+     "PortraitIndex": 14,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    }
+   ]
+  }
+ }
+}

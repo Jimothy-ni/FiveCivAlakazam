@@ -1,0 +1,339 @@
+{
+ "baseline": "example-kelp-farm",
+ "project": "Kelp Farm",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILD_KELP_FARM": [
+   "Builds.Description@BUILD_KELP_FARM"
+  ],
+  "TXT_KEY_BUILD_KELP_FARM_HELP": [
+   "(under TXT_KEY_BUILD_KELP_FARM)",
+   "Builds.Help@BUILD_KELP_FARM"
+  ],
+  "TXT_KEY_IMPROVEMENT_KELP_FARM": [
+   "Improvements.Description@IMPROVEMENT_KELP_FARM"
+  ],
+  "TXT_KEY_IMPROVEMENT_KELP_FARM_HELP": [
+   "(under TXT_KEY_IMPROVEMENT_KELP_FARM)",
+   "Improvements.Help@IMPROVEMENT_KELP_FARM"
+  ],
+  "TXT_KEY_IMPROVEMENT_KELP_FARM_PEDIA": [
+   "(under TXT_KEY_IMPROVEMENT_KELP_FARM)",
+   "Improvements.Civilopedia@IMPROVEMENT_KELP_FARM"
+  ]
+ },
+ "tables": {
+  "Builds": {
+   "added": [
+    {
+     "Type": "BUILD_KELP_FARM",
+     "Description": "«Build Kelp Farm»",
+     "Help": "«Cultivated kelp beds feeding a coastal city.»",
+     "DisabledHelp": "",
+     "Recommendation": "",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 98,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Cost": 0,
+     "CostIncreasePerImprovement": 0,
+     "Kill": 1,
+     "Repair": 0,
+     "RemoveRoute": 0,
+     "Water": 1,
+     "CanBeEmbarked": 0,
+     "PrereqTech": "TECH_SAILING",
+     "ImprovementType": "IMPROVEMENT_KELP_FARM",
+     "EntityEvent": "ENTITY_EVENT_BUILD",
+     "IconIndex": 35,
+     "IconAtlas": "UNIT_ACTION_ATLAS",
+     "ShowInPedia": 1,
+     "ShowInTechTree": 1
+    }
+   ]
+  },
+  "Improvement_ValidTerrains": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_KELP_FARM",
+     "TerrainType": "TERRAIN_COAST"
+    }
+   ]
+  },
+  "Improvement_Yields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_KELP_FARM",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_KELP_FARM",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvements": {
+   "added": [
+    {
+     "Type": "IMPROVEMENT_KELP_FARM",
+     "Description": "«Kelp Farm»",
+     "Civilopedia": "«Cultivated kelp beds feeding a coastal city.»",
+     "Help": "«Cultivated kelp beds feeding a coastal city.»",
+     "ArtDefineTag": "ART_DEF_IMPROVEMENT_FISHING_BOATS",
+     "SpecificCivRequired": 0,
+     "HillsMakesValid": 0,
+     "FreshWaterMakesValid": 0,
+     "RiverSideMakesValid": 0,
+     "NoFreshWater": 0,
+     "RequiresFlatlands": 0,
+     "RequiresFlatlandsOrFreshWater": 0,
+     "RequiresFeature": 0,
+     "RequiresImprovement": 0,
+     "RemovesResource": 0,
+     "PromptWhenComplete": 0,
+     "Coastal": 0,
+     "Water": 1,
+     "DestroyedWhenPillaged": 1,
+     "DisplacePillager": 0,
+     "BuildableOnResources": 0,
+     "BarbarianCamp": 0,
+     "Goody": 0,
+     "Permanent": 0,
+     "OutsideBorders": 0,
+     "InAdjacentFriendly": 0,
+     "IgnoreOwnership": 0,
+     "OnlyCityStateTerritory": 0,
+     "GraphicalOnly": 0,
+     "CreatedByGreatPerson": 0,
+     "NoTwoAdjacent": 0,
+     "AdjacentLuxury": 0,
+     "AllowsWalkWater": 0,
+     "CultureAdjacentSameType": 0,
+     "TilesPerGoody": 0,
+     "GoodyRange": 0,
+     "FeatureGrowth": 0,
+     "UpgradeTime": 0,
+     "RiverSideUpgradeMod": 0,
+     "CoastalLandUpgradeMod": 0,
+     "HillsUpgradeMod": 0,
+     "FreshWaterUpgradeMod": 0,
+     "DefenseModifier": 0,
+     "NearbyEnemyDamage": 0,
+     "PillageGold": 10,
+     "ResourceExtractionMod": 0,
+     "LuxuryCopiesSiphonedFromMinor": 0,
+     "GoldMaintenance": 0,
+     "CultureBombRadius": 0,
+     "RequiresXAdjacentLand": -1,
+     "PortraitIndex": 23,
+     "IconAtlas": "TERRAIN_ATLAS"
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": "Build Kelp Farm"
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Kelp Farm"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": "Build Kelp Farm"
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Kelp Farm"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": "Build Kelp Farm"
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Kelp Farm"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": "Build Kelp Farm"
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Kelp Farm"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": "Build Kelp Farm"
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Kelp Farm"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": "Build Kelp Farm"
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Kelp Farm"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": "Build Kelp Farm"
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Kelp Farm"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": "Build Kelp Farm"
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Kelp Farm"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": "Build Kelp Farm"
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Kelp Farm"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "Build Kelp Farm"
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Cultivated kelp beds feeding a coastal city."
+    },
+    {
+     "Text": "Kelp Farm"
+    }
+   ]
+  },
+  "Unit_Builds": {
+   "added": [
+    {
+     "UnitType": "UNIT_WORKBOAT",
+     "BuildType": "BUILD_KELP_FARM"
+    }
+   ]
+  }
+ }
+}

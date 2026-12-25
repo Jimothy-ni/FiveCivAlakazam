@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<!-- A table of its own that belongs to no game item. -->
+	<Table name="Fixture_Standalone">
+		<Column name="ID" type="integer" primarykey="true" autoincrement="true"/>
+		<Column name="Type" type="text" unique="true"/>
+		<Column name="Weight" type="integer" default="5"/>
+	</Table>
+</GameData>

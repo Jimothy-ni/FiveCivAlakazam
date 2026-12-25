@@ -1,0 +1,262 @@
+{
+ "baseline": "example-sky-strike",
+ "project": "Sky Strike",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_PROMOTION_SKY_STRIKE": [
+   "UnitPromotions.Description@PROMOTION_SKY_STRIKE",
+   "UnitPromotions.PediaEntry@PROMOTION_SKY_STRIKE"
+  ],
+  "TXT_KEY_PROMOTION_SKY_STRIKE_HELP": [
+   "(under TXT_KEY_PROMOTION_SKY_STRIKE)",
+   "UnitPromotions.Help@PROMOTION_SKY_STRIKE"
+  ]
+ },
+ "tables": {
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": "+25% attack strength."
+    },
+    {
+     "Text": "Sky Strike"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": "+25% attack strength."
+    },
+    {
+     "Text": "Sky Strike"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": "+25% attack strength."
+    },
+    {
+     "Text": "Sky Strike"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": "+25% attack strength."
+    },
+    {
+     "Text": "Sky Strike"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": "+25% attack strength."
+    },
+    {
+     "Text": "Sky Strike"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": "+25% attack strength."
+    },
+    {
+     "Text": "Sky Strike"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": "+25% attack strength."
+    },
+    {
+     "Text": "Sky Strike"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": "+25% attack strength."
+    },
+    {
+     "Text": "Sky Strike"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": "+25% attack strength."
+    },
+    {
+     "Text": "Sky Strike"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "+25% attack strength."
+    },
+    {
+     "Text": "Sky Strike"
+    }
+   ]
+  },
+  "UnitPromotions": {
+   "added": [
+    {
+     "Type": "PROMOTION_SKY_STRIKE",
+     "Description": "«Sky Strike»",
+     "Help": "«+25% attack strength.»",
+     "PortraitIndex": 0,
+     "IconAtlas": "PROMOTION_ATLAS",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 1,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Sound": "AS2D_IF_LEVELUP",
+     "CannotBeChosen": 0,
+     "LostWithUpgrade": 0,
+     "NotWithUpgrade": 0,
+     "InstaHeal": 0,
+     "Leader": 0,
+     "Blitz": 0,
+     "Amphib": 0,
+     "River": 0,
+     "EnemyRoute": 0,
+     "RivalTerritory": 0,
+     "MustSetUpToRangedAttack": 0,
+     "RangedSupportFire": 0,
+     "CanMoveAfterAttacking": 0,
+     "AlwaysHeal": 0,
+     "HealOutsideFriendly": 0,
+     "HillsDoubleMove": 0,
+     "RoughTerrainEndsTurn": 0,
+     "IgnoreTerrainCost": 0,
+     "HoveringUnit": 0,
+     "FlatMovementCost": 0,
+     "CanMoveImpassable": 0,
+     "NoCapture": 0,
+     "OnlyDefensive": 0,
+     "NoDefensiveBonus": 0,
+     "NukeImmune": 0,
+     "HiddenNationality": 0,
+     "AlwaysHostile": 0,
+     "NoRevealMap": 0,
+     "Recon": 0,
+     "CanMoveAllTerrain": 0,
+     "FreePillageMoves": 0,
+     "AirSweepCapable": 0,
+     "AllowsEmbarkation": 0,
+     "EmbarkedAllWater": 0,
+     "HealIfDestroyExcludesBarbarians": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "CityAttackOnly": 0,
+     "CaptureDefeatedEnemy": 0,
+     "HealOnPillage": 0,
+     "IgnoreGreatGeneralBenefit": 0,
+     "IgnoreZOC": 0,
+     "HasPostCombatPromotions": 0,
+     "PostCombatPromotionsExclusive": 0,
+     "RangedAttackModifier": 0,
+     "InterceptionCombatModifier": 0,
+     "InterceptionDefenseDamageModifier": 0,
+     "AirSweepCombatModifier": 0,
+     "ExtraAttacks": 0,
+     "ExtraNavalMovement": 0,
+     "VisibilityChange": 0,
+     "MovesChange": 0,
+     "MoveDiscountChange": 0,
+     "RangeChange": 0,
+     "InterceptChanceChange": 0,
+     "NumInterceptionChange": 0,
+     "EvasionChange": 0,
+     "CargoChange": 0,
+     "EnemyHealChange": 0,
+     "NeutralHealChange": 0,
+     "FriendlyHealChange": 0,
+     "SameTileHealChange": 0,
+     "AdjacentTileHealChange": 0,
+     "EnemyDamageChance": 0,
+     "NeutralDamageChance": 0,
+     "EnemyDamage": 0,
+     "NeutralDamage": 0,
+     "CombatPercent": 0,
+     "CityAttack": 0,
+     "CityDefense": 0,
+     "RangedDefenseMod": 0,
+     "HillsAttack": 0,
+     "HillsDefense": 0,
+     "OpenAttack": 0,
+     "OpenRangedAttackMod": 15,
+     "OpenDefense": 0,
+     "RoughAttack": 0,
+     "RoughRangedAttackMod": 0,
+     "RoughDefense": 0,
+     "AttackFortifiedMod": 0,
+     "AttackWoundedMod": 0,
+     "FlankAttackModifier": 0,
+     "NearbyEnemyCombatMod": 0,
+     "NearbyEnemyCombatRange": 0,
+     "UpgradeDiscount": 0,
+     "ExperiencePercent": 0,
+     "AdjacentMod": 0,
+     "AttackMod": 25,
+     "DefenseMod": 0,
+     "DropRange": 0,
+     "GreatGeneral": 0,
+     "GreatAdmiral": 0,
+     "GreatGeneralModifier": 0,
+     "GreatGeneralReceivesMovement": 0,
+     "GreatGeneralCombatModifier": 0,
+     "FriendlyLandsModifier": 0,
+     "FriendlyLandsAttackModifier": 0,
+     "OutsideFriendlyLandsModifier": 0,
+     "HPHealedIfDestroyEnemy": 0,
+     "ExtraWithdrawal": 0,
+     "EmbarkExtraVisibility": 0,
+     "EmbarkDefenseModifier": 0,
+     "CapitalDefenseModifier": 0,
+     "CapitalDefenseFalloff": 0,
+     "CityAttackPlunderModifier": 0,
+     "ReligiousStrengthLossRivalTerritory": 0,
+     "TradeMissionInfluenceModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "GoldenAgeValueFromKills": 0,
+     "Sapper": 0,
+     "HeavyCharge": 0,
+     "PediaType": "PEDIA_RANGED",
+     "PediaEntry": "«Sky Strike»"
+    }
+   ]
+  },
+  "UnitPromotions_UnitCombats": {
+   "added": [
+    {
+     "PromotionType": "PROMOTION_SKY_STRIKE",
+     "UnitCombatType": "UNITCOMBAT_ARCHER"
+    },
+    {
+     "PromotionType": "PROMOTION_SKY_STRIKE",
+     "UnitCombatType": "UNITCOMBAT_SIEGE"
+    }
+   ]
+  }
+ }
+}

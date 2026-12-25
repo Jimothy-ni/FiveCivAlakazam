@@ -1,0 +1,2522 @@
+{
+ "baseline": "sample-project",
+ "project": "Rise of Atlantis",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILDING_GRAND_AQUARIUM": [
+   "BuildingClasses.Description@BUILDINGCLASS_GRAND_AQUARIUM",
+   "Buildings.Description@BUILDING_GRAND_AQUARIUM"
+  ],
+  "TXT_KEY_BUILDING_GRAND_AQUARIUM_HELP": [
+   "(under TXT_KEY_BUILDING_GRAND_AQUARIUM)",
+   "Buildings.Help@BUILDING_GRAND_AQUARIUM"
+  ],
+  "TXT_KEY_BUILDING_GRAND_AQUARIUM_PEDIA": [
+   "(under TXT_KEY_BUILDING_GRAND_AQUARIUM)",
+   "Buildings.Civilopedia@BUILDING_GRAND_AQUARIUM"
+  ],
+  "TXT_KEY_BUILDING_GRAND_AQUARIUM_STRATEGY": [
+   "(under TXT_KEY_BUILDING_GRAND_AQUARIUM)",
+   "Buildings.Strategy@BUILDING_GRAND_AQUARIUM"
+  ],
+  "TXT_KEY_CITY_NAME_ATLANTIS_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_ATLANTIS"
+  ],
+  "TXT_KEY_CITY_NAME_ATLANTIS_1": [
+   "Civilization_CityNames.CityName@CIVILIZATION_ATLANTIS"
+  ],
+  "TXT_KEY_CITY_NAME_ATLANTIS_2": [
+   "Civilization_CityNames.CityName@CIVILIZATION_ATLANTIS"
+  ],
+  "TXT_KEY_CIV5_5CAM_ATLANTIS": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_ATLANTIS"
+  ],
+  "TXT_KEY_CIV5_5CAM_ATLANTIS_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_ATLANTIS)"
+  ],
+  "TXT_KEY_CIV5_5CAM_ATLANTIS_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_ATLANTIS)"
+  ],
+  "TXT_KEY_CIVILIZATION_ATLANTIS_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_ATLANTIS"
+  ],
+  "TXT_KEY_CIVILIZATION_ATLANTIS_DESC": [
+   "Civilizations.Description@CIVILIZATION_ATLANTIS"
+  ],
+  "TXT_KEY_CIVILIZATION_ATLANTIS_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_ATLANTIS"
+  ],
+  "TXT_KEY_CIVILIZATION_ATLANTIS_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_ATLANTIS"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO": [
+   "Leaders.CivilopediaTag@LEADER_QUEEN_KETO"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_QUEEN_KETO)",
+   "Leaders.Civilopedia@LEADER_QUEEN_KETO"
+  ],
+  "TXT_KEY_ERA_MYTHIC_ERA": [
+   "Eras.Description@ERA_MYTHIC_ERA"
+  ],
+  "TXT_KEY_ERA_MYTHIC_ERA_ABBREV": [
+   "(under TXT_KEY_ERA_MYTHIC_ERA)",
+   "Eras.Abbreviation@ERA_MYTHIC_ERA"
+  ],
+  "TXT_KEY_ERA_MYTHIC_ERA_SHORT": [
+   "(under TXT_KEY_ERA_MYTHIC_ERA)",
+   "Eras.ShortDescription@ERA_MYTHIC_ERA"
+  ],
+  "TXT_KEY_ERA_MYTHIC_ERA_STRATEGY": [
+   "(under TXT_KEY_ERA_MYTHIC_ERA)",
+   "Eras.Strategy@ERA_MYTHIC_ERA"
+  ],
+  "TXT_KEY_LEADER_QUEEN_KETO": [
+   "Leaders.Description@LEADER_QUEEN_KETO"
+  ],
+  "TXT_KEY_SPY_NAME_ATLANTIS_0": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_ATLANTIS"
+  ],
+  "TXT_KEY_TECH_HYDRODYNAMICS_DESC": [
+   "Technologies.Civilopedia@TECH_HYDRODYNAMICS"
+  ],
+  "TXT_KEY_TECH_HYDRODYNAMICS_HELP": [
+   "Technologies.Help@TECH_HYDRODYNAMICS"
+  ],
+  "TXT_KEY_TECH_HYDRODYNAMICS_QUOTE": [
+   "Technologies.Quote@TECH_HYDRODYNAMICS"
+  ],
+  "TXT_KEY_TECH_HYDRODYNAMICS_TITLE": [
+   "Technologies.Description@TECH_HYDRODYNAMICS"
+  ],
+  "TXT_KEY_TRAIT_CHILDREN_OF_THE_SEA": [
+   "Traits.Description@TRAIT_CHILDREN_OF_THE_SEA"
+  ],
+  "TXT_KEY_TRAIT_CHILDREN_OF_THE_SEA_SHORT": [
+   "(under TXT_KEY_TRAIT_CHILDREN_OF_THE_SEA)",
+   "Traits.ShortDescription@TRAIT_CHILDREN_OF_THE_SEA"
+  ],
+  "TXT_KEY_UNIT_WAVE_RIDER": [
+   "Units.Description@UNIT_WAVE_RIDER"
+  ],
+  "TXT_KEY_UNIT_WAVE_RIDER_HELP": [
+   "(under TXT_KEY_UNIT_WAVE_RIDER)",
+   "Units.Help@UNIT_WAVE_RIDER"
+  ],
+  "TXT_KEY_UNIT_WAVE_RIDER_PEDIA": [
+   "(under TXT_KEY_UNIT_WAVE_RIDER)",
+   "Units.Civilopedia@UNIT_WAVE_RIDER"
+  ],
+  "TXT_KEY_UNIT_WAVE_RIDER_STRATEGY": [
+   "(under TXT_KEY_UNIT_WAVE_RIDER)",
+   "Units.Strategy@UNIT_WAVE_RIDER"
+  ]
+ },
+ "tables": {
+  "Audio_2DSounds": {
+   "added": [
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_QUEEN_KETO_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_ALEXANDER_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_QUEEN_KETO_WAR",
+     "SoundID": "SND_LEADER_MUSIC_ALEXANDER_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    }
+   ]
+  },
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_GRAND_AQUARIUM",
+     "Description": "«Grand Aquarium»",
+     "DefaultBuilding": "BUILDING_GRAND_AQUARIUM",
+     "MaxGlobalInstances": 1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_GRAND_AQUARIUM",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 40
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_GRAND_AQUARIUM",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 3
+    }
+   ]
+  },
+  "Building_YieldChangesPerPop": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_GRAND_AQUARIUM",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 50
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_GRAND_AQUARIUM",
+     "Description": "«Grand Aquarium»",
+     "Civilopedia": "«Grand Aquarium»",
+     "Strategy": "«Grand Aquarium»",
+     "Help": "«Grand Aquarium»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 75,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 100,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_GRAND_AQUARIUM",
+     "ArtDefineTag": "ART_DEF_BUILDING_LIBRARY",
+     "FreeStartEra": "ERA_INDUSTRIAL",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_WRITING",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 11,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ]
+  },
+  "Civilization_CityNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ATLANTIS",
+     "CityName": "«Atlantis»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_ATLANTIS",
+     "CityName": "«Poseidonis»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_ATLANTIS",
+     "CityName": "«Thera»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_ATLANTIS": [
+     "«Atlantis»",
+     "«Poseidonis»",
+     "«Thera»"
+    ]
+   }
+  },
+  "Civilization_FreeBuildingClasses": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ATLANTIS",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    }
+   ]
+  },
+  "Civilization_FreeTechs": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ATLANTIS",
+     "TechType": "TECH_AGRICULTURE"
+    }
+   ]
+  },
+  "Civilization_FreeUnits": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ATLANTIS",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    }
+   ]
+  },
+  "Civilization_Leaders": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ATLANTIS",
+     "LeaderheadType": "LEADER_QUEEN_KETO"
+    }
+   ]
+  },
+  "Civilization_SpyNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ATLANTIS",
+     "SpyName": "«Nereus»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_ATLANTIS": [
+     "«Nereus»"
+    ]
+   }
+  },
+  "Civilization_UnitClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ATLANTIS",
+     "UnitClassType": "UNITCLASS_TRIREME",
+     "UnitType": "UNIT_WAVE_RIDER"
+    }
+   ]
+  },
+  "Civilizations": {
+   "added": [
+    {
+     "Type": "CIVILIZATION_ATLANTIS",
+     "Description": "«Atlantis Empire»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=Atlantis awaits its history.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«Atlantis»",
+     "Adjective": "«Atlantean»",
+     "DefaultPlayerColor": "PLAYERCOLOR_ATLANTIS",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_GREECE",
+     "ArtStyleType": "ARTSTYLE_GRECO_ROMAN",
+     "ArtStyleSuffix": "_MED",
+     "ArtStylePrefix": "MEDITERRANEAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_ATLANTIS",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_ATLANTIS__ALPHA",
+     "MapImage": "MapMacedonia512.dds",
+     "DawnOfManQuote": "«Queen Keto, the people of Atlantis look to you to guide them to glory.»",
+     "DawnOfManImage": "DOM_Alex.dds",
+     "SoundtrackTag": "GREECE"
+    }
+   ]
+  },
+  "Colors": {
+   "added": [
+    {
+     "Type": "COLOR_PLAYER_ATLANTIS_BACKGROUND",
+     "Red": 0.118,
+     "Green": 0.235,
+     "Blue": 0.51,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_ATLANTIS_ICON",
+     "Red": 0.922,
+     "Green": 0.922,
+     "Blue": 0.922,
+     "Alpha": 1
+    }
+   ],
+   "idOrder": [
+    "COLOR_PLAYER_ATLANTIS_BACKGROUND",
+    "COLOR_PLAYER_ATLANTIS_ICON"
+   ]
+  },
+  "Era_CitySoundscapes": {
+   "added": [
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "CitySizeType": "CITYSIZE_LARGE",
+     "SoundscapeScript": "ASSS_CITY_LATE_LARGE_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "CitySizeType": "CITYSIZE_MEDIUM",
+     "SoundscapeScript": "ASSS_CITY_LATE_SMALL_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "CitySizeType": "CITYSIZE_SMALL",
+     "SoundscapeScript": "ASSS_CITY_LATE_SMALL_SELECT_AMB"
+    }
+   ]
+  },
+  "Era_NewEraVOs": {
+   "added": [
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA01"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA02"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA03"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA04"
+    }
+   ]
+  },
+  "Era_Soundtracks": {
+   "added": [
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_ANFORTAS_WOUND"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_CHAIRMAN_DANCES"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_CHCONNE"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_CHRISTIAN_ZEAL"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_COMMON_TONES"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_GRAND_PIANOLA_1"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_GRAND_PIANOLA_2"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_HARMONIELEHRE"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_HYMING_SLEWS"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_LOOPS_AND_VERSES"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_MEISTER_ECKHARDT"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_SHAKING_AND_TREMBLING"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_THE_PEOPLE_ARE_HEROES"
+    },
+    {
+     "EraType": "ERA_MYTHIC_ERA",
+     "SoundTrack": "AS2D_TROMBA_LONTANA"
+    }
+   ]
+  },
+  "Eras": {
+   "added": [
+    {
+     "Type": "ERA_MYTHIC_ERA",
+     "Description": "«Mythic Era»",
+     "ShortDescription": "«Mythic Era»",
+     "Abbreviation": "«Mythic Era»",
+     "ArtPrefix": "FUTURE",
+     "Strategy": "«Mythic Era»",
+     "NoGoodies": 1,
+     "NoBarbUnits": 1,
+     "NoReligion": 1,
+     "FirstSoundtrackFirst": 0,
+     "ResearchAgreementCost": 450,
+     "EmbarkedUnitDefense": 20,
+     "StartingUnitMultiplier": 3,
+     "StartingDefenseUnits": 3,
+     "StartingWorkerUnits": 3,
+     "StartingExploreUnits": 2,
+     "StartingGold": 400,
+     "StartingCulture": 600,
+     "FreePopulation": 4,
+     "LaterEraBuildingConstructMod": 0,
+     "StartPercent": 80,
+     "BuildingMaintenancePercent": 40,
+     "GrowthPercent": 50,
+     "TrainPercent": 18,
+     "ConstructPercent": 21,
+     "CreatePercent": 21,
+     "ResearchPercent": 5,
+     "BuildPercent": 60,
+     "ImprovementPercent": 60,
+     "GreatPeoplePercent": 60,
+     "CulturePercent": 60,
+     "TradeRouteFoodBonusTimes100": 350,
+     "TradeRouteProductionBonusTimes100": 350,
+     "EventChancePerTurn": 10,
+     "SpiesGrantedForPlayer": 1,
+     "SpiesGrantedForEveryone": 0,
+     "FaithCostMultiplier": 500,
+     "DiploEmphasisReligion": 0,
+     "DiploEmphasisLatePolicies": 7,
+     "LeaguePercent": 100,
+     "WarmongerPercent": 100,
+     "SoundtrackSpace": 40,
+     "CityBombardEffectTag": "CITY_BOMBARD_LATE",
+     "AudioUnitVictoryScript": "AS2D_VICTORY_LATE",
+     "AudioUnitDefeatScript": "AS2D_LOSS_LATE"
+    }
+   ]
+  },
+  "IconTextureAtlases": {
+   "added": [
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_CivAtlantis_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_CivAtlantis_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_CivAtlantis_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_CivAtlantis_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_CivAtlantis_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_CivAtlantis_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_CivAtlantis_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ATLANTIS__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_CivAtlantis__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_QUEEN_KETO",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_LeaderQueen_Keto_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_QUEEN_KETO",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_LeaderQueen_Keto_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_QUEEN_KETO",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_LeaderQueen_Keto_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_QUEEN_KETO",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_LeaderQueen_Keto_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_QUEEN_KETO",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_LeaderQueen_Keto_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_QUEEN_KETO",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_LeaderQueen_Keto_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_QUEEN_KETO",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_LeaderQueen_Keto_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HYDRODYNAMICS",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_TechHydrodynamics_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HYDRODYNAMICS",
+     "IconSize": 214,
+     "Filename": "FC_AB12CD34_TechHydrodynamics_214.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HYDRODYNAMICS",
+     "IconSize": 256,
+     "Filename": "FC_AB12CD34_TechHydrodynamics_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HYDRODYNAMICS",
+     "IconSize": 45,
+     "Filename": "FC_AB12CD34_TechHydrodynamics_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HYDRODYNAMICS",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_TechHydrodynamics_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HYDRODYNAMICS",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_TechHydrodynamics_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Atlantean"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Children of the Sea"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Nereus"
+    },
+    {
+     "Text": "Poseidonis"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto, leader of Atlantis."
+    },
+    {
+     "Text": "Queen Keto, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "Stuff happens."
+    },
+    {
+     "Text": "Thera"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Atlantean"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Children of the Sea"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Nereus"
+    },
+    {
+     "Text": "Poseidonis"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto, leader of Atlantis."
+    },
+    {
+     "Text": "Queen Keto, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "Stuff happens."
+    },
+    {
+     "Text": "Thera"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Atlantean"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Children of the Sea"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Nereus"
+    },
+    {
+     "Text": "Poseidonis"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto, leader of Atlantis."
+    },
+    {
+     "Text": "Queen Keto, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "Stuff happens."
+    },
+    {
+     "Text": "Thera"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Atlantean"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Children of the Sea"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Nereus"
+    },
+    {
+     "Text": "Poseidonis"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto, leader of Atlantis."
+    },
+    {
+     "Text": "Queen Keto, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "Stuff happens."
+    },
+    {
+     "Text": "Thera"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Atlantean"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Children of the Sea"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Nereus"
+    },
+    {
+     "Text": "Poseidonis"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto, leader of Atlantis."
+    },
+    {
+     "Text": "Queen Keto, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "Stuff happens."
+    },
+    {
+     "Text": "Thera"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Atlantean"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Children of the Sea"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Nereus"
+    },
+    {
+     "Text": "Poseidonis"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto, leader of Atlantis."
+    },
+    {
+     "Text": "Queen Keto, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "Stuff happens."
+    },
+    {
+     "Text": "Thera"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Atlantean"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Children of the Sea"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Nereus"
+    },
+    {
+     "Text": "Poseidonis"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto, leader of Atlantis."
+    },
+    {
+     "Text": "Queen Keto, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "Stuff happens."
+    },
+    {
+     "Text": "Thera"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Atlantean"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Children of the Sea"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Nereus"
+    },
+    {
+     "Text": "Poseidonis"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto, leader of Atlantis."
+    },
+    {
+     "Text": "Queen Keto, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "Stuff happens."
+    },
+    {
+     "Text": "Thera"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Atlantean"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Children of the Sea"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Nereus"
+    },
+    {
+     "Text": "Poseidonis"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto, leader of Atlantis."
+    },
+    {
+     "Text": "Queen Keto, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "Stuff happens."
+    },
+    {
+     "Text": "Thera"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Atlantean"
+    },
+    {
+     "Text": "Atlantis Empire"
+    },
+    {
+     "Text": "Atlantis awaits its history."
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Atlantis"
+    },
+    {
+     "Text": "Children of the Sea"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "Grand Aquarium"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Hydrodynamics"
+    },
+    {
+     "Text": "Leader of Atlantis"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Mythic Era"
+    },
+    {
+     "Text": "Nereus"
+    },
+    {
+     "Text": "Poseidonis"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto"
+    },
+    {
+     "Text": "Queen Keto, leader of Atlantis."
+    },
+    {
+     "Text": "Queen Keto, the people of Atlantis look to you to guide them to glory."
+    },
+    {
+     "Text": "Stuff happens."
+    },
+    {
+     "Text": "Thera"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    },
+    {
+     "Text": "Wave Rider"
+    }
+   ]
+  },
+  "Leader_Flavors": {
+   "added": [
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Leader_MajorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_MinorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_Traits": {
+   "added": [
+    {
+     "LeaderType": "LEADER_QUEEN_KETO",
+     "TraitType": "TRAIT_CHILDREN_OF_THE_SEA"
+    }
+   ]
+  },
+  "Leaders": {
+   "added": [
+    {
+     "Type": "LEADER_QUEEN_KETO",
+     "Description": "«Queen Keto»",
+     "Civilopedia": "«Queen Keto, leader of Atlantis.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED= | NAME=Queen Keto | SUBTITLE=Leader of Atlantis | TEXT_1=Queen Keto, leader of Atlantis.»",
+     "ArtDefineTag": "Alexander_Scene.xml",
+     "VictoryCompetitiveness": 6,
+     "WonderCompetitiveness": 6,
+     "MinorCivCompetitiveness": 5,
+     "Boldness": 6,
+     "DiploBalance": 6,
+     "WarmongerHate": 6,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 5,
+     "DoFWillingness": 6,
+     "Loyalty": 6,
+     "Neediness": 5,
+     "Forgiveness": 5,
+     "Chattiness": 5,
+     "Meanness": 5,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_QUEEN_KETO"
+    }
+   ]
+  },
+  "PlayerColors": {
+   "added": [
+    {
+     "Type": "PLAYERCOLOR_ATLANTIS",
+     "PrimaryColor": "COLOR_PLAYER_ATLANTIS_ICON",
+     "SecondaryColor": "COLOR_PLAYER_ATLANTIS_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    }
+   ]
+  },
+  "Technologies": {
+   "added": [
+    {
+     "Type": "TECH_HYDRODYNAMICS",
+     "Description": "«Hydrodynamics»",
+     "Civilopedia": "«Hydrodynamics»",
+     "Help": "«Hydrodynamics»",
+     "AIWeight": 0,
+     "AITradeModifier": 0,
+     "Cost": 40,
+     "AdvancedStartCost": -1,
+     "Era": "ERA_ANCIENT",
+     "FeatureProductionModifier": 0,
+     "UnitFortificationModifier": 0,
+     "UnitBaseHealModifier": 0,
+     "WorkerSpeedModifier": 0,
+     "FirstFreeTechs": 0,
+     "EmbarkedMoveChange": 0,
+     "InternationalTradeRoutesChange": 0,
+     "InfluenceSpreadModifier": 0,
+     "ExtraVotesPerDiplomat": 0,
+     "EndsGame": 0,
+     "AllowsEmbarking": 0,
+     "AllowsDefensiveEmbarking": 0,
+     "EmbarkedAllWaterPassage": 0,
+     "AllowsBarbarianBoats": 0,
+     "Repeat": 0,
+     "Trade": 0,
+     "Disable": 0,
+     "GoodyTech": 0,
+     "ExtraWaterSeeFrom": 0,
+     "MapCentering": 0,
+     "MapVisible": 0,
+     "MapTrading": 0,
+     "TechTrading": 0,
+     "GoldTrading": 0,
+     "AllowEmbassyTradingAllowed": 0,
+     "OpenBordersTradingAllowed": 0,
+     "DefensivePactTradingAllowed": 0,
+     "ResearchAgreementTradingAllowed": 0,
+     "TradeAgreementTradingAllowed": 0,
+     "PermanentAllianceTradingAllowed": 0,
+     "BridgeBuilding": 0,
+     "WaterWork": 0,
+     "TriggersArchaeologicalSites": 0,
+     "AllowsWorldCongress": 0,
+     "GridX": 2,
+     "GridY": 5,
+     "Quote": "«Hydrodynamics»",
+     "PortraitIndex": 0,
+     "ScenarioTechButton": -1,
+     "IconAtlas": "ATLAS_TECH_HYDRODYNAMICS"
+    }
+   ]
+  },
+  "Technology_PrereqTechs": {
+   "added": [
+    {
+     "TechType": "TECH_HYDRODYNAMICS",
+     "PrereqTech": "TECH_SAILING"
+    }
+   ]
+  },
+  "Traits": {
+   "added": [
+    {
+     "Type": "TRAIT_CHILDREN_OF_THE_SEA",
+     "Description": "«Stuff happens.»",
+     "ShortDescription": "«Children of the Sea»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 0,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 20,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0
+    }
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_WAVE_RIDER",
+     "SelectionSound": "AS2D_SELECT_TRIREME",
+     "FirstSelectionSound": "AS2D_BIRTH_TRIREME"
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_WAVE_RIDER",
+     "UnitAIType": "UNITAI_ATTACK_SEA"
+    },
+    {
+     "UnitType": "UNIT_WAVE_RIDER",
+     "UnitAIType": "UNITAI_ESCORT_SEA"
+    },
+    {
+     "UnitType": "UNIT_WAVE_RIDER",
+     "UnitAIType": "UNITAI_EXPLORE_SEA"
+    },
+    {
+     "UnitType": "UNIT_WAVE_RIDER",
+     "UnitAIType": "UNITAI_RESERVE_SEA"
+    }
+   ]
+  },
+  "Unit_ClassUpgrades": {
+   "added": [
+    {
+     "UnitType": "UNIT_WAVE_RIDER",
+     "UnitClassType": "UNITCLASS_CARAVEL"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_WAVE_RIDER",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 6
+    },
+    {
+     "UnitType": "UNIT_WAVE_RIDER",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 2
+    }
+   ]
+  },
+  "Unit_FreePromotions": {
+   "added": [
+    {
+     "UnitType": "UNIT_WAVE_RIDER",
+     "PromotionType": "PROMOTION_OCEAN_IMPASSABLE"
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_WAVE_RIDER",
+     "Description": "«Wave Rider»",
+     "Civilopedia": "«Wave Rider»",
+     "Strategy": "«Wave Rider»",
+     "Help": "«Wave Rider»",
+     "Combat": 12,
+     "RangedCombat": 0,
+     "Cost": 45,
+     "FaithCost": 0,
+     "RequiresFaithPurchaseEnabled": 0,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 4,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_TRIREME",
+     "CombatClass": "UNITCOMBAT_NAVALMELEE",
+     "Domain": "DOMAIN_SEA",
+     "DefaultUnitAI": "UNITAI_ATTACK_SEA",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 1,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_SAILING",
+     "ObsoleteTech": "TECH_ASTRONOMY",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 30,
+     "MinAreaSize": 10,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 0,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_TRIREME",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "WOODEN_BOAT",
+     "UnitFlagIconOffset": 24,
+     "PortraitIndex": 24,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "baseline": "example-hazel-nuts",
+ "project": "Hazel Nuts",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_RESOURCE_HAZEL_NUTS": [
+   "Resources.Description@RESOURCE_HAZEL_NUTS"
+  ],
+  "TXT_KEY_RESOURCE_HAZEL_NUTS_HELP": [
+   "(under TXT_KEY_RESOURCE_HAZEL_NUTS)",
+   "Resources.Help@RESOURCE_HAZEL_NUTS"
+  ],
+  "TXT_KEY_RESOURCE_HAZEL_NUTS_PEDIA": [
+   "(under TXT_KEY_RESOURCE_HAZEL_NUTS)",
+   "Resources.Civilopedia@RESOURCE_HAZEL_NUTS"
+  ]
+ },
+ "tables": {
+  "Improvement_ResourceType_Yields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_CAMP",
+     "ResourceType": "RESOURCE_HAZEL_NUTS",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvement_ResourceTypes": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_CAMP",
+     "ResourceType": "RESOURCE_HAZEL_NUTS",
+     "ResourceMakesValid": 1,
+     "ResourceTrade": 1,
+     "DiscoveryRand": 0,
+     "QuantityRequirement": 0
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "Hazel Nuts"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "Hazel Nuts"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "Hazel Nuts"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "Hazel Nuts"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "Hazel Nuts"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "Hazel Nuts"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "Hazel Nuts"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "Hazel Nuts"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "Hazel Nuts"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "A prized forest delicacy."
+    },
+    {
+     "Text": "Hazel Nuts"
+    }
+   ]
+  },
+  "Resource_FeatureBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_HAZEL_NUTS",
+     "FeatureType": "FEATURE_FOREST"
+    },
+    {
+     "ResourceType": "RESOURCE_HAZEL_NUTS",
+     "FeatureType": "FEATURE_JUNGLE"
+    },
+    {
+     "ResourceType": "RESOURCE_HAZEL_NUTS",
+     "FeatureType": "FEATURE_MARSH"
+    }
+   ]
+  },
+  "Resource_FeatureTerrainBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_HAZEL_NUTS",
+     "TerrainType": "TERRAIN_GRASS"
+    },
+    {
+     "ResourceType": "RESOURCE_HAZEL_NUTS",
+     "TerrainType": "TERRAIN_PLAINS"
+    }
+   ]
+  },
+  "Resource_Flavors": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_HAZEL_NUTS",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Resource_YieldChanges": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_HAZEL_NUTS",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "ResourceType": "RESOURCE_HAZEL_NUTS",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Resources": {
+   "added": [
+    {
+     "Type": "RESOURCE_HAZEL_NUTS",
+     "Description": "«Hazel Nuts»",
+     "Civilopedia": "«A prized forest delicacy.»",
+     "Help": "«A prized forest delicacy.»",
+     "ResourceClassType": "RESOURCECLASS_LUXURY",
+     "ArtDefineTag": "ART_DEF_RESOURCE_TRUFFLES",
+     "TechCityTrade": "TECH_TRAPPING",
+     "Happiness": 4,
+     "WonderProductionMod": 0,
+     "StartingResourceQuantity": 0,
+     "AITradeModifier": 0,
+     "AIObjective": 0,
+     "PlacementOrder": 3,
+     "ConstAppearance": 50,
+     "MinAreaSize": 3,
+     "MinLatitude": 0,
+     "MaxLatitude": 90,
+     "RandApp1": 25,
+     "RandApp2": 25,
+     "RandApp3": 0,
+     "RandApp4": 0,
+     "Player": 67,
+     "TilesPer": 0,
+     "MinLandPercent": 0,
+     "Unique": 0,
+     "GroupRange": 3,
+     "GroupRand": 15,
+     "ResourceUsage": 2,
+     "PresentOnAllValidPlots": 0,
+     "Area": 0,
+     "Hills": 0,
+     "Flatlands": 1,
+     "NoRiverSide": 0,
+     "Normalize": 0,
+     "OnlyMinorCivs": 1,
+     "IconString": "[ICON_RES_TRUFFLES]",
+     "PortraitIndex": 6,
+     "IconAtlas": "EXPANSION_RESOURCE_ATLAS"
+    }
+   ]
+  }
+ }
+}

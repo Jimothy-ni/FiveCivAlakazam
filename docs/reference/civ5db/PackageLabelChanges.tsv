@@ -1,0 +1,20 @@
+# Every requiresPackage label the game's own files (PackageTypes.tsv) changed from what the catalogues said before (a
+# civilization's PackageID, else the icon atlas, Gods & Kings' shared content as either expansion's): TYPE, before, now.
+# Pinned by hand: tools/generate-civ5db.mjs fails on any other difference.
+# Checked: the four pantheons are only in Brave New World's CIV5Beliefs.xml (Gods & Kings' has none of them);
+# Ethiopia, its Mehal Sefari and Stele, Spain and its units, and the Statue of Zeus are defined again by Brave New
+# World or Gods & Kings; the Great Artist, Theatre and National Treasury are the base game's (only their icons moved).
+BELIEF_EARTH_MOTHER	Gods & Kings or Brave New World expansion	Brave New World expansion
+BELIEF_GOD_KING	Gods & Kings or Brave New World expansion	Brave New World expansion
+BELIEF_SUN_GOD	Gods & Kings or Brave New World expansion	Brave New World expansion
+BELIEF_TEARS_OF_GODS	Gods & Kings or Brave New World expansion	Brave New World expansion
+BUILDING_NATIONAL_TREASURY	Brave New World expansion	base game
+BUILDING_STATUE_ZEUS	Wonders of the Ancient World DLC	Brave New World expansion or Wonders of the Ancient World DLC
+BUILDING_STELE	Gods & Kings expansion	Gods & Kings or Brave New World expansion
+BUILDING_THEATRE	Brave New World expansion	base game
+CIVILIZATION_ETHIOPIA	Gods & Kings expansion	Gods & Kings or Brave New World expansion
+CIVILIZATION_SPAIN	Spain & Inca DLC	Gods & Kings expansion or Spain & Inca DLC
+UNIT_ARTIST	Brave New World expansion	base game
+UNIT_ETHIOPIAN_MEHAL_SEFARI	Gods & Kings expansion	Gods & Kings or Brave New World expansion
+UNIT_SPANISH_CONQUISTADOR	Spain & Inca DLC	Gods & Kings expansion or Spain & Inca DLC
+UNIT_SPANISH_TERCIO	Spain & Inca DLC	Gods & Kings expansion or Spain & Inca DLC

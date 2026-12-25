@@ -1,0 +1,73 @@
+{
+ "baseline": "golden-tweak-only",
+ "project": "Rebalance Pack",
+ "errors": [],
+ "textKeys": {},
+ "tables": {
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_BANK",
+     "ResourceType": "RESOURCE_IRON",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_BANK",
+     "ResourceType": "RESOURCE_WHEAT",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_SpecialistYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_BANK",
+     "SpecialistType": "SPECIALIST_MERCHANT",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 3
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 3
+    }
+   ]
+  },
+  "Buildings": {
+   "changed": [
+    {
+     "key": {
+      "Type": "BUILDING_LIBRARY"
+     },
+     "columns": {
+      "Cost": [
+       75,
+       60
+      ]
+     }
+    }
+   ]
+  },
+  "Units": {
+   "changed": [
+    {
+     "key": {
+      "Type": "UNIT_WARRIOR"
+     },
+     "columns": {
+      "Combat": [
+       8,
+       9
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

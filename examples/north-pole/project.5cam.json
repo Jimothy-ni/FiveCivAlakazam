@@ -1,0 +1,2126 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "The North Pole",
+    "teaser": "Lead the North Pole as Santa Claus, with a reindeer sleigh, a toy workshop and coal for the naughty.",
+    "description": "Adds the North Pole, a new civilization led by Santa Claus, for a game at Christmas. He starts near Tundra when the map allows it.[NEWLINE][NEWLINE]Naughty or Nice (unique ability): Influence with City-States degrades 25% slower and recovers from below zero 50% faster than normal, and your units may enter their territory freely. Coal resources, which appear later in the game, provide double quantity: somebody has to be on the naughty list.[NEWLINE][NEWLINE]Reindeer Sleigh (replaces the Knight): flies over Mountains, ignores terrain costs, +1 Sight, and does not require Horses. It takes 50 damage if it ends its turn on a Mountain. Until you research Optics it flies over Coast too; after that it embarks like other land units. The Cavalry it is upgraded to needs Horses and does not fly, so bring the sleigh down to land before you upgrade it. On the map it uses the Knight's model.[NEWLINE][NEWLINE]Toy Workshop (replaces the Workshop): +1 Happiness, and +1 Production from each worked Tundra and Snow tile, on top of what a Workshop gives.[NEWLINE][NEWLINE]Goes well with the Candy Canes mod, whose canes lie in the cold land where Santa starts, but does not need it. To play, turn it on in the game's Mods menu and start a new game from there. Made for fun and not tried in a game yet, so something in it may not work. Requires Brave New World. Santa's screen is a still picture and he does not speak aloud; the music is the game's own.[NEWLINE][NEWLINE]Its text in the game is in English, French, German, Spanish, Italian, Polish, Russian, Japanese, Korean and Traditional Chinese. Only the Mods list, the words painted on the map at game setup and on the loading picture, and the names on Santa's list stay in English. No native speaker has read the translations.[NEWLINE][NEWLINE]Made with FiveCivAlakazam. You do not need it to play.",
+    "authors": "Jimothy-ni",
+    "version": 1,
+    "guid": "27C83F55-49D1-4DB9-AFC0-E4A3945C0F39",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "XMAS",
+    "frozenTypePrefix": "XMAS"
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "civilization",
+      "row": {
+        "new": null
+      },
+      "name": "The North Pole",
+      "columns": {
+        "ArtStyleType": "ARTSTYLE_EUROPEAN",
+        "ArtStyleSuffix": "_EURO",
+        "ArtStylePrefix": "EUROPEAN",
+        "SoundtrackTag": "ENGLAND"
+      },
+      "texts": {
+        "Description": "North Pole",
+        "Adjective": "North Polar",
+        "DawnOfManQuote": "Season's greetings to you, Santa Claus, keeper of the list and friend of children everywhere. For as long as tales of winter have been told, your people have kept their forges and workbenches busy at the top of the world, where the sun sets in autumn and does not return until spring. On drifting ice they raised a workshop, they tamed the reindeer and taught them to fly, and in a single night each year they have carried gifts to every roof on Earth.[NEWLINE][NEWLINE]But the world grows wide, good Santa, and your list grows longer. New nations rise beyond the ice, some of them kind, and some of them not kind at all. Your people look to you now to harness the reindeer once more, and to see that no chimney in the world is forgotten. Will you reward the good and be patient with the wicked? Can you build a civilization whose workshop never goes dark, one that will stand the test of time?",
+        "Civilopedia": "The North Pole is the northernmost point on Earth, the place where the planet's axis of rotation meets its surface. There is no land there. The Pole lies in the Arctic Ocean, where drifting sea ice covers water more than four kilometers deep, and the sun rises and sets only once each year.[NEWLINE][NEWLINE]For centuries explorers tried to reach it by ship, by sled and by balloon. In 1893 Fridtjof Nansen let his ship Fram freeze into the ice and drift with it. When he saw that the drift would not carry her to the Pole, he left her and went on over the ice with one companion, and in 1895 he came closer than anyone before him. Frederick Cook and Robert Peary each claimed to have stood at the Pole, in 1908 and 1909, and both claims are still disputed. The first to see it beyond doubt were Roald Amundsen, Umberto Nobile and their crew, who flew over it in the airship Norge in May 1926. None of them reported a workshop."
+      },
+      "assets": {
+        "icon": "np-icon",
+        "alphaIcon": "np-symbol",
+        "dawnOfMan": "np-dawn",
+        "map": "np-map"
+      },
+      "ext": {
+        "leader": {
+          "name": "Santa Claus",
+          "columns": {
+            "VictoryCompetitiveness": 4,
+            "WonderCompetitiveness": 5,
+            "MinorCivCompetitiveness": 8,
+            "Boldness": 3,
+            "DiploBalance": 6,
+            "WarmongerHate": 7,
+            "DenounceWillingness": 8,
+            "DoFWillingness": 8,
+            "Loyalty": 8,
+            "Neediness": 4,
+            "Forgiveness": 4,
+            "Chattiness": 7,
+            "Meanness": 4
+          },
+          "texts": {
+            "Lived": "c. 270 AD - present",
+            "Civilopedia": "Santa Claus is known in much of the world as the man who brings presents to children at Christmas. He has a long history. Saint Nicholas was a bishop of Myra, in what is now Turkey, in the fourth century. Stories of his secret gifts, and of the children he saved, made him their patron, and his feast in December became a day for giving. Dutch families kept it as Sinterklaas, and in the United States that name became Santa Claus.[NEWLINE][NEWLINE]The poem \"A Visit from St. Nicholas,\" first printed in a newspaper in Troy, New York, on December 23, 1823, gave his sleigh a team of eight reindeer. In the decades that followed, the cartoonist Thomas Nast drew him for Harper's Weekly, and a picture of December 1866 gave his address: Santa Claussville, N.P., for North Pole. He has worked from there ever since."
+          },
+          "assets": {
+            "icon": "santa-icon",
+            "scene": "santa-scene"
+          },
+          "dbName": "SANTA_CLAUS"
+        },
+        "ability": {
+          "name": "Naughty or Nice",
+          "columns": {
+            "CityStateFriendshipModifier": 50
+          },
+          "texts": {
+            "Description": "[ICON_INFLUENCE] Influence with City-States degrades 25% slower, and recovers from below zero 50% faster. Units may enter City-State territory freely. [ICON_RES_COAL] Coal resources provide double quantity."
+          },
+          "assets": {},
+          "dbName": "NAUGHTY_OR_NICE"
+        },
+        "primaryColor": {
+          "r": 165,
+          "g": 13,
+          "b": 24
+        },
+        "secondaryColor": {
+          "r": 170,
+          "g": 214,
+          "b": 240
+        },
+        "borrowArtFromCiv": "CIVILIZATION_RUSSIA",
+        "borrowSceneFromLeader": "",
+        "leaderMusic": "LEADER_CASIMIR"
+      },
+      "lists": {
+        "Civilization_CityNames": {
+          "added": [
+            {
+              "CityName": "North Pole"
+            },
+            {
+              "CityName": "Santa Claussville"
+            },
+            {
+              "CityName": "Rovaniemi"
+            },
+            {
+              "CityName": "Korvatunturi"
+            },
+            {
+              "CityName": "Drøbak"
+            },
+            {
+              "CityName": "Tinselton"
+            },
+            {
+              "CityName": "Christkindl"
+            },
+            {
+              "CityName": "Mistletoe"
+            },
+            {
+              "CityName": "Seiffen"
+            },
+            {
+              "CityName": "Gingerbread Hollow"
+            },
+            {
+              "CityName": "Himmelpfort"
+            },
+            {
+              "CityName": "Frostfell"
+            },
+            {
+              "CityName": "Savukoski"
+            },
+            {
+              "CityName": "Nutcracker Bay"
+            },
+            {
+              "CityName": "Kautokeino"
+            },
+            {
+              "CityName": "Yulefjord"
+            },
+            {
+              "CityName": "Veliky Ustyug"
+            },
+            {
+              "CityName": "Snowdrift"
+            },
+            {
+              "CityName": "Dimmuborgir"
+            },
+            {
+              "CityName": "Sugarplum"
+            },
+            {
+              "CityName": "Uummannaq"
+            },
+            {
+              "CityName": "Holly Hill"
+            },
+            {
+              "CityName": "Lauscha"
+            },
+            {
+              "CityName": "Toboggan"
+            },
+            {
+              "CityName": "Longyearbyen"
+            },
+            {
+              "CityName": "Chestnut Hearth"
+            }
+          ]
+        },
+        "Civilization_SpyNames": {
+          "added": [
+            {
+              "SpyName": "Window-Spy"
+            },
+            {
+              "SpyName": "Door-Sniffer"
+            },
+            {
+              "SpyName": "Candle-Stealer"
+            },
+            {
+              "SpyName": "Spoon-Licker"
+            },
+            {
+              "SpyName": "Door-Slammer"
+            },
+            {
+              "SpyName": "Sausage-Thief"
+            },
+            {
+              "SpyName": "Pot-Scraper"
+            },
+            {
+              "SpyName": "Bowl-Licker"
+            },
+            {
+              "SpyName": "Meat-Hook"
+            },
+            {
+              "SpyName": "Stubby"
+            }
+          ]
+        },
+        "Civilization_Start_Region_Priority": {
+          "added": [
+            {
+              "RegionType": "REGION_TUNDRA"
+            }
+          ]
+        },
+        "Civilization_Religions": {
+          "added": [
+            {
+              "ReligionType": "RELIGION_CHRISTIANITY"
+            }
+          ]
+        },
+        "Trait_ResourceQuantityModifiers": {
+          "added": [
+            {
+              "ResourceType": "RESOURCE_COAL",
+              "ResourceQuantityModifier": 100
+            }
+          ]
+        },
+        "Leader_Flavors": {
+          "added": [
+            {
+              "FlavorType": "FLAVOR_OFFENSE",
+              "Flavor": 4
+            },
+            {
+              "FlavorType": "FLAVOR_DEFENSE",
+              "Flavor": 7
+            },
+            {
+              "FlavorType": "FLAVOR_CITY_DEFENSE",
+              "Flavor": 7
+            },
+            {
+              "FlavorType": "FLAVOR_MILITARY_TRAINING",
+              "Flavor": 4
+            },
+            {
+              "FlavorType": "FLAVOR_RECON",
+              "Flavor": 7
+            },
+            {
+              "FlavorType": "FLAVOR_RANGED",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_MOBILE",
+              "Flavor": 7
+            },
+            {
+              "FlavorType": "FLAVOR_NAVAL",
+              "Flavor": 4
+            },
+            {
+              "FlavorType": "FLAVOR_NAVAL_RECON",
+              "Flavor": 4
+            },
+            {
+              "FlavorType": "FLAVOR_NAVAL_GROWTH",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_AIR",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_EXPANSION",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_GROWTH",
+              "Flavor": 6
+            },
+            {
+              "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+              "Flavor": 6
+            },
+            {
+              "FlavorType": "FLAVOR_INFRASTRUCTURE",
+              "Flavor": 6
+            },
+            {
+              "FlavorType": "FLAVOR_PRODUCTION",
+              "Flavor": 7
+            },
+            {
+              "FlavorType": "FLAVOR_GOLD",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_SCIENCE",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_CULTURE",
+              "Flavor": 7
+            },
+            {
+              "FlavorType": "FLAVOR_HAPPINESS",
+              "Flavor": 7
+            },
+            {
+              "FlavorType": "FLAVOR_GREAT_PEOPLE",
+              "Flavor": 6
+            },
+            {
+              "FlavorType": "FLAVOR_WONDER",
+              "Flavor": 6
+            },
+            {
+              "FlavorType": "FLAVOR_RELIGION",
+              "Flavor": 6
+            },
+            {
+              "FlavorType": "FLAVOR_DIPLOMACY",
+              "Flavor": 9
+            },
+            {
+              "FlavorType": "FLAVOR_SPACESHIP",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_WATER_CONNECTION",
+              "Flavor": 4
+            },
+            {
+              "FlavorType": "FLAVOR_NUKE",
+              "Flavor": 3
+            },
+            {
+              "FlavorType": "FLAVOR_USE_NUKE",
+              "Flavor": 4
+            },
+            {
+              "FlavorType": "FLAVOR_ESPIONAGE",
+              "Flavor": 7
+            },
+            {
+              "FlavorType": "FLAVOR_ANTIAIR",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_AIR_CARRIER",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_ARCHAEOLOGY",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+              "Flavor": 5
+            },
+            {
+              "FlavorType": "FLAVOR_AIRLIFT",
+              "Flavor": 5
+            }
+          ]
+        },
+        "Leader_MajorCivApproachBiases": {
+          "added": [
+            {
+              "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+              "Bias": 2
+            },
+            {
+              "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+              "Bias": 4
+            },
+            {
+              "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+              "Bias": 3
+            },
+            {
+              "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+              "Bias": 4
+            },
+            {
+              "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+              "Bias": 4
+            },
+            {
+              "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+              "Bias": 8
+            },
+            {
+              "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+              "Bias": 5
+            }
+          ]
+        },
+        "Leader_MinorCivApproachBiases": {
+          "added": [
+            {
+              "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+              "Bias": 3
+            },
+            {
+              "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+              "Bias": 8
+            },
+            {
+              "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+              "Bias": 8
+            },
+            {
+              "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+              "Bias": 3
+            },
+            {
+              "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+              "Bias": 3
+            }
+          ]
+        },
+        "Diplomacy_Responses": {
+          "added": [
+            {
+              "ResponseType": "RESPONSE_FIRST_GREETING",
+              "Response": "Ho, ho, ho! Come in, come in, and stamp the snow from your boots. I am called Santa Claus, and this is the North Pole. No need to tell me your name. I have it written down."
+            },
+            {
+              "ResponseType": "RESPONSE_DEFEATED",
+              "Response": "So the workshop goes dark. You need not have broken down the door. It was never locked."
+            },
+            {
+              "ResponseType": "RESPONSE_GREETING_POLITE_HELLO",
+              "Response": "Ah, there you are! The cocoa is still hot."
+            },
+            {
+              "ResponseType": "RESPONSE_GREETING_NEUTRAL_HELLO",
+              "Response": "Good day to you. Mind the reindeer. They have only just been fed."
+            },
+            {
+              "ResponseType": "RESPONSE_GREETING_HOSTILE_HELLO",
+              "Response": "You again. Your page of my list is full, and I have had to start a second."
+            },
+            {
+              "ResponseType": "RESPONSE_HOSTILE_AGGRESSIVE_MILITARY_WARNING",
+              "Response": "I see your soldiers at my border. I see everyone, you know. Send them home before somebody is hurt."
+            },
+            {
+              "ResponseType": "RESPONSE_EXPANSION_WARNING",
+              "Response": "The North looks empty to strangers, but it is not. I would ask you to build your towns farther from mine."
+            },
+            {
+              "ResponseType": "RESPONSE_REQUEST",
+              "Response": "For once I am the one asking. Could you spare this, for Christmas?"
+            },
+            {
+              "ResponseType": "RESPONSE_LUXURY_TRADE",
+              "Response": "The workshop has been busy, and the sleigh will only carry so much. Take something of ours, and let me have something of yours."
+            },
+            {
+              "ResponseType": "RESPONSE_OPEN_BORDERS_EXCHANGE",
+              "Response": "I cross most borders once a year as it is. Shall we make it official, for both of us?"
+            }
+          ]
+        }
+      },
+      "translations": [
+        {
+          "key": "TXT_KEY_CIVILIZATION_{ITEM}_SHORT_DESC",
+          "of": "The North Pole",
+          "words": {
+            "fr_FR": "Pôle Nord",
+            "de_DE": "Nordpolreich",
+            "es_ES": "Polo Norte",
+            "it_IT": "Polo Nord|del Polo Nord|al Polo Nord|il Polo Nord|dal Polo Nord",
+            "pl_PL": "Biegun Północny|Bieguna Północnego|Biegunowi Północnemu|Biegun Północny|Biegunem Północnym|Biegunie Północnym",
+            "ru_RU": "Северный полюс|Северного полюса|Северному полюсу|Северный полюс|Северным полюсом|Северном полюсе",
+            "ja_JP": "北極",
+            "ko_KR": "북극",
+            "zh_Hant_HK": "北極"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "neuter",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "de_DE": "vowel"
+          }
+        },
+        {
+          "key": "TXT_KEY_CIVILIZATION_{ITEM}_DESC",
+          "of": "North Pole",
+          "words": {
+            "fr_FR": "Pôle Nord",
+            "de_DE": "Nordpolreich",
+            "es_ES": "Polo Norte",
+            "it_IT": "Polo Nord",
+            "pl_PL": "Biegun Północny|Bieguna Północnego|Biegunowi Północnemu|Biegun Północny|Biegunem Północnym|Biegunie Północnym",
+            "ru_RU": "Северный полюс|Северного полюса|Северному полюсу|Северный полюс|Северным полюсом|Северном полюсе",
+            "ja_JP": "北極",
+            "ko_KR": "북극",
+            "zh_Hant_HK": "北極"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "neuter",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "de_DE": "vowel"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_0",
+          "of": "North Pole",
+          "words": {
+            "fr_FR": "Pôle Nord",
+            "de_DE": "Nordpolreich",
+            "es_ES": "Polo Norte",
+            "it_IT": "Polo Nord",
+            "pl_PL": "Biegun Północny|Bieguna Północnego|Biegunowi Północnemu|Biegun Północny|Biegunem Północnym|Biegunie Północnym",
+            "ru_RU": "Северный полюс|Северного полюса|Северному полюсу|Северный полюс|Северным полюсом|Северном полюсе",
+            "ja_JP": "北極",
+            "ko_KR": "북극",
+            "zh_Hant_HK": "北極"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "neuter",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "de_DE": "vowel"
+          }
+        },
+        {
+          "key": "TXT_KEY_CIVILIZATION_{ITEM}_ADJECTIVE",
+          "of": "North Polar",
+          "words": {
+            "fr_FR": "polaire|polaire|polaires|polaires",
+            "de_DE": "nordpolar|nordpolaren|nordpolare|nordpolarer|nordpolares",
+            "es_ES": "polar|polar|polares|polares",
+            "it_IT": "polare|polare|polari|polari",
+            "pl_PL": "Mikołajski|Mikołajska|Mikołajscy|Mikołajskie|mikołajski|mikołajska|mikołajscy|mikołajskie",
+            "ru_RU": "Полярн.",
+            "ja_JP": "北極の",
+            "ko_KR": "북극",
+            "zh_Hant_HK": "北極"
+          }
+        },
+        {
+          "key": "TXT_KEY_CIV5_5CAM_{ITEM}_HEADING_1",
+          "of": "History",
+          "words": {
+            "fr_FR": "Histoire",
+            "de_DE": "Geschichte",
+            "es_ES": "Historia",
+            "it_IT": "Storia",
+            "pl_PL": "Historia",
+            "ru_RU": "История",
+            "ja_JP": "歴史",
+            "ko_KR": "역사",
+            "zh_Hant_HK": "歷史"
+          }
+        },
+        {
+          "key": "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_{LEADER}_HEADING_1",
+          "of": "History",
+          "words": {
+            "fr_FR": "Histoire",
+            "de_DE": "Geschichte",
+            "es_ES": "Historia",
+            "it_IT": "Storia",
+            "pl_PL": "Historia",
+            "ru_RU": "История",
+            "ja_JP": "歴史",
+            "ko_KR": "역사",
+            "zh_Hant_HK": "歷史"
+          }
+        },
+        {
+          "key": "TXT_KEY_CIV5_5CAM_{ITEM}_TEXT_1",
+          "of": "The North Pole is the northernmost point on Earth, the place where the planet's axis of rotation meets its surface. There is no land there. The Pole lies in the Arctic Ocean, where drifting sea ice covers water more than four kilometers deep, and the sun rises and sets only once each year.\n\nFor centuries explorers tried to reach it by ship, by sled and by balloon. In 1893 Fridtjof Nansen let his ship Fram freeze into the ice and drift with it. When he saw that the drift would not carry her to the Pole, he left her and went on over the ice with one companion, and in 1895 he came closer than anyone before him. Frederick Cook and Robert Peary each claimed to have stood at the Pole, in 1908 and 1909, and both claims are still disputed. The first to see it beyond doubt were Roald Amundsen, Umberto Nobile and their crew, who flew over it in the airship Norge in May 1926. None of them reported a workshop.",
+          "words": {
+            "fr_FR": "Le pôle Nord est le point le plus septentrional de la Terre, l'endroit où l'axe de rotation de la planète rencontre sa surface. On n'y trouve pas de terre ferme. Le pôle se situe dans l'océan Arctique, où la banquise dérive au-dessus de plus de quatre kilomètres d'eau, et le soleil ne s'y lève et ne s'y couche qu'une fois par an.[NEWLINE][NEWLINE]Pendant des siècles, des explorateurs tentèrent de l'atteindre en bateau, en traîneau ou en ballon. En 1893, Fridtjof Nansen laissa la glace emprisonner son navire, le Fram, et dériva avec elle. Voyant que la dérive ne le porterait pas jusqu'au pôle, il quitta le navire et poursuivit sur la glace avec un seul compagnon ; en 1895, il s'approcha du pôle plus que quiconque avant lui. Frederick Cook et Robert Peary affirmèrent l'un et l'autre avoir atteint le pôle, en 1908 et en 1909, et leurs récits sont encore contestés aujourd'hui. Les premiers à l'avoir vu sans aucun doute possible furent Roald Amundsen, Umberto Nobile et leur équipage, qui le survolèrent à bord du dirigeable Norge en mai 1926. Aucun d'eux ne signala d'atelier.",
+            "de_DE": "Der Nordpol ist der nördlichste Punkt der Erde, die Stelle, an der die Drehachse des Planeten auf seine Oberfläche trifft. Land gibt es dort nicht. Der Pol liegt im Arktischen Ozean, wo Treibeis über mehr als vier Kilometer tiefem Wasser liegt, und die Sonne geht dort nur einmal im Jahr auf und einmal unter.[NEWLINE][NEWLINE]Jahrhundertelang versuchten Entdecker, ihn mit Schiffen, Schlitten und Ballons zu erreichen. Im Jahr 1893 ließ Fridtjof Nansen sein Schiff Fram im Eis festfrieren und mit ihm treiben. Als er sah, dass die Drift das Schiff nicht bis zum Pol tragen würde, verließ er es, zog mit nur einem Gefährten über das Eis weiter und kam dem Pol 1895 näher als jeder vor ihm. Frederick Cook und Robert Peary behaupteten beide, am Pol gestanden zu haben, 1908 und 1909, und beide Behauptungen sind bis heute umstritten. Die Ersten, die ihn zweifelsfrei sahen, waren Roald Amundsen, Umberto Nobile und ihre Mannschaft, die ihn im Mai 1926 mit dem Luftschiff Norge überflogen. Von einer Werkstatt hat keiner von ihnen berichtet.",
+            "es_ES": "El Polo Norte es el punto más septentrional de la Tierra, el lugar donde el eje de rotación del planeta corta su superficie. Allí no hay tierra firme. El Polo está en el océano Ártico, donde el hielo a la deriva cubre un mar de más de cuatro kilómetros de profundidad, y el sol sale y se pone una sola vez al año.[NEWLINE][NEWLINE]Durante siglos, los exploradores intentaron alcanzarlo en barco, en trineo y en globo. En 1893, Fridtjof Nansen dejó que su barco, el Fram, quedara atrapado en el hielo y derivara con él. Al ver que la deriva no lo llevaría hasta el Polo, abandonó el barco, siguió por el hielo con un solo compañero y en 1895 se acercó al Polo más que nadie hasta entonces. Frederick Cook y Robert Peary afirmaron haber pisado el Polo, en 1908 y en 1909, y ambas afirmaciones siguen en disputa. Los primeros en verlo sin lugar a dudas fueron Roald Amundsen, Umberto Nobile y su tripulación, que lo sobrevolaron en el dirigible Norge en mayo de 1926. Ninguno de ellos mencionó ningún taller.",
+            "it_IT": "Il Polo Nord è il punto più settentrionale della Terra, quello in cui l'asse di rotazione del pianeta ne incontra la superficie. Lì non c'è terraferma. Il Polo si trova nel Mar Glaciale Artico, dove i ghiacci alla deriva coprono un mare profondo più di quattro chilometri, e il sole sorge e tramonta una sola volta all'anno.[NEWLINE][NEWLINE]Per secoli gli esploratori cercarono di raggiungerlo in nave, in slitta e in pallone. Nel 1893 Fridtjof Nansen lasciò che la sua nave, la Fram, restasse imprigionata nel ghiaccio e andasse alla deriva con esso. Quando capì che la deriva non l'avrebbe portata fino al Polo, abbandonò la nave, proseguì sul ghiaccio con un solo compagno e nel 1895 arrivò più vicino al Polo di chiunque altro prima di lui. Frederick Cook e Robert Peary dichiararono entrambi di essere giunti al Polo, nel 1908 e nel 1909, ed entrambe le affermazioni sono tuttora contestate. I primi a vederlo senza alcun dubbio furono Roald Amundsen, Umberto Nobile e il loro equipaggio, che lo sorvolarono con il dirigibile Norge nel maggio 1926. Nessuno di loro riferì di aver visto una bottega.",
+            "pl_PL": "Biegun północny to najdalej na północ wysunięty punkt Ziemi, miejsce, w którym oś obrotu planety przecina jej powierzchnię. Nie ma tam lądu. Biegun leży na Oceanie Arktycznym, gdzie dryfujący lód pokrywa wodę o głębokości ponad czterech kilometrów, a słońce wschodzi i zachodzi tylko raz w roku.[NEWLINE][NEWLINE]Przez stulecia odkrywcy próbowali dotrzeć do niego statkami, saniami i balonami. W 1893 roku Fridtjof Nansen pozwolił, by jego statek „Fram” wmarzł w lód i dryfował razem z nim. Gdy zrozumiał, że dryf nie zaniesie go na biegun, opuścił statek, ruszył dalej po lodzie z jednym towarzyszem i w 1895 roku znalazł się bliżej bieguna niż ktokolwiek przed nim. Frederick Cook i Robert Peary twierdzili, że stanęli na biegunie, pierwszy w 1908, a drugi w 1909 roku, ale oba te twierdzenia do dziś budzą spory. Pierwszymi, którzy bez wątpienia go zobaczyli, byli Roald Amundsen, Umberto Nobile i ich załoga, gdy przelecieli nad nim sterowcem „Norge” w maju 1926 roku. Nikt z nich nie wspominał o warsztacie.",
+            "ru_RU": "Северный полюс - самая северная точка Земли, место, где ось вращения планеты пересекает ее поверхность. Суши там нет. Полюс находится в Северном Ледовитом океане, где дрейфующие льды покрывают воду глубиной более четырех километров, а солнце восходит и заходит лишь раз в год.[NEWLINE][NEWLINE]Веками исследователи пытались добраться до него на кораблях, на санях и на воздушных шарах. В 1893 году Фритьоф Нансен дал своему кораблю \"Фрам\" вмерзнуть в лед и дрейфовать вместе с ним. Увидев, что дрейф не донесет его до полюса, Нансен покинул корабль, двинулся дальше по льду с одним спутником и в 1895 году подошел к полюсу ближе, чем кто-либо до него. Фредерик Кук и Роберт Пири утверждали, что побывали на полюсе, один в 1908 году, другой в 1909-м, и оба утверждения оспариваются до сих пор. Первыми, кто вне всяких сомнений увидел полюс, были Руаль Амундсен, Умберто Нобиле и их экипаж: в мае 1926 года они пролетели над ним на дирижабле \"Норвегия\". Ни о какой мастерской никто из них не сообщал.",
+            "ja_JP": "北極点は地球の最北端であり、地球の自転軸が地表と交わる場所である。そこに陸地はない。極点があるのは北極海の上で、漂う海氷の下には深さ4キロメートルを超える海が広がり、太陽は年に一度昇り、一度沈むだけである。[NEWLINE][NEWLINE]何世紀にもわたり、探検家たちは船で、ソリで、気球で極点を目指した。1893年、フリチョフ・ナンセンは自らの船フラム号をあえて氷に閉じ込めさせ、氷とともに漂流した。だが漂流だけでは船が極点に届かないと悟ると、彼は船を離れ、ただ1人の仲間とともに氷の上を進んだ。そして1895年、それまでの誰よりも極点に近づいた。フレデリック・クックは1908年に、ロバート・ピアリーは1909年に極点に立ったと主張したが、どちらの主張も今なお疑問視されている。疑いなく最初に極点を目にしたのは、1926年5月に飛行船ノルゲ号でその上空を飛んだロアール・アムンセン、ウンベルト・ノビレと乗組員たちである。工房を見たと報告した者は、1人もいない。",
+            "ko_KR": "북극점은 지구의 최북단으로, 지구의 자전축이 지표면과 만나는 곳이다. 그곳에는 육지가 없다. 북극점은 북극해에 있으며, 떠다니는 해빙 아래로 깊이 4킬로미터가 넘는 바다가 펼쳐지고 해는 일 년에 단 한 번 뜨고 진다.[NEWLINE][NEWLINE]수 세기 동안 탐험가들은 배와 썰매와 기구를 타고 그곳에 닿으려 했다. 1893년 프리드쇼프 난센은 자신의 배 프람호를 얼음에 갇히게 한 뒤 얼음과 함께 표류했다. 표류만으로는 배가 북극점에 닿지 못하리라는 것을 알게 되자 그는 배를 떠나 동료 한 명과 함께 얼음 위로 나아갔고, 1895년에 이전의 그 누구보다 북극점에 가까이 다가갔다. 프레더릭 쿡은 1908년에, 로버트 피어리는 1909년에 북극점에 섰다고 주장했으나 두 주장 모두 지금까지 논란이 되고 있다. 의심의 여지 없이 북극점을 처음 본 사람은 1926년 5월 비행선 노르게호를 타고 그 위를 지나간 로알 아문센과 움베르토 노빌레, 그리고 승무원들이었다. 작업장을 보았다고 보고한 사람은 아무도 없었다.",
+            "zh_Hant_HK": "北極點是地球的最北端，也就是地球自轉軸與地表相交之處。那裡沒有陸地。北極點位於北冰洋，漂浮的海冰之下是深達四公里以上的海水，太陽每年只升起一次，也只落下一次。[NEWLINE][NEWLINE]數百年來，探險家試圖乘船、駕雪橇或搭氣球到達那裡。1893年，弗里喬夫·南森讓自己的船「前進號」凍結在冰中，隨冰漂流。眼見漂流無法把船帶到北極點，他便離開船隻，只與一名同伴在冰上繼續前進，並於1895年到達比前人都更接近北極點的地方。弗雷德里克·庫克和羅伯特·皮里分別聲稱自己在1908年和1909年站上了北極點，但兩人的說法至今仍有爭議。最早確實看見北極點的，是羅爾德·阿蒙森、翁貝托·諾比萊和他們的機組人員，他們在1926年5月乘坐飛艇「挪威號」飛越其上空。他們之中沒有人提到過工作坊。"
+          }
+        },
+        {
+          "key": "TXT_KEY_CIVILIZATION_{ITEM}_DOM",
+          "of": "Season's greetings to you, Santa Claus, keeper of the list and friend of children everywhere. For as long as tales of winter have been told, your people have kept their forges and workbenches busy at the top of the world, where the sun sets in autumn and does not return until spring. On drifting ice they raised a workshop, they tamed the reindeer and taught them to fly, and in a single night each year they have carried gifts to every roof on Earth.\n\nBut the world grows wide, good Santa, and your list grows longer. New nations rise beyond the ice, some of them kind, and some of them not kind at all. Your people look to you now to harness the reindeer once more, and to see that no chimney in the world is forgotten. Will you reward the good and be patient with the wicked? Can you build a civilization whose workshop never goes dark, one that will stand the test of time?",
+          "words": {
+            "fr_FR": "Joyeuses fêtes à vous, Père Noël, gardien de la liste et ami des enfants du monde entier. D'aussi loin que remontent les contes d'hiver, votre peuple n'a jamais laissé s'éteindre ses forges ni se vider ses établis au sommet du monde, là où le soleil se couche en automne pour ne revenir qu'au printemps. Sur la glace à la dérive, il a bâti un atelier ; il a apprivoisé les rennes et leur a appris à voler ; et chaque année, en une seule nuit, il a déposé des cadeaux sur tous les toits de la Terre.[NEWLINE][NEWLINE]Mais le monde s'étend, bon Père Noël, et votre liste s'allonge. De nouvelles nations s'élèvent par-delà les glaces, certaines bienveillantes, d'autres pas du tout. Votre peuple compte sur vous pour atteler les rennes une fois encore et veiller à ce qu'aucune cheminée du monde ne soit oubliée. Récompenserez-vous les bons et serez-vous patient avec les méchants ? Bâtirez-vous, autour d'un atelier qui ne s'éteint jamais, une civilisation capable de résister au passage du temps ?",
+            "de_DE": "Frohe Festtage Euch, Weihnachtsmann, Hüter der Liste und Freund aller Kinder. Solange man sich vom Winter erzählt, ruhen die Schmieden und Werkbänke Eures Volkes nicht, hoch oben am Scheitel der Welt, wo die Sonne im Herbst untergeht und erst im Frühling wiederkehrt. Auf treibendem Eis errichtete es eine Werkstatt, zähmte die Rentiere und lehrte sie das Fliegen, und Jahr für Jahr trägt es in einer einzigen Nacht Geschenke auf jedes Dach der Erde.[NEWLINE][NEWLINE]Doch die Welt wird größer, guter Weihnachtsmann, und Eure Liste wird länger. Jenseits des Eises erheben sich neue Nationen, manche gütig, manche ganz und gar nicht. Euer Volk blickt nun auf Euch, damit Ihr die Rentiere noch einmal anspannt und keinen Schornstein der Welt vergesst. Werdet Ihr die Guten belohnen und mit den Bösen Geduld haben? Könnt Ihr eine Zivilisation errichten, in deren Werkstatt das Licht nie erlischt, eine Zivilisation, die die Zeit überdauern wird?",
+            "es_ES": "Felices fiestas, Papá Noel, guardián de la lista y amigo de los niños del mundo entero. Desde que se cuentan historias de invierno, vuestro pueblo ha mantenido encendidas sus forjas y ocupados sus bancos de trabajo en la cima del mundo, donde el sol se pone en otoño y no regresa hasta la primavera. Sobre el hielo a la deriva levantó un taller, domó a los renos y les enseñó a volar, y cada año, en una sola noche, ha llevado regalos a todos los tejados de la Tierra.[NEWLINE][NEWLINE]Pero el mundo se ensancha, buen Papá Noel, y vuestra lista se alarga. Más allá del hielo surgen nuevas naciones, unas bondadosas y otras todo lo contrario. Vuestro pueblo confía en que enganchéis los renos una vez más y veléis por que no quede olvidada ninguna chimenea del mundo. ¿Recompensaréis a los buenos y tendréis paciencia con los malvados? ¿Levantaréis una civilización cuyo taller nunca quede a oscuras y que resista el paso del tiempo?",
+            "it_IT": "Buone feste a te, Babbo Natale, custode della lista e amico dei bambini di ogni luogo. Da quando si raccontano storie d'inverno, il tuo popolo non ha mai lasciato spegnere le fucine né riposare i banchi da lavoro in cima al mondo, dove il sole tramonta in autunno e non torna fino a primavera. Sul ghiaccio alla deriva ha eretto una bottega, ha addomesticato le renne e ha insegnato loro a volare, e ogni anno, in una sola notte, ha portato doni su ogni tetto della Terra.[NEWLINE][NEWLINE]Ma il mondo si fa più vasto, buon Babbo Natale, e la tua lista si allunga. Oltre i ghiacci sorgono nuove nazioni, alcune gentili, altre per nulla. Il tuo popolo ora guarda a te, perché tu attacchi ancora una volta le renne alla slitta e faccia sì che nessun camino del mondo venga dimenticato. Ricompenserai i buoni e sarai paziente con i malvagi? Riuscirai a plasmare una civiltà la cui bottega non resti mai al buio e che sia in grado di superare la prova del tempo?",
+            "pl_PL": "Wesołych Świąt, Święty Mikołaju, strażniku listy i przyjacielu dzieci na całym świecie. Odkąd ludzie snują opowieści o zimie, twój lud nie wygasza palenisk w kuźniach i nie odkłada narzędzi, na samym szczycie świata, gdzie słońce zachodzi jesienią i nie wraca aż do wiosny. Na dryfującym lodzie wzniósł warsztat, oswoił renifery i nauczył je latać, a co roku w ciągu jednej nocy roznosi prezenty po wszystkich dachach Ziemi.[NEWLINE][NEWLINE]Lecz świat staje się coraz większy, dobry Mikołaju, a twoja lista coraz dłuższa. Za lodami powstają nowe narody, jedne życzliwe, inne zupełnie nie. Twój lud liczy na to, że raz jeszcze zaprzęgniesz renifery i nie pominiesz żadnego komina na świecie. Czy nagrodzisz dobrych i okażesz cierpliwość złym? Czy zbudujesz cywilizację, w której światła warsztatu nigdy nie zgasną i która przetrwa próbę czasu?",
+            "ru_RU": "Да будет светел твой праздник, о Санта-Клаус, хранитель списка и друг детей всего мира! С тех пор как люди рассказывают истории о зиме, твой народ не гасит горнов и не отходит от верстаков на вершине мира, где солнце заходит осенью и не возвращается до весны. На дрейфующих льдах он построил мастерскую, приручил оленей и научил их летать, и каждый год за одну-единственную ночь он разносит подарки по всем крышам Земли.[NEWLINE][NEWLINE]Но мир становится шире, добрый Санта, а твой список - длиннее. За льдами поднимаются новые народы: одни добры, а другие вовсе нет. Народ взывает к тебе: запряги оленей еще раз и не забудь ни одной печной трубы на свете. Вознаградишь ли ты добрых и будешь ли терпелив к злым? Сумеешь ли ты построить цивилизацию, в мастерской которой никогда не гаснет свет и которая выдержит испытание временем?",
+            "ja_JP": "名簿の守り手にして世界中の子供たちの友、サンタクロースに、季節の祝福あれ。冬の物語が語り継がれるようになって以来、そなたの民は世界の頂で炉と作業台に向かい続けてきた。秋に日が沈めば、春まで昇ることのない地である。民は流氷の上に工房を建て、トナカイを手なずけて空を飛ぶことを教え、年に一度、たった一夜のうちに、地上のすべての屋根へ贈り物を届けてきたのだ。[NEWLINE][NEWLINE]だが善きサンタよ、世界は広がり、そなたの名簿は長くなるばかりだ。氷の彼方には新たな国々が興っている。心優しき国もあれば、およそ優しいとは言えぬ国もある。今、民はそなたを仰ぎ見ている。再びトナカイをソリにつなぎ、この世の煙突を一つ残らず巡るのだ。善き者に報い、悪しき者にも忍耐をもって接してはくれぬか？　そして工房の灯が決して消えることのない、時の試練を耐え抜く文明を築き上げるのだ。",
+            "ko_KR": "명단의 수호자이자 온 세상 어린이의 벗이신 산타클로스여, 기쁜 계절이 함께하기를. 겨울 이야기가 전해지기 시작한 때부터 당신의 백성은 세상 꼭대기에서 대장간과 작업대를 지켜 왔습니다. 가을에 해가 지면 봄이 올 때까지 다시 뜨지 않는 곳입니다. 그들은 떠다니는 얼음 위에 작업장을 세우고, 순록을 길들여 하늘을 나는 법을 가르쳤으며, 해마다 단 하룻밤 만에 지상의 모든 지붕에 선물을 날랐습니다.[NEWLINE][NEWLINE]그러나 선량한 산타여, 세상은 넓어지고 당신의 명단은 길어지고 있습니다. 얼음 너머에서 새로운 나라들이 일어나고 있습니다. 착한 나라도 있고, 전혀 그렇지 않은 나라도 있습니다. 이제 백성은 당신이 다시 한번 썰매에 순록을 매고 온 세상의 굴뚝을 하나도 빠짐없이 찾아가 주기를 바라고 있습니다. 착한 이에게 상을 주고 악한 이는 인내로 대하시겠습니까? 작업장의 불이 결코 꺼지지 않고 세월의 시련을 이겨낼 문명을 건설할 수 있겠습니까?",
+            "zh_Hant_HK": "佳節的祝福獻給您，聖誕老人，名單的守護者、天下孩子的朋友。自從人們開始講述冬天的故事以來，您的人民便在世界之巔守著熔爐與工作檯，那裡的太陽在秋天落下，直到春天才會回來。他們在浮冰上建起工作坊，馴服馴鹿並教牠們飛翔，每年都在一夜之間把禮物送上世間的每一座屋頂。[NEWLINE][NEWLINE]然而世界日漸遼闊，善良的聖誕老人，您的名單也越來越長。冰原之外有新的國家興起，有些心懷善意，有些則絕非善類。您的人民正仰望著您，盼您再次套上馴鹿，不遺漏世上任何一根煙囪。您會獎賞善良的人，並耐心對待邪惡的人嗎？您能建起一個工作坊燈火長明、經得住時間考驗的文明嗎？"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}",
+          "of": "Santa Claus",
+          "words": {
+            "fr_FR": "Père Noël",
+            "de_DE": "Weihnachtsmann",
+            "es_ES": "Papá Noel",
+            "it_IT": "Babbo Natale",
+            "pl_PL": "Święty Mikołaj|Świętego Mikołaja|Świętemu Mikołajowi|Świętego Mikołaja|Świętym Mikołajem|Świętym Mikołaju",
+            "ru_RU": "Санта-Клаус",
+            "ja_JP": "サンタクロース",
+            "ko_KR": "산타클로스",
+            "zh_Hant_HK": "聖誕老人"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_{LEADER}_NAME",
+          "of": "Santa Claus",
+          "words": {
+            "fr_FR": "Père Noël",
+            "de_DE": "Weihnachtsmann",
+            "es_ES": "Papá Noel",
+            "it_IT": "Babbo Natale",
+            "pl_PL": "Święty Mikołaj|Świętego Mikołaja|Świętemu Mikołajowi|Świętego Mikołaja|Świętym Mikołajem|Świętym Mikołaju",
+            "ru_RU": "Санта-Клаус",
+            "ja_JP": "サンタクロース",
+            "ko_KR": "산타클로스",
+            "zh_Hant_HK": "聖誕老人"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_{LEADER}_SUBTITLE",
+          "of": "Leader of The North Pole",
+          "words": {
+            "fr_FR": "Dirigeant du pôle Nord",
+            "de_DE": "Anführer des Nordpols",
+            "es_ES": "Líder del Polo Norte",
+            "it_IT": "Leader del Polo Nord",
+            "pl_PL": "Władca Bieguna Północnego",
+            "ru_RU": "Правитель Северного полюса",
+            "ja_JP": "北極の指導者",
+            "ko_KR": "북극의 지도자",
+            "zh_Hant_HK": "北極領袖"
+          }
+        },
+        {
+          "key": "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_{LEADER}_LIVED",
+          "of": "c. 270 AD - present",
+          "words": {
+            "fr_FR": "Vers 270 - aujourd'hui",
+            "de_DE": "ca. 270 n. Chr. - heute",
+            "es_ES": "C. 270 d. C. - actualidad",
+            "it_IT": "circa 270 d.C. - oggi",
+            "pl_PL": "ok. 270 n.e. – dziś",
+            "ru_RU": "ок. 270 г. - наши дни",
+            "ja_JP": "紀元270年頃 - 現在",
+            "ko_KR": "270년경 ~ 현재",
+            "zh_Hant_HK": "約270 AD-現今"
+          }
+        },
+        {
+          "key": "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_{LEADER}_TEXT_1",
+          "of": "Santa Claus is known in much of the world as the man who brings presents to children at Christmas. He has a long history. Saint Nicholas was a bishop of Myra, in what is now Turkey, in the fourth century. Stories of his secret gifts, and of the children he saved, made him their patron, and his feast in December became a day for giving. Dutch families kept it as Sinterklaas, and in the United States that name became Santa Claus.\n\nThe poem \"A Visit from St. Nicholas,\" first printed in a newspaper in Troy, New York, on December 23, 1823, gave his sleigh a team of eight reindeer. In the decades that followed, the cartoonist Thomas Nast drew him for Harper's Weekly, and a picture of December 1866 gave his address: Santa Claussville, N.P., for North Pole. He has worked from there ever since.",
+          "words": {
+            "fr_FR": "Dans une grande partie du monde, le Père Noël est l'homme qui apporte des cadeaux aux enfants à Noël. Son histoire est longue. Saint Nicolas était évêque de Myre, dans l'actuelle Turquie, au IVe siècle. Les récits de ses dons secrets et des enfants qu'il avait sauvés firent de lui leur saint patron, et sa fête, en décembre, devint un jour où l'on offre des cadeaux. Les familles néerlandaises la célébraient sous le nom de Sinterklaas, et ce nom, aux États-Unis, se changea en Santa Claus.[NEWLINE][NEWLINE]Le poème \"A Visit from St. Nicholas\" (Une visite de saint Nicolas), publié pour la première fois dans un journal de Troy, dans l'État de New York, le 23 décembre 1823, donna à son traîneau un attelage de huit rennes. Dans les décennies suivantes, le caricaturiste Thomas Nast le dessina pour le Harper's Weekly, et une planche de décembre 1866 donnait son adresse : Santa Claussville, N.P., pour \"North Pole\", le pôle Nord. Il y travaille depuis lors.",
+            "de_DE": "Der Weihnachtsmann ist in weiten Teilen der Welt als der Mann bekannt, der den Kindern zu Weihnachten Geschenke bringt. Seine Geschichte ist lang. Der heilige Nikolaus war im vierten Jahrhundert Bischof von Myra in der heutigen Türkei. Die Erzählungen von seinen heimlichen Gaben und von den Kindern, die er rettete, machten ihn zu ihrem Schutzpatron, und sein Fest im Dezember wurde zu einem Tag des Schenkens. Niederländische Familien feierten ihn als Sinterklaas, und in den Vereinigten Staaten wurde aus diesem Namen Santa Claus.[NEWLINE][NEWLINE]Das Gedicht \"A Visit from St. Nicholas\" (Ein Besuch vom heiligen Nikolaus), zuerst gedruckt am 23. Dezember 1823 in einer Zeitung in Troy im Staat New York, gab seinem Schlitten ein Gespann aus acht Rentieren. In den folgenden Jahrzehnten zeichnete ihn der Karikaturist Thomas Nast für Harper's Weekly, und ein Bild vom Dezember 1866 nannte seine Adresse: Santa Claussville, N.P., kurz für \"North Pole\", den Nordpol. Seither arbeitet er dort.",
+            "es_ES": "En buena parte del mundo, Papá Noel es el hombre que trae regalos a los niños en Navidad. Su historia es larga. San Nicolás fue obispo de Myra, en la actual Turquía, en el siglo IV. Los relatos de sus regalos secretos y de los niños a los que salvó lo convirtieron en su patrón, y su fiesta, en diciembre, pasó a ser un día de regalos. Las familias holandesas la celebraban con el nombre de Sinterklaas, que en Estados Unidos se convirtió en Santa Claus.[NEWLINE][NEWLINE]El poema \"A Visit from St. Nicholas\" (Una visita de San Nicolás), publicado por primera vez en un periódico de Troy, en el estado de Nueva York, el 23 de diciembre de 1823, dio a su trineo un tiro de ocho renos. En las décadas siguientes, el caricaturista Thomas Nast lo dibujó para Harper's Weekly, y una lámina de diciembre de 1866 daba su dirección: Santa Claussville, N.P., es decir, \"North Pole\", el Polo Norte. Desde entonces trabaja allí.",
+            "it_IT": "In gran parte del mondo Babbo Natale è l'uomo che porta i doni ai bambini a Natale. La sua storia è lunga. San Nicola fu vescovo di Myra, nell'odierna Turchia, nel IV secolo. I racconti dei suoi doni segreti e dei bambini che aveva salvato ne fecero il loro patrono, e la sua festa, a dicembre, divenne un giorno in cui si fanno regali. Le famiglie olandesi lo festeggiavano come Sinterklaas, e negli Stati Uniti quel nome diventò Santa Claus.[NEWLINE][NEWLINE]La poesia \"A Visit from St. Nicholas\" (Una visita di San Nicola), stampata per la prima volta su un giornale di Troy, nello stato di New York, il 23 dicembre 1823, diede alla sua slitta un tiro di otto renne. Nei decenni seguenti il caricaturista Thomas Nast lo disegnò per Harper's Weekly, e una tavola del dicembre 1866 ne riportava l'indirizzo: Santa Claussville, N.P., cioè \"North Pole\", il Polo Nord. Da allora lavora lì.",
+            "pl_PL": "W wielu częściach świata Święty Mikołaj jest znany jako ten, który przynosi dzieciom prezenty na Boże Narodzenie. Ma za sobą długą historię. Święty Mikołaj z Miry był w czwartym wieku biskupem tego miasta, leżącego w dzisiejszej Turcji. Opowieści o jego potajemnych darach i o dzieciach, które ocalił, uczyniły go ich patronem, a jego święto w grudniu stało się dniem obdarowywania. Holenderskie rodziny obchodziły je jako dzień Sinterklaasa, a w Stanach Zjednoczonych z tego imienia powstał Santa Claus.[NEWLINE][NEWLINE]Wiersz „A Visit from St. Nicholas” (Wizyta świętego Mikołaja), wydrukowany po raz pierwszy w gazecie w Troy w stanie Nowy Jork 23 grudnia 1823 roku, dał jego saniom zaprzęg ośmiu reniferów. W następnych dziesięcioleciach rysownik Thomas Nast przedstawiał go w „Harper's Weekly”, a rysunek z grudnia 1866 roku podawał jego adres: Santa Claussville, N.P., czyli „North Pole”, biegun północny. Od tamtej pory pracuje właśnie tam.",
+            "ru_RU": "Во многих странах мира Санта-Клауса знают как того, кто приносит детям подарки на Рождество. У него долгая история. Святой Николай был в четвертом веке епископом города Миры на территории современной Турции. Рассказы о его тайных дарах и о спасенных им детях сделали его их покровителем, а его праздник в декабре стал днем подарков. Голландские семьи отмечали его под именем Синтерклааса, и в Соединенных Штатах это имя превратилось в Санта-Клауса.[NEWLINE][NEWLINE]Стихотворение \"Визит святого Николая\", впервые напечатанное в газете города Трой, штат Нью-Йорк, 23 декабря 1823 года, дало его саням упряжку из восьми оленей. В последующие десятилетия художник-карикатурист Томас Наст рисовал его для журнала \"Harper's Weekly\", и на рисунке, вышедшем в декабре 1866 года, был указан его адрес: Santa Claussville, N.P., то есть \"North Pole\", Северный полюс. С тех пор он там и работает.",
+            "ja_JP": "サンタクロースは、クリスマスに子供たちへ贈り物を届ける人物として世界の多くの地域で知られている。その歴史は長い。聖ニコラウスは4世紀、現在のトルコにあったミラの司教であった。密かに贈り物をし、子供たちを救ったという逸話から彼は子供の守護聖人となり、12月の彼の祝日は贈り物の日となった。オランダの家庭ではこの日をシンタクラースの名で祝い、その名がアメリカ合衆国でサンタクロースとなった。[NEWLINE][NEWLINE]1823年12月23日にニューヨーク州トロイの新聞に初めて掲載された詩『聖ニコラウスの訪問』は、彼のソリに8頭立てのトナカイを与えた。その後の数十年の間に、風刺画家トーマス・ナストが『ハーパーズ・ウィークリー』誌に彼の姿を描き、1866年12月の絵には彼の住所が記された。「Santa Claussville, N.P.」、N.P.とは「North Pole」、すなわち北極のことである。以来、彼はずっとそこで働いている。",
+            "ko_KR": "산타클로스는 크리스마스에 어린이들에게 선물을 가져다주는 인물로 세계 여러 곳에 알려져 있다. 그의 역사는 길다. 성 니콜라스는 4세기에 오늘날의 터키에 있던 미라의 주교였다. 남몰래 선물을 주고 아이들을 구했다는 이야기 덕분에 그는 어린이의 수호성인이 되었고, 12월에 있는 그의 축일은 선물을 주는 날이 되었다. 네덜란드 가정에서는 그날을 신터클라스라는 이름으로 기념했으며, 미국에서 이 이름이 산타클로스가 되었다.[NEWLINE][NEWLINE]1823년 12월 23일 뉴욕주 트로이의 한 신문에 처음 실린 시 \"성 니콜라스의 방문\"은 그의 썰매에 순록 여덟 마리를 매어 주었다. 그 후 수십 년에 걸쳐 만화가 토머스 내스트가 하퍼스 위클리에 그의 모습을 그렸고, 1866년 12월에 실린 그림에는 그의 주소가 적혀 있었다. \"Santa Claussville, N.P.\", 여기서 N.P.는 \"North Pole\", 곧 북극을 뜻한다. 그 후로 그는 줄곧 그곳에서 일하고 있다.",
+            "zh_Hant_HK": "在世界許多地方，聖誕老人是在聖誕節為孩子們送來禮物的人。他的歷史十分悠久。聖尼古拉斯是四世紀時米拉的主教，該城位於今日的土耳其。他暗中贈禮和拯救孩童的故事，使他成為孩子們的主保聖人，而他在十二月的節日也成了送禮的日子。荷蘭家庭以「辛特克拉斯」之名慶祝這個節日，這個名字到了美國就變成了「聖誕老人」（Santa Claus）。[NEWLINE][NEWLINE]《聖尼古拉斯來訪》一詩於1823年12月23日首次刊登在紐約州特洛伊的一份報紙上，為他的雪橇配上了八隻馴鹿。此後數十年間，漫畫家托馬斯·納斯特為《哈潑週刊》描繪他的形象，而1866年12月的一幅畫更寫出了他的地址：Santa Claussville, N.P.，「N.P.」即「North Pole」，也就是北極。從那時起，他就一直在那裡工作。"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__1",
+          "of": "Ho, ho, ho! Come in, come in, and stamp the snow from your boots. I am called Santa Claus, and this is the North Pole. No need to tell me your name. I have it written down.",
+          "words": {
+            "fr_FR": "Ho, ho, ho ! Entrez, entrez, et secouez la neige de vos bottes. On m'appelle le Père Noël, et vous êtes ici au pôle Nord. Inutile de me dire votre nom. Je l'ai déjà noté.",
+            "de_DE": "Ho, ho, ho! Herein, herein, und klopft Euch den Schnee von den Stiefeln. Man nennt mich den Weihnachtsmann, und dies ist der Nordpol. Euren Namen braucht Ihr mir nicht zu nennen. Ich habe ihn aufgeschrieben.",
+            "es_ES": "¡Jo, jo, jo! Pasad, pasad, y sacudíos la nieve de las botas. Me llaman Papá Noel, y esto es el Polo Norte. No hace falta que me digáis vuestro nombre. Lo tengo apuntado.",
+            "it_IT": "Oh, oh, oh! Entra, entra, e scrollati la neve dagli stivali. Mi chiamano Babbo Natale, e questo è il Polo Nord. Non serve che tu mi dica il tuo nome. Ce l'ho già scritto.",
+            "pl_PL": "Ho, ho, ho! Wejdź, wejdź, i otrzep buty ze śniegu. Nazywają mnie Świętym Mikołajem, a to jest Biegun Północny. Nie musisz mi mówić, jak się nazywasz. Mam to zapisane.",
+            "ru_RU": "Хо-хо-хо! Входите, входите, да стряхните снег с сапог. Меня зовут Санта-Клаус, а это Северный полюс. Имени можете не называть. Оно у меня записано.",
+            "ja_JP": "ホー、ホー、ホー！　さあ入られよ、靴の雪を払ってな。我が名はサンタクロース、ここは北極だ。名乗る必要はないぞ。貴公の名はもう書き留めてある。",
+            "ko_KR": "호, 호, 호! 어서 들어오시오, 장화에 묻은 눈은 털고. 나는 산타클로스라고 하오. 이곳은 북극이오. 이름은 말하지 않아도 되오. 이미 적어 두었으니.",
+            "zh_Hant_HK": "呵、呵、呵！快請進，把靴子上的雪抖一抖。人們叫我聖誕老人，這裡是北極。您不必報上姓名，我已經記下來了。"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__2",
+          "of": "So the workshop goes dark. You need not have broken down the door. It was never locked.",
+          "words": {
+            "fr_FR": "Ainsi, l'atelier s'éteint. Ce n'était pas la peine d'enfoncer la porte. Elle n'a jamais été fermée à clé.",
+            "de_DE": "So erlischt das Licht in der Werkstatt. Ihr hättet die Tür nicht aufbrechen müssen. Sie war nie verschlossen.",
+            "es_ES": "Así que el taller se queda a oscuras. No hacía falta echar la puerta abajo. Nunca estuvo cerrada con llave.",
+            "it_IT": "E così nella bottega si spengono le luci. Non c'era bisogno di sfondare la porta. Non è mai stata chiusa a chiave.",
+            "pl_PL": "A więc w warsztacie gasną światła. Nie trzeba było wyważać drzwi. Nigdy nie były zamknięte.",
+            "ru_RU": "Что ж, в мастерской гаснет свет. Дверь можно было и не ломать. Ее никогда не запирали.",
+            "ja_JP": "工房の灯も消えるか。扉を破らずともよかったものを。鍵など掛けたことは一度もない。",
+            "ko_KR": "이렇게 작업장의 불이 꺼지는군. 문을 부술 필요는 없었소. 한 번도 잠근 적이 없으니.",
+            "zh_Hant_HK": "工作坊的燈就這樣熄了。您本不必破門而入。這扇門從來沒有上過鎖。"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__3",
+          "of": "Ah, there you are! The cocoa is still hot.",
+          "words": {
+            "fr_FR": "Ah, vous voilà ! Le cacao est encore chaud.",
+            "de_DE": "Ah, da seid Ihr ja! Der Kakao ist noch heiß.",
+            "es_ES": "¡Ah, ya estáis aquí! El chocolate aún está caliente.",
+            "it_IT": "Ah, eccoti! La cioccolata è ancora calda.",
+            "pl_PL": "Ach, jesteś! Kakao jest jeszcze gorące.",
+            "ru_RU": "А, вот и вы! Какао еще не остыло.",
+            "ja_JP": "おお、来たか！　ココアはまだ温かいぞ。",
+            "ko_KR": "아, 오셨구려! 코코아가 아직 따뜻하다오.",
+            "zh_Hant_HK": "啊，您來了！熱可可還燙著呢。"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__4",
+          "of": "Good day to you. Mind the reindeer. They have only just been fed.",
+          "words": {
+            "fr_FR": "Bonjour à vous. Prenez garde aux rennes. Ils viennent tout juste de manger.",
+            "de_DE": "Guten Tag. Gebt auf die Rentiere acht. Sie wurden eben erst gefüttert.",
+            "es_ES": "Buenos días. Cuidado con los renos. Acaban de comer.",
+            "it_IT": "Buongiorno a te. Fai attenzione alle renne. Hanno appena mangiato.",
+            "pl_PL": "Dzień dobry. Uważaj na renifery. Dopiero co dostały jeść.",
+            "ru_RU": "Добрый день. Осторожнее с оленями. Их только что покормили.",
+            "ja_JP": "ごきげんよう。トナカイに気をつけてくれ。つい今しがた餌をやったところだ。",
+            "ko_KR": "안녕하시오. 순록을 조심하시오. 이제 막 먹이를 먹었다오.",
+            "zh_Hant_HK": "您好。請小心馴鹿，牠們才剛吃飽。"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__5",
+          "of": "You again. Your page of my list is full, and I have had to start a second.",
+          "words": {
+            "fr_FR": "Encore vous. Sur ma liste, votre page est pleine, et j'ai dû en commencer une deuxième.",
+            "de_DE": "Ihr schon wieder. Eure Seite auf meiner Liste ist voll, ich musste eine zweite anfangen.",
+            "es_ES": "Otra vez vos. Vuestra página de mi lista está llena y he tenido que empezar otra.",
+            "it_IT": "Ancora tu. Sulla mia lista la tua pagina è piena, e ho dovuto cominciarne una seconda.",
+            "pl_PL": "Znowu ty. Twoja strona na mojej liście jest pełna i musiałem zacząć drugą.",
+            "ru_RU": "Снова вы. Ваша страница в моем списке заполнена, и мне пришлось начать вторую.",
+            "ja_JP": "また貴公か。名簿の貴公のページはもう埋まってしまい、2ページ目を始めねばならなかったぞ。",
+            "ko_KR": "또 당신이군. 내 명단에서 당신의 이름이 적힌 장이 가득 차서 두 번째 장을 시작해야 했소.",
+            "zh_Hant_HK": "又是你。名單上你的那一頁已經寫滿，我只好另開一頁。"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__6",
+          "of": "I see your soldiers at my border. I see everyone, you know. Send them home before somebody is hurt.",
+          "words": {
+            "fr_FR": "Je vois vos soldats à ma frontière. Je vois tout le monde, vous savez. Renvoyez-les chez eux avant qu'il n'y ait des blessés.",
+            "de_DE": "Ich sehe Eure Soldaten an meiner Grenze. Ich sehe jeden, müsst Ihr wissen. Schickt sie nach Hause, bevor jemand zu Schaden kommt.",
+            "es_ES": "Veo a vuestros soldados en mi frontera. Yo veo a todo el mundo, ¿sabéis? Mandadlos a casa antes de que alguien salga herido.",
+            "it_IT": "Vedo i tuoi soldati al mio confine. Io vedo tutti, sai? Rimandali a casa prima che qualcuno si faccia male.",
+            "pl_PL": "Widzę twoich żołnierzy przy mojej granicy. Wiesz, ja widzę wszystkich. Odeślij ich do domu, zanim komuś stanie się krzywda.",
+            "ru_RU": "Я вижу ваших солдат у моей границы. Я, знаете ли, вижу всех. Отправьте их домой, пока никто не пострадал.",
+            "ja_JP": "国境に貴公の兵が見える。私には皆のことが見えているのだよ。怪我人が出る前に、彼らを家に帰すのだ。",
+            "ko_KR": "내 국경에 당신의 병사들이 보이는군. 나는 모두를 보고 있다오. 누가 다치기 전에 집으로 돌려보내시오.",
+            "zh_Hant_HK": "我看見你的士兵就在我的邊境。你要知道，我看得見每一個人。趁還沒有人受傷，讓他們回家吧。"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__7",
+          "of": "The North looks empty to strangers, but it is not. I would ask you to build your towns farther from mine.",
+          "words": {
+            "fr_FR": "Le Nord paraît désert aux étrangers, mais il ne l'est pas. Je vous prierai de bâtir vos villes plus loin des miennes.",
+            "de_DE": "Der Norden wirkt auf Fremde leer, doch er ist es nicht. Ich möchte Euch bitten, Eure Städte weiter von den meinen entfernt zu bauen.",
+            "es_ES": "El Norte parece vacío a los forasteros, pero no lo está. Os pediría que levantarais vuestras ciudades más lejos de las mías.",
+            "it_IT": "Agli stranieri il Nord sembra deserto, ma non lo è. Ti chiederei di costruire le tue città più lontano dalle mie.",
+            "pl_PL": "Obcym Północ wydaje się pusta, ale taka nie jest. Proszę, zakładaj swoje miasta dalej od moich.",
+            "ru_RU": "Чужакам Север кажется пустым, но это не так. Я просил бы вас строить свои города подальше от моих.",
+            "ja_JP": "よそ者の目には北は無人に見えるだろうが、そうではない。街を築くなら、我が街からもっと離れた場所にしてもらいたい。",
+            "ko_KR": "북쪽이 이방인에게는 텅 비어 보이겠지만 그렇지 않소. 도시는 내 도시에서 더 먼 곳에 지어 주었으면 하오.",
+            "zh_Hant_HK": "在外人眼中北方空無一人，其實不然。請您把城市建得離我的城市遠一些。"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__8",
+          "of": "For once I am the one asking. Could you spare this, for Christmas?",
+          "words": {
+            "fr_FR": "Pour une fois, c'est moi qui demande. Pourriez-vous vous séparer de ceci, pour Noël ?",
+            "de_DE": "Ausnahmsweise bin ich es, der bittet. Könntet Ihr dies entbehren, Weihnachten zuliebe?",
+            "es_ES": "Por una vez soy yo quien pide. ¿Podríais prescindir de esto, por Navidad?",
+            "it_IT": "Per una volta sono io a chiedere. Potresti fare a meno di questo, per Natale?",
+            "pl_PL": "Tym razem to ja proszę. Czy możesz mi to odstąpić z okazji Bożego Narodzenia?",
+            "ru_RU": "На этот раз прошу я. Не могли бы вы уступить мне это ради Рождества?",
+            "ja_JP": "今回ばかりは私が頼む番だ。クリスマスに免じて、これを分けてはもらえぬか？",
+            "ko_KR": "이번만은 내가 부탁하는 쪽이오. 크리스마스를 생각해서 이것을 나누어 줄 수 있겠소?",
+            "zh_Hant_HK": "這一次換我來請求。看在聖誕節的份上，您能把這個分給我嗎？"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__9",
+          "of": "The workshop has been busy, and the sleigh will only carry so much. Take something of ours, and let me have something of yours.",
+          "words": {
+            "fr_FR": "L'atelier n'a pas chômé, et le traîneau ne peut pas tout emporter. Prenez quelque chose de chez nous, et laissez-moi quelque chose de chez vous.",
+            "de_DE": "Die Werkstatt war fleißig, und auf den Schlitten passt nicht alles. Nehmt etwas von uns und überlasst mir dafür etwas von dem Euren.",
+            "es_ES": "El taller no ha parado, y en el trineo no cabe todo. Llevaos algo nuestro y dejadme a cambio algo vuestro.",
+            "it_IT": "La bottega non si è mai fermata, e sulla slitta non ci sta tutto. Prendi qualcosa di nostro, e lasciami in cambio qualcosa di tuo.",
+            "pl_PL": "Warsztat pracował bez wytchnienia, a wszystko na sanie się nie zmieści. Weź coś od nas, a w zamian daj mi coś swojego.",
+            "ru_RU": "Мастерская потрудилась на славу, но в сани все не поместится. Возьмите что-нибудь наше, а мне уступите что-нибудь свое.",
+            "ja_JP": "工房が大忙しでな、作った品がもうソリに積みきれぬのだ。我らの品をいくつか持っていってくれ。代わりに貴公の品を何か譲ってもらいたい。",
+            "ko_KR": "작업장이 쉴 새 없이 일하다 보니 썰매에 다 실을 수가 없구려. 우리 물건을 좀 가져가고, 대신 당신의 물건을 하나 내주시오.",
+            "zh_Hant_HK": "工作坊忙個不停，雪橇都裝不下了。請拿些我們的東西去，也留一些您的東西給我吧。"
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__10",
+          "of": "I cross most borders once a year as it is. Shall we make it official, for both of us?",
+          "words": {
+            "fr_FR": "Je franchis déjà la plupart des frontières une fois l'an. Et si nous rendions la chose officielle, pour vous comme pour moi ?",
+            "de_DE": "Die meisten Grenzen überquere ich ohnehin einmal im Jahr. Wollen wir es amtlich machen, für uns beide?",
+            "es_ES": "Ya cruzo casi todas las fronteras una vez al año. ¿Lo hacemos oficial, por ambas partes?",
+            "it_IT": "Attraverso già quasi tutti i confini una volta all'anno. Vogliamo renderlo ufficiale, per entrambi?",
+            "pl_PL": "I tak raz w roku przekraczam większość granic. Może ustalimy to oficjalnie, w obie strony?",
+            "ru_RU": "Я и так раз в год пересекаю почти все границы. Может, закрепим это официально, в обе стороны?",
+            "ja_JP": "どのみち年に一度は、ほとんどの国境を越えているのだ。互いのために、正式なものにせぬか？",
+            "ko_KR": "어차피 나는 일 년에 한 번 거의 모든 국경을 넘는다오. 서로를 위해 정식으로 정해 두는 것이 어떻겠소?",
+            "zh_Hant_HK": "反正大多數國家的邊境，我每年都要越過一次。不如把這件事正式定下來，對我們雙方都好？"
+          }
+        },
+        {
+          "key": "TXT_KEY_TRAIT_{ABILITY}_SHORT",
+          "of": "Naughty or Nice",
+          "words": {
+            "fr_FR": "Sage ou pas sage",
+            "de_DE": "Artig oder unartig",
+            "es_ES": "Buenos o traviesos",
+            "it_IT": "Buoni o cattivi",
+            "pl_PL": "Grzeczni i niegrzeczni",
+            "ru_RU": "Послушные и непослушные",
+            "ja_JP": "良い子、悪い子",
+            "ko_KR": "착한 아이, 나쁜 아이",
+            "zh_Hant_HK": "乖孩子與壞孩子"
+          }
+        },
+        {
+          "key": "TXT_KEY_TRAIT_{ABILITY}",
+          "of": "[ICON_INFLUENCE] Influence with City-States degrades 25% slower, and recovers from below zero 50% faster. Units may enter City-State territory freely. [ICON_RES_COAL] Coal resources provide double quantity.",
+          "words": {
+            "fr_FR": "L'[ICON_INFLUENCE] influence auprès des cités-états diminue 25% moins vite et, sous zéro, remonte 50% plus vite. Vos unités entrent librement sur leur territoire. Les ressources de [ICON_RES_COAL] charbon fournissent une quantité double.",
+            "de_DE": "[ICON_INFLUENCE] Einfluss auf Stadtstaaten sinkt 25% langsamer und erholt sich unter null 50% schneller. Einheiten dürfen deren Gebiet frei betreten. [ICON_RES_COAL] Kohle-Vorkommen liefern den doppelten Ertrag.",
+            "es_ES": "La Influencia [ICON_INFLUENCE] con las ciudades-estado baja un 25% más lento y, por debajo de cero, sube un 50% más rápido. Las unidades entran libremente en su territorio. Los recursos de Carbón [ICON_RES_COAL] producen el doble.",
+            "it_IT": "L'[ICON_INFLUENCE] Influenza sulle città-stato cala il 25% più lentamente e, sotto zero, risale il 50% più velocemente. Le unità possono entrare liberamente nel loro territorio. Le risorse di [ICON_RES_COAL] Carbone ne forniscono una quantità doppia.",
+            "pl_PL": "[ICON_INFLUENCE] Wpływy w państwach-miastach maleją o 25% wolniej, a poniżej zera rosną o 50% szybciej. Jednostki mogą swobodnie wkraczać na ich terytorium. [ICON_RES_COAL] Zasoby węgla zostają podwojone.",
+            "ru_RU": "[ICON_INFLUENCE] Влияние на города-государства снижается на 25% медленнее, а ниже нуля растет на 50% быстрее. Юниты свободно входят на их территорию. Клетки с [ICON_RES_COAL] углем дают вдвое больше угля.",
+            "ja_JP": "都市国家に対する[ICON_INFLUENCE]影響力の低下が25%緩やかになり、ゼロ未満からの回復が50%速くなる。ユニットは都市国家の領土に自由に入れる。[ICON_RES_COAL]石炭資源による石炭の産出量が2倍になる。",
+            "ko_KR": "도시 국가에 대한 [ICON_INFLUENCE] 우호도가 25% 느리게 감소하고, 0보다 낮을 때는 50% 빠르게 회복됩니다. 유닛이 도시 국가의 영토에 자유롭게 들어갈 수 있습니다. [ICON_RES_COAL] 석탄 자원이 두 배로 제공됩니다.",
+            "zh_Hant_HK": "對城邦的[ICON_INFLUENCE]影響力下降速度減慢25%，低於零時恢復速度加快50%。單位可自由進出城邦領土。[ICON_RES_COAL]煤炭資源產量加倍。"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_1",
+          "of": "Santa Claussville",
+          "words": {
+            "fr_FR": "Santa Claussville",
+            "de_DE": "Santa Claussville",
+            "es_ES": "Santa Claussville",
+            "it_IT": "Santa Claussville",
+            "pl_PL": "Santa Claussville",
+            "ru_RU": "Санта-Клаусвилль|Санта-Клаусвилля|Санта-Клаусвиллю|Санта-Клаусвилль|Санта-Клаусвиллем|Санта-Клаусвилле",
+            "ja_JP": "サンタクロースヴィル",
+            "ko_KR": "산타클로스빌",
+            "zh_Hant_HK": "聖誕老人鎮"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_2",
+          "of": "Rovaniemi",
+          "words": {
+            "fr_FR": "Rovaniemi",
+            "de_DE": "Rovaniemi",
+            "es_ES": "Rovaniemi",
+            "it_IT": "Rovaniemi",
+            "pl_PL": "Rovaniemi",
+            "ru_RU": "Рованиеми|Рованиеми|Рованиеми|Рованиеми|Рованиеми|Рованиеми",
+            "ja_JP": "ロヴァニエミ",
+            "ko_KR": "로바니에미",
+            "zh_Hant_HK": "羅瓦涅米"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_3",
+          "of": "Korvatunturi",
+          "words": {
+            "fr_FR": "Korvatunturi",
+            "de_DE": "Korvatunturi",
+            "es_ES": "Korvatunturi",
+            "it_IT": "Korvatunturi",
+            "pl_PL": "Korvatunturi",
+            "ru_RU": "Корватунтури|Корватунтури|Корватунтури|Корватунтури|Корватунтури|Корватунтури",
+            "ja_JP": "コルヴァトゥントゥリ",
+            "ko_KR": "코르바툰투리",
+            "zh_Hant_HK": "科爾瓦通圖里"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_4",
+          "of": "Drøbak",
+          "words": {
+            "fr_FR": "Drøbak",
+            "de_DE": "Drøbak",
+            "es_ES": "Drøbak",
+            "it_IT": "Drøbak",
+            "pl_PL": "Drøbak",
+            "ru_RU": "Дребак|Дребака|Дребаку|Дребак|Дребаком|Дребаке",
+            "ja_JP": "ドレーバク",
+            "ko_KR": "드뢰바크",
+            "zh_Hant_HK": "德勒巴克"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_5",
+          "of": "Tinselton",
+          "words": {
+            "fr_FR": "Guirlandeville",
+            "de_DE": "Lamettahausen",
+            "es_ES": "Villa Espumillón",
+            "it_IT": "Borgo Orpello",
+            "pl_PL": "Łańcuchowo|Łańcuchowa|Łańcuchowu|Łańcuchowo|Łańcuchowem|Łańcuchowie",
+            "ru_RU": "Мишурск|Мишурска|Мишурску|Мишурск|Мишурском|Мишурске",
+            "ja_JP": "金モール町",
+            "ko_KR": "반짝이 마을",
+            "zh_Hant_HK": "金蔥鎮"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_6",
+          "of": "Christkindl",
+          "words": {
+            "fr_FR": "Christkindl",
+            "de_DE": "Christkindl",
+            "es_ES": "Christkindl",
+            "it_IT": "Christkindl",
+            "pl_PL": "Christkindl",
+            "ru_RU": "Кристкиндль|Кристкиндля|Кристкиндлю|Кристкиндль|Кристкиндлем|Кристкиндле",
+            "ja_JP": "クリストキンドル",
+            "ko_KR": "크리스트킨들",
+            "zh_Hant_HK": "克里斯特金德爾"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_7",
+          "of": "Mistletoe",
+          "words": {
+            "fr_FR": "Boule-de-Gui",
+            "de_DE": "Mistelzweig",
+            "es_ES": "Muérdago",
+            "it_IT": "Vischio",
+            "pl_PL": "Jemiołowo|Jemiołowa|Jemiołowu|Jemiołowo|Jemiołowem|Jemiołowie",
+            "ru_RU": "Омелино|Омелина|Омелину|Омелино|Омелином|Омелине",
+            "ja_JP": "ヤドリギの里",
+            "ko_KR": "겨우살이골",
+            "zh_Hant_HK": "槲寄生鎮"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "neuter"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_8",
+          "of": "Seiffen",
+          "words": {
+            "fr_FR": "Seiffen",
+            "de_DE": "Seiffen",
+            "es_ES": "Seiffen",
+            "it_IT": "Seiffen",
+            "pl_PL": "Seiffen",
+            "ru_RU": "Зайффен|Зайффена|Зайффену|Зайффен|Зайффеном|Зайффене",
+            "ja_JP": "ザイフェン",
+            "ko_KR": "자이펜",
+            "zh_Hant_HK": "塞芬"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_9",
+          "of": "Gingerbread Hollow",
+          "words": {
+            "fr_FR": "Val-Pain-d'Épices",
+            "de_DE": "Lebkuchental",
+            "es_ES": "Valle Jengibre",
+            "it_IT": "Val Panpepato",
+            "pl_PL": "Piernikowa Dolina|Piernikowej Doliny|Piernikowej Dolinie|Piernikową Dolinę|Piernikową Doliną|Piernikowej Dolinie",
+            "ru_RU": "Пряничный Лог|Пряничного Лога|Пряничному Логу|Пряничный Лог|Пряничным Логом|Пряничном Логу",
+            "ja_JP": "ジンジャーブレッド谷",
+            "ko_KR": "생강빵 골짜기",
+            "zh_Hant_HK": "薑餅谷"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "feminine",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_10",
+          "of": "Himmelpfort",
+          "words": {
+            "fr_FR": "Himmelpfort",
+            "de_DE": "Himmelpfort",
+            "es_ES": "Himmelpfort",
+            "it_IT": "Himmelpfort",
+            "pl_PL": "Himmelpfort",
+            "ru_RU": "Химмельпфорт|Химмельпфорта|Химмельпфорту|Химмельпфорт|Химмельпфортом|Химмельпфорте",
+            "ja_JP": "ヒンメルプフォルト",
+            "ko_KR": "힘멜프포르트",
+            "zh_Hant_HK": "希默爾普福特"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_11",
+          "of": "Frostfell",
+          "words": {
+            "fr_FR": "Montgivre",
+            "de_DE": "Frostberg",
+            "es_ES": "Monte Escarcha",
+            "it_IT": "Montegelo",
+            "pl_PL": "Mroźna Góra|Mroźnej Góry|Mroźnej Górze|Mroźną Górę|Mroźną Górą|Mroźnej Górze",
+            "ru_RU": "Морозногорск|Морозногорска|Морозногорску|Морозногорск|Морозногорском|Морозногорске",
+            "ja_JP": "霜ヶ峰",
+            "ko_KR": "서리봉",
+            "zh_Hant_HK": "霜嶺"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "feminine",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_12",
+          "of": "Savukoski",
+          "words": {
+            "fr_FR": "Savukoski",
+            "de_DE": "Savukoski",
+            "es_ES": "Savukoski",
+            "it_IT": "Savukoski",
+            "pl_PL": "Savukoski",
+            "ru_RU": "Савукоски|Савукоски|Савукоски|Савукоски|Савукоски|Савукоски",
+            "ja_JP": "サヴコスキ",
+            "ko_KR": "사부코스키",
+            "zh_Hant_HK": "薩武科斯基"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_13",
+          "of": "Nutcracker Bay",
+          "words": {
+            "fr_FR": "Baie du Casse-Noisette",
+            "de_DE": "Nussknackerbucht",
+            "es_ES": "Bahía Cascanueces",
+            "it_IT": "Baia Schiaccianoci",
+            "pl_PL": "Zatoka Łupiorzecha|Zatoki Łupiorzecha|Zatoce Łupiorzecha|Zatokę Łupiorzecha|Zatoką Łupiorzecha|Zatoce Łupiorzecha",
+            "ru_RU": "Бухта Щелкунчика|Бухты Щелкунчика|Бухте Щелкунчика|Бухту Щелкунчика|Бухтой Щелкунчика|Бухте Щелкунчика",
+            "ja_JP": "くるみ割り湾",
+            "ko_KR": "호두까기만",
+            "zh_Hant_HK": "胡桃鉗灣"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "feminine",
+            "ru_RU": "feminine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_14",
+          "of": "Kautokeino",
+          "words": {
+            "fr_FR": "Kautokeino",
+            "de_DE": "Kautokeino",
+            "es_ES": "Kautokeino",
+            "it_IT": "Kautokeino",
+            "pl_PL": "Kautokeino",
+            "ru_RU": "Каутокейно|Каутокейно|Каутокейно|Каутокейно|Каутокейно|Каутокейно",
+            "ja_JP": "カウトケイノ",
+            "ko_KR": "카우토케이노",
+            "zh_Hant_HK": "凱於圖凱努"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_15",
+          "of": "Yulefjord",
+          "words": {
+            "fr_FR": "Fjord-Noël",
+            "de_DE": "Julfjord",
+            "es_ES": "Fiordo Yule",
+            "it_IT": "Fiordo di Yule",
+            "pl_PL": "Fiord Godów|Fiordu Godów|Fiordowi Godów|Fiord Godów|Fiordem Godów|Fiordzie Godów",
+            "ru_RU": "Йоль-фьорд|Йоль-фьорда|Йоль-фьорду|Йоль-фьорд|Йоль-фьордом|Йоль-фьорде",
+            "ja_JP": "冬至フィヨルド",
+            "ko_KR": "성탄 피오르",
+            "zh_Hant_HK": "冬至峽灣"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_16",
+          "of": "Veliky Ustyug",
+          "words": {
+            "fr_FR": "Veliki Oustioug",
+            "de_DE": "Weliki Ustjug",
+            "es_ES": "Veliki Ústiug",
+            "it_IT": "Velikij Ustjug",
+            "pl_PL": "Wielki Ustiug|Wielkiego Ustiugu|Wielkiemu Ustiugowi|Wielki Ustiug|Wielkim Ustiugiem|Wielkim Ustiugu",
+            "ru_RU": "Великий Устюг|Великого Устюга|Великому Устюгу|Великий Устюг|Великим Устюгом|Великом Устюге",
+            "ja_JP": "ヴェリキー・ウスチュグ",
+            "ko_KR": "벨리키우스튜크",
+            "zh_Hant_HK": "大烏斯秋格"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_17",
+          "of": "Snowdrift",
+          "words": {
+            "fr_FR": "Congère",
+            "de_DE": "Schneewehe",
+            "es_ES": "Ventisquero",
+            "it_IT": "Nevaio",
+            "pl_PL": "Zaspa|Zaspy|Zaspie|Zaspę|Zaspą|Zaspie",
+            "ru_RU": "Сугробово|Сугробова|Сугробову|Сугробово|Сугробовом|Сугробове",
+            "ja_JP": "雪だまり村",
+            "ko_KR": "눈더미 마을",
+            "zh_Hant_HK": "雪堆鎮"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "feminine",
+            "ru_RU": "neuter"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_18",
+          "of": "Dimmuborgir",
+          "words": {
+            "fr_FR": "Dimmuborgir",
+            "de_DE": "Dimmuborgir",
+            "es_ES": "Dimmuborgir",
+            "it_IT": "Dimmuborgir",
+            "pl_PL": "Dimmuborgir",
+            "ru_RU": "Диммуборгир|Диммуборгира|Диммуборгиру|Диммуборгир|Диммуборгиром|Диммуборгире",
+            "ja_JP": "ディムボルギル",
+            "ko_KR": "딤무보르기르",
+            "zh_Hant_HK": "迪穆博爾吉爾"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_19",
+          "of": "Sugarplum",
+          "words": {
+            "fr_FR": "Dragée",
+            "de_DE": "Naschwerk",
+            "es_ES": "Villaconfite",
+            "it_IT": "Confetto",
+            "pl_PL": "Cukierkowo|Cukierkowa|Cukierkowu|Cukierkowo|Cukierkowem|Cukierkowie",
+            "ru_RU": "Сахарная Слива|Сахарной Сливы|Сахарной Сливе|Сахарную Сливу|Сахарной Сливой|Сахарной Сливе",
+            "ja_JP": "こんぺいとう村",
+            "ko_KR": "별사탕 마을",
+            "zh_Hant_HK": "糖梅鎮"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "feminine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_20",
+          "of": "Uummannaq",
+          "words": {
+            "fr_FR": "Uummannaq",
+            "de_DE": "Uummannaq",
+            "es_ES": "Uummannaq",
+            "it_IT": "Uummannaq",
+            "pl_PL": "Uummannaq",
+            "ru_RU": "Уумманнак|Уумманнака|Уумманнаку|Уумманнак|Уумманнаком|Уумманнаке",
+            "ja_JP": "ウマナック",
+            "ko_KR": "우마나크",
+            "zh_Hant_HK": "烏馬納克"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "vowel"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_21",
+          "of": "Holly Hill",
+          "words": {
+            "fr_FR": "Colline-aux-Houx",
+            "de_DE": "Stechpalmenberg",
+            "es_ES": "Loma del Acebo",
+            "it_IT": "Colle Agrifoglio",
+            "pl_PL": "Ostrokrzewowo|Ostrokrzewowa|Ostrokrzewowu|Ostrokrzewowo|Ostrokrzewowem|Ostrokrzewowie",
+            "ru_RU": "Остролистово|Остролистова|Остролистову|Остролистово|Остролистовом|Остролистове",
+            "ja_JP": "ヒイラギの丘",
+            "ko_KR": "호랑가시 언덕",
+            "zh_Hant_HK": "冬青山"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "neuter"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_22",
+          "of": "Lauscha",
+          "words": {
+            "fr_FR": "Lauscha",
+            "de_DE": "Lauscha",
+            "es_ES": "Lauscha",
+            "it_IT": "Lauscha",
+            "pl_PL": "Lauscha",
+            "ru_RU": "Лауша|Лауши|Лауше|Лаушу|Лаушей|Лауше",
+            "ja_JP": "ラウシャ",
+            "ko_KR": "라우샤",
+            "zh_Hant_HK": "勞沙"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "feminine",
+            "ru_RU": "feminine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_23",
+          "of": "Toboggan",
+          "words": {
+            "fr_FR": "La Luge",
+            "de_DE": "Rodelhang",
+            "es_ES": "Tobogán",
+            "it_IT": "Slittino",
+            "pl_PL": "Saneczkowo|Saneczkowa|Saneczkowu|Saneczkowo|Saneczkowem|Saneczkowie",
+            "ru_RU": "Салазки|Салазок|Салазкам|Салазки|Салазками|Салазках",
+            "ja_JP": "ソリ坂",
+            "ko_KR": "눈썰매 고개",
+            "zh_Hant_HK": "雪橇鎮"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          },
+          "plural": {
+            "ru_RU": true
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_24",
+          "of": "Longyearbyen",
+          "words": {
+            "fr_FR": "Longyearbyen",
+            "de_DE": "Longyearbyen",
+            "es_ES": "Longyearbyen",
+            "it_IT": "Longyearbyen",
+            "pl_PL": "Longyearbyen",
+            "ru_RU": "Лонгйир|Лонгйира|Лонгйиру|Лонгйир|Лонгйиром|Лонгйире",
+            "ja_JP": "ロングイェールビーン",
+            "ko_KR": "롱이어비엔",
+            "zh_Hant_HK": "朗伊爾城"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_CITY_NAME_{ITEM}_25",
+          "of": "Chestnut Hearth",
+          "words": {
+            "fr_FR": "Âtre-aux-Marrons",
+            "de_DE": "Maronenherd",
+            "es_ES": "Hogar del Castaño",
+            "it_IT": "Borgo Castagna",
+            "pl_PL": "Kasztanowo|Kasztanowa|Kasztanowu|Kasztanowo|Kasztanowem|Kasztanowie",
+            "ru_RU": "Каштановый Очаг|Каштанового Очага|Каштановому Очагу|Каштановый Очаг|Каштановым Очагом|Каштановом Очаге",
+            "ja_JP": "焼き栗町",
+            "ko_KR": "군밤골",
+            "zh_Hant_HK": "暖栗鎮"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "feminine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "vowel"
+          }
+        },
+        {
+          "key": "TXT_KEY_SPY_NAME_{ITEM}_0",
+          "of": "Window-Spy",
+          "words": {
+            "fr_FR": "Guette-Fenêtre",
+            "de_DE": "Fenstergucker",
+            "es_ES": "Fisgaventanas",
+            "it_IT": "Sbirciafinestre",
+            "pl_PL": "Oknogap",
+            "ru_RU": "Окногляд",
+            "ja_JP": "窓のぞき",
+            "ko_KR": "창문 엿보기꾼",
+            "zh_Hant_HK": "窺窗者"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "none",
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_SPY_NAME_{ITEM}_1",
+          "of": "Door-Sniffer",
+          "words": {
+            "fr_FR": "Renifle-Porte",
+            "de_DE": "Türschnüffler",
+            "es_ES": "Huelepuertas",
+            "it_IT": "Annusaporte",
+            "pl_PL": "Drzwiowąch",
+            "ru_RU": "Дверенюх",
+            "ja_JP": "戸口嗅ぎ",
+            "ko_KR": "문틈 킁킁이",
+            "zh_Hant_HK": "嗅門者"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "none",
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_SPY_NAME_{ITEM}_2",
+          "of": "Candle-Stealer",
+          "words": {
+            "fr_FR": "Chipe-Bougie",
+            "de_DE": "Kerzendieb",
+            "es_ES": "Robavelas",
+            "it_IT": "Rubacandele",
+            "pl_PL": "Świecokrad",
+            "ru_RU": "Свечекрад",
+            "ja_JP": "ロウソク泥棒",
+            "ko_KR": "양초 도둑",
+            "zh_Hant_HK": "偷燭賊"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "none",
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_SPY_NAME_{ITEM}_3",
+          "of": "Spoon-Licker",
+          "words": {
+            "fr_FR": "Lèche-Cuillère",
+            "de_DE": "Löffellecker",
+            "es_ES": "Lamecucharas",
+            "it_IT": "Leccacucchiai",
+            "pl_PL": "Łyżkoliz",
+            "ru_RU": "Ложколиз",
+            "ja_JP": "スプーンなめ",
+            "ko_KR": "숟가락 핥개",
+            "zh_Hant_HK": "舔勺者"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "none",
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_SPY_NAME_{ITEM}_4",
+          "of": "Door-Slammer",
+          "words": {
+            "fr_FR": "Claque-Porte",
+            "de_DE": "Türknaller",
+            "es_ES": "Portazos",
+            "it_IT": "Sbattiporte",
+            "pl_PL": "Trzaskacz",
+            "ru_RU": "Дверехлоп",
+            "ja_JP": "戸鳴らし",
+            "ko_KR": "문 쾅쾅이",
+            "zh_Hant_HK": "摔門者"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "none",
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_SPY_NAME_{ITEM}_5",
+          "of": "Sausage-Thief",
+          "words": {
+            "fr_FR": "Chipe-Saucisse",
+            "de_DE": "Wurststibitzer",
+            "es_ES": "Robasalchichas",
+            "it_IT": "Rubasalsicce",
+            "pl_PL": "Kiełbasokrad",
+            "ru_RU": "Колбасохват",
+            "ja_JP": "ソーセージ泥棒",
+            "ko_KR": "소시지 도둑",
+            "zh_Hant_HK": "偷香腸賊"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "none",
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_SPY_NAME_{ITEM}_6",
+          "of": "Pot-Scraper",
+          "words": {
+            "fr_FR": "Racle-Marmite",
+            "de_DE": "Topfschaber",
+            "es_ES": "Rascaollas",
+            "it_IT": "Raschiapentole",
+            "pl_PL": "Garnkoskrob",
+            "ru_RU": "Горшкоскреб",
+            "ja_JP": "鍋こそげ",
+            "ko_KR": "냄비 긁개",
+            "zh_Hant_HK": "刮鍋者"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "none",
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_SPY_NAME_{ITEM}_7",
+          "of": "Bowl-Licker",
+          "words": {
+            "fr_FR": "Lèche-Bol",
+            "de_DE": "Napflecker",
+            "es_ES": "Lamecuencos",
+            "it_IT": "Leccaciotole",
+            "pl_PL": "Miskoliz",
+            "ru_RU": "Мисколиз",
+            "ja_JP": "お椀なめ",
+            "ko_KR": "그릇 핥개",
+            "zh_Hant_HK": "舔碗者"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "none",
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_SPY_NAME_{ITEM}_8",
+          "of": "Meat-Hook",
+          "words": {
+            "fr_FR": "Croc-à-Viande",
+            "de_DE": "Fleischhaken",
+            "es_ES": "Enganchacarne",
+            "it_IT": "Agganciacarne",
+            "pl_PL": "Mięsny Hak",
+            "ru_RU": "Мясной Крюк",
+            "ja_JP": "肉ひっかけ",
+            "ko_KR": "고기 갈고리",
+            "zh_Hant_HK": "肉鉤子"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "none",
+            "es_ES": "none"
+          }
+        },
+        {
+          "key": "TXT_KEY_SPY_NAME_{ITEM}_9",
+          "of": "Stubby",
+          "words": {
+            "fr_FR": "Courtaud",
+            "de_DE": "Knirps",
+            "es_ES": "Retaco",
+            "it_IT": "Tozzo",
+            "pl_PL": "Knypek",
+            "ru_RU": "Коротыш",
+            "ja_JP": "おちび",
+            "ko_KR": "땅딸보",
+            "zh_Hant_HK": "矮冬瓜"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          },
+          "article": {
+            "fr_FR": "none",
+            "es_ES": "none"
+          }
+        }
+      ],
+      "dbName": "THE_NORTH_POLE"
+    },
+    {
+      "id": "c1",
+      "area": "unit",
+      "row": {
+        "new": "UNIT_KNIGHT"
+      },
+      "name": "Reindeer Sleigh",
+      "columns": {},
+      "texts": {
+        "Help": "Fast Medieval Era Unit used to scout ahead and raid the enemy. Only the North Pole may build it. It flies over Mountains, but takes damage if ending its turn on one. It flies over Coast until Optics is researched, then embarks like other land units. This Unit ignores terrain costs when moving, has +1 Sight, and does not require the [ICON_RES_HORSE] Horses resource of the Knight it replaces.",
+        "Strategy": "The Reindeer Sleigh is as strong as the Knight it replaces, but Hills, Forest, Jungle and Marsh do not slow it down. It flies over Mountains, but takes damage if it ends its turn on one. Until you research Optics it flies over Coast too; after that it embarks like other land units. It loses Reindeer Flight when it is upgraded, so bring it down to land first. Use it to pass through country that slows other mounted Units, strike an exposed Archer or Catapult, and withdraw in the same turn. Because it needs no Horses, the North Pole can field as many as it can pay for, but each one needs Horses to be upgraded to Cavalry. Like the Knight, it is weak when attacking cities and vulnerable to Pikemen.",
+        "Civilopedia": "The Sámi of northern Europe, the Nenets of Siberia and other peoples of the far north have kept reindeer for many centuries, and have long harnessed them to sleds. The animals are well suited to the work. Their broad hooves spread their weight on snow, they feed on lichen that they dig from beneath it, and, unusually among deer, females grow antlers as well as males.[NEWLINE][NEWLINE]What appear to be pieces of harness, some two thousand years old, have been found in northern Siberia. Nenets herders recognized them as gear for teaching young reindeer to pull a sled. Nenets families still travel with their herds today, some of them for as much as a thousand kilometers in a year."
+      },
+      "assets": {
+        "icon": "sleigh-icon",
+        "flag": "sleigh-flag"
+      },
+      "ext": {
+        "availability": {
+          "mode": "unique",
+          "civilizationComponentId": "c0"
+        }
+      },
+      "lists": {
+        "Unit_ResourceQuantityRequirements": {
+          "removed": [
+            {
+              "ResourceType": "RESOURCE_HORSE"
+            }
+          ]
+        },
+        "Unit_FreePromotions": {
+          "added": [
+            {
+              "PromotionType": "PROMOTION_XMAS_REINDEER_FLIGHT"
+            }
+          ]
+        }
+      },
+      "translations": [
+        {
+          "key": "TXT_KEY_UNIT_{ITEM}",
+          "of": "Reindeer Sleigh",
+          "words": {
+            "fr_FR": "Traîneau à rennes",
+            "de_DE": "Rentierschlitten",
+            "es_ES": "Trineo de renos",
+            "it_IT": "Slitta con renne|una Slitta con renne|dalla tua Slitta con renne|alla tua Slitta con renne|la tua Slitta con renne|da una Slitta con renne",
+            "pl_PL": "Sanie reniferowe|Sań reniferowych|Saniom reniferowym|Sanie reniferowe|Saniami reniferowymi|Saniach reniferowych",
+            "ru_RU": "Оленья упряжка|оленьей упряжки|оленьей упряжке|оленью упряжку|оленьей упряжкой|оленьей упряжке",
+            "ja_JP": "トナカイのソリ",
+            "ko_KR": "순록 썰매",
+            "zh_Hant_HK": "馴鹿雪橇"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "feminine",
+            "pl_PL": "neuter",
+            "ru_RU": "feminine"
+          },
+          "plural": {
+            "pl_PL": true
+          }
+        },
+        {
+          "key": "TXT_KEY_UNIT_{ITEM}_HELP",
+          "of": "Fast Medieval Era Unit used to scout ahead and raid the enemy. Only the North Pole may build it. It flies over Mountains, but takes damage if ending its turn on one. It flies over Coast until Optics is researched, then embarks like other land units. This Unit ignores terrain costs when moving, has +1 Sight, and does not require the [ICON_RES_HORSE] Horses resource of the Knight it replaces.",
+          "words": {
+            "fr_FR": "Unité rapide du Moyen Âge, utile pour partir en reconnaissance et harceler l'ennemi. Exclusive au pôle Nord. Survole les montagnes, mais reçoit des dégâts si l'unité termine son tour sur une case de ce type. Survole les cases côtières jusqu'à la découverte de l'optique, puis embarque comme les autres unités terrestres. Elle ignore le coût des terrains, bénéficie d'un champ de vision +1 et ne nécessite pas de [ICON_RES_HORSE] chevaux, contrairement au chevalier qu'elle remplace.",
+            "de_DE": "Schnelle Einheit des Mittelalters zum Auskundschaften und für Überfälle auf den Feind. Nur der Nordpol kann sie bauen. Fliegt über Berge, erleidet jedoch Schaden, wenn die Einheit die Runde auf einem Berg beendet. Fliegt bis zur Erforschung der Optik auch über Küsten-Geländefelder und muss danach wie andere Landeinheiten wassern. Diese Einheit ignoriert die Geländekosten bei der Fortbewegung, hat +1 Sichtweite und benötigt keine [ICON_RES_HORSE] Pferde, im Gegensatz zum Ritter, den sie ersetzt.",
+            "es_ES": "Unidad rápida de la Edad Media, útil para explorar y hostigar al enemigo. Solo puede construirla el Polo Norte. Sobrevuela Montañas, pero recibe daño si termina el turno en una. Sobrevuela casillas de Costa hasta que se investiga la Óptica; después se embarca como las demás unidades terrestres. Ignora los costes por terreno al moverse, tiene +1 al Alcance de la visibilidad y no necesita Caballos [ICON_RES_HORSE], a diferencia del Caballero, al que sustituye.",
+            "it_IT": "Veloce unità di epoca medievale, usata per esplorare e compiere incursioni contro il nemico. Solo il Polo Nord può costruirla. Sorvola le montagne, ma subisce danno se termina il movimento su una di esse. Sorvola le caselle di Costa fino alla scoperta dell'Ottica, poi si imbarca come le altre unità terrestri. Ignora i costi del terreno durante il movimento, ha +1 al raggio visivo e, a differenza del Cavaliere, che sostituisce, non richiede [ICON_RES_HORSE] Cavalli.",
+            "pl_PL": "Szybka jednostka z epoki średniowiecza, przydatna do zwiadu i nękania wroga. Może ją budować tylko Biegun Północny. Przelatuje nad górami, ale odnosi obrażenia, jeśli zakończy turę na terenie górskim. Do czasu wynalezienia optyki przelatuje także nad polami wybrzeża, a potem musi się zaokrętować jak inne jednostki lądowe. Podczas ruchu ignoruje koszt terenu, ma +1 do zasięgu widzenia i nie wymaga [ICON_RES_HORSE] koni, w przeciwieństwie do rycerzy, których zastępuje.",
+            "ru_RU": "Быстрый юнит Средневековья для разведки и набегов на врага. Создавать его может только Северный полюс. Перелетает через горы, но теряет ОЗ, если заканчивает ход на клетке с горами. До изучения оптики перелетает и через прибрежные воды, а затем приходится грузиться на борт, как и другим сухопутным юнитам. При передвижении по пересеченной местности не тратит дополнительные ОП, имеет +1 к радиусу обзора и не требует [ICON_RES_HORSE] лошадей, в отличие от рыцарей, которых замещает.",
+            "ja_JP": "偵察や敵への襲撃に向いた、機動力のある中世のユニット。北極のみ生産可能。山岳の上を飛べるが、山岳でターンを終了するとダメージを受ける。「光学」を研究するまでは近海の上も飛べるが、研究後は他の陸上ユニットと同じく出航が必要になる。移動時に地形コストを無視し、視界が+1される。代替元である騎士とは異なり、[ICON_RES_HORSE]馬を必要としない。",
+            "ko_KR": "정찰과 습격에 알맞은 빠른 중세 시대 유닛입니다. 북극만 만들 수 있습니다. 산 위를 날아서 건널 수 있으나 산 위에서 턴을 끝내면 피해를 받습니다. 광학을 연구하기 전까지는 해안 타일 위도 날아서 건널 수 있으나, 그 후에는 다른 지상 유닛처럼 승선해야 합니다. 이동할 때 지형 페널티를 무시하고 시야가 1만큼 증가하며, 대체하는 기사와는 달리 [ICON_RES_HORSE] 말이 필요하지 않습니다.",
+            "zh_Hant_HK": "中古時代的快速單位，適合偵察與突襲敵人，僅限北極生產。可以飛越山嶽，但在山嶽上結束回合會受到傷害。研究光學之前還可以飛越近海，之後則須與其他地面單位一樣進行海運。該單位移動時無視地形移動力消耗，視野+1，且與所替代的騎士不同，無需[ICON_RES_HORSE]馬匹。"
+          }
+        },
+        {
+          "key": "TXT_KEY_UNIT_{ITEM}_STRATEGY",
+          "of": "The Reindeer Sleigh is as strong as the Knight it replaces, but Hills, Forest, Jungle and Marsh do not slow it down. It flies over Mountains, but takes damage if it ends its turn on one. Until you research Optics it flies over Coast too; after that it embarks like other land units. It loses Reindeer Flight when it is upgraded, so bring it down to land first. Use it to pass through country that slows other mounted Units, strike an exposed Archer or Catapult, and withdraw in the same turn. Because it needs no Horses, the North Pole can field as many as it can pay for, but each one needs Horses to be upgraded to Cavalry. Like the Knight, it is weak when attacking cities and vulnerable to Pikemen.",
+          "words": {
+            "fr_FR": "Le traîneau à rennes est aussi puissant que le chevalier, qu'il remplace, mais les collines, les forêts, la jungle et les marais ne le ralentissent pas. Il survole les montagnes, mais il reçoit des dégâts s'il termine son tour sur l'une d'elles. Tant que vous n'avez pas découvert l'optique, il survole aussi les cases côtières ; ensuite, il embarque comme les autres unités terrestres. Il perd le Vol des rennes lorsqu'il est amélioré : faites-le donc d'abord redescendre sur la terre ferme. Servez-vous-en pour franchir les terrains qui ralentissent les autres unités montées, frapper un archer ou une catapulte sans protection et vous replier au cours du même tour. Comme il ne nécessite pas de chevaux, le pôle Nord peut en former autant que ses moyens le lui permettent, mais il faudra des chevaux pour améliorer chacun d'eux en cavalerie. Comme le chevalier, il est peu efficace contre les villes et vulnérable aux piquiers.",
+            "de_DE": "Der Rentierschlitten ist so stark wie der Ritter, den er ersetzt, aber Hügel, Wald, Dschungel und Sumpf bremsen ihn nicht. Er fliegt über Berge, erleidet jedoch Schaden, wenn er die Runde auf einem Berg beendet. Solange Ihr die Optik nicht erforscht habt, fliegt er auch über Küsten-Geländefelder; danach muss er wie andere Landeinheiten wassern. Bei der Modernisierung verliert er den Rentierflug; bringt ihn also vorher auf begehbares Land hinunter. Durchquert mit ihm Gelände, das andere berittene Einheiten aufhält, greift einen ungeschützten Bogenschützen oder ein Katapult an und zieht Euch in derselben Runde wieder zurück. Da er keine Pferde benötigt, kann der Nordpol so viele Rentierschlitten aufstellen, wie er bezahlen kann, doch jeder braucht Pferde, wenn er zur Kavallerie modernisiert werden soll. Wie der Ritter ist er beim Angriff auf Städte schwach und anfällig gegenüber Pikenieren.",
+            "es_ES": "El Trineo de renos es tan fuerte como el Caballero, al que sustituye, pero las Colinas, los Bosques, la Selva y las Ciénagas no lo frenan. Sobrevuela Montañas, pero recibe daño si termina el turno en una. Mientras no investigues la Óptica, también sobrevuela casillas de Costa; a partir de entonces se embarca como las demás unidades terrestres. Pierde el Vuelo de los renos cuando se moderniza, así que hazlo bajar antes a tierra firme. Úsalo para atravesar terrenos que frenan a otras unidades montadas, golpear a un Arquero o a una Catapulta sin protección y retirarte en el mismo turno. Como no necesita Caballos, el Polo Norte puede tener tantos como pueda pagar, pero cada uno necesitará Caballos para modernizarse a Caballería. Igual que el Caballero, es débil al atacar ciudades y vulnerable a los Piqueros.",
+            "it_IT": "La Slitta con renne è forte quanto il Cavaliere, che sostituisce, ma Colline, Foreste, Giungle e Paludi non la rallentano. Sorvola le montagne, ma subisce danno se termina il movimento su una di esse. Finché non scopri l'Ottica, sorvola anche le caselle di Costa; da quel momento si imbarca come le altre unità terrestri. Quando viene aggiornata perde il Volo delle renne, quindi prima falla scendere a terra. Usala per superare i terreni che rallentano le altre unità a cavallo, colpire un Arciere o una Catapulta senza protezione e ritirarti nello stesso turno. Poiché non richiede Cavalli, il Polo Nord può schierarne quante ne può pagare, ma ognuna richiederà Cavalli per essere aggiornata a Cavalleria. Come il Cavaliere, è debole quando attacca le città e vulnerabile ai Picchieri.",
+            "pl_PL": "Sanie reniferowe są równie silne jak rycerze, których zastępują, ale wzgórza, lasy, dżungla i mokradła ich nie spowalniają. Przelatują nad górami, ale odnoszą obrażenia, jeśli zakończą turę na terenie górskim. Dopóki nie wynajdziesz optyki, przelatują także nad polami wybrzeża, a potem muszą się zaokrętować jak inne jednostki lądowe. Po ulepszeniu tracą Lot reniferów, więc najpierw sprowadź je z gór i znad wody na ląd. Przejeżdżaj nimi przez teren, który spowalnia inne jednostki konne, uderzaj w odsłoniętych łuczników lub katapulty i wycofuj się w tej samej turze. Ponieważ nie wymagają koni, Biegun Północny może wystawić ich tyle, na ile go stać, ale ulepszenie każdych sań do kawalerii wymaga koni. Podobnie jak rycerze, sanie są słabe w ataku na miasta i wrażliwe na ataki pikinierów.",
+            "ru_RU": "Оленья упряжка не уступает в силе рыцарям, которых замещает, но холмы, леса, джунгли и болота ее не замедляют. Она перелетает через горы, но теряет ОЗ, если заканчивает ход на клетке с горами. Пока вы не изучили оптику, она перелетает и через прибрежные воды, а затем ей приходится грузиться на борт, как и другим сухопутным юнитам. При модернизации она теряет \"Полет оленей\", поэтому сначала спустите ее на землю. Проводите ее через местность, которая замедляет другие конные юниты, нападайте на незащищенных лучников или катапульты и отступайте в тот же ход. Лошади ей не нужны, поэтому Северный полюс может содержать столько упряжек, сколько позволяет казна, но для модернизации каждой в кавалеристов понадобятся лошади. Как и рыцари, упряжка слаба при атаке городов и уязвима для пикинеров.",
+            "ja_JP": "トナカイのソリは代替元の騎士と同じ戦闘力を持つが、丘陵、森林、ジャングル、湿原でも移動が遅くならない。山岳の上を飛べるが、山岳でターンを終了するとダメージを受ける。「光学」を研究するまでは近海の上も飛べるが、研究後は他の陸上ユニットと同じく出航が必要になる。アップグレードすると「トナカイの飛行」を失うため、その前に陸地へ降ろしておくこと。他の騎乗ユニットの足が鈍る土地を通り抜け、無防備な弓兵やカタパルトを叩き、同じターンのうちに引き上げるとよい。馬を必要としないため、北極は資金の許す限り何体でもそろえることができるが、騎兵隊へのアップグレードには1体ごとに馬が必要となる。騎士と同じく都市攻撃は不得手で、長槍兵を苦手としている。",
+            "ko_KR": "순록 썰매는 대체하는 기사만큼 강하지만 언덕, 숲, 정글, 습지에서도 느려지지 않습니다. 산 위를 날아서 건널 수 있으나 산 위에서 턴을 끝내면 피해를 받습니다. 광학을 연구하기 전까지는 해안 타일 위도 날아서 건널 수 있으나, 그 후에는 다른 지상 유닛처럼 승선해야 합니다. 업그레이드하면 순록의 비행 진급을 잃으므로, 그 전에 육지로 내려오게 하십시오. 다른 기병 유닛이 느려지는 지형을 지나 무방비 상태의 궁수나 캐터펄트를 공격하고 같은 턴에 물러나십시오. 말이 필요하지 않으므로 북극은 자금이 허락하는 한 얼마든지 만들 수 있지만, 기병대로 업그레이드할 때는 유닛마다 말이 필요합니다. 기사와 마찬가지로 도시를 공격할 때는 약하며 파이크병에게도 약합니다.",
+            "zh_Hant_HK": "馴鹿雪橇的戰鬥力與所替代的騎士相同，但不會因丘陵、森林、叢林和濕地而減慢速度。它可以飛越山嶽，但在山嶽上結束回合會受到傷害。研究光學之前，它還可以飛越近海；之後則須與其他地面單位一樣進行海運。晉升後會失去「馴鹿飛行」，因此請先讓它降落到陸地，再行晉升。用它穿過會拖慢其他騎乘單位的地形，襲擊缺乏保護的弓箭手或投石車，並在同一回合內撤退。由於無需馬匹，只要負擔得起，北極想生產多少都可以，但每一架晉升為騎兵時都需要馬匹。它與騎士一樣不擅長攻擊城市，且被長槍兵克制。"
+          }
+        },
+        {
+          "key": "TXT_KEY_UNIT_{ITEM}_PEDIA",
+          "of": "The Sámi of northern Europe, the Nenets of Siberia and other peoples of the far north have kept reindeer for many centuries, and have long harnessed them to sleds. The animals are well suited to the work. Their broad hooves spread their weight on snow, they feed on lichen that they dig from beneath it, and, unusually among deer, females grow antlers as well as males.\n\nWhat appear to be pieces of harness, some two thousand years old, have been found in northern Siberia. Nenets herders recognized them as gear for teaching young reindeer to pull a sled. Nenets families still travel with their herds today, some of them for as much as a thousand kilometers in a year.",
+          "words": {
+            "fr_FR": "Les Samis du nord de l'Europe, les Nénètses de Sibérie et d'autres peuples du Grand Nord élèvent des rennes depuis de nombreux siècles et les attellent depuis longtemps à des traîneaux. L'animal est fait pour ce travail. Ses larges sabots répartissent son poids sur la neige, il se nourrit du lichen qu'il va chercher dessous et, chose rare chez les cervidés, les femelles portent des bois comme les mâles.[NEWLINE][NEWLINE]Des objets vieux de quelque deux mille ans, qui semblent être des pièces de harnais, ont été découverts dans le nord de la Sibérie. Des éleveurs nénètses y ont reconnu de quoi apprendre aux jeunes rennes à tirer un traîneau. Aujourd'hui encore, des familles nénètses se déplacent avec leurs troupeaux, et certaines parcourent jusqu'à mille kilomètres en une année.",
+            "de_DE": "Die Sámi in Nordeuropa, die Nenzen in Sibirien und andere Völker des hohen Nordens halten seit vielen Jahrhunderten Rentiere und spannen sie seit Langem vor Schlitten. Die Tiere sind für diese Arbeit gut geeignet. Ihre breiten Hufe verteilen ihr Gewicht auf dem Schnee, sie fressen Flechten, die sie darunter hervorscharren, und anders als bei den meisten Hirschen tragen auch die Weibchen ein Geweih.[NEWLINE][NEWLINE]Im Norden Sibiriens wurden Gegenstände gefunden, die rund zweitausend Jahre alt sind und anscheinend zu Zuggeschirren gehörten. Nenzische Hirten erkannten darin Hilfsmittel, mit denen man jungen Rentieren beibringt, einen Schlitten zu ziehen. Nenzische Familien wandern noch heute mit ihren Herden, manche von ihnen bis zu tausend Kilometer im Jahr.",
+            "es_ES": "Los samis del norte de Europa, los nenets de Siberia y otros pueblos del extremo norte crían renos desde hace muchos siglos y llevan mucho tiempo enganchándolos a trineos. Son animales muy aptos para ese trabajo. Con sus anchas pezuñas reparten el peso sobre la nieve, se alimentan del liquen que desentierran debajo de ella y, algo poco común entre los cérvidos, las hembras tienen cornamenta igual que los machos.[NEWLINE][NEWLINE]En el norte de Siberia se han hallado objetos de unos dos mil años de antigüedad que parecen ser piezas de arneses. Unos pastores nenets reconocieron en ellos aparejos para enseñar a los renos jóvenes a tirar de un trineo. Todavía hoy hay familias nenets que viajan con sus rebaños, algunas hasta mil kilómetros en un año.",
+            "it_IT": "I sami dell'Europa settentrionale, i nenci della Siberia e altri popoli dell'estremo nord allevano renne da molti secoli, e da molto tempo le attaccano alle slitte. Sono animali adatti a questo lavoro. Con gli zoccoli larghi distribuiscono il peso sulla neve, scavano per raggiungere i licheni di cui si nutrono e, cosa insolita tra i cervidi, le femmine hanno i palchi come i maschi.[NEWLINE][NEWLINE]Nella Siberia settentrionale sono stati trovati oggetti di circa duemila anni fa che sembrano essere parti di finimenti. Alcuni pastori nenci vi hanno riconosciuto attrezzi per insegnare alle giovani renne a tirare la slitta. Ancora oggi alcune famiglie di nenci si spostano con le loro mandrie, percorrendo talvolta fino a mille chilometri in un anno.",
+            "pl_PL": "Saamowie z północnej Europy, Nieńcy z Syberii i inne ludy dalekiej Północy hodują renifery od wielu stuleci i od dawna zaprzęgają je do sań. Zwierzęta te dobrze nadają się do takiej pracy. Szerokie kopyta rozkładają ich ciężar na śniegu, żywią się porostami, które spod niego wygrzebują, a samice, co rzadkie wśród jeleniowatych, mają poroże tak samo jak samce.[NEWLINE][NEWLINE]Na północy Syberii znaleziono liczące około dwóch tysięcy lat przedmioty, które wyglądają na części uprzęży. Nienieccy pasterze rozpoznali w nich sprzęt do uczenia młodych reniferów ciągnięcia sań. Nienieckie rodziny do dziś wędrują ze swoimi stadami, a niektóre pokonują nawet tysiąc kilometrów w ciągu roku.",
+            "ru_RU": "Саамы на севере Европы, ненцы в Сибири и другие народы Крайнего Севера уже много веков разводят северных оленей и издавна запрягают их в сани. Эти животные хорошо приспособлены к такой работе. Широкие копыта распределяют их вес на снегу, питаются они лишайником, который выкапывают из-под снега, а самки, что редкость среди оленей, носят рога наравне с самцами.[NEWLINE][NEWLINE]На севере Сибири найдены предметы, которым около двух тысяч лет и которые, по-видимому, были частями упряжи. Ненецкие оленеводы узнали в них снаряжение, с помощью которого молодых оленей приучают тянуть сани. Ненецкие семьи и сегодня кочуют со своими стадами, и некоторые из них проходят до тысячи километров в год.",
+            "ja_JP": "ヨーロッパ北部のサーミ人やシベリアのネネツ人をはじめとする極北の民は、何世紀も前からトナカイを飼い、古くからソリを引かせてきた。トナカイはこの仕事に打ってつけの動物である。幅の広い蹄は雪の上で体重を分散させ、雪の下から掘り出した地衣類を餌とし、鹿の仲間には珍しく、雄だけでなく雌にも角が生える。[NEWLINE][NEWLINE]シベリア北部では、引き具の一部と見られる約2千年前の品々が見つかっている。ネネツ人の牧夫たちはそれを見て、若いトナカイにソリの引き方を教える道具だと見て取った。ネネツ人の家族は今も群れとともに移動を続けており、1年に千キロメートルもの距離を旅する者もいる。",
+            "ko_KR": "북유럽의 사미인과 시베리아의 네네츠인을 비롯한 극북의 여러 민족은 수 세기 동안 순록을 길러 왔으며 오래전부터 썰매를 끌게 했다. 순록은 이 일에 잘 맞는 동물이다. 넓은 발굽은 눈 위에서 체중을 분산시키고, 눈 밑에서 파낸 지의류를 먹고 살며, 사슴 중에서는 드물게 수컷뿐 아니라 암컷도 뿔이 자란다.[NEWLINE][NEWLINE]시베리아 북부에서는 순록에게 채우던 장비의 일부로 보이는 약 2천 년 전의 유물이 발견되었다. 네네츠인 순록치기들은 그것이 어린 순록에게 썰매 끄는 법을 가르치는 도구임을 알아보았다. 네네츠인 가족들은 오늘날에도 순록 떼와 함께 이동하며, 일 년에 천 킬로미터나 이동하는 이들도 있다.",
+            "zh_Hant_HK": "北歐的薩米人、西伯利亞的涅涅茨人以及其他極北民族飼養馴鹿已有許多世紀，也早就用牠們來拉雪橇。這種動物很適合這項工作。寬大的蹄子能在雪地上分散體重，牠們以從雪下挖出的地衣為食，而且在鹿類中十分罕見的是，雌鹿和雄鹿一樣會長角。[NEWLINE][NEWLINE]在西伯利亞北部，人們發現了一些約兩千年前的器物，看來是挽具的部件。涅涅茨牧人認出那是用來教年幼馴鹿拉雪橇的器具。時至今日，涅涅茨人的家庭仍隨鹿群遷徙，有些人一年要走多達一千公里。"
+          }
+        }
+      ],
+      "dbName": "REINDEER_SLEIGH"
+    },
+    {
+      "id": "c2",
+      "area": "building",
+      "row": {
+        "new": "BUILDING_WORKSHOP"
+      },
+      "name": "Toy Workshop",
+      "columns": {
+        "Happiness": 1
+      },
+      "texts": {
+        "Help": "+1 [ICON_PRODUCTION] Production from each worked Tundra and Snow tile. Allows [ICON_PRODUCTION] Production to be moved from this city along trade routes inside your civilization.",
+        "Strategy": "The Toy Workshop is the North Polar replacement for the Workshop. In addition to the abilities of the Workshop, it provides 1 [ICON_HAPPINESS_1] Happiness, and each Tundra or Snow tile worked by the city yields 1 additional [ICON_PRODUCTION] Production. Build it early in cities founded in cold land, where few other tiles are worth working.",
+        "Civilopedia": "Before factories, the toys of Germany's toymaking regions were made by hand, at home or in small shops. In the villages of the Ore Mountains, whole families carved, turned and painted wooden animals, dolls and soldiers, above all in the long winters. The work added to a poor living, and more people took up the trade as the mines declined. Merchants, many of them from Nuremberg, sold their work at home and abroad.[NEWLINE][NEWLINE]Toys are still made in those villages. Seiffen, where miners once dug for tin, is known today for its wooden toys and nutcrackers."
+      },
+      "assets": {
+        "icon": "workshop-icon"
+      },
+      "ext": {
+        "availability": {
+          "mode": "unique",
+          "civilizationComponentId": "c0"
+        }
+      },
+      "lists": {
+        "Building_TerrainYieldChanges": {
+          "added": [
+            {
+              "TerrainType": "TERRAIN_TUNDRA",
+              "YieldType": "YIELD_PRODUCTION",
+              "Yield": 1
+            },
+            {
+              "TerrainType": "TERRAIN_SNOW",
+              "YieldType": "YIELD_PRODUCTION",
+              "Yield": 1
+            }
+          ]
+        },
+        "Building_Flavors": {
+          "added": [
+            {
+              "FlavorType": "FLAVOR_PRODUCTION",
+              "Flavor": 50
+            },
+            {
+              "FlavorType": "FLAVOR_HAPPINESS",
+              "Flavor": 10
+            }
+          ]
+        }
+      },
+      "translations": [
+        {
+          "key": "TXT_KEY_BUILDING_{ITEM}",
+          "of": "Toy Workshop",
+          "words": {
+            "fr_FR": "Atelier de jouets",
+            "de_DE": "Spielzeugwerkstatt",
+            "es_ES": "Taller de juguetes",
+            "it_IT": "Bottega di giocattoli|la Bottega di giocattoli|una Bottega di giocattoli",
+            "pl_PL": "Warsztat zabawek|Warsztatu zabawek|Warsztatowi zabawek|Warsztat zabawek",
+            "ru_RU": "Мастерская игрушек|мастерской игрушек|мастерской игрушек|мастерскую игрушек|мастерской игрушек|мастерской игрушек",
+            "ja_JP": "おもちゃ工房",
+            "ko_KR": "장난감 작업장",
+            "zh_Hant_HK": "玩具工作坊"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "feminine",
+            "es_ES": "masculine",
+            "it_IT": "feminine",
+            "pl_PL": "masculine",
+            "ru_RU": "feminine"
+          },
+          "article": {
+            "fr_FR": "vowel"
+          }
+        },
+        {
+          "key": "TXT_KEY_BUILDING_{ITEM}_HELP",
+          "of": "+1 [ICON_PRODUCTION] Production from each worked Tundra and Snow tile. Allows [ICON_PRODUCTION] Production to be moved from this city along trade routes inside your civilization.",
+          "words": {
+            "fr_FR": "[ICON_PRODUCTION] Production +1 pour chaque case de toundra et de neige exploitée. Permet de déplacer la [ICON_PRODUCTION] production de cette ville vers vos autres villes en utilisant des routes commerciales.",
+            "de_DE": "+1 [ICON_PRODUCTION] Produktion von jedem bearbeiteten Tundra- und Schnee-Geländefeld. Ermöglicht den Transport von [ICON_PRODUCTION] Produktion aus dieser Stadt über Handelswege innerhalb Eurer Zivilisation.",
+            "es_ES": "+1 a la Producción [ICON_PRODUCTION] por cada casilla de Tundra y Nieve explotada. Permite mover Producción [ICON_PRODUCTION] de esta ciudad por las rutas comerciales que haya dentro de tu civilización.",
+            "it_IT": "+1 [ICON_PRODUCTION] Produzione da ogni casella di Tundra e Neve sfruttata dalla città. Permette di usare le Rotte commerciali per distribuire [ICON_PRODUCTION] Produzione da questa città all'interno della tua civiltà.",
+            "pl_PL": "+1 do [ICON_PRODUCTION] produkcji z każdego eksploatowanego pola tundry i śniegu. Pozwala na przenoszenie [ICON_PRODUCTION] produkcji z tego miasta wzdłuż szlaków handlowych wewnątrz twojej cywilizacji.",
+            "ru_RU": "+1 [ICON_PRODUCTION] к производству от каждой обрабатываемой клетки тундры и снегов. Позволяет перевозить [ICON_PRODUCTION] продукцию из этого города по торговым путям в границах вашей державы.",
+            "ja_JP": "活用中のツンドラタイルと氷土タイルごとに[ICON_PRODUCTION]生産力+1。この都市から[ICON_PRODUCTION]生産力を交易路に沿って自分の文明内で移動させることが可能。",
+            "ko_KR": "도시에서 이용하는 툰드라와 설원 타일의 [ICON_PRODUCTION] 생산력이 1만큼 증가합니다. 도시의 [ICON_PRODUCTION] 생산력을 교역로로 연결된 같은 문명의 다른 도시로 수송할 수 있습니다.",
+            "zh_Hant_HK": "每個已工作的凍土與雪原單元格提供+1[ICON_PRODUCTION]生產力。允許[ICON_PRODUCTION]生產力由該城市通過商路運輸到您的文明內的其他城市。"
+          }
+        },
+        {
+          "key": "TXT_KEY_BUILDING_{ITEM}_STRATEGY",
+          "of": "The Toy Workshop is the North Polar replacement for the Workshop. In addition to the abilities of the Workshop, it provides 1 [ICON_HAPPINESS_1] Happiness, and each Tundra or Snow tile worked by the city yields 1 additional [ICON_PRODUCTION] Production. Build it early in cities founded in cold land, where few other tiles are worth working.",
+          "words": {
+            "fr_FR": "L'atelier de jouets remplace l'atelier et ne peut être construit que par le pôle Nord. En plus des effets de l'atelier, il fournit 1 [ICON_HAPPINESS_1] bonheur, et chaque case de toundra ou de neige exploitée par la ville produit 1 [ICON_PRODUCTION] production supplémentaire. Construisez-le tôt dans les villes fondées en terres froides, où peu d'autres cases valent la peine d'être exploitées.",
+            "de_DE": "Die Spielzeugwerkstatt kann nur vom Nordpol gebaut werden und ersetzt die Werkstatt. Zusätzlich zu den Vorteilen der Werkstatt bringt sie 1 [ICON_HAPPINESS_1] Zufriedenheit, und jedes Tundra- oder Schnee-Geländefeld, das die Stadt bearbeitet, liefert 1 [ICON_PRODUCTION] Produktion mehr. Baut sie früh in Städten, die in kaltem Land gegründet wurden, wo sich kaum andere Geländefelder lohnen.",
+            "es_ES": "El Taller de juguetes solo lo puede construir el Polo Norte y sustituye al Taller. Además de lo que ofrece el Taller, proporciona 1 de Felicidad [ICON_HAPPINESS_1], y cada casilla de Tundra o Nieve que explote la ciudad produce 1 más de Producción [ICON_PRODUCTION]. Constrúyelo pronto en las ciudades fundadas en tierras frías, donde pocas casillas más merecen la pena.",
+            "it_IT": "La Bottega di giocattoli sostituisce la Bottega e può essere costruita solo dal Polo Nord. Oltre a ciò che offre la Bottega, fornisce 1 [ICON_HAPPINESS_1] Felicità, e ogni casella di Tundra o Neve sfruttata dalla città produce 1 [ICON_PRODUCTION] Produzione in più. Costruiscila presto nelle città fondate in terre fredde, dove poche altre caselle meritano di essere sfruttate.",
+            "pl_PL": "Warsztat zabawek zastępuje warsztat i może go zbudować tylko Biegun Północny. Oprócz tego, co daje warsztat, zapewnia 1 pkt [ICON_HAPPINESS_1] zadowolenia, a każde pole tundry lub śniegu eksploatowane przez miasto daje o 1 pkt [ICON_PRODUCTION] produkcji więcej. Buduj go wcześnie w miastach założonych na zimnych ziemiach, gdzie niewiele innych pól warto eksploatować.",
+            "ru_RU": "Мастерскую игрушек может построить только Северный полюс; она замещает обычную мастерскую. Помимо всего, что дает мастерская, она приносит +1 [ICON_HAPPINESS_1] к настроению, а каждая обрабатываемая городом клетка тундры или снегов дает еще +1 [ICON_PRODUCTION] к производству. Стройте ее пораньше в городах, основанных в холодных землях, где мало других клеток, которые стоит обрабатывать.",
+            "ja_JP": "おもちゃ工房は北極のみが建設でき、工房に取って代わる。工房の効果に加えて[ICON_HAPPINESS_1]幸福度1をもたらし、都市が活用しているツンドラと氷土の各タイルの[ICON_PRODUCTION]生産力が1増加する。他に活用する価値のあるタイルの少ない寒冷地に築いた都市では、早めに建設したい。",
+            "ko_KR": "작업장을 대체하는 장난감 작업장은 북극만 건설할 수 있습니다. 작업장의 효과에 더하여 [ICON_HAPPINESS_1] 행복을 1만큼 제공하고, 도시에서 이용하는 툰드라와 설원 타일마다 [ICON_PRODUCTION] 생산력이 1만큼 증가합니다. 이용할 만한 다른 타일이 거의 없는 추운 땅에 세운 도시라면 일찍 건설하십시오.",
+            "zh_Hant_HK": "玩具工作坊僅限北極建造，替代工作坊。除了工作坊原有的效果外，還提供1點[ICON_HAPPINESS_1]幸福度，且該城市每個已工作的凍土或雪原單元格額外產出1點[ICON_PRODUCTION]生產力。在寒冷地帶建立的城市，周圍少有其他值得開發的單元格，應儘早建造。"
+          }
+        },
+        {
+          "key": "TXT_KEY_BUILDING_{ITEM}_PEDIA",
+          "of": "Before factories, the toys of Germany's toymaking regions were made by hand, at home or in small shops. In the villages of the Ore Mountains, whole families carved, turned and painted wooden animals, dolls and soldiers, above all in the long winters. The work added to a poor living, and more people took up the trade as the mines declined. Merchants, many of them from Nuremberg, sold their work at home and abroad.\n\nToys are still made in those villages. Seiffen, where miners once dug for tin, is known today for its wooden toys and nutcrackers.",
+          "words": {
+            "fr_FR": "Avant l'arrivée des usines, les régions d'Allemagne spécialisées dans le jouet le fabriquaient à la main, à domicile ou dans de petits ateliers. Dans les villages des monts Métallifères, des familles entières sculptaient, tournaient et peignaient des animaux, des poupées et des soldats de bois, surtout durant les longs hivers. Ce travail complétait un maigre revenu, et d'autres se mirent au métier à mesure que les mines déclinaient. Des marchands, dont beaucoup étaient de Nuremberg, écoulaient leur production dans le pays et à l'étranger.[NEWLINE][NEWLINE]On fabrique toujours des jouets dans ces villages. Celui de Seiffen, où des mineurs extrayaient autrefois de l'étain, est aujourd'hui connu pour ses jouets en bois et ses casse-noisettes.",
+            "de_DE": "Bevor es Fabriken gab, entstand das Spielzeug der deutschen Spielzeugregionen in Handarbeit, zu Hause oder in kleinen Werkstätten. In den Dörfern des Erzgebirges schnitzten, drechselten und bemalten ganze Familien hölzerne Tiere, Puppen und Soldaten, vor allem in den langen Wintern. Das besserte ihr karges Einkommen auf, und mit dem Niedergang des Bergbaus wandten sich immer mehr Menschen diesem Gewerbe zu. Händler, viele von ihnen aus Nürnberg, verkauften ihre Arbeiten im In- und Ausland.[NEWLINE][NEWLINE]In den Dörfern des Erzgebirges wird noch immer Spielzeug hergestellt. Seiffen, wo einst Bergleute nach Zinn gruben, ist heute für sein Holzspielzeug und seine Nussknacker bekannt.",
+            "es_ES": "Antes de que hubiera fábricas, los juguetes de las regiones jugueteras de Alemania se hacían a mano, en casa o en pequeños talleres. En los pueblos de los Montes Metálicos, familias enteras tallaban, torneaban y pintaban animales, muñecas y soldados de madera, sobre todo en los largos inviernos. Así completaban unos ingresos escasos, y más gente se dedicó al oficio a medida que decaían las minas. Los comerciantes, muchos de ellos de Núremberg, vendían su trabajo dentro y fuera del país.[NEWLINE][NEWLINE]En esos pueblos se siguen haciendo juguetes. El de Seiffen, donde en otro tiempo los mineros extraían estaño, es conocido hoy por sus juguetes de madera y sus cascanueces.",
+            "it_IT": "Prima delle fabbriche, nelle regioni tedesche specializzate in giocattoli, questi erano fatti a mano, in casa o in piccole botteghe. Nei villaggi dei Monti Metalliferi famiglie intere intagliavano, tornivano e dipingevano animali, bambole e soldatini di legno, soprattutto nei lunghi inverni. Quel lavoro integrava un magro guadagno, e altri si dedicarono al mestiere via via che le miniere declinavano. I mercanti, molti dei quali di Norimberga, vendevano il loro lavoro in patria e all'estero.[NEWLINE][NEWLINE]In quei villaggi si fabbricano giocattoli ancora oggi. Quello di Seiffen, dove un tempo i minatori estraevano lo stagno, è ora noto per i suoi giocattoli di legno e i suoi schiaccianoci.",
+            "pl_PL": "Zanim powstały fabryki, w niemieckich regionach słynących z zabawek wyrabiano je ręcznie, w domach lub małych warsztatach. W wioskach Rudaw całe rodziny rzeźbiły, toczyły i malowały drewniane zwierzęta, lalki i żołnierzyki, zwłaszcza podczas długich zim. Pozwalało to dorobić do skromnych dochodów, a w miarę upadku kopalń coraz więcej ludzi zajmowało się tym rzemiosłem. Kupcy, w dużej części z Norymbergi, sprzedawali ich wyroby w kraju i za granicą.[NEWLINE][NEWLINE]W wioskach Rudaw zabawki wytwarza się do dziś. Seiffen, gdzie górnicy wydobywali niegdyś cynę, słynie obecnie z drewnianych zabawek i dziadków do orzechów.",
+            "ru_RU": "Пока не появились фабрики, игрушки в тех областях Германии, которые ими славились, делали вручную, дома или в небольших мастерских. В деревнях Рудных гор целые семьи вырезали, вытачивали и расписывали деревянных зверей, кукол и солдатиков, особенно долгими зимами. Это было подспорьем при скудных доходах, а по мере упадка рудников этим ремеслом занималось все больше людей. Торговцы, многие из них из Нюрнберга, продавали их изделия на родине и за границей.[NEWLINE][NEWLINE]В деревнях Рудных гор игрушки делают и сейчас. Зайффен, где когда-то горняки добывали олово, сегодня известен деревянными игрушками и щелкунчиками.",
+            "ja_JP": "工場ができる前、ドイツのおもちゃの産地では、どの品も家庭や小さな工房で手作りされていた。エルツ山地の村々では、家族総出で木の動物や人形、兵隊を彫り、ろくろで挽き、色を塗った。とりわけ盛んだったのは長い冬の間である。この仕事は乏しい暮らしの足しとなり、鉱山が衰えるにつれて、携わる人々はさらに増えた。その品々を国の内外に売ったのは商人たちで、多くはニュルンベルクの者であった。[NEWLINE][NEWLINE]エルツ山地では今もおもちゃが作られている。かつて鉱夫たちがスズを掘ったザイフェン村は、今では木のおもちゃとくるみ割り人形で知られている。",
+            "ko_KR": "공장이 생기기 전, 독일의 장난감 산지에서는 집이나 작은 작업장에서 손으로 장난감을 만들었다. 에르츠산맥의 마을에서는 온 가족이 나무로 동물과 인형, 병정을 조각하고 선반으로 깎고 색칠했는데, 긴 겨울에는 더욱 그러했다. 이 일은 빠듯한 살림에 보탬이 되었고, 광산이 쇠퇴하면서 뛰어드는 사람은 더욱 늘어났다. 상인들은 그 물건을 나라 안팎에 팔았는데, 그중에는 뉘른베르크 출신이 많았다.[NEWLINE][NEWLINE]에르츠산맥에서는 지금도 장난감을 만든다. 한때 광부들이 주석을 캐던 마을 자이펜은 오늘날 나무 장난감과 호두까기 인형으로 유명하다.",
+            "zh_Hant_HK": "在工廠出現之前，德國玩具產區的玩具都是在家中或小作坊裡手工製作的。在厄爾士山脈的村莊裡，全家人一起雕刻、車製和彩繪木製的動物、娃娃和士兵，在漫長的冬天裡尤其如此。他們以此貼補微薄的生計；隨著礦業衰落，更多人投入了這一行。商人們把他們的作品賣到國內外，其中許多人來自紐倫堡。[NEWLINE][NEWLINE]厄爾士山區至今仍在製作玩具。塞芬村昔日有礦工開採錫礦，如今則以木製玩具和胡桃鉗木偶聞名。"
+          }
+        }
+      ],
+      "dbName": "TOY_WORKSHOP"
+    },
+    {
+      "id": "c3",
+      "area": "promotion",
+      "row": {
+        "new": "PROMOTION_ANTI_HELICOPTER"
+      },
+      "name": "Reindeer Flight",
+      "columns": {
+        "CannotBeChosen": true,
+        "IgnoreTerrainCost": true,
+        "VisibilityChange": 1,
+        "HoveringUnit": true,
+        "CanMoveImpassable": true,
+        "LostWithUpgrade": true
+      },
+      "texts": {
+        "Help": "Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving. +1 Sight."
+      },
+      "assets": {
+        "icon": "flying-icon"
+      },
+      "ext": {},
+      "translations": [
+        {
+          "key": "TXT_KEY_PROMOTION_{ITEM}",
+          "of": "Reindeer Flight",
+          "words": {
+            "fr_FR": "Vol des rennes",
+            "de_DE": "Rentierflug",
+            "es_ES": "Vuelo de los renos",
+            "it_IT": "Volo delle renne",
+            "pl_PL": "Lot reniferów",
+            "ru_RU": "Полет оленей",
+            "ja_JP": "トナカイの飛行",
+            "ko_KR": "순록의 비행",
+            "zh_Hant_HK": "馴鹿飛行"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "masculine",
+            "es_ES": "masculine",
+            "it_IT": "masculine",
+            "pl_PL": "masculine",
+            "ru_RU": "masculine"
+          }
+        },
+        {
+          "key": "TXT_KEY_PROMOTION_{ITEM}_HELP",
+          "of": "Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving. +1 Sight.",
+          "words": {
+            "fr_FR": "Survole les montagnes, mais reçoit des dégâts si l'unité termine son tour sur une case de ce type. Survole les cases côtières jusqu'à la découverte de l'optique, puis embarque comme les autres unités terrestres. Ignore le coût des terrains lors des déplacements. Champ de vision +1.",
+            "de_DE": "Fliegt über Berge, erleidet jedoch Schaden, wenn die Einheit die Runde auf einem Berg beendet. Fliegt bis zur Erforschung der Optik auch über Küsten-Geländefelder und muss danach wie andere Landeinheiten wassern. Ignoriert die Geländekosten bei der Fortbewegung. +1 Sichtweite.",
+            "es_ES": "Sobrevuela Montañas, pero recibe daño si termina el turno en una. Sobrevuela casillas de Costa hasta que se investiga la Óptica; después se embarca como las demás unidades terrestres. Ignora los costes por terreno al moverse. +1 al Alcance de la visibilidad.",
+            "it_IT": "Sorvola le montagne, ma subisce danno se termina il movimento su una di esse. Sorvola le caselle di Costa fino alla scoperta dell'Ottica, poi si imbarca come le altre unità terrestri. Ignora i costi del terreno durante il movimento. +1 al raggio visivo.",
+            "pl_PL": "Przelatuje nad górami, ale odnosi obrażenia, jeśli zakończy turę na terenie górskim. Do czasu wynalezienia optyki przelatuje także nad polami wybrzeża, a potem musi się zaokrętować jak inne jednostki lądowe. Podczas ruchu ignoruje koszt terenu. +1 do zasięgu widzenia.",
+            "ru_RU": "Перелетает через горы, но теряет ОЗ, если заканчивает ход на клетке с горами. До изучения оптики перелетает и через прибрежные воды, а затем приходится грузиться на борт, как и другим сухопутным юнитам. При передвижении по пересеченной местности не тратит дополнительные ОП. +1 к радиусу обзора.",
+            "ja_JP": "山岳の上を飛べるが、山岳でターンを終了するとダメージを受ける。「光学」を研究するまでは近海の上も飛べるが、研究後は他の陸上ユニットと同じく出航が必要になる。移動時に地形コストを無視する。視界+1。",
+            "ko_KR": "산 위를 날아서 건널 수 있으나 산 위에서 턴을 끝내면 피해를 받습니다. 광학을 연구하기 전까지는 해안 타일 위도 날아서 건널 수 있으나, 그 후에는 다른 지상 유닛처럼 승선해야 합니다. 이동할 때 지형 페널티를 무시합니다. 시야 범위 1 증가.",
+            "zh_Hant_HK": "可以飛越山嶽，但在山嶽上結束回合會受到傷害。研究光學之前還可以飛越近海，之後則須與其他地面單位一樣進行海運。移動時無視地形移動力消耗。視野+1。"
+          }
+        }
+      ],
+      "dbName": "REINDEER_FLIGHT"
+    }
+  ],
+  "assets": [
+    {
+      "id": "np-icon",
+      "fileName": "np-icon.png",
+      "originalName": "np-icon.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "np-symbol",
+      "fileName": "np-symbol.png",
+      "originalName": "np-symbol.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "np-dawn",
+      "fileName": "np-dawn.png",
+      "originalName": "np-dawn.png",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "np-map",
+      "fileName": "np-map.png",
+      "originalName": "np-map.png",
+      "width": 360,
+      "height": 412
+    },
+    {
+      "id": "santa-icon",
+      "fileName": "santa-icon.png",
+      "originalName": "santa-icon.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "santa-scene",
+      "fileName": "santa-scene.png",
+      "originalName": "santa-scene.png",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "sleigh-icon",
+      "fileName": "sleigh-icon.png",
+      "originalName": "sleigh-icon.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "sleigh-flag",
+      "fileName": "sleigh-flag.png",
+      "originalName": "sleigh-flag.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "workshop-icon",
+      "fileName": "workshop-icon.png",
+      "originalName": "workshop-icon.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "flying-icon",
+      "fileName": "flying-icon.png",
+      "originalName": "flying-icon.png",
+      "width": 512,
+      "height": 512
+    }
+  ]
+}

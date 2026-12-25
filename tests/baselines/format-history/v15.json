@@ -1,0 +1,2760 @@
+{
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILDING_SALOON": [
+   "BuildingClasses.Description@BUILDINGCLASS_SALOON",
+   "Buildings.Description@BUILDING_SALOON"
+  ],
+  "TXT_KEY_BUILDING_SALOON_HELP": [
+   "(under TXT_KEY_BUILDING_SALOON)",
+   "Buildings.Help@BUILDING_SALOON"
+  ],
+  "TXT_KEY_BUILDING_SALOON_PEDIA": [
+   "(under TXT_KEY_BUILDING_SALOON)",
+   "Buildings.Civilopedia@BUILDING_SALOON"
+  ],
+  "TXT_KEY_BUILDING_SALOON_STRATEGY": [
+   "(under TXT_KEY_BUILDING_SALOON)",
+   "Buildings.Strategy@BUILDING_SALOON"
+  ],
+  "TXT_KEY_BUILDING_TRADING_POST": [
+   "Buildings.Description@BUILDING_TRADING_POST"
+  ],
+  "TXT_KEY_BUILDING_TRADING_POST_HELP": [
+   "(under TXT_KEY_BUILDING_TRADING_POST)",
+   "Buildings.Help@BUILDING_TRADING_POST"
+  ],
+  "TXT_KEY_BUILDING_TRADING_POST_PEDIA": [
+   "(under TXT_KEY_BUILDING_TRADING_POST)",
+   "Buildings.Civilopedia@BUILDING_TRADING_POST"
+  ],
+  "TXT_KEY_BUILDING_TRADING_POST_STRATEGY": [
+   "(under TXT_KEY_BUILDING_TRADING_POST)",
+   "Buildings.Strategy@BUILDING_TRADING_POST"
+  ],
+  "TXT_KEY_CITY_NAME_FRONTIER_FOLK_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_FRONTIER_FOLK"
+  ],
+  "TXT_KEY_CITY_NAME_FRONTIER_FOLK_1": [
+   "Civilization_CityNames.CityName@CIVILIZATION_FRONTIER_FOLK"
+  ],
+  "TXT_KEY_CITY_NAME_FRONTIER_FOLK_2": [
+   "Civilization_CityNames.CityName@CIVILIZATION_FRONTIER_FOLK"
+  ],
+  "TXT_KEY_CIV5_5CAM_FRONTIER_FOLK": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_FRONTIER_FOLK"
+  ],
+  "TXT_KEY_CIV5_5CAM_FRONTIER_FOLK_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_FRONTIER_FOLK)"
+  ],
+  "TXT_KEY_CIV5_5CAM_FRONTIER_FOLK_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_FRONTIER_FOLK)"
+  ],
+  "TXT_KEY_CIVILIZATION_FRONTIER_FOLK_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_FRONTIER_FOLK"
+  ],
+  "TXT_KEY_CIVILIZATION_FRONTIER_FOLK_DESC": [
+   "Civilizations.Description@CIVILIZATION_FRONTIER_FOLK"
+  ],
+  "TXT_KEY_CIVILIZATION_FRONTIER_FOLK_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_FRONTIER_FOLK"
+  ],
+  "TXT_KEY_CIVILIZATION_FRONTIER_FOLK_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_FRONTIER_FOLK"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE": [
+   "Leaders.CivilopediaTag@LEADER_CALAMITY_JANE"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_CALAMITY_JANE)",
+   "Leaders.Civilopedia@LEADER_CALAMITY_JANE"
+  ],
+  "TXT_KEY_GAMESPEED_FRONTIER_YEARS": [
+   "GameSpeeds.Description@GAMESPEED_FRONTIER_YEARS"
+  ],
+  "TXT_KEY_GAMESPEED_FRONTIER_YEARS_HELP": [
+   "(under TXT_KEY_GAMESPEED_FRONTIER_YEARS)",
+   "GameSpeeds.Help@GAMESPEED_FRONTIER_YEARS"
+  ],
+  "TXT_KEY_LEADER_CALAMITY_JANE": [
+   "Leaders.Description@LEADER_CALAMITY_JANE"
+  ],
+  "TXT_KEY_LEADER_CALAMITY_JANE_RESPONSE__1": [
+   "(under TXT_KEY_LEADER_CALAMITY_JANE)",
+   "Diplomacy_Responses.Response@LEADER_CALAMITY_JANE"
+  ],
+  "TXT_KEY_LEADER_CALAMITY_JANE_RESPONSE__2": [
+   "(under TXT_KEY_LEADER_CALAMITY_JANE)",
+   "Diplomacy_Responses.Response@LEADER_CALAMITY_JANE"
+  ],
+  "TXT_KEY_LEADER_CALAMITY_JANE_RESPONSE__3": [
+   "(under TXT_KEY_LEADER_CALAMITY_JANE)",
+   "Diplomacy_Responses.Response@LEADER_CALAMITY_JANE"
+  ],
+  "TXT_KEY_LEADER_CALAMITY_JANE_RESPONSE__4": [
+   "(under TXT_KEY_LEADER_CALAMITY_JANE)",
+   "Diplomacy_Responses.Response@LEADER_CALAMITY_JANE"
+  ],
+  "TXT_KEY_SPY_NAME_FRONTIER_FOLK_DEFAULT": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_FRONTIER_FOLK"
+  ],
+  "TXT_KEY_TRAIT_PIONEERS": [
+   "Traits.Description@TRAIT_PIONEERS"
+  ],
+  "TXT_KEY_TRAIT_PIONEERS_SHORT": [
+   "(under TXT_KEY_TRAIT_PIONEERS)",
+   "Traits.ShortDescription@TRAIT_PIONEERS"
+  ],
+  "TXT_KEY_UNIT_RANGER": [
+   "Units.Description@UNIT_RANGER"
+  ],
+  "TXT_KEY_UNIT_RANGER_HELP": [
+   "(under TXT_KEY_UNIT_RANGER)",
+   "Units.Help@UNIT_RANGER"
+  ],
+  "TXT_KEY_UNIT_RANGER_PEDIA": [
+   "(under TXT_KEY_UNIT_RANGER)",
+   "Units.Civilopedia@UNIT_RANGER"
+  ],
+  "TXT_KEY_UNIT_RANGER_STRATEGY": [
+   "(under TXT_KEY_UNIT_RANGER)",
+   "Units.Strategy@UNIT_RANGER"
+  ]
+ },
+ "tables": {
+  "Audio_2DSounds": {
+   "added": [
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_CALAMITY_JANE_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_WASHINGTON_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_CALAMITY_JANE_WAR",
+     "SoundID": "SND_LEADER_MUSIC_WASHINGTON_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    }
+   ]
+  },
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_SALOON",
+     "Description": "«Saloon»",
+     "DefaultBuilding": "BUILDING_SALOON",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": 1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0,
+     "FixtureReward": 1
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 18
+    },
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_TRADING_POST",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 25
+    },
+    {
+     "BuildingType": "BUILDING_TRADING_POST",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 2
+    },
+    {
+     "BuildingType": "BUILDING_TRADING_POST",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 25
+    },
+    {
+     "BuildingType": "BUILDING_TRADING_POST",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 25
+    }
+   ]
+  },
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "ResourceType": "RESOURCE_BANANA",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "ResourceType": "RESOURCE_DEER",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "ResourceType": "RESOURCE_WHEAT",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 2,
+     "FixtureExtra": 0
+    },
+    {
+     "BuildingType": "BUILDING_SALOON",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2,
+     "FixtureExtra": 1
+    },
+    {
+     "BuildingType": "BUILDING_TRADING_POST",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 3,
+     "FixtureExtra": 0
+    }
+   ]
+  },
+  "Building_YieldModifiers": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_TRADING_POST",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 25
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_SALOON",
+     "Description": "«Saloon»",
+     "Civilopedia": "«Saloon»",
+     "Strategy": "«Saloon»",
+     "Help": "«Saloon»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 60,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 0,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 1,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_SALOON",
+     "ArtDefineTag": "ART_DEF_BUILDING_GRANARY",
+     "FreeStartEra": "ERA_RENAISSANCE",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_POTTERY",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 0,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    },
+    {
+     "Type": "BUILDING_TRADING_POST",
+     "Description": "«Trading Post»",
+     "Civilopedia": "«A bustling frontier market.»",
+     "Strategy": "«A bustling frontier market.»",
+     "Help": "«A bustling frontier market.»",
+     "GoldMaintenance": 0,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 100,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": -1,
+     "ConquestProb": 66,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 1,
+     "TradeRouteTargetBonus": 1,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_MARKET",
+     "ArtDefineTag": "ART_DEF_BUILDING_MARKET",
+     "FreeStartEra": "ERA_INDUSTRIAL",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_CURRENCY",
+     "SpecialistType": "SPECIALIST_MERCHANT",
+     "SpecialistCount": 1,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 16,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ],
+   "idOrder": [
+    "BUILDING_TRADING_POST",
+    "BUILDING_SALOON"
+   ]
+  },
+  "Civilization_BuildingClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_FRONTIER_FOLK",
+     "BuildingClassType": "BUILDINGCLASS_MARKET",
+     "BuildingType": "BUILDING_TRADING_POST"
+    }
+   ]
+  },
+  "Civilization_CityNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_FRONTIER_FOLK",
+     "CityName": "«Gulch»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_FRONTIER_FOLK",
+     "CityName": "«Homestead»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_FRONTIER_FOLK",
+     "CityName": "«Prairie»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_FRONTIER_FOLK": [
+     "«Homestead»",
+     "«Prairie»",
+     "«Gulch»"
+    ]
+   }
+  },
+  "Civilization_FreeBuildingClasses": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_FRONTIER_FOLK",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    }
+   ]
+  },
+  "Civilization_FreeTechs": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_FRONTIER_FOLK",
+     "TechType": "TECH_AGRICULTURE"
+    }
+   ]
+  },
+  "Civilization_FreeUnits": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_FRONTIER_FOLK",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    }
+   ]
+  },
+  "Civilization_Leaders": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_FRONTIER_FOLK",
+     "LeaderheadType": "LEADER_CALAMITY_JANE"
+    }
+   ]
+  },
+  "Civilization_SpyNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_FRONTIER_FOLK",
+     "SpyName": "«Agent»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_FRONTIER_FOLK": [
+     "«Agent»"
+    ]
+   }
+  },
+  "Civilization_UnitClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_FRONTIER_FOLK",
+     "UnitClassType": "UNITCLASS_MUSKETMAN",
+     "UnitType": "UNIT_RANGER"
+    }
+   ]
+  },
+  "Civilizations": {
+   "added": [
+    {
+     "Type": "CIVILIZATION_FRONTIER_FOLK",
+     "Description": "«Frontier Folk Empire»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=Frontier Folk awaits its history.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«Frontier Folk»",
+     "Adjective": "«Frontier»",
+     "DefaultPlayerColor": "PLAYERCOLOR_FRONTIER_FOLK",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_AMERICA",
+     "ArtStyleType": "ARTSTYLE_EUROPEAN",
+     "ArtStyleSuffix": "_EURO",
+     "ArtStylePrefix": "EUROPEAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK__ALPHA",
+     "MapImage": "MapAmerica512.dds",
+     "DawnOfManQuote": "«Calamity Jane, the people of Frontier Folk look to you to guide them to glory.»",
+     "DawnOfManImage": "DOM_Washington.dds",
+     "SoundtrackTag": "AMERICA"
+    }
+   ]
+  },
+  "Colors": {
+   "added": [
+    {
+     "Type": "COLOR_PLAYER_FRONTIER_FOLK_BACKGROUND",
+     "Red": 0.118,
+     "Green": 0.235,
+     "Blue": 0.51,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_FRONTIER_FOLK_ICON",
+     "Red": 0.922,
+     "Green": 0.922,
+     "Blue": 0.922,
+     "Alpha": 1
+    }
+   ],
+   "idOrder": [
+    "COLOR_PLAYER_FRONTIER_FOLK_BACKGROUND",
+    "COLOR_PLAYER_FRONTIER_FOLK_ICON"
+   ]
+  },
+  "Diplomacy_Responses": {
+   "added": [
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "ResponseType": "RESPONSE_DEFEATED",
+     "Response": "«Well, that is the end of the trail for us. Ride on.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "ResponseType": "RESPONSE_DOW_GENERIC",
+     "Response": "«This land is not big enough for the both of us. Saddle up.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "ResponseType": "RESPONSE_FIRST_GREETING",
+     "Response": "«Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "ResponseType": "RESPONSE_GREETING_NEUTRAL_HELLO",
+     "Response": "«Speak your piece, partner.»",
+     "Bias": 1
+    }
+   ]
+  },
+  "Fixture_Standalone": {
+   "added": [
+    {
+     "Type": "FIXTURE_FRONTIER",
+     "Weight": 3
+    }
+   ]
+  },
+  "GameSpeed_FixtureEvents": {
+   "added": [
+    {
+     "GameSpeedType": "GAMESPEED_STANDARD",
+     "EventName": "Cattle drive",
+     "Turns": 15
+    }
+   ]
+  },
+  "GameSpeed_Turns": {
+   "added": [
+    {
+     "GameSpeedType": "GAMESPEED_FRONTIER_YEARS",
+     "MonthIncrement": 12,
+     "TurnsPerIncrement": 120
+    },
+    {
+     "GameSpeedType": "GAMESPEED_FRONTIER_YEARS",
+     "MonthIncrement": 120,
+     "TurnsPerIncrement": 50
+    },
+    {
+     "GameSpeedType": "GAMESPEED_FRONTIER_YEARS",
+     "MonthIncrement": 24,
+     "TurnsPerIncrement": 50
+    },
+    {
+     "GameSpeedType": "GAMESPEED_FRONTIER_YEARS",
+     "MonthIncrement": 240,
+     "TurnsPerIncrement": 25
+    },
+    {
+     "GameSpeedType": "GAMESPEED_FRONTIER_YEARS",
+     "MonthIncrement": 300,
+     "TurnsPerIncrement": 60
+    },
+    {
+     "GameSpeedType": "GAMESPEED_FRONTIER_YEARS",
+     "MonthIncrement": 6,
+     "TurnsPerIncrement": 60
+    },
+    {
+     "GameSpeedType": "GAMESPEED_FRONTIER_YEARS",
+     "MonthIncrement": 60,
+     "TurnsPerIncrement": 60
+    },
+    {
+     "GameSpeedType": "GAMESPEED_FRONTIER_YEARS",
+     "MonthIncrement": 600,
+     "TurnsPerIncrement": 20
+    },
+    {
+     "GameSpeedType": "GAMESPEED_FRONTIER_YEARS",
+     "MonthIncrement": 600,
+     "TurnsPerIncrement": 60
+    }
+   ],
+   "order": {
+    "GAMESPEED_FRONTIER_YEARS": [
+     {
+      "MonthIncrement": 300,
+      "TurnsPerIncrement": 60
+     },
+     {
+      "MonthIncrement": 240,
+      "TurnsPerIncrement": 25
+     },
+     {
+      "MonthIncrement": 120,
+      "TurnsPerIncrement": 50
+     },
+     {
+      "MonthIncrement": 60,
+      "TurnsPerIncrement": 60
+     },
+     {
+      "MonthIncrement": 24,
+      "TurnsPerIncrement": 50
+     },
+     {
+      "MonthIncrement": 12,
+      "TurnsPerIncrement": 120
+     },
+     {
+      "MonthIncrement": 6,
+      "TurnsPerIncrement": 60
+     },
+     {
+      "MonthIncrement": 600,
+      "TurnsPerIncrement": 60
+     },
+     {
+      "MonthIncrement": 600,
+      "TurnsPerIncrement": 20
+     }
+    ]
+   }
+  },
+  "GameSpeeds": {
+   "added": [
+    {
+     "Type": "GAMESPEED_FRONTIER_YEARS",
+     "Description": "«Frontier Years»",
+     "Help": "«Frontier Years»",
+     "DealDuration": 30,
+     "GrowthPercent": 100,
+     "TrainPercent": 100,
+     "ConstructPercent": 100,
+     "CreatePercent": 100,
+     "ResearchPercent": 100,
+     "GoldPercent": 110,
+     "GoldGiftMod": 100,
+     "BuildPercent": 100,
+     "ImprovementPercent": 100,
+     "GreatPeoplePercent": 100,
+     "CulturePercent": 100,
+     "FaithPercent": 100,
+     "BarbPercent": 100,
+     "FeatureProductionPercent": 100,
+     "UnitDiscoverPercent": 100,
+     "UnitHurryPercent": 100,
+     "UnitTradePercent": 100,
+     "GoldenAgePercent": 100,
+     "HurryPercent": 100,
+     "InflationPercent": 30,
+     "InflationOffset": -90,
+     "ReligiousPressureAdjacentCity": 60,
+     "VictoryDelayPercent": 100,
+     "MinorCivElectionFreqMod": 100,
+     "OpinionDurationPercent": 100,
+     "SpyRatePercent": 100,
+     "PeaceDealDuration": 10,
+     "RelationshipDuration": 50,
+     "LeaguePercent": 100,
+     "PortraitIndex": 2,
+     "IconAtlas": "GAMESPEED_ATLAS",
+     "FixtureTradeDuration": 40,
+     "FixtureScale": 1.5,
+     "FixtureSeasonal": 1
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "GAMESPEED_STANDARD"
+     },
+     "columns": {
+      "GoldPercent": [
+       100,
+       110
+      ],
+      "FixtureTradeDuration": [
+       30,
+       40
+      ],
+      "FixtureSeasonal": [
+       0,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  "IconTextureAtlases": {
+   "added": [
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK",
+     "IconSize": 128,
+     "Filename": "FC_6A56F772_CivFrontier_Folk_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK",
+     "IconSize": 256,
+     "Filename": "FC_6A56F772_CivFrontier_Folk_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK",
+     "IconSize": 32,
+     "Filename": "FC_6A56F772_CivFrontier_Folk_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK",
+     "IconSize": 45,
+     "Filename": "FC_6A56F772_CivFrontier_Folk_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK",
+     "IconSize": 48,
+     "Filename": "FC_6A56F772_CivFrontier_Folk_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK",
+     "IconSize": 64,
+     "Filename": "FC_6A56F772_CivFrontier_Folk_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK",
+     "IconSize": 80,
+     "Filename": "FC_6A56F772_CivFrontier_Folk_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_6A56F772_CivFrontier_Folk__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_6A56F772_CivFrontier_Folk__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_6A56F772_CivFrontier_Folk__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_6A56F772_CivFrontier_Folk__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_6A56F772_CivFrontier_Folk__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_6A56F772_CivFrontier_Folk__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_6A56F772_CivFrontier_Folk__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_FRONTIER_FOLK__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_6A56F772_CivFrontier_Folk__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_CALAMITY_JANE",
+     "IconSize": 128,
+     "Filename": "FC_6A56F772_LeaderCalamity_Jane_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_CALAMITY_JANE",
+     "IconSize": 256,
+     "Filename": "FC_6A56F772_LeaderCalamity_Jane_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_CALAMITY_JANE",
+     "IconSize": 32,
+     "Filename": "FC_6A56F772_LeaderCalamity_Jane_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_CALAMITY_JANE",
+     "IconSize": 45,
+     "Filename": "FC_6A56F772_LeaderCalamity_Jane_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_CALAMITY_JANE",
+     "IconSize": 48,
+     "Filename": "FC_6A56F772_LeaderCalamity_Jane_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_CALAMITY_JANE",
+     "IconSize": 64,
+     "Filename": "FC_6A56F772_LeaderCalamity_Jane_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_CALAMITY_JANE",
+     "IconSize": 80,
+     "Filename": "FC_6A56F772_LeaderCalamity_Jane_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane, leader of Frontier Folk."
+    },
+    {
+     "Text": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Frontier Folk Empire"
+    },
+    {
+     "Text": "Frontier Folk awaits its history."
+    },
+    {
+     "Text": "Frontier Folk"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier"
+    },
+    {
+     "Text": "Gulch"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homestead"
+    },
+    {
+     "Text": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+    },
+    {
+     "Text": "Jede Stadt beginnt mit einem kostenlosen Kornspeicher."
+    },
+    {
+     "Text": "Leader of Frontier Folk"
+    },
+    {
+     "Text": "Pioniere",
+     "Gender": "masculine",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Prairie"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Speak your piece, partner."
+    },
+    {
+     "Text": "This land is not big enough for the both of us. Saddle up."
+    },
+    {
+     "Text": "Trading Post"
+    },
+    {
+     "Text": "Waldläufer",
+     "Gender": "masculine"
+    },
+    {
+     "Text": "Well, that is the end of the trail for us. Ride on."
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane, leader of Frontier Folk."
+    },
+    {
+     "Text": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Every city begins with a free Granary."
+    },
+    {
+     "Text": "Frontier Folk Empire"
+    },
+    {
+     "Text": "Frontier Folk awaits its history."
+    },
+    {
+     "Text": "Frontier Folk"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier"
+    },
+    {
+     "Text": "Gulch"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homestead"
+    },
+    {
+     "Text": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+    },
+    {
+     "Text": "Leader of Frontier Folk"
+    },
+    {
+     "Text": "Pioneers"
+    },
+    {
+     "Text": "Prairie"
+    },
+    {
+     "Text": "Ranger"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Speak your piece, partner."
+    },
+    {
+     "Text": "This land is not big enough for the both of us. Saddle up."
+    },
+    {
+     "Text": "Trading Post"
+    },
+    {
+     "Text": "Well, that is the end of the trail for us. Ride on."
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane, leader of Frontier Folk."
+    },
+    {
+     "Text": "Chaque ville commence avec un grenier gratuit."
+    },
+    {
+     "Text": "Dites ce que vous avez à dire, partenaire."
+    },
+    {
+     "Text": "Frontier Folk Empire"
+    },
+    {
+     "Text": "Frontier Folk awaits its history."
+    },
+    {
+     "Text": "Frontier Folk"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier"
+    },
+    {
+     "Text": "Gulch"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homestead"
+    },
+    {
+     "Text": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+    },
+    {
+     "Text": "Le peuple de la Frontière se tourne vers vous, grande Calamity Jane, pour le guider vers la gloire."
+    },
+    {
+     "Text": "Leader of Frontier Folk"
+    },
+    {
+     "Text": "Pionniers",
+     "Gender": "masculine",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Prairie"
+    },
+    {
+     "Text": "Ranger",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "This land is not big enough for the both of us. Saddle up."
+    },
+    {
+     "Text": "Trading Post"
+    },
+    {
+     "Text": "Well, that is the end of the trail for us. Ride on."
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane, leader of Frontier Folk."
+    },
+    {
+     "Text": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Every city begins with a free Granary."
+    },
+    {
+     "Text": "Frontier Folk Empire"
+    },
+    {
+     "Text": "Frontier Folk awaits its history."
+    },
+    {
+     "Text": "Frontier Folk"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier"
+    },
+    {
+     "Text": "Gulch"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homestead"
+    },
+    {
+     "Text": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+    },
+    {
+     "Text": "Leader of Frontier Folk"
+    },
+    {
+     "Text": "Pioneers"
+    },
+    {
+     "Text": "Prairie"
+    },
+    {
+     "Text": "Ranger"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Speak your piece, partner."
+    },
+    {
+     "Text": "This land is not big enough for the both of us. Saddle up."
+    },
+    {
+     "Text": "Trading Post"
+    },
+    {
+     "Text": "Well, that is the end of the trail for us. Ride on."
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane, leader of Frontier Folk."
+    },
+    {
+     "Text": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Every city begins with a free Granary."
+    },
+    {
+     "Text": "Frontier Folk Empire"
+    },
+    {
+     "Text": "Frontier Folk awaits its history."
+    },
+    {
+     "Text": "Frontier Folk"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier"
+    },
+    {
+     "Text": "Gulch"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homestead"
+    },
+    {
+     "Text": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+    },
+    {
+     "Text": "Leader of Frontier Folk"
+    },
+    {
+     "Text": "Pioneers"
+    },
+    {
+     "Text": "Prairie"
+    },
+    {
+     "Text": "Ranger"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Speak your piece, partner."
+    },
+    {
+     "Text": "This land is not big enough for the both of us. Saddle up."
+    },
+    {
+     "Text": "Trading Post"
+    },
+    {
+     "Text": "Well, that is the end of the trail for us. Ride on."
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane, leader of Frontier Folk."
+    },
+    {
+     "Text": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Every city begins with a free Granary."
+    },
+    {
+     "Text": "Frontier Folk Empire"
+    },
+    {
+     "Text": "Frontier Folk awaits its history."
+    },
+    {
+     "Text": "Frontier Folk"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier"
+    },
+    {
+     "Text": "Gulch"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homestead"
+    },
+    {
+     "Text": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+    },
+    {
+     "Text": "Leader of Frontier Folk"
+    },
+    {
+     "Text": "Pioneers"
+    },
+    {
+     "Text": "Prairie"
+    },
+    {
+     "Text": "Ranger"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Speak your piece, partner."
+    },
+    {
+     "Text": "This land is not big enough for the both of us. Saddle up."
+    },
+    {
+     "Text": "Trading Post"
+    },
+    {
+     "Text": "Well, that is the end of the trail for us. Ride on."
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane, leader of Frontier Folk."
+    },
+    {
+     "Text": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Every city begins with a free Granary."
+    },
+    {
+     "Text": "Frontier Folk Empire"
+    },
+    {
+     "Text": "Frontier Folk awaits its history."
+    },
+    {
+     "Text": "Frontier Folk"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier"
+    },
+    {
+     "Text": "Gulch"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homestead"
+    },
+    {
+     "Text": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+    },
+    {
+     "Text": "Leader of Frontier Folk"
+    },
+    {
+     "Text": "Pioneers"
+    },
+    {
+     "Text": "Prairie"
+    },
+    {
+     "Text": "Ranger"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Speak your piece, partner."
+    },
+    {
+     "Text": "This land is not big enough for the both of us. Saddle up."
+    },
+    {
+     "Text": "Trading Post"
+    },
+    {
+     "Text": "Well, that is the end of the trail for us. Ride on."
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane, leader of Frontier Folk."
+    },
+    {
+     "Text": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Every city begins with a free Granary."
+    },
+    {
+     "Text": "Frontier Folk Empire"
+    },
+    {
+     "Text": "Frontier Folk awaits its history."
+    },
+    {
+     "Text": "Frontier Folk"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier"
+    },
+    {
+     "Text": "Gulch"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homestead"
+    },
+    {
+     "Text": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+    },
+    {
+     "Text": "Leader of Frontier Folk"
+    },
+    {
+     "Text": "Pioneers"
+    },
+    {
+     "Text": "Prairie"
+    },
+    {
+     "Text": "Ranger"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Speak your piece, partner."
+    },
+    {
+     "Text": "This land is not big enough for the both of us. Saddle up."
+    },
+    {
+     "Text": "Trading Post"
+    },
+    {
+     "Text": "Well, that is the end of the trail for us. Ride on."
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane, leader of Frontier Folk."
+    },
+    {
+     "Text": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Every city begins with a free Granary."
+    },
+    {
+     "Text": "Frontier Folk Empire"
+    },
+    {
+     "Text": "Frontier Folk awaits its history."
+    },
+    {
+     "Text": "Frontier Folk"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier"
+    },
+    {
+     "Text": "Gulch"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homestead"
+    },
+    {
+     "Text": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+    },
+    {
+     "Text": "Leader of Frontier Folk"
+    },
+    {
+     "Text": "Pioneers"
+    },
+    {
+     "Text": "Prairie"
+    },
+    {
+     "Text": "Ranger"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Speak your piece, partner."
+    },
+    {
+     "Text": "This land is not big enough for the both of us. Saddle up."
+    },
+    {
+     "Text": "Trading Post"
+    },
+    {
+     "Text": "Well, that is the end of the trail for us. Ride on."
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A bustling frontier market."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "A frontier marksman."
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane"
+    },
+    {
+     "Text": "Calamity Jane, leader of Frontier Folk."
+    },
+    {
+     "Text": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Every city begins with a free Granary."
+    },
+    {
+     "Text": "Frontier Folk Empire"
+    },
+    {
+     "Text": "Frontier Folk awaits its history."
+    },
+    {
+     "Text": "Frontier Folk"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier Years"
+    },
+    {
+     "Text": "Frontier"
+    },
+    {
+     "Text": "Gulch"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Homestead"
+    },
+    {
+     "Text": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+    },
+    {
+     "Text": "Leader of Frontier Folk"
+    },
+    {
+     "Text": "Pioneers"
+    },
+    {
+     "Text": "Prairie"
+    },
+    {
+     "Text": "Ranger"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Saloon"
+    },
+    {
+     "Text": "Speak your piece, partner."
+    },
+    {
+     "Text": "This land is not big enough for the both of us. Saddle up."
+    },
+    {
+     "Text": "Trading Post"
+    },
+    {
+     "Text": "Well, that is the end of the trail for us. Ride on."
+    }
+   ]
+  },
+  "Leader_Flavors": {
+   "added": [
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Leader_MajorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_MinorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_Traits": {
+   "added": [
+    {
+     "LeaderType": "LEADER_CALAMITY_JANE",
+     "TraitType": "TRAIT_PIONEERS"
+    }
+   ]
+  },
+  "Leaders": {
+   "added": [
+    {
+     "Type": "LEADER_CALAMITY_JANE",
+     "Description": "«Calamity Jane»",
+     "Civilopedia": "«Calamity Jane, leader of Frontier Folk.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED= | NAME=Calamity Jane | SUBTITLE=Leader of Frontier Folk | TEXT_1=Calamity Jane, leader of Frontier Folk.»",
+     "ArtDefineTag": "Washington_Scene.xml",
+     "VictoryCompetitiveness": 6,
+     "WonderCompetitiveness": 6,
+     "MinorCivCompetitiveness": 5,
+     "Boldness": 6,
+     "DiploBalance": 6,
+     "WarmongerHate": 6,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 5,
+     "DoFWillingness": 6,
+     "Loyalty": 6,
+     "Neediness": 5,
+     "Forgiveness": 5,
+     "Chattiness": 5,
+     "Meanness": 5,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_CALAMITY_JANE"
+    }
+   ]
+  },
+  "PlayerColors": {
+   "added": [
+    {
+     "Type": "PLAYERCOLOR_FRONTIER_FOLK",
+     "PrimaryColor": "COLOR_PLAYER_FRONTIER_FOLK_ICON",
+     "SecondaryColor": "COLOR_PLAYER_FRONTIER_FOLK_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    }
+   ]
+  },
+  "Traits": {
+   "added": [
+    {
+     "Type": "TRAIT_PIONEERS",
+     "Description": "«Every city begins with a free Granary.»",
+     "ShortDescription": "«Pioneers»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 0,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 0,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0,
+     "FreeBuilding": "BUILDING_GRANARY"
+    }
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_RANGER",
+     "SelectionSound": "AS2D_SELECT_MUSKETMAN",
+     "FirstSelectionSound": "AS2D_BIRTH_MUSKETMAN"
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_RANGER",
+     "UnitAIType": "UNITAI_ATTACK"
+    },
+    {
+     "UnitType": "UNIT_RANGER",
+     "UnitAIType": "UNITAI_DEFENSE"
+    },
+    {
+     "UnitType": "UNIT_RANGER",
+     "UnitAIType": "UNITAI_EXPLORE"
+    }
+   ]
+  },
+  "Unit_ClassUpgrades": {
+   "added": [
+    {
+     "UnitType": "UNIT_RANGER",
+     "UnitClassType": "UNITCLASS_RIFLEMAN"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_RANGER",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 7
+    },
+    {
+     "UnitType": "UNIT_RANGER",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 7
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_RANGER",
+     "Description": "«Ranger»",
+     "Civilopedia": "«A frontier marksman.»",
+     "Strategy": "«A frontier marksman.»",
+     "Help": "«A frontier marksman.»",
+     "Combat": 26,
+     "RangedCombat": 0,
+     "Cost": 150,
+     "FaithCost": 300,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_MUSKETMAN",
+     "CombatClass": "UNITCOMBAT_GUN",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 1,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_GUNPOWDER",
+     "ObsoleteTech": "TECH_RIFLING",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_RIFLEMAN",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 25,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 4,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_MUSKETMAN",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "BIPED",
+     "UnitFlagIconOffset": 37,
+     "PortraitIndex": 38,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    }
+   ]
+  }
+ }
+}

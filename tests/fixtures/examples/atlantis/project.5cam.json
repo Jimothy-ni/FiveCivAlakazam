@@ -1,0 +1,378 @@
+{
+  "formatVersion": 12,
+  "properties": {
+    "name": "Rise of Atlantis",
+    "teaser": "Adds the Atlantean civilization led by Queen Keto, with a unique trireme, a new wonder and a new technology.",
+    "description": "An example mod made with 5CAM. Adds the civilization of Atlantis (Queen Keto), the Wave Rider unique unit, the Grand Aquarium world wonder and the Hydrodynamics technology.",
+    "authors": "FiveCivAlakazam",
+    "version": 1,
+    "guid": "8B3E5C1A-9A42-4D6F-A1C3-2E7B9D4F6081",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "frozenTypePrefix": "",
+    "packages": {
+      "braveNewWorld": "require"
+    }
+  },
+  "components": [
+    {
+      "id": "civatlantis",
+      "area": "civilization",
+      "row": {
+        "new": null
+      },
+      "name": "Atlantis",
+      "dbName": "ATLANTIS",
+      "columns": {},
+      "lists": {
+        "Civilization_CityNames": {
+          "added": [
+            {
+              "CityName": "Atlantis"
+            },
+            {
+              "CityName": "Poseidonis"
+            },
+            {
+              "CityName": "Thera"
+            },
+            {
+              "CityName": "Helike"
+            },
+            {
+              "CityName": "Pavlopetri"
+            },
+            {
+              "CityName": "Ys"
+            },
+            {
+              "CityName": "Cantre'r Gwaelod"
+            },
+            {
+              "CityName": "Vineta"
+            },
+            {
+              "CityName": "Kitezh"
+            },
+            {
+              "CityName": "Dwarka"
+            },
+            {
+              "CityName": "Lyonesse"
+            },
+            {
+              "CityName": "Rungholt"
+            }
+          ]
+        },
+        "Civilization_SpyNames": {
+          "added": [
+            {
+              "SpyName": "Nereus"
+            },
+            {
+              "SpyName": "Thalassa"
+            },
+            {
+              "SpyName": "Proteus"
+            },
+            {
+              "SpyName": "Amphitrite"
+            },
+            {
+              "SpyName": "Triton"
+            },
+            {
+              "SpyName": "Calypso"
+            },
+            {
+              "SpyName": "Galatea"
+            },
+            {
+              "SpyName": "Glaucus"
+            },
+            {
+              "SpyName": "Doris"
+            },
+            {
+              "SpyName": "Palaemon"
+            }
+          ]
+        },
+        "Diplomacy_Responses": {
+          "added": [
+            {
+              "ResponseType": "RESPONSE_FIRST_GREETING",
+              "Response": "Welcome, traveller, to the shining city beneath the waves. I am Keto, Queen of Atlantis."
+            },
+            {
+              "ResponseType": "RESPONSE_DEFEATED",
+              "Response": "The sea gave Atlantis to us, and now the sea takes it back."
+            }
+          ]
+        }
+      },
+      "texts": {
+        "Description": "The Atlantean Empire",
+        "Adjective": "Atlantean",
+        "Civilopedia": "Atlantis, the fabled island power described by Plato, commanded the seas beyond the Pillars of Heracles. Its mastery of harbors, tides and trade made it the envy of the ancient world.",
+        "DawnOfManQuote": "Blessings upon you, Queen Keto, sovereign of the deep. Your people, the children of the sea, await your command. Raise Atlantis above the waves once more, and let its light guide all civilizations!"
+      },
+      "assets": {
+        "icon": "atlicon"
+      },
+      "ext": {
+        "leader": {
+          "name": "Queen Keto",
+          "columns": {
+            "WonderCompetitiveness": 8,
+            "Boldness": 5,
+            "DiploBalance": 7,
+            "WarmongerHate": 7,
+            "DenounceWillingness": 4,
+            "DoFWillingness": 7,
+            "Loyalty": 7,
+            "Neediness": 4,
+            "Forgiveness": 6,
+            "Meanness": 4
+          },
+          "texts": {},
+          "assets": {},
+          "dbName": "QUEEN_KETO"
+        },
+        "ability": {
+          "name": "Children of the Sea",
+          "columns": {
+            "WonderProductionModifier": 20,
+            "GoldenAgeDurationModifier": 25,
+            "FreeBuilding": "BUILDING_HARBOR",
+            "FreeUnit": "UNITCLASS_WORKBOAT",
+            "FreeUnitPrereqTech": "TECH_SAILING"
+          },
+          "texts": {
+            "Description": "+20% [ICON_PRODUCTION] Production when constructing Wonders. Golden Ages last 25% longer. Every city receives a free Harbor, and a free Work Boat arrives once Sailing is researched."
+          },
+          "assets": {},
+          "dbName": "CHILDREN_OF_THE_SEA"
+        },
+        "primaryColor": {
+          "r": 16,
+          "g": 60,
+          "b": 120
+        },
+        "secondaryColor": {
+          "r": 140,
+          "g": 220,
+          "b": 240
+        },
+        "borrowArtFromCiv": "CIVILIZATION_GREECE",
+        "borrowSceneFromLeader": "LEADER_THEODORA"
+      }
+    },
+    {
+      "id": "unitwaverider",
+      "area": "unit",
+      "row": {
+        "new": "UNIT_TRIREME"
+      },
+      "name": "Wave Rider",
+      "dbName": "WAVE_RIDER",
+      "columns": {
+        "Combat": 13,
+        "Moves": 5
+      },
+      "lists": {
+        "Unit_YieldFromKills": {
+          "added": [
+            {
+              "YieldType": "YIELD_SCIENCE",
+              "Yield": 5
+            }
+          ]
+        }
+      },
+      "texts": {
+        "Help": "Atlantean unique unit replacing the Trireme. Stronger and faster than the unit it replaces.",
+        "Strategy": "Use Wave Riders to dominate the coastlines early. Their extra movement lets them strike and withdraw before the enemy can respond.",
+        "Civilopedia": "Sleek vessels said to be drawn by the currents themselves, Wave Riders carried Atlantean marines across the ancient seas."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "unique",
+          "civilizationComponentId": "civatlantis"
+        }
+      }
+    },
+    {
+      "id": "bldgaquarium",
+      "area": "building",
+      "row": {
+        "new": "BUILDING_GARDEN"
+      },
+      "name": "Grand Aquarium",
+      "dbName": "GRAND_AQUARIUM",
+      "columns": {
+        "Cost": 250,
+        "GoldMaintenance": 0,
+        "PrereqTech": "TECH_SAILING",
+        "SpecialistType": "SPECIALIST_SCIENTIST",
+        "SpecialistCount": 1,
+        "GreatWorkSlotType": "GREAT_WORK_SLOT_ART_ARTIFACT",
+        "GreatWorkCount": 1,
+        "EnhancedYieldTech": "TECH_BIOLOGY",
+        "Water": 1,
+        "FreeBuilding": "BUILDINGCLASS_LIGHTHOUSE"
+      },
+      "lists": {
+        "Building_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_CULTURE",
+              "Yield": 3
+            },
+            {
+              "YieldType": "YIELD_SCIENCE",
+              "Yield": 2
+            }
+          ]
+        },
+        "Building_FreeUnits": {
+          "added": [
+            {
+              "UnitType": "UNIT_WORKBOAT",
+              "NumUnits": 1
+            }
+          ]
+        },
+        "Building_ResourceYieldChanges": {
+          "added": [
+            {
+              "ResourceType": "RESOURCE_FISH",
+              "YieldType": "YIELD_CULTURE",
+              "Yield": 2
+            }
+          ]
+        },
+        "Building_SeaPlotYieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_FOOD",
+              "Yield": 1
+            }
+          ]
+        },
+        "Building_SpecialistYieldChanges": {
+          "added": [
+            {
+              "SpecialistType": "SPECIALIST_SCIENTIST",
+              "YieldType": "YIELD_SCIENCE",
+              "Yield": 1
+            }
+          ]
+        },
+        "Building_ClassesNeededInCity": {
+          "added": [
+            {
+              "BuildingClassType": "BUILDINGCLASS_LIBRARY"
+            }
+          ]
+        },
+        "Building_TechEnhancedYieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_SCIENCE",
+              "Yield": 2
+            }
+          ]
+        }
+      },
+      "texts": {
+        "Help": "Must be built in a coastal city with a Library. +3 [ICON_CULTURE] Culture and +2 [ICON_RESEARCH] Science (+2 more once Biology is researched), +2 [ICON_CULTURE] Culture from each worked Fish, +1 [ICON_FOOD] Food on every worked sea tile, a Scientist specialist slot (each giving +1 [ICON_RESEARCH] Science), a Great Work of Art slot, a free Work Boat when built, and a free Lighthouse in your cities. A wonder of the ancient seas.",
+        "Strategy": "Build the Grand Aquarium in a coastal city to accelerate early culture and science.",
+        "Civilopedia": "The Grand Aquarium of Atlantis was said to hold every creature of the deep in halls of glass and coral."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "wonder"
+        }
+      }
+    },
+    {
+      "id": "techhydro",
+      "area": "technology",
+      "row": {
+        "new": null
+      },
+      "name": "Hydrodynamics",
+      "dbName": "HYDRODYNAMICS",
+      "columns": {
+        "Cost": 120,
+        "Era": "ERA_CLASSICAL",
+        "GridX": 3,
+        "GridY": 1
+      },
+      "lists": {
+        "Technology_PrereqTechs": {
+          "added": [
+            {
+              "PrereqTech": "TECH_SAILING"
+            },
+            {
+              "PrereqTech": "TECH_THE_WHEEL"
+            }
+          ]
+        }
+      },
+      "texts": {
+        "Help": "Understanding of water in motion. Path to advanced seafaring.",
+        "Quote": "\"What the sea takes, it keeps.\" — A saying of Atlantis",
+        "Civilopedia": "The study of fluids in motion let ancient engineers shape hulls, harbors and aqueducts with unprecedented precision."
+      },
+      "assets": {},
+      "ext": {}
+    },
+    {
+      "id": "tweak0sea",
+      "area": "defines",
+      "row": {
+        "existing": ""
+      },
+      "name": "Seafaring World",
+      "dbName": "SEAFARING_WORLD",
+      "columns": {
+        "EMBARKED_UNIT_MOVEMENT": 3
+      },
+      "texts": {},
+      "assets": {},
+      "ext": {}
+    },
+    {
+      "id": "tweakwork",
+      "area": "unit",
+      "row": {
+        "existing": "UNIT_WORKBOAT"
+      },
+      "name": "Swift Work Boats",
+      "dbName": "SWIFT_WORK_BOATS",
+      "columns": {
+        "Moves": 6
+      },
+      "texts": {},
+      "assets": {},
+      "ext": {}
+    }
+  ],
+  "assets": [
+    {
+      "id": "atlicon",
+      "fileName": "atlantis-icon.png",
+      "originalName": "atlantis-icon.png",
+      "width": 256,
+      "height": 256
+    }
+  ]
+}

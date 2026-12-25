@@ -1,0 +1,40 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "Sky Strike",
+    "teaser": "Sky Strike, an example mod made with 5CAM.",
+    "description": "Sky Strike, an example mod made with 5CAM.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "3401775D-4E26-4530-BC9B-5A0183F8986D",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": ""
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "promotion",
+      "row": {
+        "new": "PROMOTION_ACCURACY_1"
+      },
+      "name": "Sky Strike",
+      "columns": {
+        "AttackMod": 25
+      },
+      "texts": {
+        "Help": "+25% attack strength."
+      },
+      "assets": {},
+      "ext": {},
+      "dbName": "SKY_STRIKE"
+    }
+  ],
+  "assets": []
+}

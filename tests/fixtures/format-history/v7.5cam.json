@@ -1,0 +1,842 @@
+{
+ "formatVersion": 7,
+ "properties": {
+  "name": "Format seven",
+  "teaser": "",
+  "description": "",
+  "authors": "x",
+  "version": 1,
+  "guid": "5CA00007-0000-4000-8000-0000000000AA",
+  "affectsSavedGames": true,
+  "supportsSinglePlayer": true,
+  "supportsMultiplayer": true,
+  "supportsHotSeat": true,
+  "requiresGodsAndKings": false,
+  "requiresBraveNewWorld": true,
+  "typePrefix": "ADV",
+  "frozenTypePrefix": "ADV"
+ },
+ "components": [
+  {
+   "id": "p",
+   "kind": "promotion",
+   "name": "P p",
+   "dbName": "P_P",
+   "cloneFrom": "PROMOTION_DRILL_1",
+   "helpText": "",
+   "civilopediaText": "",
+   "changes": {},
+   "iconAssetId": null
+  },
+  {
+   "id": "ra",
+   "kind": "resource",
+   "name": "R ra",
+   "dbName": "R_RA",
+   "cloneFromResource": "RESOURCE_WHEAT",
+   "resourceClass": null,
+   "happiness": null,
+   "yields": {
+    "YIELD_GOLD": 2,
+    "YIELD_FOOD": 0
+   },
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "childRows": {
+    "Resource_YieldChanges": {
+     "removed": [
+      {
+       "YieldType": "YIELD_GOLD"
+      },
+      {
+       "YieldType": "YIELD_FAITH"
+      }
+     ],
+     "added": [
+      {
+       "YieldType": "YIELD_SCIENCE",
+       "Yield": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rb",
+   "kind": "resource",
+   "name": "R rb",
+   "dbName": "R_RB",
+   "cloneFromResource": "RESOURCE_WHEAT",
+   "resourceClass": null,
+   "happiness": null,
+   "yields": {
+    "YIELD_FOOD": 0,
+    "YIELD_GOLD": 3
+   },
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "noCopiedEffects": true
+  },
+  {
+   "id": "ua",
+   "kind": "unit",
+   "name": "U ua",
+   "dbName": "U_UA",
+   "cloneFromUnit": "UNIT_AZTEC_JAGUAR",
+   "availability": {
+    "mode": "everyone"
+   },
+   "combat": null,
+   "rangedCombat": null,
+   "moves": null,
+   "cost": null,
+   "prereqTech": null,
+   "obsoleteTech": null,
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "freePromotions": [
+    "PROMOTION_WOODSMAN",
+    "PROMOTION_DRILL_1",
+    "PROMOTION_ADV_P_P"
+   ],
+   "yieldFromKills": {},
+   "flavors": {},
+   "iconAssetId": null,
+   "childRows": {
+    "Unit_FreePromotions": {
+     "removed": [
+      {
+       "PromotionType": "PROMOTION_WOODSMAN"
+      },
+      {
+       "PromotionType": "PROMOTION_SHOCK_1"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ub",
+   "kind": "unit",
+   "name": "U ub",
+   "dbName": "U_UB",
+   "cloneFromUnit": "UNIT_CELT_PICTISH_WARRIOR",
+   "availability": {
+    "mode": "everyone"
+   },
+   "combat": null,
+   "rangedCombat": null,
+   "moves": null,
+   "cost": null,
+   "prereqTech": null,
+   "obsoleteTech": null,
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "freePromotions": [],
+   "yieldFromKills": {
+    "YIELD_FAITH": 0,
+    "YIELD_GOLD": 5
+   },
+   "flavors": {
+    "FLAVOR_OFFENSE": 0,
+    "FLAVOR_DEFENSE": null,
+    "FLAVOR_RANGED": 9
+   },
+   "iconAssetId": null,
+   "childRows": {
+    "Unit_YieldFromKills": {
+     "added": [
+      {
+       "YieldType": "YIELD_SCIENCE",
+       "Yield": 10
+      }
+     ]
+    },
+    "Unit_Flavors": {
+     "removed": [
+      {
+       "FlavorType": "FLAVOR_DEFENSE"
+      },
+      {
+       "FlavorType": "FLAVOR_MOBILE"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ba",
+   "kind": "building",
+   "name": "B ba",
+   "dbName": "B_BA",
+   "cloneFromBuilding": "BUILDING_LIGHTHOUSE",
+   "availability": {
+    "mode": "everyone"
+   },
+   "cost": null,
+   "goldMaintenance": null,
+   "prereqTech": null,
+   "yieldChanges": {
+    "YIELD_CULTURE": 3,
+    "YIELD_GOLD": 0
+   },
+   "resourceYieldChanges": [],
+   "terrainYieldChanges": [],
+   "seaPlotYieldChanges": {
+    "YIELD_FOOD": 0,
+    "YIELD_GOLD": 1
+   },
+   "specialistYieldChanges": [],
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": null,
+   "placement": [],
+   "localResourceOrs": [],
+   "requiresBuildingsInCity": [],
+   "enhancedYieldTech": "TECH_BIOLOGY",
+   "enhancedYieldChanges": {
+    "YIELD_SCIENCE": 2,
+    "YIELD_FOOD": 0
+   },
+   "freeUnits": [],
+   "grantsFreeBuilding": null,
+   "flavors": {
+    "FLAVOR_CULTURE": 0,
+    "FLAVOR_GOLD": null,
+    "FLAVOR_SCIENCE": 30
+   },
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "childRows": {
+    "Building_Flavors": {
+     "removed": [
+      {
+       "FlavorType": "FLAVOR_GOLD"
+      },
+      {
+       "FlavorType": "FLAVOR_SCIENCE"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bb",
+   "kind": "building",
+   "name": "B bb",
+   "dbName": "B_BB",
+   "cloneFromBuilding": "BUILDING_MINT",
+   "availability": {
+    "mode": "everyone"
+   },
+   "cost": null,
+   "goldMaintenance": null,
+   "prereqTech": null,
+   "yieldChanges": {},
+   "resourceYieldChanges": [
+    {
+     "resourceType": "RESOURCE_GOLD",
+     "yieldType": "YIELD_GOLD",
+     "amount": 5
+    },
+    {
+     "resourceType": "RESOURCE_SILVER",
+     "yieldType": "YIELD_GOLD",
+     "amount": 0
+    },
+    {
+     "resourceType": "RESOURCE_SILVER",
+     "yieldType": "YIELD_GOLD",
+     "amount": 7
+    },
+    {
+     "resourceType": "RESOURCE_GOLD",
+     "yieldType": "YIELD_GOLD",
+     "amount": 6
+    }
+   ],
+   "terrainYieldChanges": [
+    {
+     "terrainType": "TERRAIN_DESERT",
+     "yieldType": "YIELD_GOLD",
+     "amount": 0
+    },
+    {
+     "terrainType": "TERRAIN_DESERT",
+     "yieldType": "YIELD_FOOD",
+     "amount": 1
+    }
+   ],
+   "seaPlotYieldChanges": {},
+   "specialistYieldChanges": [
+    {
+     "specialistType": "SPECIALIST_MERCHANT",
+     "yieldType": "YIELD_GOLD",
+     "amount": 2
+    }
+   ],
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": null,
+   "placement": [],
+   "localResourceOrs": [],
+   "requiresBuildingsInCity": [],
+   "enhancedYieldTech": null,
+   "enhancedYieldChanges": {},
+   "freeUnits": [],
+   "grantsFreeBuilding": null,
+   "flavors": {},
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "childRows": {
+    "Building_ResourceYieldChanges": {
+     "removed": [
+      {
+       "ResourceType": "RESOURCE_GOLD",
+       "YieldType": "YIELD_GOLD"
+      }
+     ],
+     "added": [
+      {
+       "ResourceType": "RESOURCE_GEMS",
+       "YieldType": "YIELD_GOLD",
+       "Yield": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bc",
+   "kind": "building",
+   "name": "B bc",
+   "dbName": "B_BC",
+   "cloneFromBuilding": "BUILDING_STABLE",
+   "availability": {
+    "mode": "everyone"
+   },
+   "cost": null,
+   "goldMaintenance": null,
+   "prereqTech": null,
+   "yieldChanges": {},
+   "resourceYieldChanges": [],
+   "terrainYieldChanges": [],
+   "seaPlotYieldChanges": {},
+   "specialistYieldChanges": [],
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": null,
+   "placement": [],
+   "localResourceOrs": [
+    "RESOURCE_HORSE",
+    "RESOURCE_IRON"
+   ],
+   "requiresBuildingsInCity": [],
+   "enhancedYieldTech": null,
+   "enhancedYieldChanges": {},
+   "freeUnits": [],
+   "grantsFreeBuilding": null,
+   "flavors": {},
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "childRows": {
+    "Building_LocalResourceOrs": {
+     "removed": [
+      {
+       "ResourceType": "RESOURCE_SHEEP"
+      },
+      {
+       "ResourceType": "RESOURCE_HORSE"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bd",
+   "kind": "building",
+   "name": "B bd",
+   "dbName": "B_BD",
+   "cloneFromBuilding": "BUILDING_ARMORY",
+   "availability": {
+    "mode": "everyone"
+   },
+   "cost": null,
+   "goldMaintenance": null,
+   "prereqTech": null,
+   "yieldChanges": {},
+   "resourceYieldChanges": [],
+   "terrainYieldChanges": [],
+   "seaPlotYieldChanges": {},
+   "specialistYieldChanges": [],
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": null,
+   "placement": [],
+   "localResourceOrs": [],
+   "requiresBuildingsInCity": [
+    "BUILDING_BARRACKS",
+    "BUILDING_ADV_B_BC",
+    "BUILDING_ADV_B_BE",
+    "BUILDING_LIBRARY",
+    "BUILDING_MUD_PYRAMID_MOSQUE"
+   ],
+   "enhancedYieldTech": null,
+   "enhancedYieldChanges": {},
+   "freeUnits": [],
+   "grantsFreeBuilding": null,
+   "flavors": {},
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "childRows": {
+    "Building_ClassesNeededInCity": {
+     "removed": [
+      {
+       "BuildingClassType": "BUILDINGCLASS_LIBRARY"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "be",
+   "kind": "building",
+   "name": "B be",
+   "dbName": "B_BE",
+   "cloneFromBuilding": "BUILDING_MARKET",
+   "availability": {
+    "mode": "unique",
+    "civilizationComponentId": "civ"
+   },
+   "cost": null,
+   "goldMaintenance": null,
+   "prereqTech": null,
+   "yieldChanges": {},
+   "resourceYieldChanges": [],
+   "terrainYieldChanges": [],
+   "seaPlotYieldChanges": {},
+   "specialistYieldChanges": [],
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": null,
+   "placement": [],
+   "localResourceOrs": [],
+   "requiresBuildingsInCity": [],
+   "enhancedYieldTech": null,
+   "enhancedYieldChanges": {},
+   "freeUnits": [],
+   "grantsFreeBuilding": null,
+   "flavors": {},
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "bf",
+   "kind": "building",
+   "name": "B bf",
+   "dbName": "B_BF",
+   "cloneFromBuilding": "BUILDING_PYRAMID",
+   "availability": {
+    "mode": "everyone"
+   },
+   "cost": null,
+   "goldMaintenance": null,
+   "prereqTech": null,
+   "yieldChanges": {},
+   "resourceYieldChanges": [],
+   "terrainYieldChanges": [],
+   "seaPlotYieldChanges": {},
+   "specialistYieldChanges": [],
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": null,
+   "placement": [],
+   "localResourceOrs": [],
+   "requiresBuildingsInCity": [],
+   "enhancedYieldTech": null,
+   "enhancedYieldChanges": {},
+   "freeUnits": [
+    {
+     "unitType": "UNIT_WORKER",
+     "count": 2
+    },
+    {
+     "unitType": "UNIT_WORKER",
+     "count": 1
+    },
+    {
+     "unitType": "UNIT_ADV_U_UB",
+     "count": 1
+    }
+   ],
+   "grantsFreeBuilding": null,
+   "flavors": {},
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "childRows": {
+    "Building_FreeUnits": {
+     "removed": [
+      {
+       "UnitType": "UNIT_WORKER"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bg",
+   "kind": "building",
+   "name": "B bg",
+   "dbName": "B_BG",
+   "cloneFromBuilding": "BUILDING_STONEHENGE",
+   "availability": {
+    "mode": "wonder"
+   },
+   "cost": null,
+   "goldMaintenance": null,
+   "prereqTech": null,
+   "yieldChanges": {
+    "YIELD_FAITH": 0,
+    "YIELD_CULTURE": 2
+   },
+   "resourceYieldChanges": [],
+   "terrainYieldChanges": [],
+   "seaPlotYieldChanges": {},
+   "specialistYieldChanges": [],
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": null,
+   "placement": [],
+   "localResourceOrs": [],
+   "requiresBuildingsInCity": [],
+   "enhancedYieldTech": null,
+   "enhancedYieldChanges": {},
+   "freeUnits": [],
+   "grantsFreeBuilding": null,
+   "flavors": {},
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "noCopiedEffects": true,
+   "extraColumns": {
+    "GreatPeopleRateChange": 0
+   }
+  },
+  {
+   "id": "ta",
+   "kind": "technology",
+   "name": "T ta",
+   "dbName": "T_TA",
+   "cost": 40,
+   "era": "ERA_ANCIENT",
+   "gridX": 3,
+   "gridY": 7,
+   "prereqTechs": [
+    "TECH_ADV_T_TB",
+    "TECH_POTTERY"
+   ],
+   "helpText": "",
+   "quote": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "childRows": {
+    "Technology_PrereqTechs": {
+     "added": [
+      {
+       "PrereqTech": "TECH_MINING"
+      }
+     ]
+    },
+    "Technology_FreePromotions": {
+     "added": [
+      {
+       "PromotionType": "PROMOTION_ADV_P_P"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "tb",
+   "kind": "technology",
+   "name": "T tb",
+   "dbName": "T_TB",
+   "cost": 40,
+   "era": "ERA_ANCIENT",
+   "gridX": 2,
+   "gridY": 8,
+   "prereqTechs": [
+    "TECH_AGRICULTURE"
+   ],
+   "helpText": "",
+   "quote": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "leadsTo": [
+    "TECH_PHILOSOPHY"
+   ]
+  },
+  {
+   "id": "tc",
+   "kind": "technology",
+   "name": "T tc",
+   "dbName": "T_TC",
+   "cost": 40,
+   "era": "ERA_ANCIENT",
+   "gridX": 1,
+   "gridY": 9,
+   "helpText": "",
+   "quote": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "ia",
+   "kind": "improvement",
+   "name": "I ia",
+   "dbName": "I_IA",
+   "cloneFromImprovement": "IMPROVEMENT_FARM",
+   "availability": {
+    "mode": "everyone"
+   },
+   "builderUnits": [
+    "UNIT_WORKER"
+   ],
+   "prereqTech": null,
+   "validTerrains": [
+    "TERRAIN_GRASS",
+    "TERRAIN_PLAINS"
+   ],
+   "yields": {
+    "YIELD_FOOD": 1,
+    "YIELD_GOLD": 0
+   },
+   "techYieldChanges": [
+    {
+     "techType": "TECH_POTTERY",
+     "yieldType": "YIELD_FOOD",
+     "amount": 1
+    },
+    {
+     "techType": "TECH_POTTERY",
+     "yieldType": "YIELD_GOLD",
+     "amount": 0
+    }
+   ],
+   "pillageGold": null,
+   "buildTime": null,
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "hillsMakesValid": true,
+   "validFeatures": [
+    "FEATURE_FOREST",
+    "FEATURE_FOREST"
+   ],
+   "resourceTypes": [
+    "RESOURCE_WHEAT"
+   ],
+   "resourceYields": [
+    {
+     "resourceType": "RESOURCE_WHEAT",
+     "yieldType": "YIELD_GOLD",
+     "amount": 1
+    }
+   ],
+   "childRows": {
+    "Improvement_ValidTerrains": {
+     "added": [
+      {
+       "TerrainType": "TERRAIN_TUNDRA"
+      }
+     ]
+    },
+    "Improvement_RiverSideYields": {
+     "added": [
+      {
+       "YieldType": "YIELD_GOLD",
+       "Yield": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ib",
+   "kind": "improvement",
+   "name": "I ib",
+   "dbName": "I_IB",
+   "cloneFromImprovement": "IMPROVEMENT_FARM",
+   "availability": {
+    "mode": "everyone"
+   },
+   "builderUnits": [
+    "UNIT_WORKER"
+   ],
+   "prereqTech": null,
+   "yields": {},
+   "techYieldChanges": [],
+   "pillageGold": null,
+   "buildTime": null,
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "hillsMakesValid": true
+  },
+  {
+   "id": "ic",
+   "kind": "improvement",
+   "name": "I ic",
+   "dbName": "I_IC",
+   "cloneFromImprovement": "IMPROVEMENT_LUMBERMILL",
+   "availability": {
+    "mode": "everyone"
+   },
+   "builderUnits": [
+    "UNIT_WORKER"
+   ],
+   "prereqTech": null,
+   "validTerrains": [],
+   "yields": {},
+   "techYieldChanges": [],
+   "pillageGold": null,
+   "buildTime": null,
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "validFeatures": [
+    "FEATURE_FOREST",
+    "FEATURE_JUNGLE"
+   ]
+  },
+  {
+   "id": "id",
+   "kind": "improvement",
+   "name": "I id",
+   "dbName": "I_ID",
+   "cloneFromImprovement": "IMPROVEMENT_FISHING_BOATS",
+   "availability": {
+    "mode": "everyone"
+   },
+   "builderUnits": [
+    "UNIT_WORKBOAT"
+   ],
+   "prereqTech": null,
+   "validTerrains": [
+    "TERRAIN_COAST"
+   ],
+   "yields": {
+    "YIELD_FOOD": 2
+   },
+   "techYieldChanges": [],
+   "pillageGold": null,
+   "buildTime": null,
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "civ",
+   "kind": "civilization",
+   "name": "Hyperborea",
+   "dbName": "HYPERBOREA",
+   "adjective": "Hyperborean",
+   "shortDescription": "",
+   "leaderName": "Boreas",
+   "leaderDbName": "BOREAS",
+   "personality": {
+    "victoryCompetitiveness": 6,
+    "wonderCompetitiveness": 6,
+    "minorCivCompetitiveness": 5,
+    "boldness": 6,
+    "diploBalance": 6,
+    "warmongerHate": 6,
+    "denounceWillingness": 5,
+    "dofWillingness": 6,
+    "loyalty": 6,
+    "neediness": 5,
+    "forgiveness": 5,
+    "chattiness": 5,
+    "meanness": 5
+   },
+   "leaderFlavors": {
+    "FLAVOR_SCIENCE": 8
+   },
+   "majorCivApproachBiases": {
+    "MAJOR_CIV_APPROACH_WAR": 7
+   },
+   "minorCivApproachBiases": {},
+   "startAlongOcean": true,
+   "startAlongRiver": false,
+   "startRegionPriority": [],
+   "startRegionAvoid": [],
+   "religionPreference": null,
+   "trait": {
+    "name": "North Wind",
+    "dbName": "NORTH_WIND",
+    "description": "Hardy.",
+    "modifiers": {},
+    "freeBuilding": null,
+    "freeUnit": null,
+    "freeUnitPrereqTech": null,
+    "improvementYieldChanges": [],
+    "unimprovedFeatureYieldChanges": [],
+    "freePromotions": [
+     "PROMOTION_ADV_P_P"
+    ],
+    "specialistYieldChanges": [],
+    "terrainStrategicModifiers": []
+   },
+   "primaryColor": {
+    "r": 30,
+    "g": 60,
+    "b": 130
+   },
+   "secondaryColor": {
+    "r": 235,
+    "g": 235,
+    "b": 235
+   },
+   "cityNames": [
+    "Thule",
+    "Ultima"
+   ],
+   "spyNames": [
+    "Aurora"
+   ],
+   "dawnOfManQuote": "",
+   "civilopediaText": "",
+   "borrowArtFromCiv": "CIVILIZATION_CELTS",
+   "borrowSceneFromLeader": "",
+   "iconAssetId": null,
+   "alphaIconAssetId": null,
+   "leaderIconAssetId": null,
+   "dawnOfManImageAssetId": null
+  }
+ ],
+ "assets": []
+}

@@ -1,0 +1,1996 @@
+{
+ "baseline": "example-river-assembly",
+ "project": "River Assembly",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILDING_ASSEMBLY_HALL": [
+   "BuildingClasses.Description@BUILDINGCLASS_ASSEMBLY_HALL",
+   "Buildings.Description@BUILDING_ASSEMBLY_HALL"
+  ],
+  "TXT_KEY_BUILDING_ASSEMBLY_HALL_HELP": [
+   "(under TXT_KEY_BUILDING_ASSEMBLY_HALL)",
+   "Buildings.Help@BUILDING_ASSEMBLY_HALL"
+  ],
+  "TXT_KEY_BUILDING_ASSEMBLY_HALL_PEDIA": [
+   "(under TXT_KEY_BUILDING_ASSEMBLY_HALL)",
+   "Buildings.Civilopedia@BUILDING_ASSEMBLY_HALL"
+  ],
+  "TXT_KEY_BUILDING_ASSEMBLY_HALL_STRATEGY": [
+   "(under TXT_KEY_BUILDING_ASSEMBLY_HALL)",
+   "Buildings.Strategy@BUILDING_ASSEMBLY_HALL"
+  ],
+  "TXT_KEY_CITY_NAME_RIVER_ASSEMBLY_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_RIVER_ASSEMBLY"
+  ],
+  "TXT_KEY_CITY_NAME_RIVER_ASSEMBLY_1": [
+   "Civilization_CityNames.CityName@CIVILIZATION_RIVER_ASSEMBLY"
+  ],
+  "TXT_KEY_CITY_NAME_RIVER_ASSEMBLY_2": [
+   "Civilization_CityNames.CityName@CIVILIZATION_RIVER_ASSEMBLY"
+  ],
+  "TXT_KEY_CIV5_5CAM_RIVER_ASSEMBLY": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_RIVER_ASSEMBLY"
+  ],
+  "TXT_KEY_CIV5_5CAM_RIVER_ASSEMBLY_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_RIVER_ASSEMBLY)"
+  ],
+  "TXT_KEY_CIV5_5CAM_RIVER_ASSEMBLY_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_RIVER_ASSEMBLY)"
+  ],
+  "TXT_KEY_CIVILIZATION_RIVER_ASSEMBLY_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_RIVER_ASSEMBLY"
+  ],
+  "TXT_KEY_CIVILIZATION_RIVER_ASSEMBLY_DESC": [
+   "Civilizations.Description@CIVILIZATION_RIVER_ASSEMBLY"
+  ],
+  "TXT_KEY_CIVILIZATION_RIVER_ASSEMBLY_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_RIVER_ASSEMBLY"
+  ],
+  "TXT_KEY_CIVILIZATION_RIVER_ASSEMBLY_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_RIVER_ASSEMBLY"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA": [
+   "Leaders.CivilopediaTag@LEADER_LENNA"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_LENNA)",
+   "Leaders.Civilopedia@LEADER_LENNA"
+  ],
+  "TXT_KEY_LEADER_LENNA": [
+   "Leaders.Description@LEADER_LENNA"
+  ],
+  "TXT_KEY_SPY_NAME_RIVER_ASSEMBLY_DEFAULT": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_RIVER_ASSEMBLY"
+  ],
+  "TXT_KEY_TRAIT_PUBLIC_WORKS": [
+   "Traits.Description@TRAIT_PUBLIC_WORKS"
+  ],
+  "TXT_KEY_TRAIT_PUBLIC_WORKS_SHORT": [
+   "(under TXT_KEY_TRAIT_PUBLIC_WORKS)",
+   "Traits.ShortDescription@TRAIT_PUBLIC_WORKS"
+  ],
+  "TXT_KEY_UNIT_FERRY_GUARD": [
+   "UnitClasses.Description@UNITCLASS_FERRY_GUARD",
+   "Units.Description@UNIT_FERRY_GUARD"
+  ],
+  "TXT_KEY_UNIT_FERRY_GUARD_HELP": [
+   "(under TXT_KEY_UNIT_FERRY_GUARD)",
+   "Units.Help@UNIT_FERRY_GUARD"
+  ],
+  "TXT_KEY_UNIT_FERRY_GUARD_PEDIA": [
+   "(under TXT_KEY_UNIT_FERRY_GUARD)",
+   "Units.Civilopedia@UNIT_FERRY_GUARD"
+  ],
+  "TXT_KEY_UNIT_FERRY_GUARD_STRATEGY": [
+   "(under TXT_KEY_UNIT_FERRY_GUARD)",
+   "Units.Strategy@UNIT_FERRY_GUARD"
+  ]
+ },
+ "tables": {
+  "Audio_2DSounds": {
+   "added": [
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_LENNA_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_ALEXANDER_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_LENNA_WAR",
+     "SoundID": "SND_LEADER_MUSIC_ALEXANDER_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    }
+   ]
+  },
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_ASSEMBLY_HALL",
+     "Description": "«Assembly Hall»",
+     "DefaultBuilding": "BUILDING_ASSEMBLY_HALL",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ASSEMBLY_HALL",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ASSEMBLY_HALL",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 1
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_ASSEMBLY_HALL",
+     "Description": "«Assembly Hall»",
+     "Civilopedia": "«Assembly Hall»",
+     "Strategy": "«Assembly Hall»",
+     "Help": "«Assembly Hall»",
+     "GoldMaintenance": 0,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 1,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": -1,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 0,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_ASSEMBLY_HALL",
+     "ArtDefineTag": "MONUMENT",
+     "TechEnhancedTourism": 0,
+     "SpecialistCount": 0,
+     "GreatWorkCount": -1,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 21,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ]
+  },
+  "Civilization_CityNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_RIVER_ASSEMBLY",
+     "CityName": "«High Weir»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_RIVER_ASSEMBLY",
+     "CityName": "«Reedbank»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_RIVER_ASSEMBLY",
+     "CityName": "«South Ferry»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_RIVER_ASSEMBLY": [
+     "«Reedbank»",
+     "«South Ferry»",
+     "«High Weir»"
+    ]
+   }
+  },
+  "Civilization_FreeBuildingClasses": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_RIVER_ASSEMBLY",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    }
+   ]
+  },
+  "Civilization_FreeTechs": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_RIVER_ASSEMBLY",
+     "TechType": "TECH_AGRICULTURE"
+    }
+   ]
+  },
+  "Civilization_FreeUnits": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_RIVER_ASSEMBLY",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    }
+   ]
+  },
+  "Civilization_Leaders": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_RIVER_ASSEMBLY",
+     "LeaderheadType": "LEADER_LENNA"
+    }
+   ]
+  },
+  "Civilization_SpyNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_RIVER_ASSEMBLY",
+     "SpyName": "«Agent»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_RIVER_ASSEMBLY": [
+     "«Agent»"
+    ]
+   }
+  },
+  "Civilization_UnitClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_RIVER_ASSEMBLY",
+     "UnitClassType": "UNITCLASS_FERRY_GUARD",
+     "UnitType": "UNIT_FERRY_GUARD"
+    }
+   ]
+  },
+  "Civilizations": {
+   "added": [
+    {
+     "Type": "CIVILIZATION_RIVER_ASSEMBLY",
+     "Description": "«River Assembly Empire»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=River Assembly awaits its history.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«River Assembly»",
+     "Adjective": "«River Assembly»",
+     "DefaultPlayerColor": "PLAYERCOLOR_RIVER_ASSEMBLY",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_GREECE",
+     "ArtStyleType": "ARTSTYLE_GRECO_ROMAN",
+     "ArtStyleSuffix": "_MED",
+     "ArtStylePrefix": "MEDITERRANEAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY__ALPHA",
+     "MapImage": "MapMacedonia512.dds",
+     "DawnOfManQuote": "«Lenna, the people of River Assembly look to you to guide them to glory.»",
+     "DawnOfManImage": "DOM_Alex.dds",
+     "SoundtrackTag": "GREECE"
+    }
+   ]
+  },
+  "Colors": {
+   "added": [
+    {
+     "Type": "COLOR_PLAYER_RIVER_ASSEMBLY_BACKGROUND",
+     "Red": 0.118,
+     "Green": 0.235,
+     "Blue": 0.51,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_RIVER_ASSEMBLY_ICON",
+     "Red": 0.922,
+     "Green": 0.922,
+     "Blue": 0.922,
+     "Alpha": 1
+    }
+   ],
+   "idOrder": [
+    "COLOR_PLAYER_RIVER_ASSEMBLY_BACKGROUND",
+    "COLOR_PLAYER_RIVER_ASSEMBLY_ICON"
+   ]
+  },
+  "IconTextureAtlases": {
+   "added": [
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY",
+     "IconSize": 128,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY",
+     "IconSize": 256,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY",
+     "IconSize": 32,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY",
+     "IconSize": 45,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY",
+     "IconSize": 48,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY",
+     "IconSize": 64,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY",
+     "IconSize": 80,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_RIVER_ASSEMBLY__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_98DB9AFF_CivRiver_Assembly__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_LENNA",
+     "IconSize": 128,
+     "Filename": "FC_98DB9AFF_LeaderLenna_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_LENNA",
+     "IconSize": 256,
+     "Filename": "FC_98DB9AFF_LeaderLenna_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_LENNA",
+     "IconSize": 32,
+     "Filename": "FC_98DB9AFF_LeaderLenna_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_LENNA",
+     "IconSize": 45,
+     "Filename": "FC_98DB9AFF_LeaderLenna_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_LENNA",
+     "IconSize": 48,
+     "Filename": "FC_98DB9AFF_LeaderLenna_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_LENNA",
+     "IconSize": 64,
+     "Filename": "FC_98DB9AFF_LeaderLenna_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_LENNA",
+     "IconSize": 80,
+     "Filename": "FC_98DB9AFF_LeaderLenna_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "High Weir"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of River Assembly"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna, leader of River Assembly."
+    },
+    {
+     "Text": "Lenna, the people of River Assembly look to you to guide them to glory."
+    },
+    {
+     "Text": "Public Works"
+    },
+    {
+     "Text": "Reedbank"
+    },
+    {
+     "Text": "River Assembly Empire"
+    },
+    {
+     "Text": "River Assembly awaits its history."
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "South Ferry"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "High Weir"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of River Assembly"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna, leader of River Assembly."
+    },
+    {
+     "Text": "Lenna, the people of River Assembly look to you to guide them to glory."
+    },
+    {
+     "Text": "Public Works"
+    },
+    {
+     "Text": "Reedbank"
+    },
+    {
+     "Text": "River Assembly Empire"
+    },
+    {
+     "Text": "River Assembly awaits its history."
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "South Ferry"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "High Weir"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of River Assembly"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna, leader of River Assembly."
+    },
+    {
+     "Text": "Lenna, the people of River Assembly look to you to guide them to glory."
+    },
+    {
+     "Text": "Public Works"
+    },
+    {
+     "Text": "Reedbank"
+    },
+    {
+     "Text": "River Assembly Empire"
+    },
+    {
+     "Text": "River Assembly awaits its history."
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "South Ferry"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "High Weir"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of River Assembly"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna, leader of River Assembly."
+    },
+    {
+     "Text": "Lenna, the people of River Assembly look to you to guide them to glory."
+    },
+    {
+     "Text": "Public Works"
+    },
+    {
+     "Text": "Reedbank"
+    },
+    {
+     "Text": "River Assembly Empire"
+    },
+    {
+     "Text": "River Assembly awaits its history."
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "South Ferry"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "High Weir"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of River Assembly"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna, leader of River Assembly."
+    },
+    {
+     "Text": "Lenna, the people of River Assembly look to you to guide them to glory."
+    },
+    {
+     "Text": "Public Works"
+    },
+    {
+     "Text": "Reedbank"
+    },
+    {
+     "Text": "River Assembly Empire"
+    },
+    {
+     "Text": "River Assembly awaits its history."
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "South Ferry"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "High Weir"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of River Assembly"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna, leader of River Assembly."
+    },
+    {
+     "Text": "Lenna, the people of River Assembly look to you to guide them to glory."
+    },
+    {
+     "Text": "Public Works"
+    },
+    {
+     "Text": "Reedbank"
+    },
+    {
+     "Text": "River Assembly Empire"
+    },
+    {
+     "Text": "River Assembly awaits its history."
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "South Ferry"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "High Weir"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of River Assembly"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna, leader of River Assembly."
+    },
+    {
+     "Text": "Lenna, the people of River Assembly look to you to guide them to glory."
+    },
+    {
+     "Text": "Public Works"
+    },
+    {
+     "Text": "Reedbank"
+    },
+    {
+     "Text": "River Assembly Empire"
+    },
+    {
+     "Text": "River Assembly awaits its history."
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "South Ferry"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "High Weir"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of River Assembly"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna, leader of River Assembly."
+    },
+    {
+     "Text": "Lenna, the people of River Assembly look to you to guide them to glory."
+    },
+    {
+     "Text": "Public Works"
+    },
+    {
+     "Text": "Reedbank"
+    },
+    {
+     "Text": "River Assembly Empire"
+    },
+    {
+     "Text": "River Assembly awaits its history."
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "South Ferry"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "High Weir"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of River Assembly"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna, leader of River Assembly."
+    },
+    {
+     "Text": "Lenna, the people of River Assembly look to you to guide them to glory."
+    },
+    {
+     "Text": "Public Works"
+    },
+    {
+     "Text": "Reedbank"
+    },
+    {
+     "Text": "River Assembly Empire"
+    },
+    {
+     "Text": "River Assembly awaits its history."
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "South Ferry"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Assembly Hall"
+    },
+    {
+     "Text": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "Ferry Guard"
+    },
+    {
+     "Text": "High Weir"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Leader of River Assembly"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna"
+    },
+    {
+     "Text": "Lenna, leader of River Assembly."
+    },
+    {
+     "Text": "Lenna, the people of River Assembly look to you to guide them to glory."
+    },
+    {
+     "Text": "Public Works"
+    },
+    {
+     "Text": "Reedbank"
+    },
+    {
+     "Text": "River Assembly Empire"
+    },
+    {
+     "Text": "River Assembly awaits its history."
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "River Assembly"
+    },
+    {
+     "Text": "South Ferry"
+    }
+   ]
+  },
+  "Leader_Flavors": {
+   "added": [
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Leader_MajorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_MinorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_LENNA",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_Traits": {
+   "added": [
+    {
+     "LeaderType": "LEADER_LENNA",
+     "TraitType": "TRAIT_PUBLIC_WORKS"
+    }
+   ]
+  },
+  "Leaders": {
+   "added": [
+    {
+     "Type": "LEADER_LENNA",
+     "Description": "«Lenna»",
+     "Civilopedia": "«Lenna, leader of River Assembly.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED= | NAME=Lenna | SUBTITLE=Leader of River Assembly | TEXT_1=Lenna, leader of River Assembly.»",
+     "ArtDefineTag": "Alexander_Scene.xml",
+     "VictoryCompetitiveness": 6,
+     "WonderCompetitiveness": 6,
+     "MinorCivCompetitiveness": 5,
+     "Boldness": 6,
+     "DiploBalance": 6,
+     "WarmongerHate": 6,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 5,
+     "DoFWillingness": 6,
+     "Loyalty": 6,
+     "Neediness": 5,
+     "Forgiveness": 5,
+     "Chattiness": 5,
+     "Meanness": 5,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_LENNA"
+    }
+   ]
+  },
+  "PlayerColors": {
+   "added": [
+    {
+     "Type": "PLAYERCOLOR_RIVER_ASSEMBLY",
+     "PrimaryColor": "COLOR_PLAYER_RIVER_ASSEMBLY_ICON",
+     "SecondaryColor": "COLOR_PLAYER_RIVER_ASSEMBLY_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    }
+   ]
+  },
+  "Traits": {
+   "added": [
+    {
+     "Type": "TRAIT_PUBLIC_WORKS",
+     "Description": "«Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build.»",
+     "ShortDescription": "«Public Works»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 0,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 0,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0
+    }
+   ]
+  },
+  "UnitClasses": {
+   "added": [
+    {
+     "Type": "UNITCLASS_FERRY_GUARD",
+     "Description": "«Ferry Guard»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": 1,
+     "InstanceCostModifier": 0
+    }
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_FERRY_GUARD",
+     "SelectionSound": "AS2D_SELECT_SWORDSMAN",
+     "FirstSelectionSound": "AS2D_BIRTH_SWORDSMAN"
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_FERRY_GUARD",
+     "UnitAIType": "UNITAI_ATTACK"
+    },
+    {
+     "UnitType": "UNIT_FERRY_GUARD",
+     "UnitAIType": "UNITAI_DEFENSE"
+    }
+   ]
+  },
+  "Unit_ClassUpgrades": {
+   "added": [
+    {
+     "UnitType": "UNIT_FERRY_GUARD",
+     "UnitClassType": "UNITCLASS_LONGSWORDSMAN"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_FERRY_GUARD",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 6
+    },
+    {
+     "UnitType": "UNIT_FERRY_GUARD",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 6
+    }
+   ]
+  },
+  "Unit_ResourceQuantityRequirements": {
+   "added": [
+    {
+     "UnitType": "UNIT_FERRY_GUARD",
+     "ResourceType": "RESOURCE_IRON",
+     "Cost": 1
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_FERRY_GUARD",
+     "Description": "«Ferry Guard»",
+     "Civilopedia": "«Ferry Guard»",
+     "Strategy": "«Ferry Guard»",
+     "Help": "«Ferry Guard»",
+     "Combat": 17,
+     "RangedCombat": 0,
+     "Cost": 75,
+     "FaithCost": 150,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_FERRY_GUARD",
+     "CombatClass": "UNITCOMBAT_MELEE",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_IRON_WORKING",
+     "ObsoleteTech": "TECH_STEEL",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_LONGSWORDSMAN",
+     "HurryCostModifier": 20,
+     "AdvancedStartCost": 20,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 1,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_SWORDSMAN",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "HEAVY_BIPED",
+     "UnitFlagIconOffset": 14,
+     "PortraitIndex": 14,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,402 @@
+/**
+ * The Policies table's friendly fields: every column not in `featured`, placed in a group.
+ * Five tabs (Basics, What it gives, City-states and spies, Text and art, More settings).
+ * The "Place in the tree" columns have controls of their own on the policy editor's Basics
+ * (src/renderer/src/editors/cloned/policy.tsx); their group here is what a tweak of a game
+ * policy shows. Every example a hint gives is in CITED.
+ */
+
+import { RARELY_USED, TAB_NAMES, WORDS } from '../../vocabulary';
+import type { CitedValue, TableFields } from './types';
+import { n, f, key, pick, yes } from './build';
+import { BUILDINGS, POLICY_BRANCHES, TECHS } from './choices';
+
+/** The editor's tab ids, in order. */
+export const POLICY_TABS = { basics: 'basics', gives: 'gives', cityStates: 'cityStates', text: 'text', rare: 'rare' } as const;
+
+/** The columns the policy editor's Basics edits with controls of its own. */
+export const POLICY_PLACE_COLUMNS = ['PolicyBranchType', 'Level', 'GridX', 'GridY', 'TechPrereq'];
+
+export const POLICIES_FIELDS: TableFields = {
+  featured: ['ID', 'Type', 'Description', 'Help', 'Civilopedia', 'IconAtlas', 'PortraitIndex'],
+  hidden: [
+    { column: 'IconAtlasAchieved', reason: 'Its icon once adopted: 5CAM makes it when you import the policy’s icon. On a change to a game policy, set it under “Icon once adopted”.' },
+    { column: 'Strategy', reason: /* CivilopediaScreen.lua 3683 */ 'No screen shows it: the Civilopedia’s line for it is switched off in the game’s script. 5CAM writes it from the policy’s help text.' },
+  ],
+  tabs: [
+    { id: POLICY_TABS.basics, label: TAB_NAMES.basics },
+    { id: POLICY_TABS.gives, label: TAB_NAMES.gives },
+    { id: POLICY_TABS.cityStates, label: 'City-states and spies' },
+    { id: POLICY_TABS.text, label: TAB_NAMES.text },
+    { id: POLICY_TABS.rare, label: TAB_NAMES.more },
+  ],
+  groups: [
+    {
+      id: 'place',
+      label: 'Place in the tree',
+      tab: POLICY_TABS.basics,
+      fold: 'open',
+      numbers: [
+        n('Level', 'Ideology tier', 'Only for ideology tenets: 1, 2 or 3. Tier 1 comes first.\nThe ideologies are Freedom, Order and Autocracy. The first tenet of tier 2 or 3 needs two of the tier below, and each further one needs one more. Avant Garde: 1.'),
+        n('GridX', 'Column in the branch', 'Where the icon sits on the branch panel. Liberty uses columns 1 to 5 and rows 1 and 2. Meritocracy: 5.', 0),
+        n('GridY', 'Row in the branch', 'Pick a free spot. Collective Rule: 2.', 0),
+      ],
+      texts: [
+        pick('PolicyBranchType', 'Branch', 'The branch the policy belongs to. Openers and finishers have none.', POLICY_BRANCHES, 'None: only as a branch’s bonus'),
+        pick('TechPrereq', 'Unlocked by technology', 'It cannot be adopted before this technology. No policy of the game uses it.', TECHS, 'None: no technology needed'),
+      ],
+    },
+    {
+      id: 'happiness',
+      label: 'Happiness',
+      tab: POLICY_TABS.gives,
+      fold: 'open',
+      numbers: [
+        n('ExtraHappiness', 'Happiness', 'Flat happiness added to the empire. No policy of the game uses this.'),
+        n('ExtraHappinessPerCity', 'Happiness per city', 'No policy of the game uses this.'),
+        n('ExtraHappinessPerLuxury', 'Happiness per luxury', 'Added for each kind of luxury you have. Protectionism: 2.'),
+        n('HappinessPerTradeRoute', 'Happiness per city connection (hundredths)', '100 is 1 happiness. Meritocracy: 100.'),
+        n('HappinessPerXPopulation', '+1 happiness per this many citizens', 'In each city but puppets. Aristocracy: 10. Two policies with this give less happiness: 10 and 10 is 1 for every 20.\nTwo policies with this add their numbers.'),
+        n('UnhappinessMod', 'Unhappiness from citizens (%)', 'Negative means less. Not in occupied cities, and not the unhappiness each city adds by itself. Meritocracy: -5.'),
+        n('CityCountUnhappinessMod', 'Unhappiness from number of cities change (%)', 'Negative means less: -25 cuts the unhappiness each city adds by a quarter. No policy of the game uses this.'),
+        n('OccupiedPopulationUnhappinessMod', 'Unhappiness from citizens of occupied cities (%)', 'Negative means less.\nThe 5 unhappiness each occupied city adds by itself stays. No policy of the game uses this.'),
+        n('CapitalUnhappinessMod', 'Unhappiness from the capital’s citizens (%)', 'Negative means less. The 3 unhappiness each city adds by itself stays. Monarchy: -50.'),
+        n('UnhappinessFromUnitsMod', 'Unhappiness from units (%)', 'Negative means less. Changes nothing unless a unit of the mod causes unhappiness.\nNo unit of the game does. No policy of the game uses this.'),
+        n('HappinessToCulture', 'Happiness turned into culture (%)', 'Fine Arts: 50.'),
+        n('HappinessToScience', 'Science while the empire is happy (%)', 'This much more science from your cities while your happiness is 0 or more. Rationalism: 10.'),
+      ],
+      flags: [
+        yes('HappinessPerGarrisonedUnit', 'Happiness in each city with a unit inside', '1 for each such city, never more. It counts only up to the number of citizens in the city.\nThe unit must be a military one. Military Caste sets this.'),
+        f('HalfSpecialistUnhappiness', 'Specialists cause half the unhappiness', 'Universal Suffrage sets this.'),
+      ],
+    },
+    {
+      id: 'growth',
+      label: 'Yields and growth',
+      tab: POLICY_TABS.gives,
+      fold: 'open',
+      numbers: [
+        n('CulturePerCity', 'Culture per city', 'Liberty: 1.'),
+        n('CulturePerGarrisonedUnit', 'Culture per city with a unit inside', 'Military Caste: 2.'),
+        n('CultureWonderMultiplier', 'Culture in cities with a world wonder (%)', 'The culture of each city with a world wonder goes up by this, however many it has. Flourishing of the Arts: 33.'),
+        n('CulturePerWonder', 'Culture for each new world wonder', 'Each turn, in the wonder’s city, only for wonders finished while you have the policy.\nWonders you already had give nothing. No policy of the game uses this.'),
+        n('CulturePerTechResearched', 'Culture per technology researched', 'No policy of the game uses this.'),
+        n('CultureImprovementChange', 'Culture from improvements', 'No policy of the game uses this.'),
+        n('CultureFromKills', 'Culture from kills (%)', 'Percent of the killed unit’s strength. No policy of the game uses this.'),
+        n('CultureFromBarbarianKills', 'Culture from barbarian kills (%)', 'Percent of the killed unit’s strength. Honor: 100.'),
+        n('GoldFromKills', 'Gold from kills (%)', 'Percent of the killed unit’s strength. Honor Finisher: 100.'),
+        n('CityGrowthMod', 'City growth (%)', 'Tradition Finisher: 15.'),
+        n('CapitalGrowthMod', 'Capital growth (%)', 'Landed Elite: 10.'),
+        n('NewCityExtraPopulation', 'Extra population in new cities', 'Resettlement: 3.'),
+        n('FreeFoodBox', 'Food new cities start with (%)', 'A city you found starts with this percent of the food it needs to grow. No policy of the game uses this.'),
+      ],
+      flags: [
+        yes('MilitaryFoodProduction', 'Surplus food helps build military units', 'Yes: while a city builds a military unit, it does not grow and its spare food speeds the unit.\nThe food counts as production, as with Settlers. No policy of the game uses this.'),
+        f('HalfSpecialistFood', 'Specialists eat half the food', 'Civil Society sets this.'),
+      ],
+    },
+    {
+      id: 'production',
+      label: 'Production',
+      tab: POLICY_TABS.gives,
+      numbers: [
+        n('WonderProductionModifier', 'Wonder production (%)', 'Aristocracy: 15.'),
+        n('BuildingProductionModifier', 'Building production (%)', 'Republic: 5.'),
+        n('MilitaryProductionModifier', 'Military unit production (%)', 'Total War: 25.'),
+        n('SettlerProductionModifier', 'Settler production (%)', 'No policy of the game uses this.'),
+        n('CapitalSettlerProductionModifier', 'Settler production in the capital (%)', 'Collective Rule: 50.'),
+        n('WorkerSpeedModifier', 'Workers build faster (%)', 'Citizenship: 25.'),
+        n('AllFeatureProduction', 'Production from removing any feature (amount)', '25 is 25 production; a forest usually gives 20. A slip: losing the policy adds it again.\nIt replaces what removing a forest, jungle or marsh gives, before distance and game speed; without it jungle and marsh give nothing. No policy of the game uses this.'),
+        n('ImprovementCostModifier', 'Gold price of building improvements (%)', 'Changes nothing unless a Worker job of the mod costs gold.\nNegative means cheaper. No policy of the game uses this.'),
+        n('ImprovementUpgradeRateModifier', 'Improvement upgrade speed (%)', 'Changes nothing unless the mod adds an improvement that grows into another.\nIt would grow with time; no improvement of the game does. No policy of the game uses this.'),
+        n('StrategicResourceMod', 'Strategic resources you end with (%)', '200 doubles them, 100 changes nothing, below 100 takes some away. Third Alternative: 200.\n150 gives half as many more. Two policies add up: 200 and 200 make four times as many.'),
+      ],
+    },
+    {
+      id: 'free',
+      label: 'Free things',
+      tab: POLICY_TABS.gives,
+      intro: 'Given when the policy is adopted.',
+      numbers: [
+        n('NumFreeTechs', 'Free technologies', 'Rationalism Finisher: 1.', 0),
+        n('NumFreePolicies', 'Free policies', 'No policy of the game uses this.', 0),
+        n('NumFreeGreatPeople', 'Free Great People', 'Also turn on “Gives its free units and Great People” below, or none come. Liberty Finisher: 1.', 0),
+        n('GoldenAgeTurns', 'Golden age turns', 'Representation: 10.', 0),
+        n('NumCitiesFreeCultureBuilding', 'Cities that get a free culture building', 'Legalism: 4.', 0),
+        n('NumCitiesFreeFoodBuilding', 'Cities that get a free food building', 'Tradition Finisher: 4.', 0),
+      ],
+      texts: [
+        pick('FreeBuildingOnConquest', 'Free building in conquered cities', 'Iron Curtain: a Courthouse.\nIt comes in every city taken, or given or bought, with nothing checked: a building that needs the coast is given in an inland city too.', BUILDINGS, 'None'),
+      ],
+      flags: [
+        f('OneShot', 'Gives its effect once, when adopted', 'Yes for one-time rewards such as Legalism’s free buildings.\nLosing the policy does not take them back.'),
+        f('IncludesOneShotFreeUnits', 'Gives its free units and Great People', 'Needed for free units and free Great People: without it none come.\nThey come once, when the policy is adopted. Citizenship sets this.'),
+      ],
+    },
+    {
+      id: 'greatPeople',
+      label: 'Great People and golden ages',
+      tab: POLICY_TABS.gives,
+      numbers: [
+        n('GreatPeopleRateModifier', 'Great People born faster (%)', 'Avant Garde: 25.'),
+        n('GreatGeneralRateModifier', 'Great Generals born faster (%)', 'Warrior Code: 50.'),
+        n('GreatAdmiralRateModifier', 'Great Admirals born faster (%)', 'Navigation School: 50.'),
+        n('GreatWriterRateModifier', 'Great Writers born faster (%)', 'Aesthetics: 25.'),
+        n('GreatArtistRateModifier', 'Great Artists born faster (%)', 'Aesthetics: 25.'),
+        n('GreatMusicianRateModifier', 'Great Musicians born faster (%)', 'Aesthetics: 25.'),
+        n('GreatMerchantRateModifier', 'Great Merchants born faster (%)', 'Entrepreneurship: 25.'),
+        n('GreatScientistRateModifier', 'Great Scientists born faster (%)', 'Humanism: 25.'),
+        n('DomesticGreatGeneralRateModifier', 'Great Generals born faster in your land (%)', 'No policy of the game uses this.'),
+        n('GoldenAgeMeterMod', 'Happiness a golden age needs (%)', 'Negative means golden ages come sooner: -25 needs a quarter less. No policy of the game uses this.'),
+        n('GoldenAgeDurationMod', 'Golden ages last longer (%)', 'Universal Suffrage: 50.'),
+      ],
+      flags: [
+        f('GoldenAgeCultureBonusDisabled', 'No extra culture in golden ages', 'No policy of the game uses this.'),
+      ],
+    },
+    {
+      id: 'military',
+      label: 'Military',
+      tab: POLICY_TABS.gives,
+      numbers: [
+        n('FreeExperience', 'Experience for new units', 'Total War: 15.'),
+        n('ExpModifier', 'Units gain experience faster (%)', 'Military Tradition: 50.'),
+        n('ExpInBorderModifier', 'Faster experience inside your borders (%)', 'Land units only.\nIt also makes Great Generals come faster from those fights. No policy of the game uses this.'),
+        n('BarbarianCombatBonus', 'Combat bonus against barbarians (%)', 'Honor: 33.'),
+        n('WoundedUnitDamageMod', 'Strength wounded units lose (points)', 'Negative helps: without it, a badly hurt unit loses up to 33%. Elite Forces: -25.\nWith -25 it loses 8%. -33 or lower removes the loss.'),
+        n('GarrisonedCityRangeStrikeModifier', 'City attack with a unit inside (%)', 'Oligarchy: 50.'),
+        n('CityStrengthMod', 'City defence (%)', 'Their Finest Hour: 33.'),
+        n('EmbarkedExtraMoves', 'Extra moves for embarked land units', 'Land units while they cross water. Ships get nothing. Entrepreneurship: 1.'),
+        n('AttackBonusTurns', 'Attack bonus turns', 'Clausewitz’s Legacy: 50.'),
+        { ...n('MaxConscript', `Most units drafted at once ${WORDS.noEffectTag}`, 'Nothing in the game ever orders a draft; only a script of your own can. No policy of the game uses this.\nThere is no draft button and computer players never draft.'), noEffect: 'nothing in the game ever orders a draft (no draft button, and computer players never draft); only a script can' }, // CvCity.cpp 1846-1848: conscript() only from TASK_CONSCRIPT
+        n('BaseFreeUnits', 'Free unit upkeep slots', 'Units you can keep without paying gold. Volunteer Army: 6.'),
+      ],
+      flags: [
+        f('AlwaysSeeBarbCamps', 'Shows every barbarian camp', 'Honor sets this.'),
+        f('RevealAllCapitals', 'Shows every capital', 'No policy of the game uses this.'),
+        f('GarrisonFreeMaintenance', 'Units inside cities cost no upkeep', 'Oligarchy sets this.'),
+      ],
+    },
+    {
+      id: 'gold',
+      label: 'Gold and upkeep',
+      tab: POLICY_TABS.gives,
+      numbers: [
+        n('GoldPerUnit', 'Gold upkeep per unit', 'Usually half a gold: 1 makes it three times as high, -1 makes units free.\nIt is whole gold added to what each unit costs, and it grows during the game as upkeep does. For smaller steps use “Unit upkeep (%)”. No policy of the game uses this.'),
+        n('UnitGoldMaintenanceMod', 'Unit upkeep (%)', 'Nationalism: -33.'),
+        n('BuildingGoldMaintenanceMod', 'Building upkeep change (%)', 'No policy of the game uses this.'),
+        n('RouteGoldMaintenanceMod', 'Road upkeep change (%)', 'Wagon Trains: -50.'),
+        n('UnitUpgradeCostMod', 'Unit upgrade cost change (%)', 'Professional Army: -33.'),
+        n('UnitPurchaseCostModifier', 'Cost of buying units (%)', 'Mobilization: -33.'),
+        n('BuildingPurchaseCostModifier', 'Cost of buying buildings (%)', 'Skyscrapers: -33.'),
+        n('PlotGoldCostMod', 'Cost of buying tiles with gold (%)', 'No policy of the game uses this.'),
+        n('LandTradeRouteGoldChange', 'Gold from land trade routes (hundredths)', '100 is 1 gold. Wagon Trains: 200.'),
+        n('SeaTradeRouteGoldChange', 'Gold from sea trade routes (hundredths)', '100 is 1 gold. Treasure Fleets: 200.'),
+        n('InternalTradeRouteYieldModifier', 'Yield of trade routes between your cities (%)', 'Iron Curtain: 50.'),
+        n('CityConnectionTradeRouteGoldModifier', 'Gold from city connections (%)', 'No policy of the game uses this.'),
+        n('TradeMissionGoldModifier', 'Gold from Great Merchant trade missions (%)', 'Entrepreneurship: 100.'),
+        n('MedianTechPercentChange', 'Science from research agreements (added %)', '25 makes the 50% an agreement pays 75%. A slip in the game: losing the policy adds it again.\nThat is half as much again. Scientific Revolution: 25.'),
+        n('FaithCostModifier', 'Faith price of religious units and buildings (%)', 'Negative means cheaper. Not for Great People or soldiers. Mandate of Heaven: -20.\nThe units are Missionaries and Inquisitors.'),
+      ],
+    },
+    {
+      id: 'culture',
+      label: 'Culture and tourism',
+      tab: POLICY_TABS.gives,
+      numbers: [
+        n('PolicyCostModifier', 'Policy cost change (%)', 'No policy of the game uses this.'),
+        n('NumCitiesPolicyCostDiscount', 'Policy cost change per city (%)', 'Changes how much each city adds to what policies cost. Representation: -33.'),
+        n('PlotCultureCostModifier', 'Culture needed for new tiles (%)', 'For the player who adopts the policy. No policy of the game uses this.'),
+        n('PlotCultureExponentModifier', 'How fast tile culture costs rise (%)', 'Tradition: -25.'),
+        n('CulturalPlunderMultiplier', 'Culture taken when capturing cities (turns’ worth)', 'Times the culture the city made each turn, given once: 5 gives five turns’ worth. No policy of the game uses this.'),
+        n('ThemingBonusMultiplier', 'Theming bonuses (%)', 'Aesthetics Finisher: 100.'),
+        n('CommonFoeTourismModifier', 'Tourism with civilizations at war with your enemy (%)', 'Cult of Personality: 50.'),
+        n('LessHappyTourismModifier', 'Tourism with less happy civilizations (%)', 'Dictatorship of the Proletariat: 34.'),
+        n('SharedIdeologyTourismModifier', 'Tourism with civilizations of your ideology (%)', 'Cultural Revolution: 34.'),
+        n('SharedReligionTourismModifier', 'Tourism with civilizations of your religion (%)', 'Cultural Exchange: 15.'),
+        n('TradeRouteTourismModifier', 'Tourism with trade route partners (%)', 'Cultural Exchange: 15.'),
+        n('OpenBordersTourismModifier', 'Tourism with open-borders partners (%)', 'Cultural Exchange: 15.'),
+        n('SharedIdeologyTradeGoldChange', 'Gold from trade with your ideology', 'Economic Union: 3.'),
+      ],
+    },
+    {
+      id: 'cityStates',
+      label: 'City-states',
+      tab: POLICY_TABS.cityStates,
+      fold: 'open',
+      numbers: [
+        n('MinorQuestFriendshipMod', 'Influence from quests (%)', 'No policy of the game uses this.'),
+        n('MinorGoldFriendshipMod', 'Influence from gold gifts (%)', 'Philanthropy: 25.'),
+        n('MinorFriendshipMinimum', 'Influence settles at (added)', 'Added to the level your influence with city-states drifts back to, normally 0.\nIt can still be pushed lower, and then climbs back. Consulates: 20.'),
+        n('MinorFriendshipDecayMod', 'How fast influence fades (%)', 'Negative means slower. Patronage: -25.'),
+        n('OtherPlayersMinorFriendshipDecayMod', 'Rivals’ influence fades faster (%)', 'No policy of the game uses this.'),
+        n('CityStateUnitFrequencyModifier', 'Units from city-states more often (%)', 'From militaristic friends and allies, while you fight the same enemy. United Front: 100.\nThe city-state must fight that enemy too, at the same time.'),
+        n('CityStateTradeChange', 'Gold from trade routes to city-states (hundredths)', '100 is 1 gold for each of your routes to a city-state. Merchant Confederacy: 200.'),
+        n('MilitaryUnitGiftExtraInfluence', 'Extra influence for gifting units', 'Arsenal of Democracy: 15.'),
+        n('ProtectedMinorPerTurnInfluence', 'Influence each turn with city-states you trade with (hundredths)', '100 is 1 influence, with each city-state you have a trade route with, changed by game speed.\nProtecting it does not matter. Treaty Organization: 400.'),
+        n('AfraidMinorPerTurnInfluence', 'Influence each turn with city-states that fear you (hundredths)', '100 is 1 influence. Gunboat Diplomacy: 600.'),
+        n('MinorBullyScoreModifier', 'Easier to bully city-states (%)', 'Gunboat Diplomacy: 50.'),
+      ],
+      flags: [
+        yes('MinorGreatPeopleAllies', 'Allied city-states give Great People', 'You get a whole Great Person from time to time, more often with more allies. Patronage Finisher sets this.'),
+        yes('MinorScienceAllies', 'Allied city-states give science', 'Each ally gives you science equal to 25% of what it makes. Scholasticism sets this.'),
+        yes('MinorResourceBonus', 'Allied city-states give twice the resources', 'Cultural Diplomacy sets this.'),
+        f('AbleToAnnexCityStates', 'Can annex city-states', 'No policy of the game uses this.'),
+      ],
+    },
+    {
+      id: 'spies',
+      label: 'Spies',
+      tab: POLICY_TABS.cityStates,
+      numbers: [
+        n('CatchSpiesModifier', 'Catch enemy spies more often (%)', 'Double Agents: 100.'),
+        n('StealTechSlowerModifier', 'How fast enemy spies steal from you (%)', 'Negative means slower. No policy of the game uses this.'),
+        n('StealTechFasterModifier', 'Your spies steal faster (%)', 'Industrial Espionage: 100.'),
+      ],
+    },
+    {
+      id: 'religion',
+      label: 'Religion and space race',
+      tab: POLICY_TABS.rare,
+      flags: [
+        f('SecondReligionPantheon', 'The second religion’s pantheon belief works too', 'In your cities, the pantheon belief of the second most followed religion works too. Religious Tolerance sets this.\nYou do not pick another belief yourself.'),
+        f('AddReformationBelief', 'Adds a Reformation belief', 'Reformation sets this.'),
+        f('EnablesSSPartHurry', 'Engineers can hurry spaceship parts', 'Spaceflight Pioneers sets this.'),
+        f('EnablesSSPartPurchase', 'Spaceship parts can be bought', 'Space Procurements sets this.'),
+      ],
+    },
+    {
+      id: 'rarely',
+      label: RARELY_USED,
+      tab: POLICY_TABS.rare,
+      numbers: [
+        // CvPlayer.cpp 581, 6737, 20859: added to DEFAULT_MAX_NUM_BUILDERS, -1 (no limit), so 1 makes the limit 0.
+        n('NumExtraBuilders', 'Limit on Workers', 'Leave it empty.\nIt gives no Workers. The game has no limit on them, and any number above 0 sets one, one less than the number: with 1 you can never train a Worker again. For Workers as a gift use the list “Free units”. No policy of the game uses this.'),
+        { ...n('HappyPerMilitaryUnit', `Happiness per military unit ${WORDS.noEffectTag}`, 'The game stores this number and never uses it.\nWhat works: “Happiness in each city with a unit inside”. No policy of the game uses this.'), noEffect: 'the game stores it and never uses it' }, // CvPlayer.cpp 13873-13884: only a script can read it
+        { ...n('SpecialistProductionModifier', `Specialist production (%) ${WORDS.noEffectTag}`, 'It speeds up a city that builds a specialist, which no city can do.\nWhat works: the list “Extra yields from every specialist”. No policy of the game uses this.'), noEffect: 'it speeds up building specialists, which no city can do' }, // CvPlayer.cpp 7993, reached only from CvCity.cpp 4454 and 5205
+        { ...n('SpecialistUpgradeModifier', `Specialist upgrade (%) ${WORDS.noEffectTag}`, 'The game stores this number and never uses it. No policy of the game uses this.'), noEffect: 'the game stores it and never uses it' }, // CvPolicyClasses.cpp 869: the getter is never called
+        { ...n('FreeSpecialist', `Free specialists in each city ${WORDS.noEffectTag}`, 'The game stores this number and never uses it: no city gets a specialist. No policy of the game uses this.'), noEffect: 'the game stores it and never uses it' }, // CvPolicyClasses.cpp 1114: the getter is never called
+        { ...n('UnitSightRangeChange', `Extra sight for units ${WORDS.noEffectTag}`, 'The game never reads it, so units see no further.\nWhat works: “Promotion your units get”, with a promotion that gives sight. No policy of the game uses this.'), noEffect: 'the game never reads it. To let units see further, use “Promotion your units get” with a promotion that gives sight' }, // no file of the game code names the column
+        { ...n('BaseFreeMilitaryUnits', `Free military unit upkeep slots ${WORDS.noEffectTag}`, 'The game stores this number and never uses it.\nWhat works: “Free unit upkeep slots”. No policy of the game uses this.'), noEffect: 'the game stores it and never uses it' }, // CvPolicyClasses.cpp 887: the getter is never called
+        { ...n('FreeUnitsPopulationPercent', `Free upkeep slots per population (%) ${WORDS.noEffectTag}`, 'The game stores this number and never uses it.\nWhat works: “Free unit upkeep slots”. No policy of the game uses this.'), noEffect: 'the game stores it and never uses it' }, // CvPolicyClasses.cpp 893: the getter is never called
+        { ...n('FreeMilitaryUnitsPopulationPercent', `Free military upkeep slots per population (%) ${WORDS.noEffectTag}`, 'The game stores this number and never uses it.\nWhat works: “Free unit upkeep slots”. No policy of the game uses this.'), noEffect: 'the game stores it and never uses it' }, // CvPolicyClasses.cpp 899: the getter is never called
+        { ...n('GoldPerMilitaryUnit', `Gold upkeep per military unit ${WORDS.noEffectTag}`, 'The game stores this number and never uses it.\nWhat works: “Unit upkeep (%)”. No policy of the game uses this.'), noEffect: 'the game stores it and never uses it' }, // CvPlayer.cpp 13707-13718: only a script can read it
+        { ...n('UnitSupplyMod', `Unit supply (%) ${WORDS.noEffectTag}`, 'It does not change how many units you can have.\nIt changes a price for units outside your land, which is 0 in Brave New World. No policy of the game uses this.'), noEffect: 'it changes a price that is 0 in Brave New World, not how many units you can have' }, // CvTreasury.cpp 609, 639-643: INITIAL_OUTSIDE_UNIT_GOLD_PERCENT is 0
+        { ...n('RiggingElectionModifier', `Spies rig elections better (%) ${WORDS.noEffectTag}`, 'Seems to do nothing, because of a slip in the game. Not tried in a game yet.\nThe game looks for it on the city-state, which has no policies, and not on the spy’s owner. Covert Action (100) has it too.'), noEffect: 'it looks for this on the city-state, which has no policies, and not on the spy’s owner' }, // CvMinorCivAI.cpp 8527: m_pPlayer is the city-state
+        n('CultureCost', 'Culture cost', '93 of the game’s policies have 10. Its effect: not tried in a game yet.\nThe price normally rises with each policy you own, whatever is set here.'),
+        n('NumExtraBranches', 'Extra branch slots (an old rule)', 'An old rule: a player may open any number of branches, whatever is set here. No policy of the game uses this.'),
+      ],
+      texts: [
+        // A text key, not a Yes/No: CvPolicyEntry reads it as the ruler's title for "We love the King day" (CvPolicyClasses.cpp).
+        key(
+          'WeLoveTheKing',
+          'Ruler’s title in “We love the King day” (name of its text)',
+          'No screen of Brave New World shows it.\nIt is the game’s own name for the text of a title, and begins with TXT_KEY_. The game keeps the one of the latest policy you have that sets one. No policy of the game sets it.'
+        ),
+      ],
+    },
+  ],
+};
+
+/** Base values the hints above cite (checked by tests/cited-values.test.ts). */
+export const CITED: CitedValue[] = [
+  { table: 'Policies', type: 'POLICY_OPEN_SOCIETY', column: 'Level', value: 1 },
+  { table: 'Policies', type: 'POLICY_MERITOCRACY', column: 'GridX', value: 5 },
+  { table: 'Policies', type: 'POLICY_COLLECTIVE_RULE', column: 'GridY', value: 2 },
+  { table: 'Policies', type: 'POLICY_PROTECTIONISM', column: 'ExtraHappinessPerLuxury', value: 2 },
+  { table: 'Policies', type: 'POLICY_MILITARY_CASTE', column: 'HappinessPerGarrisonedUnit', value: 1 },
+  { table: 'Policies', type: 'POLICY_MERITOCRACY', column: 'HappinessPerTradeRoute', value: 100 },
+  { table: 'Policies', type: 'POLICY_ARISTOCRACY', column: 'HappinessPerXPopulation', value: 10 },
+  { table: 'Policies', type: 'POLICY_MERITOCRACY', column: 'UnhappinessMod', value: -5 },
+  { table: 'Policies', type: 'POLICY_MONARCHY', column: 'CapitalUnhappinessMod', value: -50 },
+  { table: 'Policies', type: 'POLICY_FINE_ARTS', column: 'HappinessToCulture', value: 50 },
+  { table: 'Policies', type: 'POLICY_RATIONALISM', column: 'HappinessToScience', value: 10 },
+  { table: 'Policies', type: 'POLICY_UNIVERSAL_SUFFRAGE', column: 'HalfSpecialistUnhappiness', value: 1 },
+  { table: 'Policies', type: 'POLICY_LIBERTY', column: 'CulturePerCity', value: 1 },
+  { table: 'Policies', type: 'POLICY_MILITARY_CASTE', column: 'CulturePerGarrisonedUnit', value: 2 },
+  { table: 'Policies', type: 'POLICY_FLOURISHING_OF_ARTS', column: 'CultureWonderMultiplier', value: 33 },
+  { table: 'Policies', type: 'POLICY_HONOR', column: 'CultureFromBarbarianKills', value: 100 },
+  { table: 'Policies', type: 'POLICY_HONOR_FINISHER', column: 'GoldFromKills', value: 100 },
+  { table: 'Policies', type: 'POLICY_TRADITION_FINISHER', column: 'CityGrowthMod', value: 15 },
+  { table: 'Policies', type: 'POLICY_LANDED_ELITE', column: 'CapitalGrowthMod', value: 10 },
+  { table: 'Policies', type: 'POLICY_RESETTLEMENT', column: 'NewCityExtraPopulation', value: 3 },
+  { table: 'Policies', type: 'POLICY_CIVIL_SOCIETY', column: 'HalfSpecialistFood', value: 1 },
+  { table: 'Policies', type: 'POLICY_ARISTOCRACY', column: 'WonderProductionModifier', value: 15 },
+  { table: 'Policies', type: 'POLICY_REPUBLIC', column: 'BuildingProductionModifier', value: 5 },
+  { table: 'Policies', type: 'POLICY_TOTAL_WAR', column: 'MilitaryProductionModifier', value: 25 },
+  { table: 'Policies', type: 'POLICY_COLLECTIVE_RULE', column: 'CapitalSettlerProductionModifier', value: 50 },
+  { table: 'Policies', type: 'POLICY_CITIZENSHIP', column: 'WorkerSpeedModifier', value: 25 },
+  { table: 'Policies', type: 'POLICY_THIRD_ALTERNATIVE', column: 'StrategicResourceMod', value: 200 },
+  { table: 'Policies', type: 'POLICY_RATIONALISM_FINISHER', column: 'NumFreeTechs', value: 1 },
+  { table: 'Policies', type: 'POLICY_LIBERTY_FINISHER', column: 'NumFreeGreatPeople', value: 1 },
+  { table: 'Policies', type: 'POLICY_REPRESENTATION', column: 'GoldenAgeTurns', value: 10 },
+  { table: 'Policies', type: 'POLICY_LEGALISM', column: 'NumCitiesFreeCultureBuilding', value: 4 },
+  { table: 'Policies', type: 'POLICY_TRADITION_FINISHER', column: 'NumCitiesFreeFoodBuilding', value: 4 },
+  { table: 'Policies', type: 'POLICY_IRON_CURTAIN', column: 'FreeBuildingOnConquest', value: 'BUILDING_COURTHOUSE' },
+  { table: 'Policies', type: 'POLICY_LEGALISM', column: 'OneShot', value: 1 },
+  { table: 'Policies', type: 'POLICY_CITIZENSHIP', column: 'IncludesOneShotFreeUnits', value: 1 },
+  { table: 'Policies', type: 'POLICY_OPEN_SOCIETY', column: 'GreatPeopleRateModifier', value: 25 },
+  { table: 'Policies', type: 'POLICY_WARRIOR_CODE', column: 'GreatGeneralRateModifier', value: 50 },
+  { table: 'Policies', type: 'POLICY_NAVIGATION_SCHOOL', column: 'GreatAdmiralRateModifier', value: 50 },
+  { table: 'Policies', type: 'POLICY_AESTHETICS', column: 'GreatWriterRateModifier', value: 25 },
+  { table: 'Policies', type: 'POLICY_AESTHETICS', column: 'GreatArtistRateModifier', value: 25 },
+  { table: 'Policies', type: 'POLICY_AESTHETICS', column: 'GreatMusicianRateModifier', value: 25 },
+  { table: 'Policies', type: 'POLICY_ENTREPRENEURSHIP', column: 'GreatMerchantRateModifier', value: 25 },
+  { table: 'Policies', type: 'POLICY_HUMANISM', column: 'GreatScientistRateModifier', value: 25 },
+  { table: 'Policies', type: 'POLICY_UNIVERSAL_SUFFRAGE', column: 'GoldenAgeDurationMod', value: 50 },
+  { table: 'Policies', type: 'POLICY_TOTAL_WAR', column: 'FreeExperience', value: 15 },
+  { table: 'Policies', type: 'POLICY_MILITARY_TRADITION', column: 'ExpModifier', value: 50 },
+  { table: 'Policies', type: 'POLICY_HONOR', column: 'BarbarianCombatBonus', value: 33 },
+  { table: 'Policies', type: 'POLICY_ELITE_FORCES', column: 'WoundedUnitDamageMod', value: -25 },
+  { table: 'Policies', type: 'POLICY_OLIGARCHY', column: 'GarrisonedCityRangeStrikeModifier', value: 50 },
+  { table: 'Policies', type: 'POLICY_THEIR_FINEST_HOUR', column: 'CityStrengthMod', value: 33 },
+  { table: 'Policies', type: 'POLICY_ENTREPRENEURSHIP', column: 'EmbarkedExtraMoves', value: 1 },
+  { table: 'Policies', type: 'POLICY_NEW_ORDER', column: 'AttackBonusTurns', value: 50 },
+  { table: 'Policies', type: 'POLICY_VOLUNTEER_ARMY', column: 'BaseFreeUnits', value: 6 },
+  { table: 'Policies', type: 'POLICY_HONOR', column: 'AlwaysSeeBarbCamps', value: 1 },
+  { table: 'Policies', type: 'POLICY_OLIGARCHY', column: 'GarrisonFreeMaintenance', value: 1 },
+  { table: 'Policies', type: 'POLICY_NATIONALISM', column: 'UnitGoldMaintenanceMod', value: -33 },
+  { table: 'Policies', type: 'POLICY_CARAVANS', column: 'RouteGoldMaintenanceMod', value: -50 },
+  { table: 'Policies', type: 'POLICY_PROFESSIONAL_ARMY', column: 'UnitUpgradeCostMod', value: -33 },
+  { table: 'Policies', type: 'POLICY_MOBILIZATION', column: 'UnitPurchaseCostModifier', value: -33 },
+  { table: 'Policies', type: 'POLICY_SKYSCRAPERS', column: 'BuildingPurchaseCostModifier', value: -33 },
+  { table: 'Policies', type: 'POLICY_CARAVANS', column: 'LandTradeRouteGoldChange', value: 200 },
+  { table: 'Policies', type: 'POLICY_TREASURE_FLEETS', column: 'SeaTradeRouteGoldChange', value: 200 },
+  { table: 'Policies', type: 'POLICY_IRON_CURTAIN', column: 'InternalTradeRouteYieldModifier', value: 50 },
+  { table: 'Policies', type: 'POLICY_ENTREPRENEURSHIP', column: 'TradeMissionGoldModifier', value: 100 },
+  { table: 'Policies', type: 'POLICY_SCIENTIFIC_REVOLUTION', column: 'MedianTechPercentChange', value: 25 },
+  { table: 'Policies', type: 'POLICY_MANDATE_OF_HEAVEN', column: 'FaithCostModifier', value: -20 },
+  { table: 'Policies', type: 'POLICY_REPRESENTATION', column: 'NumCitiesPolicyCostDiscount', value: -33 },
+  { table: 'Policies', type: 'POLICY_TRADITION', column: 'PlotCultureExponentModifier', value: -25 },
+  { table: 'Policies', type: 'POLICY_AESTHETICS_FINISHER', column: 'ThemingBonusMultiplier', value: 100 },
+  { table: 'Policies', type: 'POLICY_CULT_PERSONALITY', column: 'CommonFoeTourismModifier', value: 50 },
+  { table: 'Policies', type: 'POLICY_DICTATORSHIP_PROLETARIAT', column: 'LessHappyTourismModifier', value: 34 },
+  { table: 'Policies', type: 'POLICY_CULTURAL_REVOLUTION', column: 'SharedIdeologyTourismModifier', value: 34 },
+  { table: 'Policies', type: 'POLICY_ETHICS', column: 'SharedReligionTourismModifier', value: 15 },
+  { table: 'Policies', type: 'POLICY_ETHICS', column: 'TradeRouteTourismModifier', value: 15 },
+  { table: 'Policies', type: 'POLICY_ETHICS', column: 'OpenBordersTourismModifier', value: 15 },
+  { table: 'Policies', type: 'POLICY_ECONOMIC_UNION', column: 'SharedIdeologyTradeGoldChange', value: 3 },
+  { table: 'Policies', type: 'POLICY_PHILANTHROPY', column: 'MinorGoldFriendshipMod', value: 25 },
+  { table: 'Policies', type: 'POLICY_CONSULATES', column: 'MinorFriendshipMinimum', value: 20 },
+  { table: 'Policies', type: 'POLICY_PATRONAGE', column: 'MinorFriendshipDecayMod', value: -25 },
+  { table: 'Policies', type: 'POLICY_UNITED_FRONT', column: 'CityStateUnitFrequencyModifier', value: 100 },
+  { table: 'Policies', type: 'POLICY_MERCHANT_CONFEDERACY', column: 'CityStateTradeChange', value: 200 },
+  { table: 'Policies', type: 'POLICY_PATRONAGE_FINISHER', column: 'MinorGreatPeopleAllies', value: 1 },
+  { table: 'Policies', type: 'POLICY_SCHOLASTICISM', column: 'MinorScienceAllies', value: 1 },
+  { table: 'Policies', type: 'POLICY_CULTURAL_DIPLOMACY', column: 'MinorResourceBonus', value: 1 },
+  { table: 'Policies', type: 'POLICY_ARSENAL_DEMOCRACY', column: 'MilitaryUnitGiftExtraInfluence', value: 15 },
+  { table: 'Policies', type: 'POLICY_TREATY_ORGANIZATION', column: 'ProtectedMinorPerTurnInfluence', value: 400 },
+  { table: 'Policies', type: 'POLICY_GUNBOAT_DIPLOMACY', column: 'AfraidMinorPerTurnInfluence', value: 600 },
+  { table: 'Policies', type: 'POLICY_GUNBOAT_DIPLOMACY', column: 'MinorBullyScoreModifier', value: 50 },
+  { table: 'Policies', type: 'POLICY_COVERT_ACTION', column: 'RiggingElectionModifier', value: 100 },
+  { table: 'Policies', type: 'POLICY_DOUBLE_AGENTS', column: 'CatchSpiesModifier', value: 100 },
+  { table: 'Policies', type: 'POLICY_INDUSTRIAL_ESPIONAGE', column: 'StealTechFasterModifier', value: 100 },
+  { table: 'Policies', type: 'POLICY_FREE_RELIGION', column: 'SecondReligionPantheon', value: 1 },
+  { table: 'Policies', type: 'POLICY_REFORMATION', column: 'AddReformationBelief', value: 1 },
+  { table: 'Policies', type: 'POLICY_SPACEFLIGHT_PIONEERS', column: 'EnablesSSPartHurry', value: 1 },
+  { table: 'Policies', type: 'POLICY_SPACE_PROCUREMENTS', column: 'EnablesSSPartPurchase', value: 1 },
+  { table: 'Policies', type: 'POLICY_COLLECTIVE_RULE', column: 'GridX', value: 1 },
+  { table: 'Policies', type: 'POLICY_REPUBLIC', column: 'GridY', value: 1 },
+  { table: 'Policies', type: 'POLICY_OPEN_SOCIETY', column: 'PolicyBranchType', value: 'POLICY_BRANCH_FREEDOM' },
+  { table: 'Policies', type: 'POLICY_ARISTOCRACY', column: 'CultureCost', value: 10 },
+];

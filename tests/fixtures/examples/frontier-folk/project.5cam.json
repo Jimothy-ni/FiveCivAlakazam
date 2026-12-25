@@ -1,0 +1,210 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "Frontier Folk",
+    "teaser": "Frontier Folk, an example mod made with 5CAM.",
+    "description": "Frontier Folk, an example mod made with 5CAM.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "6A56F772-385B-431D-9D14-EB76D14A65E0",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": ""
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "civilization",
+      "row": {
+        "new": null
+      },
+      "name": "Frontier Folk",
+      "columns": {},
+      "texts": {
+        "Adjective": "Frontier"
+      },
+      "assets": {},
+      "ext": {
+        "leader": {
+          "name": "Calamity Jane",
+          "columns": {},
+          "texts": {},
+          "assets": {},
+          "dbName": "CALAMITY_JANE"
+        },
+        "ability": {
+          "name": "Pioneers",
+          "columns": {
+            "FreeBuilding": "BUILDING_GRANARY"
+          },
+          "texts": {
+            "Description": "Every city begins with a free Granary."
+          },
+          "assets": {},
+          "dbName": "PIONEERS"
+        },
+        "primaryColor": {
+          "r": 30,
+          "g": 60,
+          "b": 130
+        },
+        "secondaryColor": {
+          "r": 235,
+          "g": 235,
+          "b": 235
+        },
+        "borrowArtFromCiv": "CIVILIZATION_AMERICA",
+        "borrowSceneFromLeader": "LEADER_WASHINGTON"
+      },
+      "lists": {
+        "Civilization_CityNames": {
+          "added": [
+            {
+              "CityName": "Homestead"
+            },
+            {
+              "CityName": "Prairie"
+            },
+            {
+              "CityName": "Gulch"
+            }
+          ]
+        },
+        "Diplomacy_Responses": {
+          "added": [
+            {
+              "ResponseType": "RESPONSE_FIRST_GREETING",
+              "Response": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+            },
+            {
+              "ResponseType": "RESPONSE_GREETING_NEUTRAL_HELLO",
+              "Response": "Speak your piece, partner."
+            },
+            {
+              "ResponseType": "RESPONSE_DOW_GENERIC",
+              "Response": "This land is not big enough for the both of us. Saddle up."
+            },
+            {
+              "ResponseType": "RESPONSE_DEFEATED",
+              "Response": "Well, that is the end of the trail for us. Ride on."
+            }
+          ]
+        }
+      },
+      "translations": [
+        {
+          "key": "TXT_KEY_TRAIT_{ABILITY}_SHORT",
+          "of": "Pioneers",
+          "words": {
+            "fr_FR": "Pionniers",
+            "de_DE": "Pioniere"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "masculine"
+          },
+          "plural": {
+            "fr_FR": true,
+            "de_DE": true
+          }
+        },
+        {
+          "key": "TXT_KEY_TRAIT_{ABILITY}",
+          "of": "Every city begins with a free Granary.",
+          "words": {
+            "fr_FR": "Chaque ville commence avec un grenier gratuit.",
+            "de_DE": "Jede Stadt beginnt mit einem kostenlosen Kornspeicher."
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__2",
+          "of": "Speak your piece, partner.",
+          "words": {
+            "fr_FR": "Dites ce que vous avez à dire, partenaire."
+          }
+        },
+        {
+          "key": "TXT_KEY_CIVILIZATION_{ITEM}_DOM",
+          "of": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory.",
+          "words": {
+            "fr_FR": "Le peuple de la Frontière se tourne vers vous, grande Calamity Jane, pour le guider vers la gloire."
+          }
+        }
+      ],
+      "dbName": "FRONTIER_FOLK"
+    },
+    {
+      "id": "c1",
+      "area": "unit",
+      "row": {
+        "new": "UNIT_MUSKETMAN"
+      },
+      "name": "Ranger",
+      "columns": {
+        "Combat": 26
+      },
+      "texts": {
+        "Help": "A frontier marksman."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "unique",
+          "civilizationComponentId": "c0"
+        }
+      },
+      "translations": [
+        {
+          "key": "TXT_KEY_UNIT_{ITEM}",
+          "of": "Ranger",
+          "words": {
+            "fr_FR": "Ranger",
+            "de_DE": "Waldläufer"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "masculine"
+          }
+        }
+      ],
+      "dbName": "RANGER"
+    },
+    {
+      "id": "c2",
+      "area": "building",
+      "row": {
+        "new": "BUILDING_MARKET"
+      },
+      "name": "Trading Post",
+      "columns": {},
+      "texts": {
+        "Help": "A bustling frontier market."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "unique",
+          "civilizationComponentId": "c0"
+        }
+      },
+      "lists": {
+        "Building_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_GOLD",
+              "Yield": 3
+            }
+          ]
+        }
+      },
+      "dbName": "TRADING_POST"
+    }
+  ],
+  "assets": []
+}

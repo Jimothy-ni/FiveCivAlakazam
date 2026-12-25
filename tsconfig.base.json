@@ -1,0 +1,25 @@
+{
+  // Shared strict baseline. Extended by tsconfig.json (the engine, the
+  // command line, Electron main and preload, tests) and tsconfig.web.json (the
+  // renderer). Module resolution, lib, jsx, AND ambient `types` live in
+  // those two because they genuinely differ between the two targets — a Node
+  // program and a bundled app are not the same compilation. Nothing here is
+  // environment-specific: no `types: ["node"]`, so tsconfig.web.json can't
+  // inherit Node globals from the base.
+  "compilerOptions": {
+    "target": "ES2022",
+
+    // ── strictness ──
+    "strict": true,
+    "noUncheckedIndexedAccess": true, // indexing yields T | undefined — forces the check
+    "noFallthroughCasesInSwitch": true, // pairs with assertNever (ts-utils.ts): one catches the fallthrough, the other the missing case
+    "exactOptionalPropertyTypes": true, // `x?: T` is not `x: T | undefined`
+    "noImplicitOverride": true,
+    "verbatimModuleSyntax": true, // type-only imports must say `import type { X }`
+
+    // ── ergonomics ──
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true
+  }
+}

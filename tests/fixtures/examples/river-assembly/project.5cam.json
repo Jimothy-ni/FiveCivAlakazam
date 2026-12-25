@@ -1,0 +1,148 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "River Assembly",
+    "teaser": "River Assembly, an example mod made with 5CAM.",
+    "description": "River Assembly, an example mod made with 5CAM.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "98DB9AFF-9B2A-45C9-8A6E-B687A97A04BA",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": ""
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "civilization",
+      "row": {
+        "new": null
+      },
+      "name": "River Assembly",
+      "columns": {},
+      "texts": {},
+      "assets": {},
+      "ext": {
+        "leader": {
+          "name": "Lenna",
+          "columns": {},
+          "texts": {},
+          "assets": {},
+          "dbName": "LENNA"
+        },
+        "ability": {
+          "name": "Public Works",
+          "columns": {},
+          "texts": {
+            "Description": "Each city earns +1 Culture per 5 residents, up to +3. Adopting a policy adds 12 Production to each active build."
+          },
+          "assets": {},
+          "dbName": "PUBLIC_WORKS"
+        },
+        "primaryColor": {
+          "r": 30,
+          "g": 60,
+          "b": 130
+        },
+        "secondaryColor": {
+          "r": 235,
+          "g": 235,
+          "b": 235
+        },
+        "borrowArtFromCiv": "CIVILIZATION_GREECE",
+        "borrowSceneFromLeader": "",
+        "gameplayRules": [
+          {
+            "id": "c0_rule0",
+            "kind": "population",
+            "step": 5,
+            "cap": 3,
+            "target": "c2"
+          },
+          {
+            "id": "c0_rule1",
+            "kind": "policy",
+            "amount": 12,
+            "source": "fixed",
+            "scope": "all"
+          }
+        ]
+      },
+      "lists": {
+        "Civilization_CityNames": {
+          "added": [
+            {
+              "CityName": "Reedbank"
+            },
+            {
+              "CityName": "South Ferry"
+            },
+            {
+              "CityName": "High Weir"
+            }
+          ]
+        }
+      },
+      "dbName": "RIVER_ASSEMBLY"
+    },
+    {
+      "id": "c1",
+      "area": "unit",
+      "row": {
+        "new": "UNIT_SWORDSMAN"
+      },
+      "name": "Ferry Guard",
+      "columns": {
+        "Combat": 17
+      },
+      "texts": {},
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "exclusive",
+          "civilizationComponentId": "c0",
+          "trainingLimit": "one"
+        }
+      },
+      "dbName": "FERRY_GUARD"
+    },
+    {
+      "id": "c2",
+      "area": "building",
+      "row": {
+        "new": "BUILDING_MONUMENT",
+        "noCopiedEffects": true
+      },
+      "name": "Assembly Hall",
+      "columns": {
+        "GoldMaintenance": 0,
+        "FreeStartEra": null
+      },
+      "texts": {},
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "freeOnly"
+        }
+      },
+      "lists": {
+        "Building_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_CULTURE",
+              "Yield": 1
+            }
+          ]
+        }
+      },
+      "dbName": "ASSEMBLY_HALL"
+    }
+  ],
+  "assets": []
+}

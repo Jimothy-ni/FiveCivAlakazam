@@ -1,0 +1,5993 @@
+{
+ "baseline": "every-change-area",
+ "project": "Every Change Area",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_AUTOMATE_EXPLORE_EXPLORE_CHANGES_5CAM_DISABLEDHELP": [
+   "Automates.DisabledHelp@AUTOMATE_EXPLORE"
+  ],
+  "TXT_KEY_AUTOMATE_EXPLORE_EXPLORE_CHANGES_5CAM_HELP": [
+   "Automates.Help@AUTOMATE_EXPLORE"
+  ],
+  "TXT_KEY_AUTOMATE_EXPLORE_EXPLORE_CHANGES_5CAM_NAME": [
+   "Automates.Description@AUTOMATE_EXPLORE"
+  ],
+  "TXT_KEY_BELIEF_GODDESS_HUNT_GODDESS_OF_THE_HUNT_CHANGES_5CAM_HELP": [
+   "Beliefs.Description@BELIEF_GODDESS_HUNT"
+  ],
+  "TXT_KEY_BELIEF_GODDESS_HUNT_GODDESS_OF_THE_HUNT_CHANGES_5CAM_NAME": [
+   "Beliefs.ShortDescription@BELIEF_GODDESS_HUNT"
+  ],
+  "TXT_KEY_BUILDING_LIBRARY_LIBRARY_CHANGES_5CAM_CIVILOPEDIA": [
+   "Buildings.Civilopedia@BUILDING_LIBRARY"
+  ],
+  "TXT_KEY_BUILDING_LIBRARY_LIBRARY_CHANGES_5CAM_HELP": [
+   "Buildings.Help@BUILDING_LIBRARY"
+  ],
+  "TXT_KEY_BUILDING_LIBRARY_LIBRARY_CHANGES_5CAM_NAME": [
+   "Buildings.Description@BUILDING_LIBRARY"
+  ],
+  "TXT_KEY_BUILDING_LIBRARY_LIBRARY_CHANGES_5CAM_STRATEGY": [
+   "Buildings.Strategy@BUILDING_LIBRARY"
+  ],
+  "TXT_KEY_BUILD_FARM_BUILD_FARM_CHANGES_5CAM_HELP": [
+   "Builds.Help@BUILD_FARM"
+  ],
+  "TXT_KEY_BUILD_FARM_BUILD_FARM_CHANGES_5CAM_NAME": [
+   "Builds.Description@BUILD_FARM"
+  ],
+  "TXT_KEY_CIVILIZATION_AMERICA_AMERICA_CHANGES_5CAM_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_AMERICA"
+  ],
+  "TXT_KEY_CIVILIZATION_AMERICA_AMERICA_CHANGES_5CAM_DAWNOFMANQUOTE": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_AMERICA"
+  ],
+  "TXT_KEY_CIVILIZATION_AMERICA_AMERICA_CHANGES_5CAM_DESCRIPTION": [
+   "Civilizations.Description@CIVILIZATION_AMERICA"
+  ],
+  "TXT_KEY_CIVILIZATION_AMERICA_AMERICA_CHANGES_5CAM_NAME": [
+   "Civilizations.ShortDescription@CIVILIZATION_AMERICA"
+  ],
+  "TXT_KEY_CIVILIZATION_AMERICA_AMERICA_FOURTH_CHANGE_5CAM_CITYNAME__1": [
+   "Civilization_CityNames.CityName@CIVILIZATION_AMERICA"
+  ],
+  "TXT_KEY_CIVILIZATION_AMERICA_AMERICA_SECOND_CHANGE_5CAM_CITYNAME__1": [
+   "Civilization_CityNames.CityName@CIVILIZATION_AMERICA"
+  ],
+  "TXT_KEY_COMMAND_UPGRADE_UPGRADE_BUTTON_CHANGES_5CAM_DISABLEDHELP": [
+   "Commands.DisabledHelp@COMMAND_UPGRADE"
+  ],
+  "TXT_KEY_COMMAND_UPGRADE_UPGRADE_BUTTON_CHANGES_5CAM_HELP": [
+   "Commands.Help@COMMAND_UPGRADE"
+  ],
+  "TXT_KEY_COMMAND_UPGRADE_UPGRADE_BUTTON_CHANGES_5CAM_NAME": [
+   "Commands.Description@COMMAND_UPGRADE"
+  ],
+  "TXT_KEY_CONCEPT_CITIES_CITIES_PAGE_CHANGES_5CAM_HELP": [
+   "Concepts.Summary@CONCEPT_CITIES"
+  ],
+  "TXT_KEY_CONCEPT_CITIES_CITIES_PAGE_CHANGES_5CAM_NAME": [
+   "Concepts.Description@CONCEPT_CITIES"
+  ],
+  "TXT_KEY_CONTROL_QUICK_SAVE_QUICK_SAVE_CHANGES_5CAM_HELP": [
+   "Controls.Help@CONTROL_QUICK_SAVE"
+  ],
+  "TXT_KEY_ECONOMICAISTRATEGY_LOSING_MONEY_LOSING_MONEY_CHANGES_5CAM_ADVISORCOUNSEL": [
+   "AIEconomicStrategies.AdvisorCounsel@ECONOMICAISTRATEGY_LOSING_MONEY"
+  ],
+  "TXT_KEY_ERA_ANCIENT_ANCIENT_ERA_CHANGES_5CAM_NAME": [
+   "Eras.Description@ERA_ANCIENT"
+  ],
+  "TXT_KEY_FEATURE_FOREST_FOREST_CHANGES_5CAM_HELP": [
+   "Features.Help@FEATURE_FOREST"
+  ],
+  "TXT_KEY_FEATURE_FOREST_FOREST_CHANGES_5CAM_NAME": [
+   "Features.Description@FEATURE_FOREST"
+  ],
+  "TXT_KEY_FEATURE_RIVER_RIVER_PAGE_CHANGES_5CAM_CIVILOPEDIA": [
+   "FakeFeatures.Civilopedia@FEATURE_RIVER"
+  ],
+  "TXT_KEY_FEATURE_RIVER_RIVER_PAGE_CHANGES_5CAM_NAME": [
+   "FakeFeatures.Description@FEATURE_RIVER"
+  ],
+  "TXT_KEY_GAMEOPTION_NO_SCIENCE_NO_SCIENCE_CHANGES_5CAM_HELP": [
+   "GameOptions.Help@GAMEOPTION_NO_SCIENCE"
+  ],
+  "TXT_KEY_GAMEOPTION_NO_SCIENCE_NO_SCIENCE_CHANGES_5CAM_NAME": [
+   "GameOptions.Description@GAMEOPTION_NO_SCIENCE"
+  ],
+  "TXT_KEY_GAMESPEED_QUICK_QUICK_SPEED_CHANGES_5CAM_HELP": [
+   "GameSpeeds.Help@GAMESPEED_QUICK"
+  ],
+  "TXT_KEY_GAMESPEED_QUICK_QUICK_SPEED_CHANGES_5CAM_NAME": [
+   "GameSpeeds.Description@GAMESPEED_QUICK"
+  ],
+  "TXT_KEY_GOODY_HIGH_GOLD_A_LOT_OF_GOLD_CHANGES_5CAM_HELP": [
+   "GoodyHuts.Description@GOODY_HIGH_GOLD"
+  ],
+  "TXT_KEY_GOODY_HIGH_GOLD_A_LOT_OF_GOLD_CHANGES_5CAM_NAME": [
+   "GoodyHuts.ChooseDescription@GOODY_HIGH_GOLD"
+  ],
+  "TXT_KEY_GREAT_WORK_SLOT_MUSIC_MUSIC_SLOT_CHANGES_5CAM_EMPTYTOOLTIPTEXT": [
+   "GreatWorkSlots.EmptyToolTipText@GREAT_WORK_SLOT_MUSIC"
+  ],
+  "TXT_KEY_GREAT_WORK_SLOT_MUSIC_MUSIC_SLOT_CHANGES_5CAM_SLOTSTOOLTIPTEXT": [
+   "GreatWorkSlots.SlotsToolTipText@GREAT_WORK_SLOT_MUSIC"
+  ],
+  "TXT_KEY_HANDICAP_PRINCE_PRINCE_CHANGES_5CAM_HELP": [
+   "HandicapInfos.Help@HANDICAP_PRINCE"
+  ],
+  "TXT_KEY_HANDICAP_PRINCE_PRINCE_CHANGES_5CAM_NAME": [
+   "HandicapInfos.Description@HANDICAP_PRINCE"
+  ],
+  "TXT_KEY_IMPROVEMENT_FARM_FARM_CHANGES_5CAM_CIVILOPEDIA": [
+   "Improvements.Civilopedia@IMPROVEMENT_FARM"
+  ],
+  "TXT_KEY_IMPROVEMENT_FARM_FARM_CHANGES_5CAM_HELP": [
+   "Improvements.Help@IMPROVEMENT_FARM"
+  ],
+  "TXT_KEY_IMPROVEMENT_FARM_FARM_CHANGES_5CAM_NAME": [
+   "Improvements.Description@IMPROVEMENT_FARM"
+  ],
+  "TXT_KEY_INTERFACEMODE_ATTACK_ATTACK_ORDER_CHANGES_5CAM_NAME": [
+   "InterfaceModes.Description@INTERFACEMODE_ATTACK"
+  ],
+  "TXT_KEY_LEADER_WASHINGTON_WASHINGTON_CHANGES_5CAM_NAME": [
+   "Leaders.Description@LEADER_WASHINGTON"
+  ],
+  "TXT_KEY_LEAGUE_NAME_COUNCIL_COUNCIL_NAME_CHANGES_5CAM_NAME": [
+   "LeagueNames.NameKey@LEAGUE_NAME_COUNCIL"
+  ],
+  "TXT_KEY_LEAGUE_PROJECT_REWARD_WORLD_FAIR_1_EXHIBITOR_CHANGES_5CAM_HELP": [
+   "LeagueProjectRewards.Help@LEAGUE_PROJECT_REWARD_WORLD_FAIR_1"
+  ],
+  "TXT_KEY_LEAGUE_SPECIAL_SESSION_START_WORLD_CONGRESS_WORLD_CONGRESS_FOUNDED_CHANGES_5CAM_HELP": [
+   "LeagueSpecialSessions.Help@LEAGUE_SPECIAL_SESSION_START_WORLD_CONGRESS"
+  ],
+  "TXT_KEY_MINOR_CIV_GENEVA_GENEVA_CHANGES_5CAM_ADJECTIVE": [
+   "MinorCivilizations.Adjective@MINOR_CIV_GENEVA"
+  ],
+  "TXT_KEY_MINOR_CIV_GENEVA_GENEVA_CHANGES_5CAM_CIVILOPEDIA": [
+   "MinorCivilizations.Civilopedia@MINOR_CIV_GENEVA"
+  ],
+  "TXT_KEY_MINOR_CIV_GENEVA_GENEVA_CHANGES_5CAM_NAME": [
+   "MinorCivilizations.Description@MINOR_CIV_GENEVA"
+  ],
+  "TXT_KEY_MINOR_TRAIT_MERCANTILE_MERCANTILE_KIND_CHANGES_5CAM_NAME": [
+   "MinorCivTraits.Description@MINOR_TRAIT_MERCANTILE"
+  ],
+  "TXT_KEY_MISSION_FORTIFY_FORTIFY_CHANGES_5CAM_DISABLEDHELP": [
+   "Missions.DisabledHelp@MISSION_FORTIFY"
+  ],
+  "TXT_KEY_MISSION_FORTIFY_FORTIFY_CHANGES_5CAM_HELP": [
+   "Missions.Help@MISSION_FORTIFY"
+  ],
+  "TXT_KEY_MISSION_FORTIFY_FORTIFY_CHANGES_5CAM_NAME": [
+   "Missions.Description@MISSION_FORTIFY"
+  ],
+  "TXT_KEY_MONTH_MAY_MAY_CHANGES_5CAM_NAME": [
+   "Months.Description@MONTH_MAY"
+  ],
+  "TXT_KEY_POLICY_BRANCH_TRADITION_TRADITION_CHANGES_5CAM_HELP": [
+   "PolicyBranchTypes.Help@POLICY_BRANCH_TRADITION"
+  ],
+  "TXT_KEY_POLICY_BRANCH_TRADITION_TRADITION_CHANGES_5CAM_NAME": [
+   "PolicyBranchTypes.Description@POLICY_BRANCH_TRADITION"
+  ],
+  "TXT_KEY_POLICY_LEGALISM_LEGALISM_CHANGES_5CAM_CIVILOPEDIA": [
+   "Policies.Civilopedia@POLICY_LEGALISM"
+  ],
+  "TXT_KEY_POLICY_LEGALISM_LEGALISM_CHANGES_5CAM_HELP": [
+   "Policies.Help@POLICY_LEGALISM"
+  ],
+  "TXT_KEY_POLICY_LEGALISM_LEGALISM_CHANGES_5CAM_NAME": [
+   "Policies.Description@POLICY_LEGALISM"
+  ],
+  "TXT_KEY_PROCESS_RESEARCH_RESEARCH_CHANGES_5CAM_HELP": [
+   "Processes.Help@PROCESS_RESEARCH"
+  ],
+  "TXT_KEY_PROCESS_RESEARCH_RESEARCH_CHANGES_5CAM_NAME": [
+   "Processes.Description@PROCESS_RESEARCH"
+  ],
+  "TXT_KEY_PROJECT_MANHATTAN_PROJECT_MANHATTAN_PROJECT_CHANGES_5CAM_CIVILOPEDIA": [
+   "Projects.Civilopedia@PROJECT_MANHATTAN_PROJECT"
+  ],
+  "TXT_KEY_PROJECT_MANHATTAN_PROJECT_MANHATTAN_PROJECT_CHANGES_5CAM_HELP": [
+   "Projects.Help@PROJECT_MANHATTAN_PROJECT"
+  ],
+  "TXT_KEY_PROJECT_MANHATTAN_PROJECT_MANHATTAN_PROJECT_CHANGES_5CAM_NAME": [
+   "Projects.Description@PROJECT_MANHATTAN_PROJECT"
+  ],
+  "TXT_KEY_PROMOTION_DRILL_1_DRILL_I_CHANGES_5CAM_HELP": [
+   "UnitPromotions.Help@PROMOTION_DRILL_1"
+  ],
+  "TXT_KEY_PROMOTION_DRILL_1_DRILL_I_CHANGES_5CAM_NAME": [
+   "UnitPromotions.Description@PROMOTION_DRILL_1"
+  ],
+  "TXT_KEY_REPLAYDATASET_SCORE_SCORE_GRAPH_CHANGES_5CAM_NAME": [
+   "ReplayDataSets.Description@REPLAYDATASET_SCORE"
+  ],
+  "TXT_KEY_RESOLUTION_STANDING_ARMY_TAX_STANDING_ARMY_TAX_CHANGES_5CAM_HELP": [
+   "Resolutions.Help@RESOLUTION_STANDING_ARMY_TAX"
+  ],
+  "TXT_KEY_RESOLUTION_STANDING_ARMY_TAX_STANDING_ARMY_TAX_CHANGES_5CAM_NAME": [
+   "Resolutions.Description@RESOLUTION_STANDING_ARMY_TAX"
+  ],
+  "TXT_KEY_RESOURCE_SILK_SILK_CHANGES_5CAM_CIVILOPEDIA": [
+   "Resources.Civilopedia@RESOURCE_SILK"
+  ],
+  "TXT_KEY_RESOURCE_SILK_SILK_CHANGES_5CAM_HELP": [
+   "Resources.Help@RESOURCE_SILK"
+  ],
+  "TXT_KEY_RESOURCE_SILK_SILK_CHANGES_5CAM_NAME": [
+   "Resources.Description@RESOURCE_SILK"
+  ],
+  "TXT_KEY_ROUTE_ROAD_ROAD_CHANGES_5CAM_NAME": [
+   "Routes.Description@ROUTE_ROAD"
+  ],
+  "TXT_KEY_SPECIALIST_SCIENTIST_SCIENTIST_CHANGES_5CAM_HELP": [
+   "Specialists.Help@SPECIALIST_SCIENTIST"
+  ],
+  "TXT_KEY_SPECIALIST_SCIENTIST_SCIENTIST_CHANGES_5CAM_NAME": [
+   "Specialists.Description@SPECIALIST_SCIENTIST"
+  ],
+  "TXT_KEY_SPECIALIST_SCIENTIST_SCIENTIST_CHANGES_5CAM_NAME_SLOTS": [
+   "(under TXT_KEY_SPECIALIST_SCIENTIST_SCIENTIST_CHANGES_5CAM_NAME)"
+  ],
+  "TXT_KEY_TECH_POTTERY_POTTERY_CHANGES_5CAM_CIVILOPEDIA": [
+   "Technologies.Civilopedia@TECH_POTTERY"
+  ],
+  "TXT_KEY_TECH_POTTERY_POTTERY_CHANGES_5CAM_HELP": [
+   "Technologies.Help@TECH_POTTERY"
+  ],
+  "TXT_KEY_TECH_POTTERY_POTTERY_CHANGES_5CAM_NAME": [
+   "Technologies.Description@TECH_POTTERY"
+  ],
+  "TXT_KEY_TERRAIN_TUNDRA_TUNDRA_CHANGES_5CAM_NAME": [
+   "Terrains.Description@TERRAIN_TUNDRA"
+  ],
+  "TXT_KEY_TRAIT_GREAT_EXPANSE_GREAT_EXPANSE_CHANGES_5CAM_HELP": [
+   "Traits.Description@TRAIT_GREAT_EXPANSE"
+  ],
+  "TXT_KEY_TRAIT_GREAT_EXPANSE_GREAT_EXPANSE_CHANGES_5CAM_NAME": [
+   "Traits.ShortDescription@TRAIT_GREAT_EXPANSE"
+  ],
+  "TXT_KEY_UNITCOMBAT_MOUNTED_MOUNTED_CHANGES_5CAM_NAME": [
+   "UnitCombatInfos.Description@UNITCOMBAT_MOUNTED"
+  ],
+  "TXT_KEY_UNIT_WARRIOR_WARRIOR_CHANGES_5CAM_CIVILOPEDIA": [
+   "Units.Civilopedia@UNIT_WARRIOR"
+  ],
+  "TXT_KEY_UNIT_WARRIOR_WARRIOR_CHANGES_5CAM_HELP": [
+   "Units.Help@UNIT_WARRIOR"
+  ],
+  "TXT_KEY_UNIT_WARRIOR_WARRIOR_CHANGES_5CAM_NAME": [
+   "Units.Description@UNIT_WARRIOR"
+  ],
+  "TXT_KEY_UNIT_WARRIOR_WARRIOR_CHANGES_5CAM_STRATEGY": [
+   "Units.Strategy@UNIT_WARRIOR"
+  ],
+  "TXT_KEY_VICTORY_SPACE_RACE_SCIENCE_VICTORY_CHANGES_5CAM_NAME": [
+   "Victories.Description@VICTORY_SPACE_RACE"
+  ],
+  "TXT_KEY_VICTORY_SPACE_RACE_SCIENCE_VICTORY_CHANGES_5CAM_VICTORYSTATEMENT": [
+   "Victories.VictoryStatement@VICTORY_SPACE_RACE"
+  ],
+  "TXT_KEY_WORLDSIZE_STANDARD_STANDARD_CHANGES_5CAM_HELP": [
+   "Worlds.Help@WORLDSIZE_STANDARD"
+  ],
+  "TXT_KEY_WORLDSIZE_STANDARD_STANDARD_CHANGES_5CAM_NAME": [
+   "Worlds.Description@WORLDSIZE_STANDARD"
+  ],
+  "TXT_KEY_YIELD_PRODUCTION_PRODUCTION_CHANGES_5CAM_NAME": [
+   "Yields.Description@YIELD_PRODUCTION"
+  ]
+ },
+ "tables": {
+  "AICityStrategies": {
+   "changed": [
+    {
+     "key": {
+      "Type": "AICITYSTRATEGY_RIVER_CITY"
+     },
+     "columns": {
+      "NoMinorCivs": [
+       0,
+       1
+      ],
+      "Permanent": [
+       0,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  "AICityStrategy_Flavors": {
+   "added": [
+    {
+     "AICityStrategyType": "AICITYSTRATEGY_RIVER_CITY",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 10
+    }
+   ],
+   "removed": [
+    {
+     "AICityStrategyType": "AICITYSTRATEGY_RIVER_CITY",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    }
+   ]
+  },
+  "AIEconomicStrategies": {
+   "changed": [
+    {
+     "key": {
+      "Type": "ECONOMICAISTRATEGY_LOSING_MONEY"
+     },
+     "columns": {
+      "CheckTriggerTurnCount": [
+       5,
+       3
+      ],
+      "WeightThreshold": [
+       2,
+       0
+      ],
+      "TechPrereq": [
+       null,
+       "TECH_CURRENCY"
+      ],
+      "AdvisorCounsel": [
+       "TXT_KEY_ECONOMICAISTRATEGY_LOSING_MONEY",
+       "«Our treasury is shrinking.»"
+      ],
+      "AdvisorCounselImportance": [
+       2,
+       4
+      ]
+     }
+    }
+   ]
+  },
+  "AIEconomicStrategy_City_Flavors": {
+   "added": [
+    {
+     "AIEconomicStrategyType": "ECONOMICAISTRATEGY_LOSING_MONEY",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 100
+    }
+   ],
+   "removed": [
+    {
+     "AIEconomicStrategyType": "ECONOMICAISTRATEGY_LOSING_MONEY",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 25
+    }
+   ]
+  },
+  "AIEconomicStrategy_Player_Flavors": {
+   "added": [
+    {
+     "AIEconomicStrategyType": "ECONOMICAISTRATEGY_LOSING_MONEY",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 40
+    }
+   ],
+   "removed": [
+    {
+     "AIEconomicStrategyType": "ECONOMICAISTRATEGY_LOSING_MONEY",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 25
+    }
+   ]
+  },
+  "AIGrandStrategy_FlavorMods": {
+   "added": [
+    {
+     "AIGrandStrategyType": "AIGRANDSTRATEGY_CULTURE",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 4
+    }
+   ],
+   "removed": [
+    {
+     "AIGrandStrategyType": "AIGRANDSTRATEGY_CULTURE",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": -2
+    },
+    {
+     "AIGrandStrategyType": "AIGRANDSTRATEGY_CULTURE",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 2
+    }
+   ]
+  },
+  "AIGrandStrategy_Flavors": {
+   "added": [
+    {
+     "AIGrandStrategyType": "AIGRANDSTRATEGY_CULTURE",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 14
+    }
+   ],
+   "removed": [
+    {
+     "AIGrandStrategyType": "AIGRANDSTRATEGY_CULTURE",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 10
+    }
+   ]
+  },
+  "AIGrandStrategy_Yields": {
+   "added": [
+    {
+     "AIGrandStrategyType": "AIGRANDSTRATEGY_CULTURE",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 50
+    }
+   ]
+  },
+  "AIMilitaryStrategies": {
+   "changed": [
+    {
+     "key": {
+      "Type": "MILITARYAISTRATEGY_ERADICATE_BARBARIANS"
+     },
+     "columns": {
+      "UpdateCitySpecializations": [
+       0,
+       1
+      ],
+      "FirstTurnExecuted": [
+       20,
+       10
+      ],
+      "WeightThreshold": [
+       200,
+       150
+      ]
+     }
+    }
+   ]
+  },
+  "AIMilitaryStrategy_PersonalityFlavorThresholdMods": {
+   "added": [
+    {
+     "AIMilitaryStrategyType": "MILITARYAISTRATEGY_ERADICATE_BARBARIANS",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": -4
+    }
+   ],
+   "removed": [
+    {
+     "AIMilitaryStrategyType": "MILITARYAISTRATEGY_ERADICATE_BARBARIANS",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": -2
+    }
+   ]
+  },
+  "Automates": {
+   "changed": [
+    {
+     "key": {
+      "Type": "AUTOMATE_EXPLORE"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_ACTION_AUTOMATE_EXPLORE",
+       "«Scout ahead»"
+      ],
+      "Help": [
+       "TXT_KEY_ACTION_AUTOMATE_EXPLORE_HELP",
+       "«The unit explores by itself.»"
+      ],
+      "DisabledHelp": [
+       "TXT_KEY_ACTION_AUTOMATE_EXPLORE_DISABLED_HELP",
+       "«Nothing left to explore.»"
+      ],
+      "OrderPriority": [
+       1,
+       5
+      ]
+     }
+    }
+   ]
+  },
+  "Belief_ImprovementYieldChanges": {
+   "added": [
+    {
+     "BeliefType": "BELIEF_GODDESS_HUNT",
+     "ImprovementType": "IMPROVEMENT_FISHING_BOATS",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ],
+   "removed": [
+    {
+     "BeliefType": "BELIEF_GODDESS_HUNT",
+     "ImprovementType": "IMPROVEMENT_CAMP",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Beliefs": {
+   "changed": [
+    {
+     "key": {
+      "Type": "BELIEF_GODDESS_HUNT"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_BELIEF_GODDESS_HUNT",
+       "«Camps give more.»"
+      ],
+      "ShortDescription": [
+       "TXT_KEY_BELIEF_GODDESS_HUNT_SHORT",
+       "«Spirit of the Hunt»"
+      ],
+      "HappinessPerCity": [
+       0,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  "BuildFeatures": {
+   "added": [
+    {
+     "BuildType": "BUILD_FARM",
+     "FeatureType": "FEATURE_FALLOUT",
+     "Time": 300,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    }
+   ],
+   "removed": [
+    {
+     "BuildType": "BUILD_FARM",
+     "FeatureType": "FEATURE_JUNGLE",
+     "PrereqTech": "TECH_BRONZE_WORKING",
+     "Time": 700,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    }
+   ]
+  },
+  "BuildingClass_VictoryThresholds": {
+   "added": [
+    {
+     "BuildingClassType": "BUILDINGCLASS_HUBBLE",
+     "VictoryType": "VICTORY_SPACE_RACE",
+     "Threshold": 1
+    }
+   ]
+  },
+  "Building_ClassesNeededInCity": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "BuildingClassType": "BUILDINGCLASS_MONUMENT"
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    }
+   ],
+   "removed": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 40
+    }
+   ]
+  },
+  "Building_FreeUnits": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "UnitType": "UNIT_WORKER",
+     "NumUnits": 1
+    }
+   ]
+  },
+  "Building_LocalResourceOrs": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "ResourceType": "RESOURCE_DYE"
+    }
+   ]
+  },
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "ResourceType": "RESOURCE_DYE",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_SeaPlotYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_SpecialistYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "SpecialistType": "SPECIALIST_SCIENTIST",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_TerrainYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "TerrainType": "TERRAIN_DESERT",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_LIBRARY",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 2
+    }
+   ]
+  },
+  "Buildings": {
+   "changed": [
+    {
+     "key": {
+      "Type": "BUILDING_LIBRARY"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_BUILDING_LIBRARY",
+       "«Reading Room»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_CIV5_BUILDINGS_LIBRARY_TEXT",
+       "«Rooms of books.»"
+      ],
+      "Strategy": [
+       "TXT_KEY_BUILDING_LIBRARY_STRATEGY",
+       "«Build it first.»"
+      ],
+      "Help": [
+       "TXT_KEY_BUILDING_LIBRARY_HELP",
+       "«More science.»"
+      ],
+      "Cost": [
+       75,
+       80
+      ]
+     }
+    }
+   ]
+  },
+  "Builds": {
+   "changed": [
+    {
+     "key": {
+      "Type": "BUILD_CAMP"
+     },
+     "columns": {
+      "HotKey": [
+       "KB_H",
+       "KB_J"
+      ],
+      "HotKeyAlt": [
+       null,
+       "KB_NUMPAD9"
+      ],
+      "HotKeyPriority": [
+       0,
+       1
+      ],
+      "OrderPriority": [
+       98,
+       99
+      ],
+      "AltDown": [
+       0,
+       1
+      ]
+     }
+    },
+    {
+     "key": {
+      "Type": "BUILD_FARM"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_BUILD_FARM",
+       "«Plough a field»"
+      ],
+      "Help": [
+       null,
+       "«Makes a field.»"
+      ],
+      "Time": [
+       700,
+       600
+      ]
+     }
+    }
+   ]
+  },
+  "CitySpecialization_Flavors": {
+   "added": [
+    {
+     "CitySpecializationType": "CITYSPECIALIZATION_SCIENCE",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 60
+    }
+   ],
+   "removed": [
+    {
+     "CitySpecializationType": "CITYSPECIALIZATION_SCIENCE",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 50
+    }
+   ]
+  },
+  "CitySpecialization_TargetYields": {
+   "added": [
+    {
+     "CitySpecializationType": "CITYSPECIALIZATION_SCIENCE",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 150
+    }
+   ],
+   "removed": [
+    {
+     "CitySpecializationType": "CITYSPECIALIZATION_SCIENCE",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 100
+    }
+   ]
+  },
+  "CitySpecializations": {
+   "changed": [
+    {
+     "key": {
+      "Type": "CITYSPECIALIZATION_SCIENCE"
+     },
+     "columns": {
+      "IsOperationUnitProvider": [
+       null,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  "Civilization_CityNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AMERICA",
+     "CityName": "«Oakenville»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_AMERICA",
+     "CityName": "«Shellbrook»"
+    }
+   ],
+   "removed": [
+    {
+     "CivilizationType": "CIVILIZATION_AMERICA",
+     "CityName": "TXT_KEY_CITY_NAME_BOSTON"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_AMERICA": [
+     "«Shellbrook»",
+     "TXT_KEY_CITY_NAME_WASHINGTON",
+     "TXT_KEY_CITY_NAME_NEW_YORK",
+     "TXT_KEY_CITY_NAME_PHILADELPHIA",
+     "TXT_KEY_CITY_NAME_ATLANTA",
+     "TXT_KEY_CITY_NAME_CHICAGO",
+     "TXT_KEY_CITY_NAME_SEATTLE",
+     "TXT_KEY_CITY_NAME_SAN_FRANCISCO",
+     "TXT_KEY_CITY_NAME_LOS_ANGELES",
+     "TXT_KEY_CITY_NAME_HOUSTON",
+     "TXT_KEY_CITY_NAME_PORTLAND",
+     "TXT_KEY_CITY_NAME_ST_LOUIS",
+     "TXT_KEY_CITY_NAME_MIAMI",
+     "TXT_KEY_CITY_NAME_BUFFALO",
+     "TXT_KEY_CITY_NAME_DETROIT",
+     "TXT_KEY_CITY_NAME_NEW_ORLEANS",
+     "TXT_KEY_CITY_NAME_BALTIMORE",
+     "TXT_KEY_CITY_NAME_DENVER",
+     "TXT_KEY_CITY_NAME_CINCINNATI",
+     "TXT_KEY_CITY_NAME_DALLAS",
+     "TXT_KEY_CITY_NAME_CLEVELAN",
+     "TXT_KEY_CITY_NAME_KANSAS_CITY",
+     "TXT_KEY_CITY_NAME_SAN_DIEGO",
+     "TXT_KEY_CITY_NAME_RICHMOND",
+     "TXT_KEY_CITY_NAME_LAS_VEGAS",
+     "TXT_KEY_CITY_NAME_PHOENIX",
+     "TXT_KEY_CITY_NAME_ALBUQUERQUE",
+     "TXT_KEY_CITY_NAME_MINNEAPOLIS",
+     "TXT_KEY_CITY_NAME_PITTSBURGH",
+     "TXT_KEY_CITY_NAME_OAKLAND",
+     "TXT_KEY_CITY_NAME_TAMPA_BAY",
+     "TXT_KEY_CITY_NAME_ORLANDO",
+     "TXT_KEY_CITY_NAME_TACOMA",
+     "TXT_KEY_CITY_NAME_SANTA_FE",
+     "TXT_KEY_CITY_NAME_OLYMPIA",
+     "TXT_KEY_CITY_NAME_HUNT_VALLEY",
+     "TXT_KEY_CITY_NAME_SPRINGFIELD",
+     "TXT_KEY_CITY_NAME_PALO_ALTO",
+     "TXT_KEY_CITY_NAME_CENTRALIA",
+     "TXT_KEY_CITY_NAME_SPOKANE",
+     "TXT_KEY_CITY_NAME_JACKSONVILLE",
+     "TXT_KEY_CITY_NAME_SAVANNAH",
+     "TXT_KEY_CITY_NAME_CHARLESTON",
+     "TXT_KEY_CITY_NAME_SAN_ANTONIO",
+     "TXT_KEY_CITY_NAME_OMAHA",
+     "TXT_KEY_CITY_NAME_HONOLULU",
+     "TXT_KEY_CITY_NAME_ANCHORAGE",
+     "TXT_KEY_CITY_NAME_SACRAMENTO",
+     "TXT_KEY_CITY_NAME_SALT_LAKE_CITY",
+     "TXT_KEY_CITY_NAME_RENO",
+     "TXT_KEY_CITY_NAME_BOISE",
+     "TXT_KEY_CITY_NAME_MILWAUKEE",
+     "TXT_KEY_CITY_NAME_SANTA_CRUZ",
+     "TXT_KEY_CITY_NAME_MONTEREY",
+     "TXT_KEY_CITY_NAME_SANTA_MONICA",
+     "TXT_KEY_CITY_NAME_LITTLE_ROCK",
+     "TXT_KEY_CITY_NAME_COLUMBUS",
+     "TXT_KEY_CITY_NAME_LE_BAM",
+     "«Oakenville»"
+    ]
+   }
+  },
+  "Civilization_FreeTechs": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_AMERICA",
+     "TechType": "TECH_ANIMAL_HUSBANDRY"
+    }
+   ],
+   "removed": [
+    {
+     "CivilizationType": "CIVILIZATION_AMERICA",
+     "TechType": "TECH_AGRICULTURE"
+    }
+   ]
+  },
+  "Civilizations": {
+   "changed": [
+    {
+     "key": {
+      "Type": "CIVILIZATION_AMERICA"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_CIV_AMERICA_DESC",
+       "«Columbian Republic»"
+      ],
+      "ShortDescription": [
+       "TXT_KEY_CIV_AMERICA_SHORT_DESC",
+       "«Columbia»"
+      ],
+      "Adjective": [
+       "TXT_KEY_CIV_AMERICA_ADJECTIVE",
+       "«Columbian»"
+      ],
+      "ArtStyleType": [
+       "ARTSTYLE_EUROPEAN",
+       "ARTSTYLE_GRECO_ROMAN"
+      ],
+      "ArtStyleSuffix": [
+       "_EURO",
+       "_MED"
+      ],
+      "ArtStylePrefix": [
+       "EUROPEAN",
+       "MEDITERRANEAN"
+      ],
+      "DawnOfManQuote": [
+       "TXT_KEY_CIV5_DAWN_UNITEDSTATES_TEXT",
+       "«A new land.»"
+      ]
+     }
+    }
+   ]
+  },
+  "Commands": {
+   "changed": [
+    {
+     "key": {
+      "Type": "COMMAND_UPGRADE"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_COMMAND_UPGRADE",
+       "«Refit»"
+      ],
+      "Help": [
+       null,
+       "«Refits the unit.»"
+      ],
+      "DisabledHelp": [
+       null,
+       "«Not here.»"
+      ],
+      "HotKey": [
+       "KB_U",
+       "KB_Y"
+      ],
+      "OrderPriority": [
+       150,
+       160
+      ],
+      "ShiftDown": [
+       0,
+       1
+      ],
+      "ConfirmCommand": [
+       0,
+       1
+      ],
+      "IconIndex": [
+       44,
+       5
+      ]
+     }
+    }
+   ]
+  },
+  "Concepts": {
+   "changed": [
+    {
+     "key": {
+      "Type": "CONCEPT_CITIES"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_CITIES_HEADING1_TITLE",
+       "«Towns»"
+      ],
+      "Summary": [
+       "TXT_KEY_CITIES_HEADING1_BODY",
+       "«Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers.»"
+      ],
+      "Advisor": [
+       "ECONOMIC",
+       "SCIENCE"
+      ],
+      "CivilopediaHeaderType": [
+       "HEADER_CITIES",
+       "HEADER_ADVISORS"
+      ],
+      "InsertAfter": [
+       null,
+       "CONCEPT_ADVISORS_CONTACTING"
+      ],
+      "InsertBefore": [
+       null,
+       "CONCEPT_ADVISORS_TURNINGOFF"
+      ]
+     }
+    }
+   ]
+  },
+  "Concepts_RelatedConcept": {
+   "added": [
+    {
+     "ConceptType": "CONCEPT_CITIES",
+     "RelatedConcept": "CONCEPT_HAPPINESS"
+    },
+    {
+     "ConceptType": "CONCEPT_HAPPINESS",
+     "RelatedConcept": "CONCEPT_CITIES"
+    }
+   ],
+   "removed": [
+    {
+     "ConceptType": "CONCEPT_BUILDINGS",
+     "RelatedConcept": "CONCEPT_CITIES"
+    },
+    {
+     "ConceptType": "CONCEPT_CITIES",
+     "RelatedConcept": "CONCEPT_BUILDINGS"
+    }
+   ]
+  },
+  "Controls": {
+   "changed": [
+    {
+     "key": {
+      "Type": "CONTROL_QUICK_SAVE"
+     },
+     "columns": {
+      "Help": [
+       null,
+       "«Saves at once.»"
+      ],
+      "HotKey": [
+       "KB_F11",
+       "KB_F6"
+      ],
+      "HotKeyPriority": [
+       0,
+       2
+      ],
+      "CtrlDown": [
+       0,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  "Defines": {
+   "changed": [
+    {
+     "key": {
+      "Name": "EMBARKED_UNIT_MOVEMENT"
+     },
+     "columns": {
+      "Value": [
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "key": {
+      "Name": "MIN_CITY_RANGE"
+     },
+     "columns": {
+      "Value": [
+       3,
+       4
+      ]
+     }
+    }
+   ]
+  },
+  "Eras": {
+   "changed": [
+    {
+     "key": {
+      "Type": "ERA_ANCIENT"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_ERA_0",
+       "«Stone Age»"
+      ],
+      "ResearchPercent": [
+       100,
+       90
+      ]
+     }
+    }
+   ]
+  },
+  "FakeFeatures": {
+   "changed": [
+    {
+     "key": {
+      "Type": "FEATURE_RIVER"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_CIV5_FEATURES_RIVER_TITLE",
+       "«Rivers»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_CIV5_FEATURES_RIVER_TEXT",
+       "«Water that flows to the sea.»"
+      ]
+     }
+    }
+   ]
+  },
+  "Feature_YieldChanges": {
+   "added": [
+    {
+     "FeatureType": "FEATURE_FOREST",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ],
+   "removed": [
+    {
+     "FeatureType": "FEATURE_FOREST",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Features": {
+   "changed": [
+    {
+     "key": {
+      "Type": "FEATURE_FOREST"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_FEATURE_FOREST",
+       "«Woods»"
+      ],
+      "Help": [
+       null,
+       "«Slow going.»"
+      ],
+      "Movement": [
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  "GameOptions": {
+   "changed": [
+    {
+     "key": {
+      "Type": "GAMEOPTION_NO_SCIENCE"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_GAME_OPTION_NO_SCIENCE",
+       "«No research»"
+      ],
+      "Help": [
+       "TXT_KEY_GAME_OPTION_NO_SCIENCE_HELP",
+       "«Nobody researches technologies.»"
+      ],
+      "Visible": [
+       0,
+       1
+      ],
+      "SupportsMultiplayer": [
+       1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  "GameSpeed_Turns": {
+   "added": [
+    {
+     "GameSpeedType": "GAMESPEED_QUICK",
+     "MonthIncrement": 6,
+     "TurnsPerIncrement": 30
+    }
+   ],
+   "removed": [
+    {
+     "GameSpeedType": "GAMESPEED_QUICK",
+     "MonthIncrement": 720,
+     "TurnsPerIncrement": 50
+    }
+   ],
+   "order": {
+    "GAMESPEED_QUICK": [
+     {
+      "MonthIncrement": 480,
+      "TurnsPerIncrement": 30
+     },
+     {
+      "MonthIncrement": 360,
+      "TurnsPerIncrement": 20
+     },
+     {
+      "MonthIncrement": 240,
+      "TurnsPerIncrement": 30
+     },
+     {
+      "MonthIncrement": 120,
+      "TurnsPerIncrement": 25
+     },
+     {
+      "MonthIncrement": 60,
+      "TurnsPerIncrement": 40
+     },
+     {
+      "MonthIncrement": 24,
+      "TurnsPerIncrement": 65
+     },
+     {
+      "MonthIncrement": 12,
+      "TurnsPerIncrement": 70
+     },
+     {
+      "MonthIncrement": 6,
+      "TurnsPerIncrement": 30
+     }
+    ]
+   }
+  },
+  "GameSpeeds": {
+   "changed": [
+    {
+     "key": {
+      "Type": "GAMESPEED_QUICK"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_GAMESPEED_QUICK",
+       "«Brisk»"
+      ],
+      "Help": [
+       "TXT_KEY_GAMESPEED_QUICK_HELP",
+       "«A shorter game.»"
+      ],
+      "GrowthPercent": [
+       67,
+       60
+      ]
+     }
+    }
+   ]
+  },
+  "GoodyHuts": {
+   "changed": [
+    {
+     "key": {
+      "Type": "GOODY_HIGH_GOLD"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_GOODY_GOLD",
+       "«The ruins hold 150 Gold!»"
+      ],
+      "ChooseDescription": [
+       "TXT_KEY_GOODY_CHOOSE_GOLD",
+       "«A hoard»"
+      ],
+      "Gold": [
+       100,
+       150
+      ],
+      "NumGoldRandRolls": [
+       10,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  "GreatWorkSlots": {
+   "changed": [
+    {
+     "key": {
+      "Type": "GREAT_WORK_SLOT_MUSIC"
+     },
+     "columns": {
+      "SlotsToolTipText": [
+       "TXT_KEY_GREAT_WORK_SLOT_MUSIC_SLOTS_TOOLTIP",
+       "«Music slots: {1_NumSlots}»"
+      ],
+      "EmptyToolTipText": [
+       "TXT_KEY_GREAT_WORK_SLOT_MUSIC_EMPTY_TOOLTIP",
+       "«A silent stage»"
+      ],
+      "FilledIcon": [
+       "GreatWorks_Music.dds",
+       "FC_AB12CD34_SlotFilledTweak_Music_Slot_Changes.dds"
+      ],
+      "EmptyIcon": [
+       "GreatWorks_Music_Empty.dds",
+       "GreatWorks_Book_Empty.dds"
+      ]
+     }
+    }
+   ]
+  },
+  "HandicapInfo_Goodies": {
+   "added": [
+    {
+     "HandicapType": "HANDICAP_KING",
+     "GoodyType": "GOODY_HIGH_GOLD"
+    },
+    {
+     "HandicapType": "HANDICAP_PRINCE",
+     "GoodyType": "GOODY_WORKER"
+    }
+   ],
+   "removed": [
+    {
+     "HandicapType": "HANDICAP_PRINCE",
+     "GoodyType": "GOODY_POPULATION"
+    }
+   ]
+  },
+  "HandicapInfos": {
+   "changed": [
+    {
+     "key": {
+      "Type": "HANDICAP_PRINCE"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_HANDICAP_PRINCE",
+       "«Noble»"
+      ],
+      "Help": [
+       "TXT_KEY_HANDICAP_PRINCE_HELP",
+       "«The middle level.»"
+      ],
+      "HappinessDefault": [
+       9,
+       10
+      ]
+     }
+    }
+   ]
+  },
+  "HistoricRankings": {
+   "added": [
+    {
+     "HistoricLeader": "TXT_KEY_DQ_LEADER_NAME_2",
+     "LeaderQuote": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "LeaderScore": 2300
+    }
+   ],
+   "removed": [
+    {
+     "ID": 2,
+     "HistoricLeader": "TXT_KEY_DQ_LEADER_NAME_2",
+     "LeaderQuote": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "LeaderScore": 2250
+    }
+   ]
+  },
+  "Improvement_Yields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_FARM",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ],
+   "removed": [
+    {
+     "ImprovementType": "IMPROVEMENT_FARM",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvements": {
+   "changed": [
+    {
+     "key": {
+      "Type": "IMPROVEMENT_FARM"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_IMPROVEMENT_FARM",
+       "«Field»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_CIV5_IMPROVEMENTS_FARM_TEXT",
+       "«Ploughed land.»"
+      ],
+      "Help": [
+       null,
+       "«Grows food.»"
+      ],
+      "DefenseModifier": [
+       0,
+       10
+      ]
+     }
+    }
+   ]
+  },
+  "InterfaceModes": {
+   "changed": [
+    {
+     "key": {
+      "Type": "INTERFACEMODE_ATTACK"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_INTERFACEMODE_ATTACK",
+       "«Strike»"
+      ],
+      "CursorType": [
+       "CURSOR_AIRBOMB",
+       "CURSOR_GO_TO"
+      ],
+      "HotKeyAlt": [
+       null,
+       "KB_K"
+      ],
+      "Visible": [
+       1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2",
+     "Text": "Queen of the Deep"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "Text": "The sea remembers you."
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_CAP",
+     "Text": "HERITAGE"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_HELP",
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "600 golden age points and +1 Happiness."
+    },
+    {
+     "Text": "A hoard"
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A map for eight players."
+    },
+    {
+     "Text": "A new land."
+    },
+    {
+     "Text": "A secret project."
+    },
+    {
+     "Text": "A shorter game."
+    },
+    {
+     "Text": "A silent stage"
+    },
+    {
+     "Text": "A stronger first soldier."
+    },
+    {
+     "Text": "Army Levy"
+    },
+    {
+     "Text": "Atom Project"
+    },
+    {
+     "Text": "Better in rough land."
+    },
+    {
+     "Text": "Bigger cities, more generals."
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Brisk"
+    },
+    {
+     "Text": "Build it first."
+    },
+    {
+     "Text": "Camps give more."
+    },
+    {
+     "Text": "Clay Working"
+    },
+    {
+     "Text": "Clay, shaped and fired."
+    },
+    {
+     "Text": "Cold Plains"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Republic"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Dig in"
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fine Silk"
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Heritage"
+    },
+    {
+     "Text": "Highway"
+    },
+    {
+     "Text": "Industry"
+    },
+    {
+     "Text": "It cannot dig in here."
+    },
+    {
+     "Text": "Laws for all."
+    },
+    {
+     "Text": "Maia"
+    },
+    {
+     "Text": "Makes a field."
+    },
+    {
+     "Text": "More science."
+    },
+    {
+     "Text": "Music slots: {1_NumSlots}"
+    },
+    {
+     "Text": "No research"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Nobody researches technologies."
+    },
+    {
+     "Text": "Normal"
+    },
+    {
+     "Text": "Not here."
+    },
+    {
+     "Text": "Nothing left to explore."
+    },
+    {
+     "Text": "Nukes for all."
+    },
+    {
+     "Text": "Oakenville"
+    },
+    {
+     "Text": "Our treasury is shrinking."
+    },
+    {
+     "Text": "Plough a field"
+    },
+    {
+     "Text": "Ploughed land."
+    },
+    {
+     "Text": "Points"
+    },
+    {
+     "Text": "Pots and kilns."
+    },
+    {
+     "Text": "Reading Room"
+    },
+    {
+     "Text": "Refit"
+    },
+    {
+     "Text": "Refits the unit."
+    },
+    {
+     "Text": "Riders",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Rivers"
+    },
+    {
+     "Text": "Rooms of books."
+    },
+    {
+     "Text": "Rule of Law"
+    },
+    {
+     "Text": "Saves at once."
+    },
+    {
+     "Text": "Scholar Slots:"
+    },
+    {
+     "Text": "Scholar"
+    },
+    {
+     "Text": "Scout ahead"
+    },
+    {
+     "Text": "Shellbrook"
+    },
+    {
+     "Text": "Slow going."
+    },
+    {
+     "Text": "Spirit of the Hunt"
+    },
+    {
+     "Text": "Star Victory"
+    },
+    {
+     "Text": "Stone Age"
+    },
+    {
+     "Text": "Strike"
+    },
+    {
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "Study"
+    },
+    {
+     "Text": "The first soldiers."
+    },
+    {
+     "Text": "The middle level."
+    },
+    {
+     "Text": "The ruins hold 150 Gold!"
+    },
+    {
+     "Text": "The unit digs in for defence."
+    },
+    {
+     "Text": "The unit explores by itself."
+    },
+    {
+     "Text": "The world meets."
+    },
+    {
+     "Text": "Thinks hard."
+    },
+    {
+     "Text": "Thread from moths."
+    },
+    {
+     "Text": "To the stars!"
+    },
+    {
+     "Text": "Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers."
+    },
+    {
+     "Text": "Towns"
+    },
+    {
+     "Text": "Trading City-States"
+    },
+    {
+     "Text": "Training I"
+    },
+    {
+     "Text": "Turns production into science."
+    },
+    {
+     "Text": "Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling."
+    },
+    {
+     "Text": "Use it early."
+    },
+    {
+     "Text": "Vast Lands"
+    },
+    {
+     "Text": "Very fine."
+    },
+    {
+     "Text": "Water that flows to the sea."
+    },
+    {
+     "Text": "Woods"
+    },
+    {
+     "Text": "Written laws."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2",
+     "Text": "Queen of the Deep"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "Text": "The sea remembers you."
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_CAP",
+     "Text": "HERITAGE"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_HELP",
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "600 golden age points and +1 Happiness."
+    },
+    {
+     "Text": "A hoard"
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A map for eight players."
+    },
+    {
+     "Text": "A new land."
+    },
+    {
+     "Text": "A secret project."
+    },
+    {
+     "Text": "A shorter game."
+    },
+    {
+     "Text": "A silent stage"
+    },
+    {
+     "Text": "A stronger first soldier."
+    },
+    {
+     "Text": "Army Levy"
+    },
+    {
+     "Text": "Atom Project"
+    },
+    {
+     "Text": "Better in rough land."
+    },
+    {
+     "Text": "Bigger cities, more generals."
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Brisk"
+    },
+    {
+     "Text": "Build it first."
+    },
+    {
+     "Text": "Camps give more."
+    },
+    {
+     "Text": "Clay Working"
+    },
+    {
+     "Text": "Clay, shaped and fired."
+    },
+    {
+     "Text": "Cold Plains"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Republic"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Dig in"
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fine Silk"
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Heritage"
+    },
+    {
+     "Text": "Highway"
+    },
+    {
+     "Text": "Industry"
+    },
+    {
+     "Text": "It cannot dig in here."
+    },
+    {
+     "Text": "Laws for all."
+    },
+    {
+     "Text": "Maia"
+    },
+    {
+     "Text": "Makes a field."
+    },
+    {
+     "Text": "More science."
+    },
+    {
+     "Text": "Music slots: {1_NumSlots}"
+    },
+    {
+     "Text": "No research"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Nobody researches technologies."
+    },
+    {
+     "Text": "Normal"
+    },
+    {
+     "Text": "Not here."
+    },
+    {
+     "Text": "Nothing left to explore."
+    },
+    {
+     "Text": "Nukes for all."
+    },
+    {
+     "Text": "Oakenville"
+    },
+    {
+     "Text": "Our treasury is shrinking."
+    },
+    {
+     "Text": "Plough a field"
+    },
+    {
+     "Text": "Ploughed land."
+    },
+    {
+     "Text": "Points"
+    },
+    {
+     "Text": "Pots and kilns."
+    },
+    {
+     "Text": "Reading Room"
+    },
+    {
+     "Text": "Refit"
+    },
+    {
+     "Text": "Refits the unit."
+    },
+    {
+     "Text": "Riders",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Rivers"
+    },
+    {
+     "Text": "Rooms of books."
+    },
+    {
+     "Text": "Rule of Law"
+    },
+    {
+     "Text": "Saves at once."
+    },
+    {
+     "Text": "Scholar Slots:"
+    },
+    {
+     "Text": "Scholar"
+    },
+    {
+     "Text": "Scout ahead"
+    },
+    {
+     "Text": "Shellbrook"
+    },
+    {
+     "Text": "Slow going."
+    },
+    {
+     "Text": "Spirit of the Hunt"
+    },
+    {
+     "Text": "Star Victory"
+    },
+    {
+     "Text": "Stone Age"
+    },
+    {
+     "Text": "Strike"
+    },
+    {
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "Study"
+    },
+    {
+     "Text": "The first soldiers."
+    },
+    {
+     "Text": "The middle level."
+    },
+    {
+     "Text": "The ruins hold 150 Gold!"
+    },
+    {
+     "Text": "The unit digs in for defence."
+    },
+    {
+     "Text": "The unit explores by itself."
+    },
+    {
+     "Text": "The world meets."
+    },
+    {
+     "Text": "Thinks hard."
+    },
+    {
+     "Text": "Thread from moths."
+    },
+    {
+     "Text": "To the stars!"
+    },
+    {
+     "Text": "Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers."
+    },
+    {
+     "Text": "Towns"
+    },
+    {
+     "Text": "Trading City-States"
+    },
+    {
+     "Text": "Training I"
+    },
+    {
+     "Text": "Turns production into science."
+    },
+    {
+     "Text": "Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling."
+    },
+    {
+     "Text": "Use it early."
+    },
+    {
+     "Text": "Vast Lands"
+    },
+    {
+     "Text": "Very fine."
+    },
+    {
+     "Text": "Water that flows to the sea."
+    },
+    {
+     "Text": "Woods"
+    },
+    {
+     "Text": "Written laws."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2",
+     "Text": "Queen of the Deep"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "Text": "The sea remembers you."
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_CAP",
+     "Text": "HERITAGE"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_HELP",
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "600 golden age points and +1 Happiness."
+    },
+    {
+     "Text": "A hoard"
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A map for eight players."
+    },
+    {
+     "Text": "A new land."
+    },
+    {
+     "Text": "A secret project."
+    },
+    {
+     "Text": "A shorter game."
+    },
+    {
+     "Text": "A silent stage"
+    },
+    {
+     "Text": "A stronger first soldier."
+    },
+    {
+     "Text": "Army Levy"
+    },
+    {
+     "Text": "Atom Project"
+    },
+    {
+     "Text": "Better in rough land."
+    },
+    {
+     "Text": "Bigger cities, more generals."
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Brisk"
+    },
+    {
+     "Text": "Build it first."
+    },
+    {
+     "Text": "Camps give more."
+    },
+    {
+     "Text": "Clay Working"
+    },
+    {
+     "Text": "Clay, shaped and fired."
+    },
+    {
+     "Text": "Cold Plains"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Republic"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Dig in"
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fine Silk"
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Heritage"
+    },
+    {
+     "Text": "Highway"
+    },
+    {
+     "Text": "Industry"
+    },
+    {
+     "Text": "It cannot dig in here."
+    },
+    {
+     "Text": "Laws for all."
+    },
+    {
+     "Text": "Maia"
+    },
+    {
+     "Text": "Makes a field."
+    },
+    {
+     "Text": "More science."
+    },
+    {
+     "Text": "Music slots: {1_NumSlots}"
+    },
+    {
+     "Text": "No research"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Nobody researches technologies."
+    },
+    {
+     "Text": "Normal"
+    },
+    {
+     "Text": "Not here."
+    },
+    {
+     "Text": "Nothing left to explore."
+    },
+    {
+     "Text": "Nukes for all."
+    },
+    {
+     "Text": "Oakenville"
+    },
+    {
+     "Text": "Our treasury is shrinking."
+    },
+    {
+     "Text": "Plough a field"
+    },
+    {
+     "Text": "Ploughed land."
+    },
+    {
+     "Text": "Points"
+    },
+    {
+     "Text": "Pots and kilns."
+    },
+    {
+     "Text": "Reading Room"
+    },
+    {
+     "Text": "Refit"
+    },
+    {
+     "Text": "Refits the unit."
+    },
+    {
+     "Text": "Riders",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Rivers"
+    },
+    {
+     "Text": "Rooms of books."
+    },
+    {
+     "Text": "Rule of Law"
+    },
+    {
+     "Text": "Saves at once."
+    },
+    {
+     "Text": "Scholar Slots:"
+    },
+    {
+     "Text": "Scholar"
+    },
+    {
+     "Text": "Scout ahead"
+    },
+    {
+     "Text": "Shellbrook"
+    },
+    {
+     "Text": "Slow going."
+    },
+    {
+     "Text": "Spirit of the Hunt"
+    },
+    {
+     "Text": "Star Victory"
+    },
+    {
+     "Text": "Stone Age"
+    },
+    {
+     "Text": "Strike"
+    },
+    {
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "Study"
+    },
+    {
+     "Text": "The first soldiers."
+    },
+    {
+     "Text": "The middle level."
+    },
+    {
+     "Text": "The ruins hold 150 Gold!"
+    },
+    {
+     "Text": "The unit digs in for defence."
+    },
+    {
+     "Text": "The unit explores by itself."
+    },
+    {
+     "Text": "The world meets."
+    },
+    {
+     "Text": "Thinks hard."
+    },
+    {
+     "Text": "Thread from moths."
+    },
+    {
+     "Text": "To the stars!"
+    },
+    {
+     "Text": "Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers."
+    },
+    {
+     "Text": "Towns"
+    },
+    {
+     "Text": "Trading City-States"
+    },
+    {
+     "Text": "Training I"
+    },
+    {
+     "Text": "Turns production into science."
+    },
+    {
+     "Text": "Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling."
+    },
+    {
+     "Text": "Use it early."
+    },
+    {
+     "Text": "Vast Lands"
+    },
+    {
+     "Text": "Very fine."
+    },
+    {
+     "Text": "Water that flows to the sea."
+    },
+    {
+     "Text": "Woods"
+    },
+    {
+     "Text": "Written laws."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2",
+     "Text": "Queen of the Deep"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "Text": "The sea remembers you."
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_CAP",
+     "Text": "HERITAGE"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_HELP",
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "600 golden age points and +1 Happiness."
+    },
+    {
+     "Text": "A hoard"
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A map for eight players."
+    },
+    {
+     "Text": "A new land."
+    },
+    {
+     "Text": "A secret project."
+    },
+    {
+     "Text": "A shorter game."
+    },
+    {
+     "Text": "A silent stage"
+    },
+    {
+     "Text": "A stronger first soldier."
+    },
+    {
+     "Text": "Army Levy"
+    },
+    {
+     "Text": "Atom Project"
+    },
+    {
+     "Text": "Better in rough land."
+    },
+    {
+     "Text": "Bigger cities, more generals."
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Brisk"
+    },
+    {
+     "Text": "Build it first."
+    },
+    {
+     "Text": "Camps give more."
+    },
+    {
+     "Text": "Clay Working"
+    },
+    {
+     "Text": "Clay, shaped and fired."
+    },
+    {
+     "Text": "Cold Plains"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Republic"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Dig in"
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fine Silk"
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Heritage"
+    },
+    {
+     "Text": "Highway"
+    },
+    {
+     "Text": "Industry"
+    },
+    {
+     "Text": "It cannot dig in here."
+    },
+    {
+     "Text": "Laws for all."
+    },
+    {
+     "Text": "Maia"
+    },
+    {
+     "Text": "Makes a field."
+    },
+    {
+     "Text": "More science."
+    },
+    {
+     "Text": "Music slots: {1_NumSlots}"
+    },
+    {
+     "Text": "No research"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Nobody researches technologies."
+    },
+    {
+     "Text": "Normal"
+    },
+    {
+     "Text": "Not here."
+    },
+    {
+     "Text": "Nothing left to explore."
+    },
+    {
+     "Text": "Nukes for all."
+    },
+    {
+     "Text": "Oakenville"
+    },
+    {
+     "Text": "Our treasury is shrinking."
+    },
+    {
+     "Text": "Plough a field"
+    },
+    {
+     "Text": "Ploughed land."
+    },
+    {
+     "Text": "Points"
+    },
+    {
+     "Text": "Pots and kilns."
+    },
+    {
+     "Text": "Reading Room"
+    },
+    {
+     "Text": "Refit"
+    },
+    {
+     "Text": "Refits the unit."
+    },
+    {
+     "Text": "Riders",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Rivers"
+    },
+    {
+     "Text": "Rooms of books."
+    },
+    {
+     "Text": "Rule of Law"
+    },
+    {
+     "Text": "Saves at once."
+    },
+    {
+     "Text": "Scholar Slots:"
+    },
+    {
+     "Text": "Scholar"
+    },
+    {
+     "Text": "Scout ahead"
+    },
+    {
+     "Text": "Shellbrook"
+    },
+    {
+     "Text": "Slow going."
+    },
+    {
+     "Text": "Spirit of the Hunt"
+    },
+    {
+     "Text": "Star Victory"
+    },
+    {
+     "Text": "Stone Age"
+    },
+    {
+     "Text": "Strike"
+    },
+    {
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "Study"
+    },
+    {
+     "Text": "The first soldiers."
+    },
+    {
+     "Text": "The middle level."
+    },
+    {
+     "Text": "The ruins hold 150 Gold!"
+    },
+    {
+     "Text": "The unit digs in for defence."
+    },
+    {
+     "Text": "The unit explores by itself."
+    },
+    {
+     "Text": "The world meets."
+    },
+    {
+     "Text": "Thinks hard."
+    },
+    {
+     "Text": "Thread from moths."
+    },
+    {
+     "Text": "To the stars!"
+    },
+    {
+     "Text": "Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers."
+    },
+    {
+     "Text": "Towns"
+    },
+    {
+     "Text": "Trading City-States"
+    },
+    {
+     "Text": "Training I"
+    },
+    {
+     "Text": "Turns production into science."
+    },
+    {
+     "Text": "Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling."
+    },
+    {
+     "Text": "Use it early."
+    },
+    {
+     "Text": "Vast Lands"
+    },
+    {
+     "Text": "Very fine."
+    },
+    {
+     "Text": "Water that flows to the sea."
+    },
+    {
+     "Text": "Woods"
+    },
+    {
+     "Text": "Written laws."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2",
+     "Text": "Queen of the Deep"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "Text": "The sea remembers you."
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_CAP",
+     "Text": "HERITAGE"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_HELP",
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "600 golden age points and +1 Happiness."
+    },
+    {
+     "Text": "A hoard"
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A map for eight players."
+    },
+    {
+     "Text": "A new land."
+    },
+    {
+     "Text": "A secret project."
+    },
+    {
+     "Text": "A shorter game."
+    },
+    {
+     "Text": "A silent stage"
+    },
+    {
+     "Text": "A stronger first soldier."
+    },
+    {
+     "Text": "Army Levy"
+    },
+    {
+     "Text": "Atom Project"
+    },
+    {
+     "Text": "Better in rough land."
+    },
+    {
+     "Text": "Bigger cities, more generals."
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Brisk"
+    },
+    {
+     "Text": "Build it first."
+    },
+    {
+     "Text": "Camps give more."
+    },
+    {
+     "Text": "Clay Working"
+    },
+    {
+     "Text": "Clay, shaped and fired."
+    },
+    {
+     "Text": "Cold Plains"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Republic"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Dig in"
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fine Silk"
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Heritage"
+    },
+    {
+     "Text": "Highway"
+    },
+    {
+     "Text": "Industry"
+    },
+    {
+     "Text": "It cannot dig in here."
+    },
+    {
+     "Text": "Laws for all."
+    },
+    {
+     "Text": "Maia"
+    },
+    {
+     "Text": "Makes a field."
+    },
+    {
+     "Text": "More science."
+    },
+    {
+     "Text": "Music slots: {1_NumSlots}"
+    },
+    {
+     "Text": "No research"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Nobody researches technologies."
+    },
+    {
+     "Text": "Normal"
+    },
+    {
+     "Text": "Not here."
+    },
+    {
+     "Text": "Nothing left to explore."
+    },
+    {
+     "Text": "Nukes for all."
+    },
+    {
+     "Text": "Oakenville"
+    },
+    {
+     "Text": "Our treasury is shrinking."
+    },
+    {
+     "Text": "Plough a field"
+    },
+    {
+     "Text": "Ploughed land."
+    },
+    {
+     "Text": "Points"
+    },
+    {
+     "Text": "Pots and kilns."
+    },
+    {
+     "Text": "Reading Room"
+    },
+    {
+     "Text": "Refit"
+    },
+    {
+     "Text": "Refits the unit."
+    },
+    {
+     "Text": "Riders",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Rivers"
+    },
+    {
+     "Text": "Rooms of books."
+    },
+    {
+     "Text": "Rule of Law"
+    },
+    {
+     "Text": "Saves at once."
+    },
+    {
+     "Text": "Scholar Slots:"
+    },
+    {
+     "Text": "Scholar"
+    },
+    {
+     "Text": "Scout ahead"
+    },
+    {
+     "Text": "Shellbrook"
+    },
+    {
+     "Text": "Slow going."
+    },
+    {
+     "Text": "Spirit of the Hunt"
+    },
+    {
+     "Text": "Star Victory"
+    },
+    {
+     "Text": "Stone Age"
+    },
+    {
+     "Text": "Strike"
+    },
+    {
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "Study"
+    },
+    {
+     "Text": "The first soldiers."
+    },
+    {
+     "Text": "The middle level."
+    },
+    {
+     "Text": "The ruins hold 150 Gold!"
+    },
+    {
+     "Text": "The unit digs in for defence."
+    },
+    {
+     "Text": "The unit explores by itself."
+    },
+    {
+     "Text": "The world meets."
+    },
+    {
+     "Text": "Thinks hard."
+    },
+    {
+     "Text": "Thread from moths."
+    },
+    {
+     "Text": "To the stars!"
+    },
+    {
+     "Text": "Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers."
+    },
+    {
+     "Text": "Towns"
+    },
+    {
+     "Text": "Trading City-States"
+    },
+    {
+     "Text": "Training I"
+    },
+    {
+     "Text": "Turns production into science."
+    },
+    {
+     "Text": "Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling."
+    },
+    {
+     "Text": "Use it early."
+    },
+    {
+     "Text": "Vast Lands"
+    },
+    {
+     "Text": "Very fine."
+    },
+    {
+     "Text": "Water that flows to the sea."
+    },
+    {
+     "Text": "Woods"
+    },
+    {
+     "Text": "Written laws."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2",
+     "Text": "Queen of the Deep"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "Text": "The sea remembers you."
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_CAP",
+     "Text": "HERITAGE"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_HELP",
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "600 golden age points and +1 Happiness."
+    },
+    {
+     "Text": "A hoard"
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A map for eight players."
+    },
+    {
+     "Text": "A new land."
+    },
+    {
+     "Text": "A secret project."
+    },
+    {
+     "Text": "A shorter game."
+    },
+    {
+     "Text": "A silent stage"
+    },
+    {
+     "Text": "A stronger first soldier."
+    },
+    {
+     "Text": "Army Levy"
+    },
+    {
+     "Text": "Atom Project"
+    },
+    {
+     "Text": "Better in rough land."
+    },
+    {
+     "Text": "Bigger cities, more generals."
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Brisk"
+    },
+    {
+     "Text": "Build it first."
+    },
+    {
+     "Text": "Camps give more."
+    },
+    {
+     "Text": "Clay Working"
+    },
+    {
+     "Text": "Clay, shaped and fired."
+    },
+    {
+     "Text": "Cold Plains"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Republic"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Dig in"
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fine Silk"
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Heritage"
+    },
+    {
+     "Text": "Highway"
+    },
+    {
+     "Text": "Industry"
+    },
+    {
+     "Text": "It cannot dig in here."
+    },
+    {
+     "Text": "Laws for all."
+    },
+    {
+     "Text": "Maia"
+    },
+    {
+     "Text": "Makes a field."
+    },
+    {
+     "Text": "More science."
+    },
+    {
+     "Text": "Music slots: {1_NumSlots}"
+    },
+    {
+     "Text": "No research"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Nobody researches technologies."
+    },
+    {
+     "Text": "Normal"
+    },
+    {
+     "Text": "Not here."
+    },
+    {
+     "Text": "Nothing left to explore."
+    },
+    {
+     "Text": "Nukes for all."
+    },
+    {
+     "Text": "Oakenville"
+    },
+    {
+     "Text": "Our treasury is shrinking."
+    },
+    {
+     "Text": "Plough a field"
+    },
+    {
+     "Text": "Ploughed land."
+    },
+    {
+     "Text": "Points"
+    },
+    {
+     "Text": "Pots and kilns."
+    },
+    {
+     "Text": "Reading Room"
+    },
+    {
+     "Text": "Refit"
+    },
+    {
+     "Text": "Refits the unit."
+    },
+    {
+     "Text": "Riders",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Rivers"
+    },
+    {
+     "Text": "Rooms of books."
+    },
+    {
+     "Text": "Rule of Law"
+    },
+    {
+     "Text": "Saves at once."
+    },
+    {
+     "Text": "Scholar Slots:"
+    },
+    {
+     "Text": "Scholar"
+    },
+    {
+     "Text": "Scout ahead"
+    },
+    {
+     "Text": "Shellbrook"
+    },
+    {
+     "Text": "Slow going."
+    },
+    {
+     "Text": "Spirit of the Hunt"
+    },
+    {
+     "Text": "Star Victory"
+    },
+    {
+     "Text": "Stone Age"
+    },
+    {
+     "Text": "Strike"
+    },
+    {
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "Study"
+    },
+    {
+     "Text": "The first soldiers."
+    },
+    {
+     "Text": "The middle level."
+    },
+    {
+     "Text": "The ruins hold 150 Gold!"
+    },
+    {
+     "Text": "The unit digs in for defence."
+    },
+    {
+     "Text": "The unit explores by itself."
+    },
+    {
+     "Text": "The world meets."
+    },
+    {
+     "Text": "Thinks hard."
+    },
+    {
+     "Text": "Thread from moths."
+    },
+    {
+     "Text": "To the stars!"
+    },
+    {
+     "Text": "Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers."
+    },
+    {
+     "Text": "Towns"
+    },
+    {
+     "Text": "Trading City-States"
+    },
+    {
+     "Text": "Training I"
+    },
+    {
+     "Text": "Turns production into science."
+    },
+    {
+     "Text": "Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling."
+    },
+    {
+     "Text": "Use it early."
+    },
+    {
+     "Text": "Vast Lands"
+    },
+    {
+     "Text": "Very fine."
+    },
+    {
+     "Text": "Water that flows to the sea."
+    },
+    {
+     "Text": "Woods"
+    },
+    {
+     "Text": "Written laws."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2",
+     "Text": "Queen of the Deep"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "Text": "The sea remembers you."
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_CAP",
+     "Text": "HERITAGE"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_HELP",
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "600 golden age points and +1 Happiness."
+    },
+    {
+     "Text": "A hoard"
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A map for eight players."
+    },
+    {
+     "Text": "A new land."
+    },
+    {
+     "Text": "A secret project."
+    },
+    {
+     "Text": "A shorter game."
+    },
+    {
+     "Text": "A silent stage"
+    },
+    {
+     "Text": "A stronger first soldier."
+    },
+    {
+     "Text": "Army Levy"
+    },
+    {
+     "Text": "Atom Project"
+    },
+    {
+     "Text": "Better in rough land."
+    },
+    {
+     "Text": "Bigger cities, more generals."
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Brisk"
+    },
+    {
+     "Text": "Build it first."
+    },
+    {
+     "Text": "Camps give more."
+    },
+    {
+     "Text": "Clay Working"
+    },
+    {
+     "Text": "Clay, shaped and fired."
+    },
+    {
+     "Text": "Cold Plains"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Republic"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Dig in"
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fine Silk"
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Heritage"
+    },
+    {
+     "Text": "Highway"
+    },
+    {
+     "Text": "Industry"
+    },
+    {
+     "Text": "It cannot dig in here."
+    },
+    {
+     "Text": "Laws for all."
+    },
+    {
+     "Text": "Maia"
+    },
+    {
+     "Text": "Makes a field."
+    },
+    {
+     "Text": "More science."
+    },
+    {
+     "Text": "Music slots: {1_NumSlots}"
+    },
+    {
+     "Text": "No research"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Nobody researches technologies."
+    },
+    {
+     "Text": "Normal"
+    },
+    {
+     "Text": "Not here."
+    },
+    {
+     "Text": "Nothing left to explore."
+    },
+    {
+     "Text": "Nukes for all."
+    },
+    {
+     "Text": "Oakenville"
+    },
+    {
+     "Text": "Our treasury is shrinking."
+    },
+    {
+     "Text": "Plough a field"
+    },
+    {
+     "Text": "Ploughed land."
+    },
+    {
+     "Text": "Points"
+    },
+    {
+     "Text": "Pots and kilns."
+    },
+    {
+     "Text": "Reading Room"
+    },
+    {
+     "Text": "Refit"
+    },
+    {
+     "Text": "Refits the unit."
+    },
+    {
+     "Text": "Riders",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Rivers"
+    },
+    {
+     "Text": "Rooms of books."
+    },
+    {
+     "Text": "Rule of Law"
+    },
+    {
+     "Text": "Saves at once."
+    },
+    {
+     "Text": "Scholar Slots:"
+    },
+    {
+     "Text": "Scholar"
+    },
+    {
+     "Text": "Scout ahead"
+    },
+    {
+     "Text": "Shellbrook"
+    },
+    {
+     "Text": "Slow going."
+    },
+    {
+     "Text": "Spirit of the Hunt"
+    },
+    {
+     "Text": "Star Victory"
+    },
+    {
+     "Text": "Stone Age"
+    },
+    {
+     "Text": "Strike"
+    },
+    {
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "Study"
+    },
+    {
+     "Text": "The first soldiers."
+    },
+    {
+     "Text": "The middle level."
+    },
+    {
+     "Text": "The ruins hold 150 Gold!"
+    },
+    {
+     "Text": "The unit digs in for defence."
+    },
+    {
+     "Text": "The unit explores by itself."
+    },
+    {
+     "Text": "The world meets."
+    },
+    {
+     "Text": "Thinks hard."
+    },
+    {
+     "Text": "Thread from moths."
+    },
+    {
+     "Text": "To the stars!"
+    },
+    {
+     "Text": "Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers."
+    },
+    {
+     "Text": "Towns"
+    },
+    {
+     "Text": "Trading City-States"
+    },
+    {
+     "Text": "Training I"
+    },
+    {
+     "Text": "Turns production into science."
+    },
+    {
+     "Text": "Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling."
+    },
+    {
+     "Text": "Use it early."
+    },
+    {
+     "Text": "Vast Lands"
+    },
+    {
+     "Text": "Very fine."
+    },
+    {
+     "Text": "Water that flows to the sea."
+    },
+    {
+     "Text": "Woods"
+    },
+    {
+     "Text": "Written laws."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2",
+     "Text": "Queen of the Deep"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "Text": "The sea remembers you."
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_CAP",
+     "Text": "HERITAGE"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_HELP",
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "600 golden age points and +1 Happiness."
+    },
+    {
+     "Text": "A hoard"
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A map for eight players."
+    },
+    {
+     "Text": "A new land."
+    },
+    {
+     "Text": "A secret project."
+    },
+    {
+     "Text": "A shorter game."
+    },
+    {
+     "Text": "A silent stage"
+    },
+    {
+     "Text": "A stronger first soldier."
+    },
+    {
+     "Text": "Army Levy"
+    },
+    {
+     "Text": "Atom Project"
+    },
+    {
+     "Text": "Better in rough land."
+    },
+    {
+     "Text": "Bigger cities, more generals."
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Brisk"
+    },
+    {
+     "Text": "Build it first."
+    },
+    {
+     "Text": "Camps give more."
+    },
+    {
+     "Text": "Clay Working"
+    },
+    {
+     "Text": "Clay, shaped and fired."
+    },
+    {
+     "Text": "Cold Plains"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Republic"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Dig in"
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fine Silk"
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Heritage"
+    },
+    {
+     "Text": "Highway"
+    },
+    {
+     "Text": "Industry"
+    },
+    {
+     "Text": "It cannot dig in here."
+    },
+    {
+     "Text": "Laws for all."
+    },
+    {
+     "Text": "Maia"
+    },
+    {
+     "Text": "Makes a field."
+    },
+    {
+     "Text": "More science."
+    },
+    {
+     "Text": "Music slots: {1_NumSlots}"
+    },
+    {
+     "Text": "No research"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Nobody researches technologies."
+    },
+    {
+     "Text": "Normal"
+    },
+    {
+     "Text": "Not here."
+    },
+    {
+     "Text": "Nothing left to explore."
+    },
+    {
+     "Text": "Nukes for all."
+    },
+    {
+     "Text": "Oakenville"
+    },
+    {
+     "Text": "Our treasury is shrinking."
+    },
+    {
+     "Text": "Plough a field"
+    },
+    {
+     "Text": "Ploughed land."
+    },
+    {
+     "Text": "Points"
+    },
+    {
+     "Text": "Pots and kilns."
+    },
+    {
+     "Text": "Reading Room"
+    },
+    {
+     "Text": "Refit"
+    },
+    {
+     "Text": "Refits the unit."
+    },
+    {
+     "Text": "Riders",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Rivers"
+    },
+    {
+     "Text": "Rooms of books."
+    },
+    {
+     "Text": "Rule of Law"
+    },
+    {
+     "Text": "Saves at once."
+    },
+    {
+     "Text": "Scholar Slots:"
+    },
+    {
+     "Text": "Scholar"
+    },
+    {
+     "Text": "Scout ahead"
+    },
+    {
+     "Text": "Shellbrook"
+    },
+    {
+     "Text": "Slow going."
+    },
+    {
+     "Text": "Spirit of the Hunt"
+    },
+    {
+     "Text": "Star Victory"
+    },
+    {
+     "Text": "Stone Age"
+    },
+    {
+     "Text": "Strike"
+    },
+    {
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "Study"
+    },
+    {
+     "Text": "The first soldiers."
+    },
+    {
+     "Text": "The middle level."
+    },
+    {
+     "Text": "The ruins hold 150 Gold!"
+    },
+    {
+     "Text": "The unit digs in for defence."
+    },
+    {
+     "Text": "The unit explores by itself."
+    },
+    {
+     "Text": "The world meets."
+    },
+    {
+     "Text": "Thinks hard."
+    },
+    {
+     "Text": "Thread from moths."
+    },
+    {
+     "Text": "To the stars!"
+    },
+    {
+     "Text": "Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers."
+    },
+    {
+     "Text": "Towns"
+    },
+    {
+     "Text": "Trading City-States"
+    },
+    {
+     "Text": "Training I"
+    },
+    {
+     "Text": "Turns production into science."
+    },
+    {
+     "Text": "Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling."
+    },
+    {
+     "Text": "Use it early."
+    },
+    {
+     "Text": "Vast Lands"
+    },
+    {
+     "Text": "Very fine."
+    },
+    {
+     "Text": "Water that flows to the sea."
+    },
+    {
+     "Text": "Woods"
+    },
+    {
+     "Text": "Written laws."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2",
+     "Text": "Queen of the Deep"
+    },
+    {
+     "Tag": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE",
+     "Text": "The sea remembers you."
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_CAP",
+     "Text": "HERITAGE"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_HELP",
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "600 golden age points and +1 Happiness."
+    },
+    {
+     "Text": "A hoard"
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A map for eight players."
+    },
+    {
+     "Text": "A new land."
+    },
+    {
+     "Text": "A secret project."
+    },
+    {
+     "Text": "A shorter game."
+    },
+    {
+     "Text": "A silent stage"
+    },
+    {
+     "Text": "A stronger first soldier."
+    },
+    {
+     "Text": "Army Levy"
+    },
+    {
+     "Text": "Atom Project"
+    },
+    {
+     "Text": "Better in rough land."
+    },
+    {
+     "Text": "Bigger cities, more generals."
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Brisk"
+    },
+    {
+     "Text": "Build it first."
+    },
+    {
+     "Text": "Camps give more."
+    },
+    {
+     "Text": "Clay Working"
+    },
+    {
+     "Text": "Clay, shaped and fired."
+    },
+    {
+     "Text": "Cold Plains"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Republic"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Dig in"
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fine Silk"
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Heritage"
+    },
+    {
+     "Text": "Highway"
+    },
+    {
+     "Text": "Industry"
+    },
+    {
+     "Text": "It cannot dig in here."
+    },
+    {
+     "Text": "Laws for all."
+    },
+    {
+     "Text": "Maia"
+    },
+    {
+     "Text": "Makes a field."
+    },
+    {
+     "Text": "More science."
+    },
+    {
+     "Text": "Music slots: {1_NumSlots}"
+    },
+    {
+     "Text": "No research"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Nobody researches technologies."
+    },
+    {
+     "Text": "Normal"
+    },
+    {
+     "Text": "Not here."
+    },
+    {
+     "Text": "Nothing left to explore."
+    },
+    {
+     "Text": "Nukes for all."
+    },
+    {
+     "Text": "Oakenville"
+    },
+    {
+     "Text": "Our treasury is shrinking."
+    },
+    {
+     "Text": "Plough a field"
+    },
+    {
+     "Text": "Ploughed land."
+    },
+    {
+     "Text": "Points"
+    },
+    {
+     "Text": "Pots and kilns."
+    },
+    {
+     "Text": "Reading Room"
+    },
+    {
+     "Text": "Refit"
+    },
+    {
+     "Text": "Refits the unit."
+    },
+    {
+     "Text": "Riders",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Rivers"
+    },
+    {
+     "Text": "Rooms of books."
+    },
+    {
+     "Text": "Rule of Law"
+    },
+    {
+     "Text": "Saves at once."
+    },
+    {
+     "Text": "Scholar Slots:"
+    },
+    {
+     "Text": "Scholar"
+    },
+    {
+     "Text": "Scout ahead"
+    },
+    {
+     "Text": "Shellbrook"
+    },
+    {
+     "Text": "Slow going."
+    },
+    {
+     "Text": "Spirit of the Hunt"
+    },
+    {
+     "Text": "Star Victory"
+    },
+    {
+     "Text": "Stone Age"
+    },
+    {
+     "Text": "Strike"
+    },
+    {
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "Study"
+    },
+    {
+     "Text": "The first soldiers."
+    },
+    {
+     "Text": "The middle level."
+    },
+    {
+     "Text": "The ruins hold 150 Gold!"
+    },
+    {
+     "Text": "The unit digs in for defence."
+    },
+    {
+     "Text": "The unit explores by itself."
+    },
+    {
+     "Text": "The world meets."
+    },
+    {
+     "Text": "Thinks hard."
+    },
+    {
+     "Text": "Thread from moths."
+    },
+    {
+     "Text": "To the stars!"
+    },
+    {
+     "Text": "Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers."
+    },
+    {
+     "Text": "Towns"
+    },
+    {
+     "Text": "Trading City-States"
+    },
+    {
+     "Text": "Training I"
+    },
+    {
+     "Text": "Turns production into science."
+    },
+    {
+     "Text": "Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling."
+    },
+    {
+     "Text": "Use it early."
+    },
+    {
+     "Text": "Vast Lands"
+    },
+    {
+     "Text": "Very fine."
+    },
+    {
+     "Text": "Water that flows to the sea."
+    },
+    {
+     "Text": "Woods"
+    },
+    {
+     "Text": "Written laws."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "600 golden age points and +1 Happiness."
+    },
+    {
+     "Text": "A hoard"
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A map for eight players."
+    },
+    {
+     "Text": "A new land."
+    },
+    {
+     "Text": "A secret project."
+    },
+    {
+     "Text": "A shorter game."
+    },
+    {
+     "Text": "A silent stage"
+    },
+    {
+     "Text": "A stronger first soldier."
+    },
+    {
+     "Text": "Army Levy"
+    },
+    {
+     "Text": "Atom Project"
+    },
+    {
+     "Text": "Better in rough land."
+    },
+    {
+     "Text": "Bigger cities, more generals."
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Brisk"
+    },
+    {
+     "Text": "Build it first."
+    },
+    {
+     "Text": "Camps give more."
+    },
+    {
+     "Text": "Clay Working"
+    },
+    {
+     "Text": "Clay, shaped and fired."
+    },
+    {
+     "Text": "Cold Plains"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Republic"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Dig in"
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fine Silk"
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Heritage"
+    },
+    {
+     "Text": "Highway"
+    },
+    {
+     "Text": "Industry"
+    },
+    {
+     "Text": "It cannot dig in here."
+    },
+    {
+     "Text": "Laws for all."
+    },
+    {
+     "Text": "Maia"
+    },
+    {
+     "Text": "Makes a field."
+    },
+    {
+     "Text": "More science."
+    },
+    {
+     "Text": "Music slots: {1_NumSlots}"
+    },
+    {
+     "Text": "No research"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Nobody researches technologies."
+    },
+    {
+     "Text": "Normal"
+    },
+    {
+     "Text": "Not here."
+    },
+    {
+     "Text": "Nothing left to explore."
+    },
+    {
+     "Text": "Nukes for all."
+    },
+    {
+     "Text": "Oakenville"
+    },
+    {
+     "Text": "Our treasury is shrinking."
+    },
+    {
+     "Text": "Plough a field"
+    },
+    {
+     "Text": "Ploughed land."
+    },
+    {
+     "Text": "Points"
+    },
+    {
+     "Text": "Pots and kilns."
+    },
+    {
+     "Text": "Reading Room"
+    },
+    {
+     "Text": "Refit"
+    },
+    {
+     "Text": "Refits the unit."
+    },
+    {
+     "Text": "Riders",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Rivers"
+    },
+    {
+     "Text": "Rooms of books."
+    },
+    {
+     "Text": "Rule of Law"
+    },
+    {
+     "Text": "Saves at once."
+    },
+    {
+     "Text": "Scholar Slots:"
+    },
+    {
+     "Text": "Scholar"
+    },
+    {
+     "Text": "Scout ahead"
+    },
+    {
+     "Text": "Shellbrook"
+    },
+    {
+     "Text": "Slow going."
+    },
+    {
+     "Text": "Spirit of the Hunt"
+    },
+    {
+     "Text": "Star Victory"
+    },
+    {
+     "Text": "Stone Age"
+    },
+    {
+     "Text": "Strike"
+    },
+    {
+     "Text": "Strong capitals."
+    },
+    {
+     "Text": "Study"
+    },
+    {
+     "Text": "The first soldiers."
+    },
+    {
+     "Text": "The middle level."
+    },
+    {
+     "Text": "The ruins hold 150 Gold!"
+    },
+    {
+     "Text": "The unit digs in for defence."
+    },
+    {
+     "Text": "The unit explores by itself."
+    },
+    {
+     "Text": "The world meets."
+    },
+    {
+     "Text": "Thinks hard."
+    },
+    {
+     "Text": "Thread from moths."
+    },
+    {
+     "Text": "To the stars!"
+    },
+    {
+     "Text": "Towns are where it starts.[NEWLINE][NEWLINE]Found them near rivers."
+    },
+    {
+     "Text": "Towns"
+    },
+    {
+     "Text": "Trading City-States"
+    },
+    {
+     "Text": "Training I"
+    },
+    {
+     "Text": "Turns production into science."
+    },
+    {
+     "Text": "Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling."
+    },
+    {
+     "Text": "Use it early."
+    },
+    {
+     "Text": "Vast Lands"
+    },
+    {
+     "Text": "Very fine."
+    },
+    {
+     "Text": "Water that flows to the sea."
+    },
+    {
+     "Text": "Woods"
+    },
+    {
+     "Text": "Written laws."
+    },
+    {
+     "Text": "{@1_Ordinal} Moot of {@2_CityName}"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Tag": "TXT_KEY_CITYSTATE_GENEVA"
+     },
+     "columns": {
+      "Text": [
+       "(game text)",
+       "Genf"
+      ]
+     }
+    },
+    {
+     "key": {
+      "Tag": "TXT_KEY_DQ_LEADER_NAME_2"
+     },
+     "columns": {
+      "Text": [
+       "(game text)",
+       "Queen of the Deep"
+      ]
+     }
+    },
+    {
+     "key": {
+      "Tag": "TXT_KEY_DQ_LEADER_NAME_2_QUOTE"
+     },
+     "columns": {
+      "Text": [
+       "(game text)",
+       "The sea remembers you."
+      ]
+     }
+    },
+    {
+     "key": {
+      "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_CAP"
+     },
+     "columns": {
+      "Text": [
+       "(game text)",
+       "HERITAGE"
+      ]
+     }
+    },
+    {
+     "key": {
+      "Tag": "TXT_KEY_POLICY_BRANCH_TRADITION_HELP"
+     },
+     "columns": {
+      "Text": [
+       "(game text)",
+       "Strong capitals."
+      ]
+     }
+    }
+   ]
+  },
+  "Leader_Traits": {
+   "added": [
+    {
+     "LeaderType": "LEADER_WASHINGTON",
+     "TraitType": "TRAIT_CITY_STATE_FRIENDSHIP"
+    }
+   ],
+   "removed": [
+    {
+     "LeaderType": "LEADER_WASHINGTON",
+     "TraitType": "TRAIT_RIVER_EXPANSION"
+    }
+   ]
+  },
+  "Leaders": {
+   "changed": [
+    {
+     "key": {
+      "Type": "LEADER_WASHINGTON"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_LEADER_WASHINGTON",
+       "«George»"
+      ]
+     }
+    }
+   ]
+  },
+  "LeagueNames": {
+   "changed": [
+    {
+     "key": {
+      "Type": "LEAGUE_NAME_COUNCIL"
+     },
+     "columns": {
+      "NameKey": [
+       "TXT_KEY_LEAGUE_WORLD_CONGRESS_3",
+       "«{@1_Ordinal} Moot of {@2_CityName}»"
+      ]
+     }
+    }
+   ]
+  },
+  "LeagueProjectRewards": {
+   "changed": [
+    {
+     "key": {
+      "Type": "LEAGUE_PROJECT_REWARD_WORLD_FAIR_1"
+     },
+     "columns": {
+      "Help": [
+       "TXT_KEY_LEAGUE_PROJECT_REWARD_WORLD_FAIR_1_HELP",
+       "«600 golden age points and +1 Happiness.»"
+      ],
+      "Happiness": [
+       0,
+       1
+      ],
+      "GoldenAgePoints": [
+       500,
+       600
+      ]
+     }
+    }
+   ]
+  },
+  "LeagueProjects": {
+   "changed": [
+    {
+     "key": {
+      "Type": "LEAGUE_PROJECT_WORLD_FAIR"
+     },
+     "columns": {
+      "ProjectSplashImage": [
+       "International_WorldsFair_939x614.dds",
+       "FC_AB12CD34_LeagueProjectTweak_Worlds_Fair_Changes.dds"
+      ],
+      "CostPerPlayer": [
+       350,
+       400
+      ],
+      "RewardTier3": [
+       "LEAGUE_PROJECT_REWARD_WORLD_FAIR_3",
+       "LEAGUE_PROJECT_REWARD_WORLD_GAMES_3"
+      ]
+     }
+    }
+   ]
+  },
+  "LeagueSpecialSessions": {
+   "changed": [
+    {
+     "key": {
+      "Type": "LEAGUE_SPECIAL_SESSION_START_WORLD_CONGRESS"
+     },
+     "columns": {
+      "Help": [
+       "TXT_KEY_LEAGUE_SPECIAL_SESSION_START_WORLD_CONGRESS_HELP",
+       "«The world meets.»"
+      ],
+      "SessionSplashImage": [
+       "WorldCongress.dds",
+       "WonderConceptUN.dds"
+      ],
+      "TurnsBetweenSessions": [
+       30,
+       20
+      ],
+      "CivDelegates": [
+       1,
+       2
+      ],
+      "HostDelegates": [
+       1,
+       2
+      ]
+     }
+    }
+   ]
+  },
+  "MinorCivTraits": {
+   "changed": [
+    {
+     "key": {
+      "Type": "MINOR_TRAIT_MERCANTILE"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_MINOR_TRAIT_MERCANTILE",
+       "«Trading City-States»"
+      ],
+      "TraitIcon": [
+       "CityStateMercantile.dds",
+       "FC_AB12CD34_CityStateKindIconTweak_Mercantile_Kind_Changes.dds"
+      ],
+      "TraitTitleIcon": [
+       "CityStatePopupTop500.dds",
+       "CityStatePopupTop300.dds"
+      ],
+      "BackgroundImage": [
+       "citystatebackgroundmercantile.dds",
+       "FC_AB12CD34_CityStateKindBackgroundTweak_Mercantile_Kind_Changes.dds"
+      ]
+     }
+    }
+   ]
+  },
+  "MinorCivTraits_Status": {
+   "changed": [
+    {
+     "key": {
+      "Type": "MINOR_FRIENDSHIP_STATUS_AFRAID"
+     },
+     "columns": {
+      "StatusIcon": [
+       "CityStateMeterOrange32.dds",
+       "CityStateMeterRed32.dds"
+      ],
+      "NegativeStatusMeter": [
+       "CityStateMeterBaseOrange.dds",
+       "FC_AB12CD34_InfluenceBarTweak_Afraid_Level_Changes.dds"
+      ],
+      "StatusMeterIconAtlasIndex": [
+       3,
+       2
+      ]
+     }
+    }
+   ]
+  },
+  "MinorCivilization_Flavors": {
+   "added": [
+    {
+     "MinorCivType": "MINOR_CIV_GENEVA",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    }
+   ],
+   "removed": [
+    {
+     "MinorCivType": "MINOR_CIV_GENEVA",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 0
+    }
+   ]
+  },
+  "MinorCivilizations": {
+   "changed": [
+    {
+     "key": {
+      "Type": "MINOR_CIV_GENEVA"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_CITYSTATE_GENEVA",
+       "«Genf»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_CIV5_GENEVA_TEXT",
+       "«A lake city.»"
+      ],
+      "Adjective": [
+       "TXT_KEY_CITYSTATE_GENEVA_ADJ",
+       "«Genfer»"
+      ],
+      "MinorCivTrait": [
+       "MINOR_TRAIT_RELIGIOUS",
+       "MINOR_TRAIT_MILITARISTIC"
+      ]
+     }
+    }
+   ]
+  },
+  "Missions": {
+   "changed": [
+    {
+     "key": {
+      "Type": "MISSION_FORTIFY"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_MISSION_FORTIFY",
+       "«Dig in»"
+      ],
+      "Help": [
+       "TXT_KEY_MISSION_FORTIFY_HELP",
+       "«The unit digs in for defence.»"
+      ],
+      "DisabledHelp": [
+       null,
+       "«It cannot dig in here.»"
+      ],
+      "HotKey": [
+       "KB_F",
+       "KB_J"
+      ],
+      "OrderPriority": [
+       99,
+       150
+      ],
+      "CtrlDown": [
+       0,
+       1
+      ],
+      "Sound": [
+       1,
+       0
+      ],
+      "IconIndex": [
+       1,
+       5
+      ]
+     }
+    }
+   ]
+  },
+  "Months": {
+   "changed": [
+    {
+     "key": {
+      "Type": "MONTH_MAY"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_MONTH5",
+       "«Maia»"
+      ]
+     }
+    }
+   ]
+  },
+  "MovementRates": {
+   "changed": [
+    {
+     "key": {
+      "Type": "BIPED"
+     },
+     "columns": {
+      "TotalTime": [
+       1.2,
+       0.9
+      ]
+     }
+    }
+   ]
+  },
+  "MultiUnitFormation_SlotEntries": {
+   "added": [
+    {
+     "MultiUnitFormationType": "MUFORMATION_EARLY_RUSH",
+     "PrimaryUnitType": "UNITAI_FAST_ATTACK",
+     "SecondaryUnitType": "UNITAI_ATTACK",
+     "MultiUnitPositionType": "MUPOSITION_FRONT_LINE",
+     "RequiredSlot": 1
+    }
+   ],
+   "removed": [
+    {
+     "MultiUnitFormationType": "MUFORMATION_EARLY_RUSH",
+     "PrimaryUnitType": "UNITAI_ATTACK",
+     "SecondaryUnitType": "UNITAI_DEFENSE",
+     "MultiUnitPositionType": "MUPOSITION_FRONT_LINE",
+     "RequiredSlot": 1
+    },
+    {
+     "MultiUnitFormationType": "MUFORMATION_EARLY_RUSH",
+     "PrimaryUnitType": "UNITAI_ATTACK",
+     "SecondaryUnitType": "UNITAI_DEFENSE",
+     "MultiUnitPositionType": "MUPOSITION_FRONT_LINE",
+     "RequiredSlot": 1
+    }
+   ]
+  },
+  "MultiUnitFormations": {
+   "changed": [
+    {
+     "key": {
+      "Type": "MUFORMATION_EARLY_RUSH"
+     },
+     "columns": {
+      "RequiresNavalUnitConsistency": [
+       0,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  "Natural_Wonder_Placement": {
+   "added": [
+    {
+     "NaturalWonderType": "FEATURE_FUJI",
+     "EligibilityMethodNumber": -1,
+     "OccurrenceFrequency": 5,
+     "RequireBiggestLandmass": 0,
+     "AvoidBiggestLandmass": 1,
+     "RequireFreshWater": 0,
+     "AvoidFreshWater": 1,
+     "LandBased": 1,
+     "RequireLandAdjacentToOcean": 0,
+     "AvoidLandAdjacentToOcean": 1,
+     "RequireLandOnePlotInland": 0,
+     "AvoidLandOnePlotInland": 0,
+     "RequireLandTwoOrMorePlotsInland": 0,
+     "AvoidLandTwoOrMorePlotsInland": 0,
+     "CoreTileCanBeAnyPlotType": 1,
+     "CoreTileCanBeFlatland": 0,
+     "CoreTileCanBeHills": 0,
+     "CoreTileCanBeMountain": 0,
+     "CoreTileCanBeOcean": 0,
+     "CoreTileCanBeAnyTerrainType": 0,
+     "CoreTileCanBeGrass": 1,
+     "CoreTileCanBePlains": 1,
+     "CoreTileCanBeDesert": 1,
+     "CoreTileCanBeTundra": 0,
+     "CoreTileCanBeSnow": 0,
+     "CoreTileCanBeShallowWater": 0,
+     "CoreTileCanBeDeepWater": 0,
+     "CoreTileCanBeAnyFeatureType": 1,
+     "CoreTileCanBeNoFeature": 0,
+     "CoreTileCanBeForest": 0,
+     "CoreTileCanBeJungle": 0,
+     "CoreTileCanBeOasis": 0,
+     "CoreTileCanBeFloodPlains": 0,
+     "CoreTileCanBeMarsh": 0,
+     "CoreTileCanBeIce": 0,
+     "CoreTileCanBeAtoll": 0,
+     "AdjacentTilesCareAboutPlotTypes": 1,
+     "AdjacentTilesAvoidAnyland": 0,
+     "AdjacentTilesRequireFlatland": 0,
+     "RequiredNumberOfAdjacentFlatland": 0,
+     "AdjacentTilesRequireHills": 0,
+     "RequiredNumberOfAdjacentHills": 0,
+     "AdjacentTilesRequireMountain": 0,
+     "RequiredNumberOfAdjacentMountain": 0,
+     "AdjacentTilesRequireHillsPlusMountains": 0,
+     "RequiredNumberOfAdjacentHillsPlusMountains": 0,
+     "AdjacentTilesRequireOcean": 0,
+     "RequiredNumberOfAdjacentOcean": 0,
+     "AdjacentTilesAvoidFlatland": 0,
+     "MaximumAllowedAdjacentFlatland": 99,
+     "AdjacentTilesAvoidHills": 1,
+     "MaximumAllowedAdjacentHills": 2,
+     "AdjacentTilesAvoidMountain": 1,
+     "MaximumAllowedAdjacentMountain": 0,
+     "AdjacentTilesAvoidHillsPlusMountains": 0,
+     "MaximumAllowedAdjacentHillsPlusMountains": 99,
+     "AdjacentTilesAvoidOcean": 0,
+     "MaximumAllowedAdjacentOcean": 99,
+     "AdjacentTilesCareAboutTerrainTypes": 1,
+     "AdjacentTilesRequireGrass": 0,
+     "RequiredNumberOfAdjacentGrass": 0,
+     "AdjacentTilesRequirePlains": 0,
+     "RequiredNumberOfAdjacentPlains": 0,
+     "AdjacentTilesRequireDesert": 0,
+     "RequiredNumberOfAdjacentDesert": 0,
+     "AdjacentTilesRequireTundra": 0,
+     "RequiredNumberOfAdjacentTundra": 0,
+     "AdjacentTilesRequireSnow": 0,
+     "RequiredNumberOfAdjacentSnow": 0,
+     "AdjacentTilesRequireShallowWater": 0,
+     "RequiredNumberOfAdjacentShallowWater": 0,
+     "AdjacentTilesRequireDeepWater": 0,
+     "RequiredNumberOfAdjacentDeepWater": 0,
+     "AdjacentTilesAvoidGrass": 0,
+     "MaximumAllowedAdjacentGrass": 99,
+     "AdjacentTilesAvoidPlains": 0,
+     "MaximumAllowedAdjacentPlains": 99,
+     "AdjacentTilesAvoidDesert": 1,
+     "MaximumAllowedAdjacentDesert": 0,
+     "AdjacentTilesAvoidTundra": 1,
+     "MaximumAllowedAdjacentTundra": 0,
+     "AdjacentTilesAvoidSnow": 1,
+     "MaximumAllowedAdjacentSnow": 0,
+     "AdjacentTilesAvoidShallowWater": 0,
+     "MaximumAllowedAdjacentShallowWater": 99,
+     "AdjacentTilesAvoidDeepWater": 0,
+     "MaximumAllowedAdjacentDeepWater": 99,
+     "AdjacentTilesCareAboutFeatureTypes": 1,
+     "AdjacentTilesRequireNoFeature": 0,
+     "RequiredNumberOfAdjacentNoFeature": 0,
+     "AdjacentTilesRequireForest": 0,
+     "RequiredNumberOfAdjacentForest": 0,
+     "AdjacentTilesRequireJungle": 0,
+     "RequiredNumberOfAdjacentJungle": 0,
+     "AdjacentTilesRequireOasis": 0,
+     "RequiredNumberOfAdjacentOasis": 0,
+     "AdjacentTilesRequireFloodPlains": 0,
+     "RequiredNumberOfAdjacentFloodPlains": 0,
+     "AdjacentTilesRequireMarsh": 0,
+     "RequiredNumberOfAdjacentMarsh": 0,
+     "AdjacentTilesRequireIce": 0,
+     "RequiredNumberOfAdjacentIce": 0,
+     "AdjacentTilesRequireAtoll": 0,
+     "RequiredNumberOfAdjacentAtoll": 0,
+     "AdjacentTilesAvoidNoFeature": 0,
+     "MaximumAllowedAdjacentNoFeature": 99,
+     "AdjacentTilesAvoidForest": 0,
+     "MaximumAllowedAdjacentForest": 99,
+     "AdjacentTilesAvoidJungle": 0,
+     "MaximumAllowedAdjacentJungle": 99,
+     "AdjacentTilesAvoidOasis": 0,
+     "MaximumAllowedAdjacentOasis": 99,
+     "AdjacentTilesAvoidFloodPlains": 0,
+     "MaximumAllowedAdjacentFloodPlains": 99,
+     "AdjacentTilesAvoidMarsh": 1,
+     "MaximumAllowedAdjacentMarsh": 0,
+     "AdjacentTilesAvoidIce": 1,
+     "MaximumAllowedAdjacentIce": 0,
+     "AdjacentTilesAvoidAtoll": 0,
+     "MaximumAllowedAdjacentAtoll": 99,
+     "TileChangesMethodNumber": -1,
+     "ChangeCoreTileToMountain": 1,
+     "ChangeCoreTileToFlatland": 0,
+     "ChangeCoreTileTerrainToGrass": 1,
+     "ChangeCoreTileTerrainToPlains": 0,
+     "SetAdjacentTilesToShallowWater": 0
+    }
+   ],
+   "removed": [
+    {
+     "ID": 1,
+     "NaturalWonderType": "FEATURE_FUJI",
+     "EligibilityMethodNumber": -1,
+     "OccurrenceFrequency": 10,
+     "RequireBiggestLandmass": 0,
+     "AvoidBiggestLandmass": 1,
+     "RequireFreshWater": 0,
+     "AvoidFreshWater": 1,
+     "LandBased": 1,
+     "RequireLandAdjacentToOcean": 0,
+     "AvoidLandAdjacentToOcean": 1,
+     "RequireLandOnePlotInland": 0,
+     "AvoidLandOnePlotInland": 0,
+     "RequireLandTwoOrMorePlotsInland": 0,
+     "AvoidLandTwoOrMorePlotsInland": 0,
+     "CoreTileCanBeAnyPlotType": 1,
+     "CoreTileCanBeFlatland": 0,
+     "CoreTileCanBeHills": 0,
+     "CoreTileCanBeMountain": 0,
+     "CoreTileCanBeOcean": 0,
+     "CoreTileCanBeAnyTerrainType": 0,
+     "CoreTileCanBeGrass": 1,
+     "CoreTileCanBePlains": 1,
+     "CoreTileCanBeDesert": 0,
+     "CoreTileCanBeTundra": 0,
+     "CoreTileCanBeSnow": 0,
+     "CoreTileCanBeShallowWater": 0,
+     "CoreTileCanBeDeepWater": 0,
+     "CoreTileCanBeAnyFeatureType": 1,
+     "CoreTileCanBeNoFeature": 0,
+     "CoreTileCanBeForest": 0,
+     "CoreTileCanBeJungle": 0,
+     "CoreTileCanBeOasis": 0,
+     "CoreTileCanBeFloodPlains": 0,
+     "CoreTileCanBeMarsh": 0,
+     "CoreTileCanBeIce": 0,
+     "CoreTileCanBeAtoll": 0,
+     "AdjacentTilesCareAboutPlotTypes": 1,
+     "AdjacentTilesAvoidAnyland": 0,
+     "AdjacentTilesRequireFlatland": 0,
+     "RequiredNumberOfAdjacentFlatland": 0,
+     "AdjacentTilesRequireHills": 0,
+     "RequiredNumberOfAdjacentHills": 0,
+     "AdjacentTilesRequireMountain": 0,
+     "RequiredNumberOfAdjacentMountain": 0,
+     "AdjacentTilesRequireHillsPlusMountains": 0,
+     "RequiredNumberOfAdjacentHillsPlusMountains": 0,
+     "AdjacentTilesRequireOcean": 0,
+     "RequiredNumberOfAdjacentOcean": 0,
+     "AdjacentTilesAvoidFlatland": 0,
+     "MaximumAllowedAdjacentFlatland": 99,
+     "AdjacentTilesAvoidHills": 1,
+     "MaximumAllowedAdjacentHills": 2,
+     "AdjacentTilesAvoidMountain": 1,
+     "MaximumAllowedAdjacentMountain": 0,
+     "AdjacentTilesAvoidHillsPlusMountains": 0,
+     "MaximumAllowedAdjacentHillsPlusMountains": 99,
+     "AdjacentTilesAvoidOcean": 0,
+     "MaximumAllowedAdjacentOcean": 99,
+     "AdjacentTilesCareAboutTerrainTypes": 1,
+     "AdjacentTilesRequireGrass": 0,
+     "RequiredNumberOfAdjacentGrass": 0,
+     "AdjacentTilesRequirePlains": 0,
+     "RequiredNumberOfAdjacentPlains": 0,
+     "AdjacentTilesRequireDesert": 0,
+     "RequiredNumberOfAdjacentDesert": 0,
+     "AdjacentTilesRequireTundra": 0,
+     "RequiredNumberOfAdjacentTundra": 0,
+     "AdjacentTilesRequireSnow": 0,
+     "RequiredNumberOfAdjacentSnow": 0,
+     "AdjacentTilesRequireShallowWater": 0,
+     "RequiredNumberOfAdjacentShallowWater": 0,
+     "AdjacentTilesRequireDeepWater": 0,
+     "RequiredNumberOfAdjacentDeepWater": 0,
+     "AdjacentTilesAvoidGrass": 0,
+     "MaximumAllowedAdjacentGrass": 99,
+     "AdjacentTilesAvoidPlains": 0,
+     "MaximumAllowedAdjacentPlains": 99,
+     "AdjacentTilesAvoidDesert": 1,
+     "MaximumAllowedAdjacentDesert": 0,
+     "AdjacentTilesAvoidTundra": 1,
+     "MaximumAllowedAdjacentTundra": 0,
+     "AdjacentTilesAvoidSnow": 1,
+     "MaximumAllowedAdjacentSnow": 0,
+     "AdjacentTilesAvoidShallowWater": 0,
+     "MaximumAllowedAdjacentShallowWater": 99,
+     "AdjacentTilesAvoidDeepWater": 0,
+     "MaximumAllowedAdjacentDeepWater": 99,
+     "AdjacentTilesCareAboutFeatureTypes": 1,
+     "AdjacentTilesRequireNoFeature": 0,
+     "RequiredNumberOfAdjacentNoFeature": 0,
+     "AdjacentTilesRequireForest": 0,
+     "RequiredNumberOfAdjacentForest": 0,
+     "AdjacentTilesRequireJungle": 0,
+     "RequiredNumberOfAdjacentJungle": 0,
+     "AdjacentTilesRequireOasis": 0,
+     "RequiredNumberOfAdjacentOasis": 0,
+     "AdjacentTilesRequireFloodPlains": 0,
+     "RequiredNumberOfAdjacentFloodPlains": 0,
+     "AdjacentTilesRequireMarsh": 0,
+     "RequiredNumberOfAdjacentMarsh": 0,
+     "AdjacentTilesRequireIce": 0,
+     "RequiredNumberOfAdjacentIce": 0,
+     "AdjacentTilesRequireAtoll": 0,
+     "RequiredNumberOfAdjacentAtoll": 0,
+     "AdjacentTilesAvoidNoFeature": 0,
+     "MaximumAllowedAdjacentNoFeature": 99,
+     "AdjacentTilesAvoidForest": 0,
+     "MaximumAllowedAdjacentForest": 99,
+     "AdjacentTilesAvoidJungle": 0,
+     "MaximumAllowedAdjacentJungle": 99,
+     "AdjacentTilesAvoidOasis": 0,
+     "MaximumAllowedAdjacentOasis": 99,
+     "AdjacentTilesAvoidFloodPlains": 0,
+     "MaximumAllowedAdjacentFloodPlains": 99,
+     "AdjacentTilesAvoidMarsh": 1,
+     "MaximumAllowedAdjacentMarsh": 0,
+     "AdjacentTilesAvoidIce": 1,
+     "MaximumAllowedAdjacentIce": 0,
+     "AdjacentTilesAvoidAtoll": 0,
+     "MaximumAllowedAdjacentAtoll": 99,
+     "TileChangesMethodNumber": -1,
+     "ChangeCoreTileToMountain": 1,
+     "ChangeCoreTileToFlatland": 0,
+     "ChangeCoreTileTerrainToGrass": 1,
+     "ChangeCoreTileTerrainToPlains": 0,
+     "SetAdjacentTilesToShallowWater": 0
+    }
+   ]
+  },
+  "Policies": {
+   "changed": [
+    {
+     "key": {
+      "Type": "POLICY_LEGALISM"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_POLICY_LEGALISM",
+       "«Rule of Law»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_POLICY_LEGALISM_TEXT",
+       "«Written laws.»"
+      ],
+      "Help": [
+       "TXT_KEY_POLICY_LEGALISM_HELP",
+       "«Laws for all.»"
+      ],
+      "GreatPeopleRateModifier": [
+       0,
+       10
+      ]
+     }
+    }
+   ]
+  },
+  "PolicyBranchTypes": {
+   "changed": [
+    {
+     "key": {
+      "Type": "POLICY_BRANCH_TRADITION"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_POLICY_BRANCH_TRADITION",
+       "«Heritage»"
+      ],
+      "Help": [
+       "TXT_KEY_POLICY_BRANCH_TRADITION_HELP",
+       "«Strong capitals.»"
+      ],
+      "AIDelayNoScience": [
+       0,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  "PolicyBranch_Disables": {
+   "added": [
+    {
+     "PolicyBranchType": "POLICY_BRANCH_PATRONAGE",
+     "PolicyBranchDisable": "POLICY_BRANCH_TRADITION"
+    },
+    {
+     "PolicyBranchType": "POLICY_BRANCH_TRADITION",
+     "PolicyBranchDisable": "POLICY_BRANCH_PATRONAGE"
+    }
+   ]
+  },
+  "Policy_Flavors": {
+   "added": [
+    {
+     "PolicyType": "POLICY_LEGALISM",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 20
+    }
+   ],
+   "removed": [
+    {
+     "PolicyType": "POLICY_LEGALISM",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 20
+    }
+   ]
+  },
+  "PostDefines": {
+   "changed": [
+    {
+     "key": {
+      "Name": "MINOR_CIV_HANDICAP"
+     },
+     "columns": {
+      "Key": [
+       "HANDICAP_PRINCE",
+       "HANDICAP_KING"
+      ]
+     }
+    }
+   ]
+  },
+  "Process_Flavors": {
+   "added": [
+    {
+     "ProcessType": "PROCESS_RESEARCH",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "ProcessType": "PROCESS_WORLD_GAMES",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    }
+   ],
+   "removed": [
+    {
+     "ProcessType": "PROCESS_RESEARCH",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 4
+    },
+    {
+     "ProcessType": "PROCESS_WORLD_GAMES",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 30
+    }
+   ]
+  },
+  "Process_ProductionYields": {
+   "added": [
+    {
+     "ProcessType": "PROCESS_RESEARCH",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 30
+    }
+   ],
+   "removed": [
+    {
+     "ProcessType": "PROCESS_RESEARCH",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 25
+    }
+   ]
+  },
+  "Processes": {
+   "changed": [
+    {
+     "key": {
+      "Type": "PROCESS_RESEARCH"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_PROCESS_RESEARCH",
+       "«Study»"
+      ],
+      "Help": [
+       "TXT_KEY_PROCESS_RESEARCH_HELP",
+       "«Turns production into science.»"
+      ],
+      "TechPrereq": [
+       "TECH_EDUCATION",
+       "TECH_PHILOSOPHY"
+      ]
+     }
+    }
+   ]
+  },
+  "Project_Flavors": {
+   "added": [
+    {
+     "ProjectType": "PROJECT_MANHATTAN_PROJECT",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 250
+    }
+   ],
+   "removed": [
+    {
+     "ProjectType": "PROJECT_MANHATTAN_PROJECT",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 250
+    }
+   ]
+  },
+  "Projects": {
+   "changed": [
+    {
+     "key": {
+      "Type": "PROJECT_MANHATTAN_PROJECT"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_PROJECT_MANHATTAN_PROJECT",
+       "«Atom Project»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_PROJECT_MANHATTAN_PROJECT_PEDIA",
+       "«A secret project.»"
+      ],
+      "Help": [
+       "TXT_KEY_PROJECT_MANHATTAN_PROJECT_HELP",
+       "«Nukes for all.»"
+      ],
+      "Cost": [
+       750,
+       1600
+      ]
+     }
+    }
+   ]
+  },
+  "ReplayDataSets": {
+   "changed": [
+    {
+     "key": {
+      "Type": "REPLAYDATASET_SCORE"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_REPLAY_VIEWER_GRAPHBY_SCORE",
+       "«Points»"
+      ]
+     }
+    }
+   ]
+  },
+  "Resolutions": {
+   "changed": [
+    {
+     "key": {
+      "Type": "RESOLUTION_STANDING_ARMY_TAX"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_RESOLUTION_STANDING_ARMY_TAX",
+       "«Army Levy»"
+      ],
+      "Help": [
+       "TXT_KEY_RESOLUTION_STANDING_ARMY_TAX_HELP",
+       "«Units cost 50% more Gold upkeep. Can be proposed once any member knows Rifling.»"
+      ],
+      "TechPrereqAnyMember": [
+       null,
+       "TECH_RIFLING"
+      ],
+      "QuorumPercent": [
+       0,
+       20
+      ],
+      "UnitMaintenanceGoldPercent": [
+       25,
+       50
+      ]
+     }
+    }
+   ]
+  },
+  "Resource_YieldChanges": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_SILK",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ],
+   "removed": [
+    {
+     "ResourceType": "RESOURCE_SILK",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Resources": {
+   "changed": [
+    {
+     "key": {
+      "Type": "RESOURCE_SILK"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_RESOURCE_SILK",
+       "«Fine Silk»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_CIV5_RESOURCE_SILK_TEXT",
+       "«Thread from moths.»"
+      ],
+      "Help": [
+       null,
+       "«Very fine.»"
+      ],
+      "Happiness": [
+       4,
+       5
+      ]
+     }
+    }
+   ]
+  },
+  "Route_ResourceQuantityRequirements": {
+   "added": [
+    {
+     "RouteType": "ROUTE_ROAD",
+     "ResourceType": "RESOURCE_IRON",
+     "Cost": 1
+    }
+   ]
+  },
+  "Route_TechMovementChanges": {
+   "added": [
+    {
+     "RouteType": "ROUTE_ROAD",
+     "TechType": "TECH_ENGINEERING",
+     "MovementChange": -5
+    }
+   ],
+   "removed": [
+    {
+     "RouteType": "ROUTE_ROAD",
+     "TechType": "TECH_MACHINERY",
+     "MovementChange": -10
+    }
+   ]
+  },
+  "Route_Yields": {
+   "added": [
+    {
+     "RouteType": "ROUTE_ROAD",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Routes": {
+   "changed": [
+    {
+     "key": {
+      "Type": "ROUTE_ROAD"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_ROUTE_ROAD",
+       "«Highway»"
+      ],
+      "AdvancedStartCost": [
+       12,
+       10
+      ],
+      "Movement": [
+       30,
+       20
+      ],
+      "FlatMovement": [
+       30,
+       15
+      ],
+      "GoldMaintenance": [
+       1,
+       2
+      ]
+     }
+    }
+   ]
+  },
+  "SpecialUnit_ProductionTraits": {
+   "added": [
+    {
+     "SpecialUnitType": "SPECIALUNIT_MISSILE",
+     "TraitType": "TRAIT_FIGHT_WELL_DAMAGED",
+     "Trait": 25
+    }
+   ]
+  },
+  "SpecialUnits": {
+   "changed": [
+    {
+     "key": {
+      "Type": "SPECIALUNIT_MISSILE"
+     },
+     "columns": {
+      "CityLoad": [
+       1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  "SpecialistYields": {
+   "added": [
+    {
+     "SpecialistType": "SPECIALIST_SCIENTIST",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ],
+   "removed": [
+    {
+     "SpecialistType": "SPECIALIST_SCIENTIST",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 3
+    }
+   ]
+  },
+  "Specialists": {
+   "changed": [
+    {
+     "key": {
+      "Type": "SPECIALIST_SCIENTIST"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_SPECIALIST_SCIENTIST",
+       "«Scholar»"
+      ],
+      "Help": [
+       null,
+       "«Thinks hard.»"
+      ],
+      "GreatPeopleRateChange": [
+       3,
+       4
+      ]
+     }
+    }
+   ]
+  },
+  "TacticalMoves": {
+   "changed": [
+    {
+     "key": {
+      "Type": "TACTICAL_PILLAGE"
+     },
+     "columns": {
+      "OperationsCanRecruit": [
+       0,
+       1
+      ],
+      "Priority": [
+       40,
+       5
+      ]
+     }
+    }
+   ]
+  },
+  "Technologies": {
+   "changed": [
+    {
+     "key": {
+      "Type": "TECH_POTTERY"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_TECH_POTTERY_TITLE",
+       "«Clay Working»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_TECH_POTTERY_DESC",
+       "«Clay, shaped and fired.»"
+      ],
+      "Help": [
+       "TXT_KEY_TECH_POTTERY_HELP",
+       "«Pots and kilns.»"
+      ],
+      "Cost": [
+       35,
+       40
+      ]
+     }
+    }
+   ]
+  },
+  "Technology_Flavors": {
+   "added": [
+    {
+     "TechType": "TECH_POTTERY",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 4
+    }
+   ],
+   "removed": [
+    {
+     "TechType": "TECH_POTTERY",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 4
+    }
+   ]
+  },
+  "Terrain_Yields": {
+   "added": [
+    {
+     "TerrainType": "TERRAIN_TUNDRA",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ],
+   "removed": [
+    {
+     "TerrainType": "TERRAIN_TUNDRA",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Terrains": {
+   "changed": [
+    {
+     "key": {
+      "Type": "TERRAIN_TUNDRA"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_TERRAIN_TUNDRA",
+       "«Cold Plains»"
+      ],
+      "Defense": [
+       0,
+       10
+      ]
+     }
+    }
+   ]
+  },
+  "Trait_FreePromotionUnitCombats": {
+   "added": [
+    {
+     "TraitType": "TRAIT_GREAT_EXPANSE",
+     "UnitCombatType": "UNITCOMBAT_NAVALMELEE",
+     "PromotionType": "PROMOTION_PRIZE_SHIPS"
+    }
+   ],
+   "removed": [
+    {
+     "TraitType": "TRAIT_GREAT_EXPANSE",
+     "UnitCombatType": "UNITCOMBAT_MELEE",
+     "PromotionType": "PROMOTION_HOMELAND_GUARDIAN_BOOGALOO"
+    }
+   ]
+  },
+  "Traits": {
+   "changed": [
+    {
+     "key": {
+      "Type": "TRAIT_GREAT_EXPANSE"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_TRAIT_GREAT_EXPANSE",
+       "«Bigger cities, more generals.»"
+      ],
+      "ShortDescription": [
+       "TXT_KEY_TRAIT_GREAT_EXPANSE_SHORT",
+       "«Vast Lands»"
+      ],
+      "GreatGeneralRateModifier": [
+       0,
+       60
+      ]
+     }
+    }
+   ]
+  },
+  "TurnTimers": {
+   "changed": [
+    {
+     "key": {
+      "Type": "TURNTIMER_FAST"
+     },
+     "columns": {
+      "BaseTime": [
+       25,
+       40
+      ],
+      "CityResource": [
+       9,
+       6
+      ],
+      "UnitResource": [
+       3,
+       2
+      ]
+     }
+    }
+   ]
+  },
+  "UnitCombatInfos": {
+   "changed": [
+    {
+     "key": {
+      "Type": "UNITCOMBAT_MOUNTED"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_UNITCOMBAT_MOUNTED",
+       "«Riders»"
+      ]
+     }
+    }
+   ]
+  },
+  "UnitPromotions": {
+   "changed": [
+    {
+     "key": {
+      "Type": "PROMOTION_DRILL_1"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_PROMOTION_DRILL_1",
+       "«Training I»"
+      ],
+      "Help": [
+       "TXT_KEY_PROMOTION_DRILL_1_HELP",
+       "«Better in rough land.»"
+      ],
+      "CombatPercent": [
+       0,
+       5
+      ]
+     }
+    },
+    {
+     "key": {
+      "Type": "PROMOTION_SENTRY"
+     },
+     "columns": {
+      "HotKey": [
+       null,
+       "KB_Z"
+      ],
+      "HotKeyPriority": [
+       0,
+       1
+      ],
+      "CtrlDown": [
+       0,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  "UnitPromotions_UnitCombats": {
+   "added": [
+    {
+     "PromotionType": "PROMOTION_DRILL_1",
+     "UnitCombatType": "UNITCOMBAT_RECON"
+    }
+   ],
+   "removed": [
+    {
+     "PromotionType": "PROMOTION_DRILL_1",
+     "UnitCombatType": "UNITCOMBAT_MOUNTED"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 21
+    }
+   ],
+   "removed": [
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 1
+    }
+   ]
+  },
+  "Unit_FreePromotions": {
+   "added": [
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "PromotionType": "PROMOTION_SHOCK_1"
+    }
+   ]
+  },
+  "Unit_YieldFromKills": {
+   "added": [
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Units": {
+   "changed": [
+    {
+     "key": {
+      "Type": "UNIT_WARRIOR"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_UNIT_WARRIOR",
+       "«Brave»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_CIV5_ANTIQUITY_WARRIOR_TEXT",
+       "«The first soldiers.»"
+      ],
+      "Strategy": [
+       "TXT_KEY_UNIT_WARRIOR_STRATEGY",
+       "«Use it early.»"
+      ],
+      "Help": [
+       "TXT_KEY_UNIT_HELP_WARRIOR",
+       "«A stronger first soldier.»"
+      ],
+      "Combat": [
+       8,
+       10
+      ],
+      "Moves": [
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  "Victories": {
+   "changed": [
+    {
+     "key": {
+      "Type": "VICTORY_SPACE_RACE"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_VICTORY_SPACE_RACE",
+       "«Star Victory»"
+      ],
+      "VictoryStatement": [
+       "TXT_KEY_VICTORY_TECHNOLOGY_BANG",
+       "«To the stars!»"
+      ],
+      "VictoryBackground": [
+       "Victory_Scientific.dds",
+       "Victory_Cultural.dds"
+      ],
+      "PopulationPercentLead": [
+       0,
+       5
+      ],
+      "Audio": [
+       "AS2D_VICTORY_SPEECH_SCIENCE_VICTORY",
+       "AS2D_VICTORY_SPEECH_CULTURE_VICTORY"
+      ]
+     }
+    }
+   ]
+  },
+  "Worlds": {
+   "changed": [
+    {
+     "key": {
+      "Type": "WORLDSIZE_STANDARD"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_WORLD_STANDARD",
+       "«Normal»"
+      ],
+      "Help": [
+       "TXT_KEY_WORLD_STANDARD_HELP",
+       "«A map for eight players.»"
+      ],
+      "DefaultPlayers": [
+       8,
+       10
+      ],
+      "DefaultMinorCivs": [
+       16,
+       12
+      ],
+      "FogTilesPerBarbarianCamp": [
+       27,
+       40
+      ],
+      "TargetNumCities": [
+       5,
+       6
+      ],
+      "BuildingClassPrereqModifier": [
+       50,
+       40
+      ],
+      "MaxConscriptModifier": [
+       25,
+       30
+      ],
+      "GridWidth": [
+       80,
+       84
+      ],
+      "GridHeight": [
+       52,
+       54
+      ],
+      "MaxActiveReligions": [
+       5,
+       6
+      ],
+      "FeatureGrainChange": [
+       0,
+       1
+      ],
+      "ResearchPercent": [
+       110,
+       100
+      ],
+      "NumCitiesUnhappinessPercent": [
+       100,
+       90
+      ],
+      "NumCitiesPolicyCostMod": [
+       10,
+       8
+      ],
+      "NumCitiesTechCostMod": [
+       5,
+       4
+      ],
+      "EstimatedNumCities": [
+       52,
+       60
+      ]
+     }
+    }
+   ]
+  },
+  "Yields": {
+   "changed": [
+    {
+     "key": {
+      "Type": "YIELD_GOLD"
+     },
+     "columns": {
+      "GoldenAgeYield": [
+       1,
+       2
+      ],
+      "GoldenAgeYieldThreshold": [
+       1,
+       2
+      ]
+     }
+    },
+    {
+     "key": {
+      "Type": "YIELD_PRODUCTION"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_YIELD_PRODUCTION",
+       "«Industry»"
+      ],
+      "HillsChange": [
+       0,
+       1
+      ],
+      "MountainChange": [
+       0,
+       1
+      ],
+      "LakeChange": [
+       0,
+       1
+      ],
+      "CityChange": [
+       0,
+       1
+      ],
+      "PopulationChangeOffset": [
+       0,
+       2
+      ],
+      "PopulationChangeDivisor": [
+       0,
+       4
+      ],
+      "MinCity": [
+       1,
+       2
+      ],
+      "GoldenAgeYieldMod": [
+       20,
+       25
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

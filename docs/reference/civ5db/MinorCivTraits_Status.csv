@@ -1,0 +1,7 @@
+Type,StatusIcon,PositiveStatusMeter,NegativeStatusMeter,StatusMeterIconAtlasIndex
+MINOR_FRIENDSHIP_STATUS_ALLIES,CityStateMeterBlue32.dds,CityStateMeterBaseBlue.dds,,0
+MINOR_FRIENDSHIP_STATUS_FRIENDS,CityStateMeterGreen32.dds,CityStateMeterBaseGreen.dds,,1
+MINOR_FRIENDSHIP_STATUS_NEUTRAL,CityStateMeterBlack32.dds,CityStateMeterBaseGrey.dds,,4
+MINOR_FRIENDSHIP_STATUS_AFRAID,CityStateMeterOrange32.dds,,CityStateMeterBaseOrange.dds,3
+MINOR_FRIENDSHIP_STATUS_ANGRY,CityStateMeterRed32.dds,,CityStateMeterBaseRed.dds,2
+MINOR_FRIENDSHIP_STATUS_WAR,CityStateMeterRed32.dds,,CityStateMeterBaseRed.dds,2

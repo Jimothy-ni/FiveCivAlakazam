@@ -1,0 +1,1120 @@
+/* The components — plain CSS over tokens.css. Class names are rj-*. */
+/* What sits over what, from low to high. What opens in the browser's top layer (a dialog, a popover) needs none */
+:root { --z-group: 1; --z-head: 2; --z-list: 5; --z-bar: 10; --z-dock: 20; --z-skip: 50; }
+/* Public Sans is what everything starts from, so an app's own controls and small text need no change.
+   Merriweather goes on what is read (see "What is read" below) */
+.rj-root { font: calc(0.9375rem * var(--text-scale, 1))/1.5 var(--font-sans); color: var(--ink); background: var(--bg); }
+.rj-root *, .rj-root *::before, .rj-root *::after { box-sizing: border-box; }
+/* --pop-line: the edge of what pops up. In dark it is clearer, because a shadow cannot be seen on black */
+:root, [data-theme="light"] { color-scheme: light; --pop-line: var(--line); }
+[hidden] { display: none !important; }
+a.rj-btn { display: inline-flex; align-items: center; text-decoration: none; }
+:root { --focus-width: 2px; --page-max: 1040px; }
+[data-focus="thick"] { --focus-width: 3px; }
+:where(.rj-root) a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+:where(.rj-root) a:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+/* A focusable canvas or pane an app builds (`tabindex="0"`) gets the ring too (zero specificity: a component's own ring wins) */
+:where(.rj-root [tabindex="0"]:focus-visible) { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+/* Headings and their type classes share one rule each */
+:where(.rj-root) :where(h1, h2, h3) { margin: 0; color: var(--ink); }
+:where(.rj-root, .rj-drawer, .rj-dialog) :where(h1, h2, h3), .rj-type-title, .rj-type-app-name, .rj-type-heading { font-family: var(--font-read); font-weight: 700; line-height: 1.3; letter-spacing: 0; }
+:where(.rj-root) :where(h1), .rj-type-title { font-size: calc(1.375rem * var(--text-scale, 1)); }
+:where(.rj-root) :where(h2), .rj-type-heading { font-size: calc(1.125rem * var(--text-scale, 1)); }
+:where(.rj-root) :where(h3) { font-size: calc(0.9375rem * var(--text-scale, 1)); }
+.rj-prose { max-width: 60ch; } /* holds about 80 characters in the serif */
+[data-theme="dark"] { color-scheme: dark; --shadow-pop: var(--shadow-pop-dark); --pop-line: var(--control-line); }
+
+/* The drawings themselves */
+:root {
+  --icon-add: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 3.500v9M3.500 8h9'/%3E%3C/svg%3E");
+  --icon-better: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 13V3.500M4.500 7 8 3.500 11.500 7'/%3E%3C/svg%3E");
+  --icon-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 4 8 8M12 4l-8 8'/%3E%3C/svg%3E");
+  --icon-done: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.500 8.300 3 3 6-6.500'/%3E%3C/svg%3E");
+  --icon-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.2 8 10.2l4-4'/%3E%3C/svg%3E");
+  --icon-drag: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.500 3.500v.1M10.500 3.500v.1M5.500 8v.1M10.500 8v.1M5.500 12.500v.1M10.500 12.500v.1' stroke-width='2.400'/%3E%3C/svg%3E");
+  --icon-fail: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke='none' fill='%23000' fill-rule='evenodd' d='M8 .75a7.25 7.25 0 1 1 0 14.5a7.25 7.25 0 0 1 0-14.5ZM8.00 7.12L10.26 4.86L11.14 5.74L8.88 8.00L11.14 10.26L10.26 11.14L8.00 8.88L5.74 11.14L4.86 10.26L7.12 8.00L4.86 5.74L5.74 4.86Z'/%3E%3C/svg%3E");
+  --icon-info: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='8' cy='8' r='6.500'/%3E%3Cpath d='M8 8v3.700'/%3E%3Cpath d='M8 4.700v.1' stroke-width='2'/%3E%3C/svg%3E");
+  --icon-left: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.800 4 5.800 8l4 4'/%3E%3C/svg%3E");
+  --icon-more: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 3.700v.1M8 8v.1M8 12.300v.1' stroke-width='2.200'/%3E%3C/svg%3E");
+  --icon-pin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.500 2.500h5M6.300 2.500v4L4 9.500h8L9.700 6.500v-4M8 9.500v4'/%3E%3C/svg%3E");
+  --icon-right: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.2 4 10.2 8l-4 4'/%3E%3C/svg%3E");
+  --icon-search: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='7' cy='7' r='4.200'/%3E%3Cpath d='m10.200 10.200 3.300 3.300'/%3E%3C/svg%3E");
+  --icon-sort-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 10.750 4 5.250h8Z' fill='%23000'/%3E%3C/svg%3E");
+  --icon-sort-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 5.250 12 10.750H4Z' fill='%23000'/%3E%3C/svg%3E");
+  --icon-sort: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.800 5.700 8 2.500l3.200 3.200M4.800 10.300 8 13.500l3.200-3.200'/%3E%3C/svg%3E");
+  --icon-to: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8h9.500M9 4.500 12.500 8 9 11.500'/%3E%3C/svg%3E");
+  --icon-warn: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 2.500 14 13H2L8 2.500ZM8 7v1.200'/%3E%3Cpath d='M8 10.600v.1' stroke-width='1.500'/%3E%3C/svg%3E");
+  --icon-worse: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 3v9.500M4.500 9 8 12.500 11.500 9'/%3E%3C/svg%3E");
+  --menu-arrow-black: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.2 8 10.2l4-4'/%3E%3C/svg%3E");
+  --menu-arrow-white: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.2 8 10.2l4-4'/%3E%3C/svg%3E");
+}
+:root, [data-theme="light"] { --menu-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%236b6862' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.2 8 10.2l4-4'/%3E%3C/svg%3E"); }
+[data-theme="dark"] { --menu-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%239c9890' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.2 8 10.2l4-4'/%3E%3C/svg%3E"); }
+.rj-i-add { --icon: var(--icon-add); }
+.rj-i-better { --icon: var(--icon-better); }
+.rj-i-close { --icon: var(--icon-close); }
+.rj-i-done { --icon: var(--icon-done); }
+.rj-i-down { --icon: var(--icon-down); }
+.rj-i-drag { --icon: var(--icon-drag); }
+.rj-i-fail { --icon: var(--icon-fail); }
+.rj-i-info { --icon: var(--icon-info); }
+.rj-i-left { --icon: var(--icon-left); }
+.rj-i-more { --icon: var(--icon-more); }
+.rj-i-pin { --icon: var(--icon-pin); }
+.rj-i-right { --icon: var(--icon-right); }
+.rj-i-search { --icon: var(--icon-search); }
+.rj-i-sort-down { --icon: var(--icon-sort-down); }
+.rj-i-sort-up { --icon: var(--icon-sort-up); }
+.rj-i-sort { --icon: var(--icon-sort); }
+.rj-i-to { --icon: var(--icon-to); }
+.rj-i-warn { --icon: var(--icon-warn); }
+.rj-i-worse { --icon: var(--icon-worse); }
+/* end of the drawings */
+
+/* Dark where the computer is dark and the page has not said */
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"], [data-theme="dark"])) {
+    color-scheme: dark;
+    --bg: #141413;
+    --surface: #1d1d1b;
+    --ink: #eceae5;
+    --muted: #9c9890;
+    --line: #2e2d2a;
+    --control-line: #76726b;
+    --accent: #7ea2ff;
+    --accent-soft: #20324a;
+    --selected: #28415f;
+    --on-accent: #0f0f0e;
+    --ok: #6fcf9a;
+    --ok-soft: #1c3226;
+    --warn: #f0b35a;
+    --warn-soft: #3a2c16;
+    --bad: #f2877f;
+    --bad-soft: #3d1f1d;
+    --shadow-pop: var(--shadow-pop-dark);
+    --pop-line: var(--control-line);
+    --menu-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%239c9890' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.2 8 10.2l4-4'/%3E%3C/svg%3E");
+  }
+  @media (hover: hover) { :root:not([data-theme="light"], [data-theme="dark"]) .rj-btn:not(.rj-secondary):not(.rj-danger):not(.rj-quiet):hover:not(:disabled, [aria-disabled="true"]) { filter: brightness(1.1); } }
+}
+/* end of dark */
+
+/* Button */
+.rj-btn { font: inherit; font-weight: 400; font-size: calc(0.875rem * var(--text-scale, 1)); border-radius: var(--radius-md); padding: var(--space-6) var(--space-12); cursor: pointer;
+  background: var(--accent); color: var(--on-accent); border: 1px solid var(--accent); }
+.rj-btn.rj-secondary { background: var(--surface); color: var(--accent); }
+@media (hover: hover) { .rj-btn:not(.rj-secondary):not(.rj-danger):not(.rj-quiet):hover:not(:disabled, [aria-disabled="true"]) { filter: brightness(0.92); } }
+@media (hover: hover) { [data-theme="dark"] .rj-btn:not(.rj-secondary):not(.rj-danger):not(.rj-quiet):hover:not(:disabled, [aria-disabled="true"]) { filter: brightness(1.1); } }
+@media (hover: hover) { .rj-btn.rj-secondary:hover:not(:disabled, [aria-disabled="true"]) { background: var(--accent-soft); } }
+.rj-btn.rj-danger { background: var(--surface); color: var(--bad); border-color: var(--bad); }
+@media (hover: hover) { .rj-btn.rj-danger:hover:not(:disabled, [aria-disabled="true"]) { background: var(--bad-soft); } }
+.rj-btn.rj-quiet { background: var(--surface); color: var(--ink); border-color: var(--control-line); }
+@media (hover: hover) { .rj-btn.rj-quiet:hover:not(:disabled, [aria-disabled="true"]) { background: var(--bg); border-color: var(--control-line); } }
+.rj-btn.rj-small { font-size: calc(0.8125rem * var(--text-scale, 1)); padding: var(--space-4) var(--space-8); min-height: 30px; }
+.rj-btn:disabled, .rj-btn[aria-disabled="true"] { opacity: 0.5; cursor: default; }
+.rj-btn:focus-visible, .rj-input:focus-visible, .rj-tab:focus-visible, .rj-table a:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+
+/* Badge — soft fill, strong text */
+.rj-badge { display: inline-block; font-size: calc(0.75rem * var(--text-scale, 1)); font-weight: 600; border: 1px solid transparent; border-radius: var(--radius-sm); padding: 1px var(--space-8); max-width: 100%; overflow-wrap: break-word; }
+.rj-badge.rj-ok { background: var(--ok-soft); color: var(--ok); }
+.rj-badge.rj-warn { background: var(--warn-soft); color: var(--warn); }
+.rj-badge.rj-bad { background: var(--bad-soft); color: var(--bad); }
+.rj-badge.rj-neutral { background: var(--bg); color: var(--muted); border-color: var(--line); }
+.rj-badge.rj-accent { background: var(--accent-soft); color: var(--accent); }
+
+/* Card */
+.rj-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--space-20); }
+.rj-card > h2 { margin: 0 0 var(--space-12); font-size: calc(1.125rem * var(--text-scale, 1)); font-weight: 700; }
+.rj-muted { color: var(--muted); }
+.rj-label { font-size: calc(0.75rem * var(--text-scale, 1)); font-weight: 600; color: var(--muted); }
+
+/* Field */
+.rj-field { display: grid; gap: 0; font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-input { font: inherit; font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--ink); background: var(--surface); border: 1px solid var(--control-line);
+  border-radius: var(--radius-sm); padding: var(--space-6) var(--space-10); min-width: 0; width: 100%; }
+.rj-field .rj-hint { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-field .rj-error { font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--bad); }
+.rj-field > .rj-name { color: var(--ink); font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; }
+.rj-field .rj-optional { color: var(--muted); font-weight: 400; }
+textarea.rj-input { min-height: 88px; resize: vertical; line-height: 1.5; }
+select.rj-input, .rj-select { appearance: none; } /* its arrow: see Icons */
+.rj-select { height: auto; min-height: calc(2.25rem * var(--text-scale, 1)); padding-top: var(--space-6); padding-bottom: var(--space-6); text-align: left; cursor: pointer; white-space: normal; overflow-wrap: anywhere; }
+input.rj-input, select.rj-input { height: calc(2.25rem * var(--text-scale, 1)); padding-top: 0; padding-bottom: 0; }
+.rj-field > .rj-input, .rj-field > .rj-colour { margin-top: var(--space-6); }
+.rj-field > .rj-error { margin-top: var(--space-4); }
+.rj-field > .rj-note { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); margin-top: var(--space-4); }
+/* A note or an error outside a field (under a choice, in a drop zone, under a list row) looks the same */
+.rj-root .rj-note { margin: var(--space-4) 0 0; font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-root .rj-error { font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--bad); }
+p.rj-error { margin: var(--space-4) 0 0; }
+.rj-form { display: grid; gap: var(--space-12); }
+.rj-form-grid { display: grid; grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr)); column-gap: var(--space-16); row-gap: 0; }
+.rj-form-grid > .rj-field { grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; align-content: start; padding-bottom: var(--space-12); }
+.rj-form-grid > .rj-field > .rj-name { grid-row: 1; }
+.rj-form-grid > .rj-field > .rj-hint { grid-row: 2; margin-top: var(--space-2); }
+.rj-form-grid > .rj-field > .rj-input, .rj-form-grid > .rj-field > .rj-colour { grid-row: 3; align-self: end; }
+.rj-form-grid > .rj-field > .rj-note { grid-row: 4; }
+.rj-form-grid > .rj-field > .rj-error { grid-row: 5; }
+.rj-form-grid > .rj-span-all { grid-column: 1 / -1; }
+.rj-form-grid.rj-auto { grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--col-min, 260px)), 1fr)); }
+/* `rj-box`: a wrapper the app puts round a box (a picker, a control it builds) takes the box's gap and slot */
+.rj-field > .rj-box { margin-top: var(--space-6); }
+.rj-form-grid > .rj-field > .rj-box { grid-row: 3; align-self: end; }
+/* A closed type-ahead field: the chosen words lie over the input in one grid cell, and the box grows when they wrap */
+.rj-typeahead { display: grid; }
+.rj-typeahead > .rj-input { grid-area: 1 / 1; }
+.rj-typeahead > input.rj-input { height: auto; }
+.rj-typeahead > .rj-typeahead-words { position: relative; pointer-events: none; }
+/* Below 560px every form is one column; `.rj-auto` is named too, or its two classes out-rank this rule */
+@media (max-width: 560px) { .rj-form-grid, .rj-form-grid.rj-auto { grid-template-columns: 1fr; } }
+.rj-input::placeholder { color: var(--muted); }
+.rj-input[aria-invalid="true"] { border-color: var(--bad); }
+.rj-input:disabled { background-color: var(--bg); color: var(--muted); }
+
+/* Tabs */
+.rj-tabs { display: flex; gap: var(--space-4); }
+.rj-tab { font: inherit; font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--ink); background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius-md); padding: var(--space-6) var(--space-12); cursor: pointer; }
+a.rj-tab { display: inline-flex; align-items: center; text-decoration: none; }
+.rj-tab .rj-count { font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; margin-left: var(--space-4); }
+.rj-tabs { flex-wrap: wrap; }
+
+/* Chip */
+.rj-chip { display: inline-flex; align-items: center; gap: var(--space-2); font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--accent); background: var(--accent-soft);
+  border: 1px solid transparent; border-radius: var(--radius-pill); padding: var(--space-2) var(--space-10); max-width: 260px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rj-chip.rj-new { border: 1px dashed var(--accent); }
+.rj-chip > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.rj-chip[aria-pressed] { font: inherit; font-size: calc(0.8125rem * var(--text-scale, 1)); gap: var(--space-4); cursor: pointer; background: var(--surface); border-color: var(--control-line); color: var(--ink); } /* a chip that filters is a toggle */
+.rj-chip .rj-x { flex: none; display: inline-grid; place-items: center; min-width: 24px; min-height: 24px; margin-right: -6px; font: inherit; font-size: calc(1rem * var(--text-scale, 1)); line-height: 1; border: 0; background: none; color: var(--muted); cursor: pointer; padding: 0; }
+@media (hover: hover) { .rj-chip .rj-x:hover { color: var(--accent); } }
+.rj-chip[aria-pressed]:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+.rj-chip .rj-x:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 1px; border-radius: 2px; }
+
+/* Table */
+.rj-table { width: 100%; border-collapse: collapse; font: calc(0.875rem * var(--text-scale, 1))/1.5 var(--font-sans); color: var(--ink); }
+.rj-table th { text-align: left; font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); padding: 0 var(--space-8) var(--space-6) 0; }
+.rj-table :where(th) { font-weight: 600; } /* light, so an app's class on a cell wins */
+.rj-table td { padding: var(--space-8) var(--space-8) var(--space-8) 0; border-top: 1px solid var(--line); vertical-align: top; }
+.rj-table .rj-num { text-align: right; font-variant-numeric: tabular-nums; }
+.rj-table tr.rj-link { cursor: pointer; }
+.rj-table tr.rj-link a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.rj-table-wrap { overflow-x: auto; }
+
+/* Row with actions: always in sight, because nothing else would say the row has any */
+.rj-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-8); padding: var(--space-8) var(--space-10);
+  border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); font-size: calc(0.875rem * var(--text-scale, 1)); }
+.rj-row > .rj-grow { flex: 1 1 auto; min-width: 0; }
+.rj-row-actions { display: flex; flex-wrap: wrap; gap: var(--space-6); }
+.rj-row > .rj-grow, .rj-chip { overflow-wrap: anywhere; }
+@media (max-width: 560px) { .rj-row-actions { flex-basis: 100%; justify-content: flex-end; } }
+
+/* Pager */
+.rj-pager { display: flex; align-items: center; gap: var(--space-8); font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--muted); font-variant-numeric: tabular-nums; }
+.rj-pager .rj-where { margin-right: auto; }
+/* The end of a run uses aria-disabled, not disabled, so the pressed button keeps focus */
+
+/* Stepper — a position in a sequence */
+.rj-stepper { display: flex; align-items: center; gap: var(--space-6); min-width: 0; }
+.rj-stepper .rj-here { flex: 0 1 auto; min-width: 0; font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rj-stepper .rj-here .rj-label { margin-right: var(--space-6); }
+
+/* Popover, tip and picker list */
+.rj-popover { margin: 0; padding: var(--space-4); min-width: 180px; max-width: min(320px, calc(100vw - 32px)); max-height: 260px; overflow-y: auto;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--pop-line); border-radius: var(--radius-md);
+  box-shadow: var(--shadow-pop); font: calc(0.8125rem * var(--text-scale, 1))/1.5 var(--font-sans); }
+.rj-popover .rj-item { display: block; width: 100%; text-align: left; font: inherit; color: var(--ink); background: none; border: 0;
+  border-radius: var(--radius-sm); padding: var(--space-6) var(--space-10); cursor: pointer; }
+@media (hover: hover) { .rj-popover .rj-item:hover { background: var(--accent-soft); } }
+.rj-popover .rj-item.rj-option[aria-selected="true"] :is(.rj-option-kind, .rj-option-extra) { font-weight: 400; }
+.rj-popover a.rj-item { text-decoration: none; }
+.rj-popover .rj-tree { font-size: inherit; }
+.rj-popover .rj-tree li { padding: 0; }
+@supports (position-area: bottom) {
+  .rj-popover[popover] { position-area: bottom span-right; position-try-fallbacks: flip-block, flip-inline; margin-top: var(--space-4); }
+}
+.rj-anchor { position: relative; }
+/* Static picker list: the same list in the page (a side panel's rows already there), not floating */
+.rj-popover.rj-static { position: static; width: auto; min-width: 0; max-width: none; max-height: none; box-shadow: none; overflow: visible; }
+.rj-anchor > .rj-popover:not([popover]):not(.rj-static) { position: absolute; z-index: var(--z-list); left: 0; right: 0; top: 100%; margin-top: var(--space-2); }
+.rj-tip-btn { font: inherit; font-size: calc(0.875rem * var(--text-scale, 1)); line-height: 1; color: var(--muted); background: none; border: 0; padding: var(--space-2) var(--space-4); cursor: pointer; border-radius: var(--radius-sm); min-width: 24px; min-height: 24px; }
+@media (hover: hover) { .rj-tip-btn:hover { color: var(--accent); } }
+.rj-tip-btn:focus-visible, .rj-popover .rj-item:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+
+/* Drawer — a <dialog> opened with showModal() */
+dialog.rj-drawer { margin: 0 0 0 auto; height: 100dvh; max-height: none; width: min(420px, 100vw); max-width: 100vw; padding: 0;
+  border: 0; border-left: 1px solid var(--pop-line); background: var(--surface); color: var(--ink); box-shadow: var(--shadow-pop);
+  font: calc(0.9375rem * var(--text-scale, 1))/1.5 var(--font-sans); }
+dialog.rj-drawer::backdrop { background: rgba(0, 0, 0, 0.3); }
+dialog.rj-drawer[open] { animation: rj-drawer-in 0.2s ease-out; }
+@keyframes rj-drawer-in { from { transform: translateX(16px); opacity: 0; } }
+.rj-drawer .rj-head { position: sticky; top: 0; z-index: var(--z-head); background: var(--surface); display: flex; align-items: center; gap: var(--space-8); padding: var(--space-16) var(--space-20); border-bottom: 1px solid var(--line); }
+.rj-drawer .rj-head h2 { margin: 0; flex: 1; font-size: calc(1.125rem * var(--text-scale, 1)); font-weight: 700; }
+.rj-drawer .rj-body { padding: var(--space-20); display: grid; gap: var(--space-16); }
+@media (max-width: 560px) { dialog.rj-drawer { width: 100vw; border-left: 0; } }
+
+/* Choices — checkbox, radio and choice cards */
+.rj-check { display: flex; align-items: flex-start; gap: var(--space-8); font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--ink); cursor: pointer; }
+.rj-check input { width: 16px; height: 16px; margin: 3px 0 0; flex: none; accent-color: var(--accent); }
+.rj-check input:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+.rj-choices { --w: 240px; display: grid; gap: var(--space-8); grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--w)), 1fr)); }
+/* Two to four cards share the row evenly. --w is the narrowest a card may be: it is one even share, and jumps to the next even split when the box is too narrow, so no card sits alone under others */
+.rj-choices:has(> :nth-child(2):last-child) { --w: max(calc((100% - 8px) / 2 - 0.1px), min(((488px - 100%) * 999), 100%)); }
+.rj-choices:has(> :nth-child(3):last-child) { --w: max(calc((100% - 16px) / 3 - 0.1px), min(((736px - 100%) * 999), 100%)); }
+.rj-choices:has(> :nth-child(4):last-child) { --w: max(calc((100% - 24px) / 4 - 0.1px), min(((984px - 100%) * 999), max(calc((100% - 8px) / 2 - 0.1px), min(((488px - 100%) * 999), 100%)))); }
+.rj-choice-card { display: flex; align-items: flex-start; gap: var(--space-10); padding: var(--space-10) var(--space-12); cursor: pointer;
+  background: var(--surface); border: 1px solid var(--control-line); border-radius: var(--radius-md); font-size: calc(0.875rem * var(--text-scale, 1)); }
+.rj-choice-card input { width: 16px; height: 16px; margin: 3px 0 0; flex: none; accent-color: var(--accent); }
+.rj-choice-card strong { display: block; font-weight: 600; }
+.rj-choice-card .rj-desc { display: block; font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-choice-card:has(input:focus-visible) { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+.rj-check:has(input:disabled), .rj-choice-card:has(input:disabled) { color: var(--muted); cursor: default; }
+
+/* Field groups — fieldset and legend */
+fieldset.rj-group { margin: 0; padding: var(--space-12) var(--space-16) var(--space-16); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface);
+  display: grid; gap: var(--space-12); min-width: 0; }
+fieldset.rj-group > legend { padding: 0 var(--space-6); font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; color: var(--ink); }
+fieldset.rj-group.rj-plain { border: 0; padding: 0; background: none; }
+fieldset.rj-group.rj-plain > legend { padding: 0 0 var(--space-4); }
+/* Set aside: kept but not used now. A dashed rule and the page background only, never opacity, so muted text and borders keep their contrast */
+fieldset.rj-group.rj-set-aside { padding: var(--space-12) var(--space-16) var(--space-16); border: 1px dashed var(--control-line); background: var(--bg); }
+fieldset.rj-group.rj-set-aside > legend { padding: 0 var(--space-6); }
+fieldset.rj-group > .rj-error { font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--bad); margin: 0; }
+fieldset.rj-group > .rj-hint { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); }
+
+/* Notice — banner and error summary */
+.rj-notice { display: grid; gap: var(--space-4); padding: var(--space-10) 14px; border-radius: var(--radius-md); font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--ink);
+  background: var(--bg); border: 1px solid var(--line); }
+.rj-notice.rj-ok, .rj-notice.rj-warn { border-color: transparent; }
+.rj-notice.rj-ok { background: var(--ok-soft); }
+.rj-notice.rj-warn { background: var(--warn-soft); }
+.rj-notice.rj-bad { background: var(--bad-soft); border-color: var(--bad); }
+.rj-notice > strong, .rj-notice > .rj-words > strong { font-weight: 600; }
+.rj-notice > .rj-words { display: grid; gap: var(--space-4); }
+.rj-notice.rj-ok > strong, .rj-notice.rj-ok > .rj-words > strong { color: var(--ok); }
+.rj-notice.rj-warn > strong, .rj-notice.rj-warn > .rj-words > strong { color: var(--warn); }
+.rj-notice.rj-bad > strong, .rj-notice.rj-bad > .rj-words > strong { color: var(--bad); }
+.rj-notice ul { margin: 0; padding-left: 1.2em; }
+.rj-notice .rj-actions { display: flex; gap: var(--space-8); margin-top: var(--space-4); flex-wrap: wrap; }
+
+/* Dialog — a centred <dialog> for confirming */
+dialog.rj-dialog { width: min(440px, calc(100vw - 32px)); padding: var(--space-20); border: 1px solid var(--pop-line); border-radius: var(--radius-lg);
+  background: var(--surface); color: var(--ink); box-shadow: var(--shadow-pop); font: calc(0.9375rem * var(--text-scale, 1))/1.5 var(--font-sans); }
+dialog.rj-dialog::backdrop { background: rgba(0, 0, 0, 0.3); }
+.rj-dialog h2 { margin: 0 0 var(--space-8); font-size: calc(1.125rem * var(--text-scale, 1)); font-weight: 700; }
+.rj-dialog p { margin: 0 0 var(--space-16); font-size: calc(0.875rem * var(--text-scale, 1)); }
+.rj-dialog .rj-actions { display: flex; justify-content: flex-end; gap: var(--space-8); flex-wrap: wrap; }
+
+/* Disclosure — fold-open section; its arrow turns over when open (see Icons) */
+details.rj-disclosure { border-top: 1px solid var(--line); }
+details.rj-disclosure > summary { list-style: none; display: flex; align-items: center; gap: var(--space-8); padding: var(--space-10) 0; cursor: pointer;
+  font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; color: var(--ink); }
+details.rj-disclosure > summary::-webkit-details-marker { display: none; }
+details.rj-disclosure > summary .rj-count { font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; }
+details.rj-disclosure > summary:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+details.rj-disclosure[open] > summary { padding-bottom: var(--space-8); }
+details.rj-disclosure > .rj-body { padding: 0 0 var(--space-12); padding-left: calc(1em + 8px); }
+
+/* Tree — nested parts, outside in */
+.rj-tree, .rj-tree ul { list-style: none; margin: 0; padding: 0; font-size: calc(0.875rem * var(--text-scale, 1)); }
+.rj-tree ul { margin-left: 7px; padding-left: var(--space-16); border-left: 1px solid var(--line); }
+.rj-tree li { padding: 3px 0; }
+.rj-tree ul ul ul { margin-left: 0; padding-left: 0; border-left: 0; }
+.rj-tree.rj-indent-all ul ul ul { margin-left: 7px; padding-left: var(--space-16); border-left: 1px solid var(--line); }
+.rj-tree .rj-depth { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); margin-right: var(--space-6); }
+.rj-tree .rj-name { display: inline-block; max-width: 100%; border-radius: var(--radius-sm); padding: 3px var(--space-8); margin-left: -8px; }
+.rj-tree :not(.rj-name) + .rj-name { margin-left: 0; }
+.rj-tree-detail { margin-top: var(--space-12); padding: var(--space-12) 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); }
+.rj-tree .rj-kind { color: var(--muted); font-size: calc(0.8125rem * var(--text-scale, 1)); margin-left: var(--space-6); }
+
+/* Breadcrumb trail */
+.rj-crumbs ol { display: flex; flex-wrap: wrap; gap: var(--space-4); list-style: none; margin: 0; padding: 0; font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--muted); }
+/* The separator belongs to the step before it, so a line never starts with one */
+.rj-crumbs li { display: inline-flex; align-items: center; min-width: 0; max-width: 100%; }
+.rj-crumbs li:not(:last-child)::after { margin-left: var(--space-4); color: var(--muted); }
+.rj-crumbs a, .rj-crumbs button { color: var(--accent); text-decoration: none; }
+/* Steps as buttons (an app with no addresses) are drawn as the link steps are */
+.rj-crumbs button { font: inherit; line-height: inherit; padding: 0; margin: 0; border: 0; background: none; cursor: pointer; text-align: left; }
+@media (hover: hover) { .rj-crumbs a:hover, .rj-crumbs button:hover { text-decoration: underline; } }
+.rj-crumbs [aria-current="page"] { color: var(--ink); }
+
+/* Section heading with a link on the right */
+.rj-section-head { display: flex; align-items: baseline; gap: var(--space-12); margin: 0 0 var(--space-12); }
+.rj-section-head :is(h2, h3) { margin: 0; flex: 1; }
+.rj-section-head a { font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--accent); text-decoration: none; white-space: nowrap; }
+@media (hover: hover) { .rj-section-head a:hover { text-decoration: underline; } }
+
+/* Filter panel */
+.rj-filters { display: grid; gap: var(--space-16); align-content: start; }
+.rj-filters .rj-foot { display: flex; justify-content: space-between; align-items: baseline; font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--muted); }
+
+@media (max-width: 720px) {
+  .rj-split .rj-panel-section { flex: none; min-height: 0; }
+}
+
+/* Mouse floor: every control at least 24 × 24px to click (a link inside a sentence is the exception) */
+.rj-crumbs a, .rj-crumbs button, .rj-section-head a, .rj-notice li > a, .rj-more-btn, .rj-table th button.rj-sort, :where(.rj-table td > a:only-child), .rj-text-btn { display: inline-flex; align-items: center; column-gap: 0.25em; min-height: 24px; min-width: 24px; }
+:where(.rj-check) { min-height: 24px; }
+.rj-switch::before { content: ""; position: absolute; inset: -4px; } /* the switch is 20px tall; its target is not */
+.rj-tip-btn, .rj-chip .rj-x, .rj-unfold, .rj-save button { min-width: 24px; min-height: 24px; }
+.rj-tip-btn, .rj-chip .rj-x, .rj-save button { display: inline-flex; align-items: center; justify-content: center; }
+
+/* Touch screens: every control at least 44px to tap */
+@media (pointer: coarse) {
+  .rj-btn, .rj-tab, .rj-input, .rj-popover .rj-item { min-height: 44px; }
+  .rj-tip-btn, .rj-chip .rj-x, .rj-stepper .rj-btn { min-width: 44px; min-height: 44px; }
+  .rj-check, .rj-choice-card { min-height: 44px; align-items: center; }
+  .rj-check input, .rj-choice-card input { margin-top: 0; }
+  details.rj-disclosure > summary { min-height: 44px; }
+  .rj-crumbs a, .rj-crumbs button, .rj-section-head a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+}
+
+/* Stat tiles */
+.rj-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--space-8); }
+.rj-stat { display: grid; gap: var(--space-2); align-content: start; padding: var(--space-12) 14px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius-md); color: var(--ink); text-decoration: none; }
+.rj-stat .rj-stat-label { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-stat .rj-value { font-size: calc(1.5rem * var(--text-scale, 1)); font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.rj-stat .rj-value small { font-size: calc(0.8125rem * var(--text-scale, 1)); font-weight: 400; color: var(--muted); margin-left: var(--space-4); }
+.rj-stat .rj-sub { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); overflow-wrap: break-word; }
+.rj-stat.rj-attention { border-color: var(--warn); }
+.rj-stat.rj-attention .rj-value { color: var(--warn); }
+@media (hover: hover) { a.rj-stat:hover { border-color: var(--accent); } }
+a.rj-stat:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+
+/* Switch and setting row */
+.rj-switch { appearance: none; -webkit-appearance: none; flex: none; position: relative; width: 36px; height: 20px; margin: 0;
+  border: 1px solid var(--control-line); border-radius: var(--radius-pill); background: var(--bg); cursor: pointer; transition: background 0.15s, border-color 0.15s; }
+.rj-switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--muted); transition: transform 0.15s, background 0.15s; }
+.rj-switch:checked { background: var(--accent); border-color: var(--accent); }
+.rj-switch:checked::after { transform: translateX(16px); background: var(--on-accent); }
+.rj-switch:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+.rj-switch:disabled { opacity: 0.5; cursor: default; }
+.rj-check .rj-switch { width: 36px; height: 20px; margin: var(--space-2) 0 0; }
+@media (forced-colors: active) {
+  .rj-switch, .rj-switch::after { forced-color-adjust: none; }
+  .rj-switch { background: Canvas; border-color: CanvasText; }
+  .rj-switch::after { background: CanvasText; }
+  .rj-switch:checked { background: Highlight; border-color: Highlight; }
+  .rj-switch:checked::after { background: HighlightText; }
+}
+.rj-settings { display: grid; }
+.rj-setting { display: flex; align-items: center; gap: var(--space-16); padding: var(--space-12) 0; border-top: 1px solid var(--line); cursor: pointer; }
+.rj-setting:first-child { border-top: 0; }
+.rj-setting .rj-text { flex: 0 1 auto; min-width: 0; display: grid; gap: var(--space-2); }
+.rj-setting .rj-title { font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; color: var(--ink); }
+.rj-setting .rj-desc { font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-setting:has(.rj-switch:disabled) { cursor: default; }
+.rj-setting:has(.rj-switch:disabled) .rj-title { color: var(--muted); }
+/* A row a switch leaves out (of a total, an export) keeps its data: title struck, body hidden,
+   and the words "Left out" beside it. Not greyed: that is how a disabled row looks */
+.rj-excluded .rj-title { color: var(--muted); text-decoration: line-through; }
+.rj-excluded .rj-body { display: none; }
+
+/* Segmented control */
+.rj-segmented { display: inline-flex; gap: var(--space-2); padding: var(--space-2); background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-md); max-width: 100%; flex-wrap: wrap; }
+.rj-segmented button { font: inherit; font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--muted); background: none; border: 1px solid transparent;
+  border-radius: var(--radius-sm); padding: var(--space-4) var(--space-10); min-height: 28px; cursor: pointer; white-space: nowrap; }
+.rj-segmented button .rj-count { font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; }
+.rj-segmented button:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 1px; }
+
+.rj-progress { height: 6px; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-pill); overflow: hidden; }
+.rj-progress > span { display: block; height: 100%; width: var(--value, 0%); background: var(--ink); border-radius: inherit; transition: width 0.25s; }
+.rj-progress.rj-ok > span { background: var(--ok); }
+.rj-progress-label { display: flex; justify-content: space-between; gap: var(--space-8); font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--muted); font-variant-numeric: tabular-nums; margin-top: var(--space-4); }
+.rj-working { display: flex; align-items: center; gap: var(--space-8); font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--muted); font-variant-numeric: tabular-nums; }
+.rj-working strong { color: var(--ink); font-weight: 600; }
+
+/* Table — sorting, sticky header and first column, stacked on phones */
+.rj-table th button.rj-sort { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; display: inline-flex; gap: var(--space-4); align-items: center; }
+.rj-table th[aria-sort="ascending"] button.rj-sort, .rj-table th[aria-sort="descending"] button.rj-sort { color: var(--ink); }
+.rj-table th button.rj-sort:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+.rj-table th.rj-num button.rj-sort { flex-direction: row-reverse; }
+.rj-table-wrap.rj-scroll { max-height: 420px; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius-md); }
+.rj-table-wrap.rj-scroll .rj-table th, .rj-table-wrap.rj-scroll .rj-table td { padding-left: var(--space-10); }
+.rj-table.rj-sticky thead th { position: sticky; top: 0; z-index: var(--z-group); background: var(--surface); padding-top: var(--space-8); box-shadow: inset 0 -1px 0 var(--line); }
+.rj-table.rj-pin-first td:first-child, .rj-table.rj-pin-first th:first-child { position: sticky; left: 0; }
+.rj-table.rj-pin-first thead th:first-child { background: var(--surface); }
+.rj-table.rj-sticky.rj-pin-first thead th:first-child { z-index: var(--z-head); }
+.rj-table-note { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); margin: var(--space-6) 0 0; }
+@media (max-width: 720px) {
+  .rj-table.rj-stack thead { display: none; }
+  .rj-table.rj-stack, .rj-table.rj-stack tbody, .rj-table.rj-stack tr, .rj-table.rj-stack td { display: block; width: 100%; }
+  .rj-table.rj-stack tr { border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-8) var(--space-10); margin-bottom: var(--space-8); background: var(--row-fill, var(--surface)); }
+  .rj-table.rj-stack td { border: 0; padding: var(--space-2) 0; display: flex; align-items: baseline; gap: var(--space-8); text-align: left; }
+  .rj-table.rj-stack td[data-label]::before { content: attr(data-label); flex: 0 0 40%; color: var(--muted); font-size: calc(0.75rem * var(--text-scale, 1)); }
+  .rj-table.rj-stack tr[aria-current="true"] td[data-label]::before { color: var(--ink); }
+  .rj-table.rj-stack td.rj-num { justify-content: flex-start; }
+}
+
+/* Empty state */
+.rj-empty { display: grid; justify-items: center; gap: var(--space-6); text-align: center; padding: 32px var(--space-20);
+  border: 1px dashed var(--line); border-radius: var(--radius-lg); color: var(--muted); font-size: calc(0.875rem * var(--text-scale, 1)); }
+.rj-empty .rj-title { font-size: calc(0.9375rem * var(--text-scale, 1)); font-weight: 600; color: var(--ink); }
+.rj-empty p { margin: 0; max-width: 40ch; }
+.rj-empty .rj-actions { display: flex; gap: var(--space-8); flex-wrap: wrap; justify-content: center; margin-top: var(--space-6); }
+.rj-empty.rj-inline { display: block; text-align: left; padding: 0; border: 0; justify-items: start; }
+.rj-blank { color: var(--muted); font-style: italic; }
+
+/* Key–value list */
+.rj-kv { display: grid; grid-template-columns: minmax(0, min(var(--kv-name, 11rem), 40%)) minmax(0, 1fr); margin: 0; font-size: calc(0.875rem * var(--text-scale, 1)); }
+.rj-kv dt, .rj-kv dd { margin: 0; padding: var(--space-6) var(--space-12) var(--space-6) 0; border-top: 1px solid var(--line); }
+.rj-kv dt { color: var(--muted); overflow-wrap: break-word; min-width: 0; }
+.rj-kv dd { color: var(--ink); min-width: 0; overflow-wrap: break-word; }
+.rj-kv dd :is(a, code, .rj-break) { overflow-wrap: anywhere; }
+.rj-kv > :nth-child(-n+2) { border-top: 0; }
+.rj-kv.rj-dense { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--space-12); }
+.rj-kv.rj-dense > div { display: grid; gap: var(--space-2); }
+.rj-kv.rj-dense dt, .rj-kv.rj-dense dd { border: 0; padding: 0; }
+.rj-kv.rj-dense dt { font-size: calc(0.75rem * var(--text-scale, 1)); }
+
+.rj-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Drop zone */
+.rj-drop { position: relative; display: grid; justify-items: center; gap: var(--space-6); text-align: center; padding: var(--space-24) var(--space-16); font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--muted);
+  background: var(--surface); border: 1px dashed var(--control-line); border-radius: var(--radius-lg); }
+.rj-drop strong { color: var(--ink); font-weight: 600; }
+.rj-drop.rj-over { background: var(--accent-soft); border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); color: var(--ink); }
+.rj-drop input[type="file"] { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.rj-drop:has(input:focus-visible) { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+
+/* Repeatable group */
+.rj-repeat { display: grid; gap: var(--space-8); }
+.rj-repeat-item { display: grid; gap: var(--space-10); padding: var(--space-12); background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-md); }
+.rj-repeat-item .rj-head { display: flex; align-items: center; gap: var(--space-8); font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; color: var(--ink); }
+.rj-repeat-item .rj-head .rj-grow { flex: 1; }
+.rj-add { font: inherit; font-size: calc(0.875rem * var(--text-scale, 1)); justify-self: start; display: inline-flex; align-items: center; gap: var(--space-6); padding: 5px var(--space-12); color: var(--accent); background: var(--surface); cursor: pointer;
+  border: 1px solid var(--accent); border-radius: var(--radius-md); }
+@media (hover: hover) { .rj-add:hover { background: var(--accent-soft); border-color: var(--accent); } }
+.rj-add:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+@media (pointer: coarse) { .rj-add { min-height: 44px; } }
+
+/* Code, command box and log */
+.rj-code { position: relative; margin: 0; padding: var(--space-12) 14px; font: calc(0.8125rem * var(--text-scale, 1))/1.5 var(--font-mono); color: var(--ink); background: var(--bg);
+  border: 1px solid var(--line); border-radius: var(--radius-md); white-space: pre-wrap; overflow-wrap: anywhere; }
+.rj-code.rj-has-copy { padding-right: 84px; }
+.rj-code .rj-copy { position: absolute; top: 8px; right: 8px; font-family: var(--font-sans); }
+@media (max-width: 560px) { .rj-code.rj-has-copy { padding-right: 14px; } .rj-code .rj-copy { position: static; display: block; margin-top: var(--space-8); } }
+.rj-code .rj-copy.rj-copied { color: var(--ok); border-color: var(--ok); }
+.rj-code.rj-log { white-space: pre; overflow: auto; max-height: 320px; font-size: calc(0.75rem * var(--text-scale, 1)); overflow-wrap: normal; }
+.rj-code .rj-lines { display: grid; grid-template-columns: 3.5em 1fr; }
+.rj-code .rj-lines .rj-n { color: var(--muted); text-align: right; padding-right: 1em; user-select: none; }
+.rj-code .rj-err { color: var(--bad); }
+.rj-code .rj-warnl { color: var(--warn); }
+.rj-code .rj-dim { color: var(--muted); }
+
+/* Colour input, swatches and checkerboard */
+.rj-colour { display: inline-flex; align-items: center; gap: var(--space-8); }
+.rj-colour input[type="color"] { width: 44px; height: calc(2.25rem * var(--text-scale, 1)); padding: var(--space-2); background: var(--surface); border: 1px solid var(--control-line); border-radius: var(--radius-sm); cursor: pointer; }
+.rj-colour input[type="color"]:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+.rj-colour .rj-hex { width: 7.5em; font-family: var(--font-mono); font-size: calc(0.8125rem * var(--text-scale, 1)); }
+.rj-swatch { display: inline-block; width: 22px; height: 22px; vertical-align: middle; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--swatch, transparent); }
+.rj-swatches { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+.rj-checker { background: repeating-conic-gradient(var(--line) 0 25%, var(--surface) 0 50%) 0 0 / 16px 16px; }
+
+/* Split view */
+.rj-split { display: grid; grid-template-columns: 250px minmax(0, 1fr) min(300px, 33.33vw); height: var(--split-h, 100%); min-height: 0; border-top: 1px solid var(--line); }
+.rj-split > * { min-height: 0; overflow-y: auto; padding: var(--space-12); }
+.rj-split > * + * { border-left: 1px solid var(--line); }
+.rj-split.rj-two { grid-template-columns: 250px minmax(0, 1fr); }
+.rj-split.rj-wide-rail { grid-template-columns: 250px minmax(0, 1fr) 33.33vw; }
+.rj-split code:not(pre code) { overflow-wrap: anywhere; }
+/* Its list is a Browse list */
+.rj-split > .rj-browse-list.rj-browse-list { display: grid; gap: var(--space-2); align-content: start; max-height: none; }
+@media (max-width: 1000px) { .rj-split, .rj-split.rj-two, .rj-split.rj-wide-rail { grid-template-columns: 220px minmax(0, 1fr); } .rj-split > :nth-child(3) { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--line); } }
+/* Stacked, the panes take their content's height and the page scrolls; this wins over a height
+   the app set inline for the wide layout, which would squeeze the panes */
+@media (max-width: 720px) { .rj-split, .rj-split.rj-two, .rj-split.rj-wide-rail { grid-template-columns: 1fr; height: auto !important; } .rj-split > * { overflow-y: visible; } .rj-split > * + * { border-left: 0; border-top: 1px solid var(--line); } }
+/* "Back to the list" at the top of the detail: only when the panes stack */
+.rj-split .rj-split-back { display: none; }
+@media (max-width: 720px) { .rj-split .rj-split-back { display: inline-flex; margin-bottom: var(--space-8); } }
+
+/* Contents (in-page) and previous/next */
+.rj-contents { position: sticky; top: calc(var(--topbar-h) + 16px); align-self: start; font-size: calc(0.875rem * var(--text-scale, 1)); }
+.rj-contents ol { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+.rj-contents a { display: block; padding: var(--space-4) var(--space-8); color: var(--ink); text-decoration: none; border-radius: var(--radius-sm); }
+.rj-contents ol ol { padding-left: var(--space-12); }
+.rj-prevnext { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8); margin-top: var(--space-24); }
+.rj-prevnext a { display: grid; gap: var(--space-2); padding: var(--space-10) var(--space-12); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); text-decoration: none; min-width: 0; }
+@media (hover: hover) { .rj-prevnext a:hover { border-color: var(--accent); } }
+.rj-prevnext .rj-dir { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-prevnext .rj-title { font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--accent); overflow-wrap: anywhere; }
+.rj-prevnext .rj-next { text-align: right; grid-column: 2; }
+@media (max-width: 720px) { .rj-contents { position: static; } }
+
+/* Status dot */
+.rj-dot { display: inline-flex; align-items: center; gap: var(--space-6); font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--ink); }
+.rj-dot::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--muted); flex: none; }
+.rj-dot.rj-ok::before { background: var(--ok); }
+.rj-dot.rj-warn::before { background: var(--warn); }
+.rj-dot.rj-bad::before { background: var(--bad); }
+.rj-dot.rj-accent::before { background: var(--accent); }
+
+/* Count pill on a button */
+.rj-btn .rj-pill { display: inline-block; min-width: 18px; margin-left: var(--space-6); padding: 0 var(--space-6); font-size: calc(0.75rem * var(--text-scale, 1)); line-height: 1.5; text-align: center;
+  font-variant-numeric: tabular-nums; border-radius: var(--radius-pill); background: var(--accent); color: var(--on-accent); }
+.rj-btn:not(.rj-secondary):not(.rj-danger):not(.rj-quiet) .rj-pill { background: var(--on-accent); color: var(--accent); }
+
+/* Reorder */
+.rj-reorder { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
+.rj-reorder > li { position: relative; display: flex; align-items: center; gap: var(--space-8); padding: var(--space-6) var(--space-10) var(--space-6) var(--space-4); font-size: calc(0.875rem * var(--text-scale, 1));
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); }
+.rj-reorder .rj-grip { display: inline-grid; place-items: center; font: inherit; font-size: calc(0.875rem * var(--text-scale, 1)); line-height: 1; color: var(--muted); background: none; border: 0; padding: var(--space-4) var(--space-6); min-width: 24px; min-height: 24px; cursor: grab; border-radius: var(--radius-sm); }
+.rj-reorder .rj-grip:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 1px; }
+.rj-reorder > li.rj-dragging { background: var(--accent-soft); border: 1px dashed var(--accent); }
+.rj-reorder > li.rj-drop-before::before, .rj-reorder > li.rj-drop-after::after { content: ""; position: absolute; left: 6px; right: 6px; height: 2px; background: var(--accent); border-radius: 1px; }
+.rj-reorder > li.rj-drop-before::before { top: -4px; }
+.rj-reorder > li.rj-drop-after::after { bottom: -4px; }
+@media (pointer: coarse) { .rj-reorder .rj-grip { min-width: 44px; min-height: 44px; } }
+
+/* Toast — background work only */
+.rj-toast { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: var(--z-dock); display: flex; align-items: center; gap: var(--space-12);
+  width: max-content; max-width: min(560px, calc(100vw - 32px)); padding: var(--space-10) 14px; font: calc(0.875rem * var(--text-scale, 1))/1.5 var(--font-sans);
+  color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-pop);
+  animation: rj-toast-in 0.2s ease-out; }
+.rj-toast.rj-ok { border-color: var(--ok); } .rj-toast.rj-warn { border-color: var(--warn); } .rj-toast.rj-bad { border-color: var(--bad); }
+.rj-toast > .rj-words { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-4) var(--space-12); min-width: 0; }
+.rj-toast.rj-ok strong { color: var(--ok); } .rj-toast.rj-warn strong { color: var(--warn); } .rj-toast.rj-bad strong { color: var(--bad); }
+@keyframes rj-toast-in { from { opacity: 0; transform: translate(-50%, 8px); } }
+
+/* Popover — grouped lists and no-match row */
+.rj-popover .rj-none { padding: var(--space-6) var(--space-10); color: var(--muted); }
+/* A note after a picker's list ("Showing 1 to 200 of 640: type to narrow the list") lines up with the options' words */
+.rj-popover > .rj-note { margin: 0; padding: var(--space-6) var(--space-10); }
+/* In a long picker it stays in sight while the list scrolls */
+.rj-popover.rj-picker > .rj-note { position: sticky; bottom: -4px; margin-bottom: -4px; background: var(--surface); border-top: 1px solid var(--line); }
+
+/* Save status */
+.rj-save { display: inline-flex; align-items: center; gap: var(--space-6); font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-save.rj-bad { color: var(--bad); }
+.rj-save > .rj-words:empty { position: absolute; } /* an empty live region takes no gap */
+
+/* Card grid: cards keep a readable width */
+.rj-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 340px)); gap: var(--space-16); }
+
+/* Accessibility utilities */
+.rj-visually-hidden { position: absolute !important; width: 1px !important; height: 1px !important; min-width: 0 !important; min-height: 0 !important; padding: 0 !important; border: 0 !important; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.rj-skip { position: absolute; left: 8px; top: -100px; z-index: var(--z-skip); padding: var(--space-8) var(--space-12); background: var(--accent); color: var(--on-accent); border-radius: var(--radius-md); font: calc(0.875rem * var(--text-scale, 1))/1.5 var(--font-sans); }
+.rj-skip:focus { top: 8px; }
+
+/* Sticky top bar */
+.rj-topbar { position: sticky; top: 0; z-index: var(--z-bar); min-height: calc(3.75rem * max(1, var(--text-scale, 1))); box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; padding: var(--space-12) 0; background: var(--surface); border-bottom: 1px solid var(--line); }
+:where(:root) { --topbar-h: calc(3.75rem * max(1, var(--text-scale, 1))); }
+:where(:root:not(:has(.rj-topbar))) { --topbar-h: 0px; }
+@media (max-width: 560px) { :where(:root) { --topbar-h: 0px; } }
+.rj-topbar .rj-status { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-8); }
+.rj-topbar > .rj-inner { width: 100%; display: flex; align-items: center; gap: var(--space-16); flex-wrap: wrap; max-width: var(--page-max); margin: 0 auto; padding: 0 var(--space-24); }
+.rj-topbar .rj-app { margin: 0; font-size: calc(1.25rem * var(--text-scale, 1)); font-weight: 700; }
+@media (max-width: 720px) { .rj-topbar { padding: var(--space-10) 0; } .rj-topbar > .rj-inner { padding: 0 var(--space-16); } }
+
+/* Text size setting */
+:root { --text-scale: 1; }
+[data-text-size="small"] { --text-scale: 0.88; }
+[data-text-size="large"] { --text-scale: 1.15; }
+[data-text-size="larger"] { --text-scale: 1.32; }
+/* The type classes of tokens.css (generated with fixed sizes) follow the setting too */
+.rj-type-app-name { font-size: calc(1.25rem * var(--text-scale, 1)); }
+.rj-type-body { font-size: calc(0.9375rem * var(--text-scale, 1)); }
+.rj-type-body-sm { font-size: calc(0.875rem * var(--text-scale, 1)); }
+.rj-type-meta, .rj-type-code { font-size: calc(0.8125rem * var(--text-scale, 1)); }
+.rj-type-caption, .rj-type-badge, .rj-type-label { font-size: calc(0.75rem * var(--text-scale, 1)); }
+
+/* Less motion for those who ask */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Print */
+/* On paper the colours are always the light ones */
+@media print {
+  :root, [data-theme] {
+    color-scheme: light;
+    --bg: #f6f5f2;
+    --surface: #ffffff;
+    --ink: #1d1c1a;
+    --muted: #6b6862;
+    --line: #e4e1da;
+    --control-line: #8d8a83;
+    --accent: #2b5fd9;
+    --accent-soft: #e8eefb;
+    --selected: #cfdcfa;
+    --on-accent: #ffffff;
+    --ok: #1f7a4d;
+    --ok-soft: #e3f3ea;
+    --warn: #9a5b00;
+    --warn-soft: #fbefdc;
+    --bad: #b3261e;
+    --bad-soft: #fbe5e3;
+    --shadow-pop: 0 6px 18px rgba(0, 0, 0, 0.12);
+    --pop-line: var(--line);
+    --menu-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%236b6862' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.2 8 10.2l4-4'/%3E%3C/svg%3E");
+  }
+}
+/* end of the colours on paper */
+@media print {
+  body, .rj-root { background: #fff !important; color: #000 !important; }
+  .rj-topbar, .rj-dock, .rj-toast, .rj-row-actions, .rj-anchor > .rj-popover:not(.rj-static), .rj-skip, .rj-pager, dialog, [popover] { display: none !important; }
+  .rj-topbar { position: static; }
+  .rj-card, .rj-stat, .rj-table tr, .rj-repeat-item, .rj-notice, figure { break-inside: avoid; }
+  .rj-table thead { display: table-header-group; }
+  .rj-card, .rj-stat { box-shadow: none; }
+  .rj-browse-list { max-height: none !important; height: auto !important; overflow: visible !important; }
+  .rj-browse-list::after { display: none !important; }
+  /* Browsers drop fills on paper: the main button prints as an outline */
+  .rj-btn:not(.rj-secondary, .rj-danger, .rj-quiet):not(:disabled) { background: none; color: var(--ink); border-color: var(--ink); }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; color: #444; }
+}
+
+.rj-kv.rj-stacked { grid-template-columns: 1fr; }
+.rj-kv.rj-stacked dd { border-top: 0; padding-top: 0; }
+.rj-kv.rj-reference { font-size: calc(0.9375rem * var(--text-scale, 1)); }
+.rj-kv.rj-reference dt { color: var(--ink); font-weight: 600; padding: var(--space-10) var(--space-16) var(--space-10) 0; }
+.rj-kv.rj-reference dd { color: var(--ink); padding: var(--space-10) 0; max-width: 60ch; }
+.rj-kv-head { margin: var(--space-24) 0 var(--space-8); font-size: calc(0.9375rem * var(--text-scale, 1)); font-weight: 700; color: var(--ink); }
+
+.rj-add.rj-block { justify-self: stretch; width: 100%; padding: var(--space-8) var(--space-12); }
+.rj-repeat-intro { display: grid; gap: var(--space-2); font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-repeat-intro .rj-name { font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; color: var(--ink); }
+.rj-repeat.rj-compact { grid-template-columns: 2.5em repeat(var(--cols, 2), minmax(0, 1fr)) auto; gap: var(--space-6) var(--space-8); }
+.rj-repeat.rj-compact > * { grid-column: 1 / -1; } .rj-repeat.rj-compact > .rj-add { justify-self: start; }
+.rj-repeat.rj-compact .rj-cols, .rj-repeat.rj-compact .rj-repeat-item { display: grid; grid-template-columns: subgrid; align-items: center; }
+.rj-repeat.rj-compact .rj-cols { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-repeat.rj-compact .rj-repeat-item { padding: 0; background: none; border: 0; }
+.rj-repeat.rj-compact .rj-repeat-item .rj-n { font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) { .rj-repeat.rj-compact { grid-template-columns: minmax(0, 1fr); } .rj-repeat.rj-compact .rj-cols { display: none; } .rj-repeat.rj-compact .rj-repeat-item { grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(9rem * var(--text-scale, 1))), 1fr)); padding: var(--space-8) 0; border-top: 1px solid var(--line); } .rj-repeat.rj-compact .rj-repeat-item .rj-n { grid-column: 1 / -1; } .rj-repeat.rj-compact .rj-repeat-item > .rj-btn { grid-column: 1 / -1; justify-self: end; } }
+
+.rj-filters fieldset.rj-group { gap: 0; }
+.rj-filters .rj-check { padding: 3px 0; }
+.rj-filters details.rj-disclosure > summary { padding: var(--space-8) 0; }
+.rj-filters details.rj-disclosure > .rj-body { padding: 0 0 var(--space-8) 0; }
+.rj-filters .rj-text-btn { justify-self: start; padding: var(--space-4) 0; }
+.rj-filterbar { display: flex; flex-wrap: wrap; gap: var(--space-8); align-items: center; }
+.rj-filterbar .rj-chips { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6); width: 100%; }
+.rj-filtersearch { display: grid; gap: var(--space-8); }
+.rj-filtersearch .rj-search-row { display: flex; gap: var(--space-8); align-items: center; }
+.rj-filtersearch .rj-search-row .rj-input { flex: 1; }
+
+/* Page layout: centred column, side column on wide screens, or wide column */
+.rj-page { max-width: var(--page-max); margin: 0 auto; padding: var(--space-24); }
+.rj-page > .rj-side { display: none; }
+@media (min-width: 1400px) {
+  :root:has(.rj-page.rj-with-side) { --page-max: 1320px; }
+  .rj-page.rj-with-side { display: grid; grid-template-columns: min(240px, 33.33vw) minmax(0, 1fr); gap: 40px; }
+  .rj-page.rj-with-side > .rj-side { display: block; position: sticky; top: calc(var(--topbar-h) + 16px); align-self: start; max-height: calc(100dvh - var(--topbar-h) - 40px); overflow-y: auto; }
+  .rj-page.rj-with-side > .rj-side-fold { display: none; }
+}
+:root:has(.rj-page.rj-wide) { --page-max: 1280px; }
+@media (max-width: 720px) { .rj-page { padding: var(--space-16); } }
+/* A record's detail view: a 240px side column (a list, filters or Contents) beside the content;
+   below 720px the side stacks above the content */
+.rj-detail-view { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--space-24); align-items: start; }
+.rj-detail-view > .rj-detail-side { position: sticky; top: calc(var(--topbar-h) + 16px); container-type: inline-size; min-width: 0; max-height: calc(100dvh - var(--topbar-h) - 32px); overflow-y: auto; }
+.rj-detail-view > .rj-detail-side .rj-contents { position: static; }
+@media (max-width: 720px) { .rj-detail-view { grid-template-columns: minmax(0, 1fr); } .rj-detail-view > .rj-detail-side { position: static; max-height: none; overflow-y: visible; } }
+
+/* Focus inside scrolling lists: rings are drawn inside the item, and sticky headings leave room */
+.rj-popover, .rj-split > *, .rj-table-wrap.rj-scroll, .rj-code.rj-log, .rj-panel-body { scroll-padding-top: var(--sticky-h, 0px); }
+/* A box that scrolls on its own can take keyboard focus (to scroll by keys): ring it inside */
+.rj-popover:focus-visible, .rj-split > :focus-visible, .rj-table-wrap:focus-visible, .rj-code.rj-log:focus-visible, .rj-panel-body:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: calc(-1 * var(--focus-width)); }
+.rj-popover :focus-visible, .rj-panel-body :focus-visible, .rj-table-wrap.rj-scroll :focus-visible { outline-offset: calc(-1 * var(--focus-width)); }
+
+/* Fixed value in a field slot, and one error for a panel */
+.rj-field > .rj-value { min-height: calc(2.25rem * var(--text-scale, 1)); margin-top: var(--space-6); display: flex; align-items: center; font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--ink); }
+.rj-form-grid > .rj-field > .rj-value { grid-row: 3; }
+.rj-form-error { margin: 0 0 var(--space-12); font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--bad); }
+
+/* Side columns let their contents shrink; narrow containers reflow segmented controls */
+.rj-page > .rj-side, .rj-split > *, .rj-filters, .rj-panel { container-type: inline-size; min-width: 0; }
+.rj-split fieldset, .rj-panel fieldset { min-width: 0; }
+.rj-segmented.rj-even { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); width: 100%; }
+.rj-segmented.rj-list { display: grid; grid-auto-flow: row; width: 100%; }
+.rj-segmented.rj-even button, .rj-segmented.rj-list button { white-space: normal; }
+.rj-segmented.rj-list button { text-align: left; }
+@container (max-width: 360px) {
+  .rj-segmented:not(.rj-list) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: row; width: 100%; }
+  .rj-segmented:not(.rj-list) button { white-space: normal; }
+}
+
+/* Table: long values, unfolding rows */
+.rj-table td { overflow-wrap: break-word; }
+.rj-table td :is(a, .rj-break) { overflow-wrap: anywhere; }
+.rj-table td code, .rj-table td pre { white-space: pre-wrap; word-break: break-all; }
+/* A short code in a number cell stays whole */
+.rj-table td.rj-num code { white-space: nowrap; word-break: normal; }
+.rj-table.rj-fixed { table-layout: fixed; }
+.rj-clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--lines, 2); line-clamp: var(--lines, 2); overflow: hidden; }
+.rj-clamp.rj-open { display: block; -webkit-line-clamp: unset; line-clamp: none; }
+.rj-more-btn { flex: none; white-space: nowrap; font: inherit; font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--accent); background: none; border: 0; padding: var(--space-2) 0; cursor: pointer; text-decoration: none; text-underline-offset: 2px; }
+@media (hover: hover) { .rj-more-btn:hover { text-decoration: underline; text-decoration-thickness: 1px; } }
+.rj-unfold { white-space: nowrap; font: inherit; font-size: calc(0.8125rem * var(--text-scale, 1)); display: inline-flex; align-items: center; gap: var(--space-6); color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
+.rj-unfold:focus-visible, .rj-more-btn:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.rj-table tr.rj-detail td { border-top: 0; padding: var(--space-8) var(--space-10) var(--space-12); }
+
+/* Picker popover for long lists, and options with structure */
+.rj-popover.rj-picker { --sticky-h: 53px; width: min(440px, calc(100vw - 32px)); max-width: none; max-height: 70vh; padding: 0 var(--space-4) var(--space-4); }
+.rj-picker-search { position: sticky; top: 0; z-index: var(--z-head); margin: 0 -4px; padding: var(--space-8); background: var(--surface); border-bottom: 1px solid var(--line); }
+.rj-popover .rj-popover-group { position: sticky; top: var(--group-top, -4px); z-index: var(--z-group); padding: var(--space-10) var(--space-10) var(--space-4); font-size: calc(0.8125rem * var(--text-scale, 1)); font-weight: 600; color: var(--ink); background: var(--surface); border-top: 1px solid var(--line); }
+.rj-popover.rj-picker .rj-popover-group { --group-top: var(--sticky-h); }
+@media (pointer: coarse) { .rj-popover.rj-picker { --sticky-h: 61px; } }
+.rj-popover .rj-popover-group:first-child, .rj-picker-search + .rj-popover-group { border-top: 0; }
+/* A long picker without its own search box (a type-ahead's, whose search is the field above it) reserves no room for one */
+.rj-popover.rj-picker:not(:has(.rj-picker-search)) { --sticky-h: 0px; padding-top: var(--space-4); }
+.rj-popover.rj-picker:not(:has(.rj-picker-search)) .rj-popover-group { --group-top: -4px; }
+/* Groups wrapped in role="group" (inside a role="listbox"): only the first group's heading loses its rule */
+.rj-popover [role="group"] + [role="group"] > .rj-popover-group:first-child { border-top: 1px solid var(--line); }
+.rj-option, .rj-popover .rj-item.rj-option { display: grid; gap: 1px; }
+.rj-option-kind { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-option-value { font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; color: var(--ink); }
+.rj-option-extra { font-size: calc(0.8125rem * var(--text-scale, 1)); color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* A choice the save would refuse: shown with its reason, never chosen */
+.rj-popover .rj-item:is(:disabled, [aria-disabled="true"]), .rj-popover .rj-item:is(:disabled, [aria-disabled="true"]):hover { color: var(--muted); background: none; cursor: default; }
+.rj-popover .rj-item.rj-option:is(:disabled, [aria-disabled="true"]) .rj-option-value { color: var(--muted); font-weight: 400; }
+
+/* Content that grows: full-width page, short-row list, panel sections */
+:root:has(.rj-page.rj-full) { --page-max: 100%; }
+.rj-page.rj-full { max-width: none; }
+.rj-columns { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--space-16); align-items: start; }
+.rj-shortlist { list-style: none; margin: 0; padding: 0; display: grid; font-size: calc(0.875rem * var(--text-scale, 1)); container-type: inline-size; min-width: 0; }
+.rj-short { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto auto; gap: var(--space-2) var(--space-8); align-items: baseline; padding: var(--space-6) 0; border-top: 1px solid var(--line); }
+.rj-short:first-child { border-top: 0; }
+.rj-short-kind { font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); }
+.rj-short-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink); }
+.rj-short.rj-open .rj-short-text { white-space: normal; overflow-wrap: anywhere; }
+.rj-short > .rj-btn { grid-column: -2; }
+.rj-short-more { display: none; grid-column: 2 / -1; gap: var(--space-8); align-items: center; padding-top: var(--space-4); }
+.rj-short.rj-open .rj-short-more { display: flex; }
+@container (max-width: 360px) { .rj-short { grid-template-columns: minmax(0, 1fr) auto auto; } .rj-short-kind, .rj-short-more { grid-column: 1 / -1; } }
+.rj-panel { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.rj-panel-section { display: flex; flex-direction: column; min-height: 0; border-top: 1px solid var(--line); }
+.rj-panel-section:first-child { border-top: 0; }
+/* A section's one state is its head's aria-expanded; the head may sit inside a heading */
+.rj-panel-section:where(:not(:has(> .rj-panel-head[aria-expanded="false"], > :is(h2, h3, h4) > .rj-panel-head[aria-expanded="false"]))) { flex: 1 1 0; min-height: 120px; }
+.rj-panel-section.rj-fit-content:where(:not(:has(> .rj-panel-head[aria-expanded="false"], > :is(h2, h3, h4) > .rj-panel-head[aria-expanded="false"]))) { flex: 0 0 auto; min-height: 0; }
+.rj-panel-section > :is(h2, h3, h4) { flex: none; margin: 0; font: inherit; }
+.rj-panel-head { flex: none; display: flex; align-items: center; gap: var(--space-8); width: 100%; padding: var(--space-10) 0; font: inherit; font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; color: var(--ink); background: none; border: 0; cursor: pointer; text-align: left; }
+.rj-panel-head .rj-count { font-weight: 400; color: var(--muted); }
+.rj-panel-head:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: calc(-1 * var(--focus-width)); }
+.rj-panel-body { min-height: 0; overflow-y: auto; padding: 0 var(--space-2) var(--space-12); }
+/* A part that scrolls fades at its end while there is more below, so a cut row does not look like the last one */
+@property --rj-more { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@keyframes rj-more { 0%, 98% { --rj-more: 24px; } 100% { --rj-more: 0px; } }
+@supports (animation-timeline: scroll(self)) { .rj-panel-body { -webkit-mask: linear-gradient(#000 calc(100% - var(--rj-more)), transparent); mask: linear-gradient(#000 calc(100% - var(--rj-more)), transparent); animation: rj-more linear both; animation-timeline: scroll(self); } }
+@media print { .rj-panel-body { mask: none; -webkit-mask: none; } }
+.rj-panel-section:has(> .rj-panel-head[aria-expanded="false"], > :is(h2, h3, h4) > .rj-panel-head[aria-expanded="false"]) > .rj-panel-body { display: none; }
+
+/* Field look for every box an app builds in code: `rj-forms` on any container (zero specificity, so an app's own class wins) */
+:where(.rj-forms) :where(input:not([type]), input[type="text"], input[type="search"], input[type="number"], input[type="url"], input[type="email"], input[type="tel"], input[type="password"], input[type="date"], input[type="time"], input[type="datetime-local"], input[type="month"], input[type="week"], select, textarea) {
+  font: inherit; font-size: calc(0.875rem * var(--text-scale, 1)); color: var(--ink); background-color: var(--surface); border: 1px solid var(--control-line);
+  border-radius: var(--radius-sm); padding: var(--space-6) var(--space-10); min-width: 0; width: 100%; }
+:where(.rj-forms) :where(input:not([type]), input[type="text"], input[type="search"], input[type="number"], input[type="url"], input[type="email"], input[type="tel"], input[type="password"], input[type="date"], input[type="time"], input[type="datetime-local"], input[type="month"], input[type="week"], select) { height: calc(2.25rem * var(--text-scale, 1)); padding-top: 0; padding-bottom: 0; }
+:where(.rj-forms) :where(select) { appearance: none; }
+:where(.rj-forms) :where(textarea) { min-height: 88px; resize: vertical; line-height: 1.5; }
+:where(.rj-forms) :where(input, textarea)::placeholder { color: var(--muted); }
+:where(.rj-forms) :where(input, select, textarea)[aria-invalid="true"] { border-color: var(--bad); }
+:where(.rj-forms) :where(input, select, textarea):disabled { background-color: var(--bg); color: var(--muted); }
+:where(.rj-forms) :where(input, select, textarea):focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+:where(.rj-forms) :where(input[type="checkbox"], input[type="radio"]) { accent-color: var(--accent); }
+:where(.rj-forms) .rj-field > :where(input, select, textarea) { margin-top: var(--space-6); }
+/* Mouse floor for the plain controls `rj-forms` styles (a tick in `rj-check` or a choice card keeps 16px: its label is the target) */
+:where(.rj-forms) :where(input[type="checkbox"]:not(.rj-check input, .rj-choice-card input), input[type="radio"]:not(.rj-check input, .rj-choice-card input), input[type="range"], input[type="color"], input[type="file"], summary) { min-width: 24px; min-height: 24px; }
+
+/* Text button: opens something in place ("+ Add a name", "Why?", a source's label); accent, underlined on hover only */
+.rj-text-btn { font: inherit; color: var(--accent); background: none; border: 0; padding: var(--space-2) 0; margin: 0; cursor: pointer; text-align: left; text-decoration: none; border-radius: 2px; overflow-wrap: break-word; }
+@media (hover: hover) { .rj-text-btn:hover:not(:disabled) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } }
+.rj-text-btn:disabled { color: var(--muted); cursor: default; }
+.rj-text-btn[aria-expanded="true"] { font-weight: 600; }
+.rj-text-btn:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+
+/* Stepper: arrows at least the control size; a fixed-width position in a box; the long form */
+@media (max-width: 560px) { .rj-stepper .rj-here:not(.rj-boxed) { white-space: normal; } }
+.rj-stepper .rj-btn { flex: none; min-width: 36px; min-height: calc(2.25rem * var(--text-scale, 1)); }
+.rj-stepper .rj-here.rj-boxed { flex: 0 1 var(--here-w, 16em); border: 1px solid var(--control-line); border-radius: var(--radius-sm); padding: 0 var(--space-8); line-height: 34px; background: var(--surface); }
+.rj-stepper.rj-long { flex-wrap: wrap; }
+.rj-stepper.rj-long .rj-here:not(.rj-boxed) { flex-basis: 12em; }
+
+/* Top bar with many sections: a Sections menu on a phone; the bar scrolls away on a phone */
+.rj-topbar .rj-sections-menu { display: none; }
+@media (max-width: 560px) {
+  .rj-topbar { position: static; }
+  .rj-topbar.rj-many .rj-tabs { display: none; }
+  .rj-topbar.rj-many .rj-sections-menu { display: inline-flex; align-items: center; }
+}
+
+/* Empty state: never louder than the facts beside it */
+.rj-empty.rj-inline .rj-title { font: inherit; color: inherit; }
+
+/* Badge column: badges line up whatever the name's length */
+.rj-row > .rj-row-badges { flex: 0 1 var(--badge-col, 10rem); min-width: 0; display: flex; flex-wrap: wrap; gap: var(--space-4); }
+/* A list of rows (`rj-rows`) shares its columns, so badges line up whatever each row's name and actions */
+.rj-rows { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; row-gap: var(--space-6); }
+.rj-rows > .rj-row { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; column-gap: var(--space-8); }
+.rj-rows > .rj-row > .rj-grow { grid-column: 1; }
+.rj-rows > .rj-row > .rj-row-badges { grid-column: 2; }
+.rj-rows > .rj-row > .rj-row-actions { grid-column: 3; justify-content: flex-end; }
+@media (max-width: 560px) { .rj-rows > .rj-row > .rj-row-actions { grid-column: 1 / -1; } }
+
+/* Touch targets, last so they win over each component's own size: every control 44px on a touch screen */
+@media (pointer: coarse) {
+  .rj-btn, .rj-btn.rj-small, .rj-chip[aria-pressed] { min-height: 44px; min-width: 44px; }
+  .rj-segmented button, .rj-panel-head, .rj-more-btn, .rj-unfold, .rj-table th button.rj-sort, .rj-skip { min-height: 44px; min-width: 44px; }
+  .rj-contents a { display: flex; align-items: center; min-height: 44px; }
+  .rj-table a, .rj-notice li > a { display: inline-flex; align-items: center; min-height: 44px; }
+  .rj-colour input[type="color"] { height: 44px; }
+  .rj-text-btn { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+  .rj-select, :where(.rj-forms) :where(input:not([type]), input[type="text"], input[type="search"], input[type="number"], input[type="url"], input[type="email"], input[type="tel"], input[type="password"], input[type="date"], input[type="time"], input[type="datetime-local"], input[type="month"], input[type="week"], select) { min-height: 44px; }
+  .rj-stepper .rj-here.rj-boxed { line-height: 42px; }
+  :where(.rj-forms) :where(input[type="checkbox"]:not(.rj-check input, .rj-choice-card input), input[type="radio"]:not(.rj-check input, .rj-choice-card input), input[type="range"], input[type="color"], input[type="file"], summary) { min-width: 44px; min-height: 44px; }
+}
+
+/* Dock: one, always in the page as the last child of rj-root (or of the box that scrolls), empty until something is shown */
+/* What holds the dock carries rj-docked and is a column. No rule here has weight, so an app's own grid or flex wins.
+   A class and not :has(> .rj-dock): on a 1,000 row table that search cost 40ms and more for each change */
+:where(body) { margin: 0; }
+/* --above-h: the height of anything an app shows above rj-root, 0 by default */
+:where(.rj-root.rj-docked) { min-height: calc(100dvh - var(--above-h, 0px)); }
+:where(.rj-docked) { display: flex; flex-direction: column; width: 100%; box-sizing: border-box; }
+:where(.rj-docked > *) { flex: none; }
+:where(.rj-docked > :is(main, div, section, article, header, footer, nav, aside, form):not([popover], .rj-popover, .rj-visually-hidden)) { width: -webkit-fill-available; width: stretch; box-sizing: border-box; }
+:where(.rj-docked > :is(img, svg, canvas, video, button, a, input, select, .rj-skip)) { align-self: flex-start; }
+.rj-dock { position: sticky; bottom: 0; z-index: var(--z-dock); margin-top: auto; display: flex; flex-direction: column; align-items: center; gap: var(--space-8); pointer-events: none; container-type: inline-size; }
+.rj-dock > * { pointer-events: auto; }
+.rj-page.rj-docked { padding-bottom: 0; }
+.rj-dock > :first-child { margin-top: var(--space-16); } .rj-dock > :last-child { margin-bottom: var(--space-16); }
+.rj-dock > .rj-toast { position: static; transform: none; width: fit-content; animation-name: rj-dock-in; }
+:where(.rj-toast) .rj-btn { white-space: nowrap; flex: none; }
+/* a long path breaks instead of widening the page, and on a narrow screen the buttons go under the words */
+.rj-dock > * { max-width: 100%; box-sizing: border-box; } .rj-dock > .rj-toast { max-width: min(560px, calc(100% - 32px)); }
+:where(.rj-toast, .rj-notice) > .rj-words { min-width: 0; overflow-wrap: anywhere; } .rj-toast > .rj-words > * { min-width: 0; }
+@media (max-width: 560px) { .rj-toast { flex-wrap: wrap; } .rj-toast > .rj-words { flex: 1 1 100%; } }
+@container (max-width: 560px) {
+  .rj-toast { flex-wrap: wrap; } .rj-toast > .rj-words { flex: 1 1 100%; }
+}
+@keyframes rj-dock-in { from { opacity: 0; transform: translateY(8px); } }
+/* Text that grows: what wraps, and what breaks */
+.rj-section-head, .rj-progress-label, .rj-working { flex-wrap: wrap; }
+.rj-section-head :is(h2, h3) { flex: 1 1 auto; } .rj-section-head a { white-space: normal; }
+.rj-root code:not(pre code) { overflow-wrap: anywhere; }
+@media (max-width: 560px) { .rj-code.rj-log { white-space: pre-wrap; overflow-wrap: anywhere; } }
+:where(h1, h2, h3, h4, .rj-name, .rj-label, .rj-crumbs a, .rj-crumbs span) { overflow-wrap: anywhere; }
+:where(.rj-tab, .rj-btn) { overflow-wrap: break-word; max-width: 100%; }
+:where(.rj-tabs, .rj-crumbs, .rj-crumbs ol, .rj-crumbs li, .rj-field) { min-width: 0; }
+:where(label.rj-btn) { display: inline-flex; align-items: center; justify-content: center; text-align: center; }
+/* some phones zoom the page when a box under 16px is tapped */
+@media (pointer: coarse) { .rj-input, .rj-input.rj-input, :where(.rj-forms) :where(input, select, textarea) { font-size: max(1rem, calc(0.875rem * var(--text-scale, 1))); } }
+/* A boxed stepper value is as tall as the boxes beside it */
+.rj-stepper .rj-here.rj-boxed { box-sizing: border-box; min-height: calc(2.25rem * var(--text-scale, 1)); line-height: calc(calc(2.25rem * var(--text-scale, 1)) - 2px); }
+/* Tables: keep scrolling; rj-table-fit is the opt-in for a header that follows the page. One fill per row, so a pinned cell cannot differ */
+@media (min-width: 721px) {
+  .rj-table-wrap.rj-table-fit { overflow: visible; }
+  .rj-table-wrap.rj-table-fit .rj-table.rj-sticky thead th { top: var(--topbar-h); }
+}
+@media (hover: hover) { .rj-table tr.rj-link:hover { --row-fill: var(--bg); } }
+.rj-table tr.rj-detail { --row-fill: var(--bg); }
+.rj-table tr[aria-current="true"], .rj-table tr[aria-current="true"]:hover { --row-fill: var(--selected); }
+:where(.rj-table tbody tr) > :where(td, th) { background: var(--row-fill, transparent); }
+:where(.rj-table.rj-pin-first tbody tr) > :where(td:first-child, th:first-child) { background: var(--row-fill, var(--surface)); }
+/* A wide table that keeps scrolling sideways while its header follows the page. Chromium 156 or later (Electron 45): before that, the box traps the header */
+.rj-table-wrap.rj-table-follow { overflow-x: auto; overflow-y: clip; }
+.rj-table-wrap.rj-table-follow .rj-table.rj-sticky thead th { top: var(--topbar-h); }
+/* A table inside a row does not take that row's fill */
+:where(.rj-table) { --row-fill: initial; }
+@media (pointer: coarse) { .rj-select, .rj-field > .rj-value, .rj-stepper .rj-btn { min-height: max(44px, calc(2.25rem * var(--text-scale, 1))); } .rj-colour input[type="color"] { height: max(44px, calc(2.25rem * var(--text-scale, 1))); } .rj-stepper .rj-here.rj-boxed { min-height: max(44px, calc(2.25rem * var(--text-scale, 1))); line-height: calc(max(44px, calc(2.25rem * var(--text-scale, 1))) - 2px); }
+  input.rj-input, select.rj-input { min-height: max(44px, calc(2.25rem * var(--text-scale, 1))); } :where(.rj-forms) :where(input:not([type]), input[type="text"], input[type="search"], input[type="number"], input[type="url"], input[type="email"], input[type="tel"], input[type="password"], input[type="date"], input[type="time"], input[type="datetime-local"], input[type="month"], input[type="week"], select) { min-height: max(44px, calc(2.25rem * var(--text-scale, 1))); } }
+/* Form grid: the same space under everything */
+:where(.rj-form-grid > :not(.rj-field)), .rj-form-grid > fieldset.rj-group { margin-bottom: var(--space-12); }
+/* Browsers without anchored popovers open them in the middle */
+@supports not (position-area: bottom) { .rj-popover[popover] { margin: auto; } }
+
+/* What is read is Merriweather: paragraphs and lists, and the parts that hold sentences.
+   Bare elements have no weight and the parts above one class, so an app's own class still wins */
+:where(.rj-root, .rj-drawer, .rj-dialog) :where(p, blockquote, :is(ul, ol):not([class], nav *, .rj-popover *, .rj-tree *) > li), .rj-prose, .rj-type-body, .rj-notice, .rj-empty, .rj-kv.rj-reference dd { font-family: var(--font-read); line-height: 1.6; }
+:where(.rj-topbar) .rj-app, .rj-kv-head { font-family: var(--font-read); line-height: 1.3; }
+:where(.rj-root) :where(button, input, select, textarea, label, legend, table, dt, dd, nav) { font-family: var(--font-sans); line-height: 1.5; }
+.rj-btn, .rj-input, .rj-badge, .rj-chip, .rj-tab, .rj-popover, .rj-field, .rj-name, .rj-label, .rj-note, .rj-hint, .rj-error, .rj-segmented, .rj-list, .rj-tree, .rj-crumbs, .rj-pager, .rj-kv, .rj-stat, .rj-toast, .rj-panel-head, .rj-filters, .rj-filterbar, .rj-progress-label, .rj-working, .rj-repeat-intro, .rj-cols, .rj-sub, .rj-save, .rj-form-error, .rj-notice.rj-bad, .rj-short-kind, .rj-dot, .rj-stepper, .rj-table-note, .rj-type-body-sm, .rj-type-meta, .rj-type-caption, .rj-type-badge, .rj-type-label, .rj-row, :where(.rj-section-head) > a, .rj-panel-body, .rj-reorder, .rj-text-btn, .rj-add, .rj-tip-btn, .rj-more-btn { font-family: var(--font-sans); line-height: 1.5; }
+:where(button, input, select, textarea, label, legend, table, dt, dd, nav, .rj-btn, .rj-input, .rj-badge, .rj-chip, .rj-tab, .rj-popover, .rj-field, .rj-name, .rj-label, .rj-note, .rj-hint, .rj-error, .rj-segmented, .rj-list, .rj-tree, .rj-crumbs, .rj-pager, .rj-kv, .rj-stat, .rj-toast, .rj-panel-head, .rj-filters, .rj-filterbar, .rj-progress-label, .rj-working, .rj-repeat-intro, .rj-cols, .rj-sub, .rj-save, .rj-form-error, .rj-notice.rj-bad, .rj-short-kind, .rj-dot, .rj-stepper, .rj-table-note, .rj-type-body-sm, .rj-type-meta, .rj-type-caption, .rj-type-badge, .rj-type-label, .rj-row, :where(.rj-section-head) > a, .rj-panel-body, .rj-reorder, .rj-text-btn, .rj-add, .rj-tip-btn, .rj-more-btn) :where(p, blockquote, li):where(:not(.rj-reference *)) { font-family: var(--font-sans); line-height: 1.5; }
+/* Merriweather at 600 looks almost like 400: a title in it is 700 */
+:is(.rj-notice, .rj-empty):is(.rj-notice, .rj-empty) :is(strong, b) { font-weight: 700; }
+/* the browser gives controls Arial; ours take the sans in a dialog or drawer too, wherever it sits */
+:where(dialog, .rj-drawer) :where(button, input, select, textarea) { font-family: var(--font-sans); }
+/* Spacing: the container sets each gap, and nothing adds to it */
+.rj-field > .rj-hint { margin-top: var(--space-2); }
+:where(.rj-form) > .rj-form-grid { margin-bottom: -12px; }
+:where(.rj-page, .rj-detail-view > *, .rj-split > *) > :where(h1) + :where(p) { margin-top: 0; }
+.rj-form > :where(h2, h3) { margin: var(--space-12) 0 -4px; }
+.rj-form > :where(h2, h3):first-child { margin-top: 0; }
+:where(.rj-page, .rj-detail-view > *, .rj-split > *) > :where(h1) { margin-bottom: var(--space-12); }
+:where(.rj-page, .rj-detail-view > *, .rj-split > *) > :where(section, .rj-card) + :where(section, .rj-card) { margin-top: var(--space-24); }
+/* What can be chosen: every item that can be chosen hovers in accent-soft */
+@media (hover: hover) { .rj-table tr.rj-link:hover:not([aria-current="true"]) { --row-fill: var(--accent-soft); } }
+@media (hover: hover) { .rj-tab:hover, .rj-contents a:hover, .rj-tree :where(a, button):hover, .rj-segmented button:hover, .rj-choice-card:hover { background: var(--accent-soft); } }
+/* One chosen look. A chosen item keeps it when hovered, and everything written in it is ink */
+:is(.rj-tab:is([aria-current="page"], [aria-selected="true"]), .rj-popover .rj-item:is([aria-selected="true"], [aria-current="page"], [aria-current="true"]), .rj-choice-card:has(input:checked), .rj-chip[aria-pressed="true"], .rj-tree [aria-current="true"] > .rj-name, .rj-contents a[aria-current="true"], .rj-segmented button[aria-pressed="true"], .rj-rows > .rj-row:is([aria-current="true"], [aria-selected="true"]), :is(.rj-browse-row, .rj-browse-topics > button, .rj-place)[aria-current]:not([aria-current="false"])) { background: var(--selected); color: var(--ink); }
+.rj-choice-card:has(input:checked), .rj-chip[aria-pressed="true"], .rj-tab:is([aria-current="page"], [aria-selected="true"]), .rj-place[aria-current]:not([aria-current="false"]) { border-color: var(--accent); } /* its own border is the edge, and its title is bold already */
+:is(.rj-tab:is([aria-current="page"], [aria-selected="true"]), .rj-popover .rj-item:is([aria-selected="true"], [aria-current="page"], [aria-current="true"]), .rj-choice-card:has(input:checked), .rj-chip[aria-pressed="true"], .rj-tree [aria-current="true"] > .rj-name, .rj-contents a[aria-current="true"], .rj-segmented button[aria-pressed="true"], .rj-rows > .rj-row:is([aria-current="true"], [aria-selected="true"]), :is(.rj-browse-row, .rj-browse-topics > button, .rj-place)[aria-current]:not([aria-current="false"])):is(:disabled, [aria-disabled="true"], :has(> input:disabled)) { color: var(--muted); }
+:is(.rj-tab:is([aria-current="page"], [aria-selected="true"]), .rj-popover .rj-item:is([aria-selected="true"], [aria-current="page"], [aria-current="true"]), .rj-choice-card:has(input:checked), .rj-chip[aria-pressed="true"], .rj-tree [aria-current="true"] > .rj-name, .rj-contents a[aria-current="true"], .rj-segmented button[aria-pressed="true"], .rj-rows > .rj-row:is([aria-current="true"], [aria-selected="true"]), :is(.rj-browse-row, .rj-browse-topics > button, .rj-place)[aria-current]:not([aria-current="false"])):not(.rj-choice-card, .rj-place) { font-weight: 600; }
+:is(.rj-tab:is([aria-current="page"], [aria-selected="true"]), .rj-popover .rj-item:is([aria-selected="true"], [aria-current="page"], [aria-current="true"]), .rj-choice-card:has(input:checked), .rj-chip[aria-pressed="true"], .rj-tree [aria-current="true"] > .rj-name, .rj-contents a[aria-current="true"], .rj-segmented button[aria-pressed="true"], .rj-rows > .rj-row:is([aria-current="true"], [aria-selected="true"]), :is(.rj-browse-row, .rj-browse-topics > button, .rj-place)[aria-current]:not([aria-current="false"])):not(.rj-choice-card, .rj-place, .rj-tab, .rj-chip) { box-shadow: inset 0 0 0 1px var(--accent); }
+:where(.rj-table:not(.rj-stack) :is(td, th):first-child) { padding-left: var(--space-8); }
+@media (min-width: 721px) { :where(.rj-table.rj-stack) td:first-child, :where(.rj-table.rj-stack) th:first-child { padding-left: var(--space-8); } }
+.rj-table tbody tr[aria-current="true"] > :is(td, th) { box-shadow: inset 0 1px 0 var(--accent), inset 0 -1px 0 var(--accent); }
+.rj-table tbody tr[aria-current="true"] > :is(td, th):first-child { box-shadow: inset 1px 1px 0 var(--accent), inset 0 -1px 0 var(--accent); }
+.rj-table tbody tr[aria-current="true"] > :is(td, th):last-child { box-shadow: inset -1px -1px 0 var(--accent), inset 0 1px 0 var(--accent); }
+.rj-table tbody tr[aria-current="true"] > :is(td, th):only-child { box-shadow: inset 0 0 0 1px var(--accent); }
+@media (max-width: 720px) { .rj-table.rj-stack tbody tr[aria-current="true"] { border-color: var(--accent); } .rj-table.rj-stack tbody tr[aria-current="true"] > :is(td, th):is(td, th) { box-shadow: none; } } /* stacked, the row is a card and has the edge itself */
+/* a heading the app moves focus to shows no ring; Tab never lands on one */
+:where(h1, h2, h3, h4)[tabindex="-1"]:focus { outline: none; }
+:is(.rj-tab:is([aria-current="page"], [aria-selected="true"]), .rj-popover .rj-item:is([aria-selected="true"], [aria-current="page"], [aria-current="true"]), .rj-choice-card:has(input:checked), .rj-chip[aria-pressed="true"], .rj-tree [aria-current="true"] > .rj-name, .rj-contents a[aria-current="true"], .rj-segmented button[aria-pressed="true"], .rj-rows > .rj-row:is([aria-current="true"], [aria-selected="true"]), :is(.rj-browse-row, .rj-browse-topics > button, .rj-place)[aria-current]:not([aria-current="false"]), .rj-table tr[aria-current="true"]):not(:disabled, [aria-disabled="true"], :has(> input:disabled)) :not(.rj-badge, .rj-badge *, .rj-btn, .rj-btn *, .rj-chip, .rj-chip *) { color: var(--ink); }
+.rj-chip[aria-pressed="true"]:not(:disabled, [aria-disabled="true"]) :not(.rj-badge, .rj-badge *) { color: var(--ink); }
+@media (hover: hover) { .rj-chip[aria-pressed="false"]:hover { background: var(--accent-soft); } }
+/* The focus ring would sit on the chosen edge, which is the same blue: a band of the surface keeps them apart. All inside, so a box that scrolls cannot cut it */
+:is(.rj-tab:is([aria-current="page"], [aria-selected="true"]), .rj-popover .rj-item:is([aria-selected="true"], [aria-current="page"], [aria-current="true"]), .rj-choice-card:has(input:checked), .rj-chip[aria-pressed="true"], .rj-tree [aria-current="true"] > .rj-name, .rj-contents a[aria-current="true"], .rj-segmented button[aria-pressed="true"], .rj-rows > .rj-row:is([aria-current="true"], [aria-selected="true"]), :is(.rj-browse-row, .rj-browse-topics > button, .rj-place)[aria-current]:not([aria-current="false"])):not(.rj-choice-card, .rj-place):focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: calc(-1 * var(--focus-width)); box-shadow: inset 0 0 0 calc(2 * var(--focus-width)) var(--surface); }
+/* Icons: drawings held in --icon-NAME, tinted by the text colour. A mask cannot sit on a menu box itself, so a menu has its arrow as a picture */
+.rj-icon { display: inline-block; width: 1em; height: 1em; flex: none; vertical-align: -0.125em; }
+.rj-icon, .rj-table th button.rj-sort::after, .rj-crumbs li:not(:last-child)::after, details.rj-disclosure > summary::before, .rj-unfold::before, .rj-panel-head::before {
+  background: currentColor; -webkit-mask: var(--icon, linear-gradient(transparent 0 0)) center / contain no-repeat; mask: var(--icon, linear-gradient(transparent 0 0)) center / contain no-repeat; forced-color-adjust: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.rj-table th button.rj-sort::after, .rj-table th[aria-sort] button.rj-sort::after, .rj-crumbs li:not(:last-child)::after { content: ""; opacity: 1; display: inline-block; width: 1em; height: 1em; font-size: 1em; flex: none; }
+.rj-table th button.rj-sort::after { --icon: var(--icon-sort); }
+.rj-table th[aria-sort="ascending"] button.rj-sort::after { --icon: var(--icon-sort-up); }
+.rj-table th[aria-sort="descending"] button.rj-sort::after { --icon: var(--icon-sort-down); }
+.rj-crumbs li:not(:last-child)::after { --icon: var(--icon-right); vertical-align: -0.125em; }
+details.rj-disclosure > summary::before, .rj-unfold::before, .rj-panel-head::before { content: ""; --icon: var(--icon-down); flex: none; width: 1em; height: 1em; transition: transform 0.15s; }
+details.rj-disclosure[open] > summary::before, .rj-unfold[aria-expanded="true"]::before, .rj-panel-head:not([aria-expanded="false"])::before { transform: rotate(180deg); }
+.rj-panel-head[aria-expanded="false"]::before { transform: none; }
+/* A button that opens more on this page has the down arrow, turned up while it is open. It comes from the
+   attributes the button needs anyway, so it cannot be forgotten */
+:is(.rj-btn, .rj-text-btn, .rj-more-btn):is([aria-expanded], [aria-haspopup], [popovertarget])::after { content: "" / ""; display: inline-block; width: 1em; height: 1em; margin-left: var(--space-4); vertical-align: -0.125em; flex: none; background: currentColor; -webkit-mask: var(--icon-down) center / contain no-repeat; mask: var(--icon-down) center / contain no-repeat; forced-color-adjust: none; transition: transform 0.15s; }
+:is(.rj-btn, .rj-text-btn, .rj-more-btn)[aria-expanded="true"]::after { transform: rotate(180deg); }
+/* What leads to another page has the right arrow: a tile that is a link, and Next; Previous has the left */
+a.rj-stat::after, .rj-prevnext a::after { content: "" / ""; --icon: var(--icon-right); width: 1.25em; height: 1.25em; background: var(--accent); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; forced-color-adjust: none; }
+a.rj-stat { grid-template-columns: minmax(0, 1fr) auto; }
+a.rj-stat > * { grid-column: 1; }
+a.rj-stat::after { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
+.rj-prevnext a::after { grid-row: 1 / span 2; align-self: center; }
+.rj-prevnext .rj-prev { grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-8); } .rj-prevnext .rj-prev::after { --icon: var(--icon-left); grid-column: 1; } .rj-prevnext .rj-prev > * { grid-column: 2; }
+.rj-prevnext .rj-next { grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-8); } .rj-prevnext .rj-next::after { grid-column: 2; } .rj-prevnext .rj-next > * { grid-column: 1; }
+/* An error, and a warning or failed message, has a mark as well as a colour */
+:is(.rj-error, .rj-form-error):not(:empty)::before, .rj-save.rj-bad::before, .rj-notice:is(.rj-warn, .rj-bad) > strong:first-child::before, :is(.rj-notice, .rj-toast):is(.rj-warn, .rj-bad) > .rj-words > strong:first-child::before {
+  content: "" / ""; --icon: var(--icon-fail); display: inline-block; width: 1em; height: 1em; margin-right: var(--space-6); vertical-align: -0.125em; background: currentColor; -webkit-mask: var(--icon, linear-gradient(transparent 0 0)) center / contain no-repeat; mask: var(--icon, linear-gradient(transparent 0 0)) center / contain no-repeat; forced-color-adjust: none; }
+.rj-notice.rj-warn.rj-warn > strong:first-child::before, :is(.rj-notice, .rj-toast).rj-warn.rj-warn > .rj-words > strong:first-child::before { --icon: var(--icon-warn); }
+.rj-save.rj-bad::before { margin-right: 0; } /* its own gap is the space */
+/* A menu box draws the same down arrow as everything else, as a picture: gradients vanish in high contrast, pictures stay */
+select:is([multiple], [size]:not([size="1"])).rj-input.rj-input { background-image: none; }
+select.rj-input, .rj-select, :where(.rj-forms) select { padding-right: calc(1em + 14px); background-image: var(--menu-arrow); background-position: calc(100% - 8px) 50%; background-size: 1em 1em; background-repeat: no-repeat; }
+@media (forced-colors: active) { select.rj-input, .rj-select, :where(.rj-forms) select { background-image: var(--menu-arrow-black); } }
+@media (forced-colors: active) and (prefers-color-scheme: dark) { select.rj-input, .rj-select, :where(.rj-forms) select { background-image: var(--menu-arrow-white); } }
+.rj-add::before, .rj-chip[aria-pressed="true"]::before { content: "" / ""; --icon: var(--icon-add); width: 1em; height: 1em; flex: none; background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; forced-color-adjust: none; }
+.rj-chip[aria-pressed="true"]::before { --icon: var(--icon-done); }
+
+@media (forced-colors: active) {
+  .rj-icon, .rj-table th button.rj-sort::after, .rj-crumbs li:not(:last-child)::after, details.rj-disclosure > summary::before, .rj-unfold::before, .rj-panel-head::before { background: CanvasText; }
+  button .rj-icon, .rj-unfold::before, .rj-panel-head::before, .rj-table th button.rj-sort::after { background: ButtonText; }
+  a .rj-icon, a.rj-stat::after, .rj-prevnext a::after { background: LinkText; } :is(.rj-btn, .rj-text-btn, .rj-more-btn):is([aria-expanded], [aria-haspopup], [popovertarget])::after { background: ButtonText; } .rj-add::before, .rj-chip[aria-pressed="true"]::before { background: ButtonText; }
+  .rj-btn:not(.rj-secondary, .rj-danger, .rj-quiet):not(:disabled, [aria-disabled="true"]) .rj-icon { background: ButtonFace; }
+  :is(.rj-error, .rj-form-error):not(:empty)::before, .rj-save.rj-bad::before, .rj-notice:is(.rj-warn, .rj-bad) > strong:first-child::before, :is(.rj-notice, .rj-toast):is(.rj-warn, .rj-bad) > .rj-words > strong:first-child::before { background: CanvasText; }
+}
+
+/* Tips: a dotted underline means there is more to read here, and nothing else uses it. A script opens and pins them */
+.rj-help { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-align: inherit; cursor: help; text-decoration: underline dotted var(--accent) 2px; text-underline-offset: 4px; }
+button.rj-help[data-rj-open] { color: var(--accent); }
+@media (hover: hover) { .rj-help:hover, .rj-tip-pin:hover { color: var(--accent); } }
+.rj-help:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.rj-help.rj-alone { --tall: 24px; min-height: var(--tall); margin-block: calc((1.5em - var(--tall)) / 2); } /* a full target in the room of one line, so its words keep their line */
+.rj-tip { max-width: min(320px, calc(100vw - 32px)); max-height: none; padding: var(--space-10) var(--space-12); border-color: var(--control-line); border-radius: var(--radius-lg); font-weight: 400; text-align: left; white-space: normal; cursor: auto; }
+.rj-tip > strong:first-child { display: block; font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; margin-bottom: var(--space-2); }
+.rj-tip[data-rj-pinned] { border: 2px solid var(--accent); padding: 9px 11px; }
+.rj-tip-pin { display: flex; gap: var(--space-4); align-items: center; min-height: 24px; width: 100%; margin-top: var(--space-4); padding: 0; border: 0; background: none; font: inherit; font-size: calc(0.75rem * var(--text-scale, 1)); color: var(--muted); text-align: left; cursor: pointer; }
+[data-rj-pinned] > .rj-tip-pin { color: var(--accent); font-weight: 600; }
+.rj-tip-pin:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+@supports (position-area: bottom) { .rj-popover.rj-tip .rj-tip[popover] { position-area: bottom span-right; position-try-fallbacks: right span-bottom, left span-bottom, top span-right, flip-inline; margin: var(--space-4); } }
+/* Browse: topics, a list and the details of the chosen row, in three densities. browse-list.js adds the keys. Heights are rem and grow with the text setting */
+.rj-browse { display: grid; grid-template-columns: 184px minmax(0, 1fr) 270px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); }
+.rj-browse > * { min-width: 0; padding: var(--space-12); }
+.rj-browse > * + * { border-left: 1px solid var(--line); }
+.rj-browse-list { overflow: auto; max-height: var(--browse-h, 27rem); font-family: var(--font-sans); position: relative; container: rj-list / inline-size; }
+.rj-browse > .rj-browse-list { padding-top: 0; }
+/* a list with more below fades at its end, so a cut row does not look like the last one */
+.rj-browse > .rj-browse-list::after { content: ""; display: block; position: sticky; bottom: -12px; height: 20px; pointer-events: none; background: linear-gradient(transparent, var(--surface)); }
+:is(.rj-browse-row, .rj-browse-topics > button) { font: inherit; font-family: var(--font-sans); font-size: calc(0.8125rem * var(--text-scale, 1)); line-height: 1.35; width: 100%; text-align: left; color: var(--ink); background: none; border: 0; border-radius: var(--radius-md); padding: 0 9px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.rj-browse-topics > button { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); padding: var(--space-6) 9px; }
+:where(.rj-browse-topics) > button > :where(:last-child:not(:first-child)) { color: var(--muted); white-space: nowrap; }
+@media (hover: hover) { :is(.rj-browse-row, .rj-browse-topics > button):hover, .rj-place:hover { background: var(--accent-soft); } }
+:is(.rj-browse-row, .rj-browse-topics > button):focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: calc(-1 * var(--focus-width)); }
+:is(.rj-browse-row, .rj-browse-cols) { display: grid; grid-template-columns: var(--browse-cols, minmax(0, 1fr)); min-width: min-content; column-gap: var(--space-8); align-items: center; font-variant-numeric: tabular-nums; }
+:is(.rj-browse-row, .rj-browse-cols) > * { min-width: 0; overflow-wrap: anywhere; }
+.rj-browse-row { scroll-margin: 4rem 0 8px; }
+:where(.rj-browse-row) small { font-size: calc(0.75rem * var(--text-scale, 1)); font-weight: 400; color: var(--muted); }
+:is(.rj-browse-row, .rj-browse-cols) .rj-num { text-align: right; }
+.rj-browse-cols { position: sticky; top: 0; z-index: var(--z-head); padding: var(--space-8) 9px var(--space-4); font-size: calc(0.75rem * var(--text-scale, 1)); font-weight: 600; line-height: 1.4; color: var(--muted); background: var(--surface); }
+.rj-browse-group { position: sticky; top: 0; z-index: var(--z-group); padding: var(--space-8) var(--space-8) var(--space-4); font-size: calc(0.8125rem * var(--text-scale, 1)); font-weight: 700; background: var(--surface); border-bottom: 1px solid var(--line); }
+.rj-browse-cols ~ .rj-browse-group { top: calc(12px + 0.75rem * 1.4 * var(--text-scale, 1)); }
+.rj-browse-row { min-height: calc(2.75rem * var(--text-scale, 1)); }
+[data-density="comfortable"] .rj-browse-row { font-size: calc(0.875rem * var(--text-scale, 1)); } [data-density="comfortable"] .rj-browse-row small { display: block; }
+[data-density="compact"] .rj-browse-row { min-height: calc(1.625rem * var(--text-scale, 1)); }
+[data-density="dense"] .rj-browse-row { min-height: calc(1.25rem * var(--text-scale, 1)); font-size: calc(0.75rem * var(--text-scale, 1)); line-height: 1.4; border-radius: 3px; }
+.rj-table[data-density="comfortable"] td { height: calc(2.75rem * var(--text-scale, 1)); }
+.rj-table[data-density="compact"] td { height: calc(1.625rem * var(--text-scale, 1)); padding-top: 1px; padding-bottom: 1px; font-size: calc(0.8125rem * var(--text-scale, 1)); }
+.rj-table[data-density="dense"] td { height: calc(1.25rem * var(--text-scale, 1)); padding-top: 0; padding-bottom: 0; font-size: calc(0.75rem * var(--text-scale, 1)); line-height: 1.4; }
+.rj-table[data-density] td { vertical-align: middle; }
+.rj-browse .rj-browse-back { display: none; }
+@media (max-width: 1000px) { .rj-browse { grid-template-columns: 170px minmax(0, 1fr); } .rj-browse > .rj-browse-details { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--topbar-h, 0px) + 8px); } .rj-browse .rj-browse-back { display: inline-flex; align-items: center; margin-bottom: var(--space-8); } }
+@media (max-width: 720px) { .rj-browse { grid-template-columns: minmax(0, 1fr); } .rj-browse > * + * { border-left: 0; border-top: 1px solid var(--line); } .rj-browse-list { max-height: var(--browse-h-phone, 21rem); } }
+@media (pointer: coarse) { :is(.rj-browse-row, .rj-browse-topics > button), [data-density] .rj-browse-row { min-height: max(44px, calc(2.75rem * var(--text-scale, 1))); } .rj-table[data-density] td { height: max(44px, calc(2.75rem * var(--text-scale, 1))); } .rj-help.rj-alone { --tall: 44px; } .rj-tip-pin { min-height: 44px; } }
+/* A narrower list, or larger text, drops cells instead of squeezing them: rj-drop-1 goes first (dense only), rj-drop-2 next; --browse-cols-mid and -narrow set what is left. A container query cannot read the size of text a person sets, so each size has its own three */
+@container rj-list (max-width: 30rem) { [data-density="dense"] > :is(.rj-browse-row, .rj-browse-cols) { grid-template-columns: var(--browse-cols-mid, var(--browse-cols, minmax(0, 1fr))); } [data-density="dense"] > * > .rj-drop-1 { display: none; } }
+@container rj-list (max-width: 21rem) { .rj-browse-list:not([data-density="dense"]) > :is(.rj-browse-row, .rj-browse-cols) { grid-template-columns: var(--browse-cols-narrow, var(--browse-cols, minmax(0, 1fr))); } .rj-browse-list:not([data-density="dense"]) > * > .rj-drop-2 { display: none; } }
+@container rj-list (max-width: 17rem) { .rj-browse-list > :is(.rj-browse-row, .rj-browse-cols) { grid-template-columns: var(--browse-cols-narrow, var(--browse-cols, minmax(0, 1fr))); } .rj-browse-list > * > :is(.rj-drop-1, .rj-drop-2) { display: none; } }
+@container rj-list (max-width: 34.5rem) { [data-text-size="large"] [data-density="dense"] > :is(.rj-browse-row, .rj-browse-cols) { grid-template-columns: var(--browse-cols-mid, var(--browse-cols, minmax(0, 1fr))); } [data-text-size="large"] [data-density="dense"] > * > .rj-drop-1 { display: none; } }
+@container rj-list (max-width: 24.15rem) { [data-text-size="large"] .rj-browse-list:not([data-density="dense"]) > :is(.rj-browse-row, .rj-browse-cols) { grid-template-columns: var(--browse-cols-narrow, var(--browse-cols, minmax(0, 1fr))); } [data-text-size="large"] .rj-browse-list:not([data-density="dense"]) > * > .rj-drop-2 { display: none; } }
+@container rj-list (max-width: 19.55rem) { [data-text-size="large"] .rj-browse-list > :is(.rj-browse-row, .rj-browse-cols) { grid-template-columns: var(--browse-cols-narrow, var(--browse-cols, minmax(0, 1fr))); } [data-text-size="large"] .rj-browse-list > * > :is(.rj-drop-1, .rj-drop-2) { display: none; } }
+@container rj-list (max-width: 39.6rem) { [data-text-size="larger"] [data-density="dense"] > :is(.rj-browse-row, .rj-browse-cols) { grid-template-columns: var(--browse-cols-mid, var(--browse-cols, minmax(0, 1fr))); } [data-text-size="larger"] [data-density="dense"] > * > .rj-drop-1 { display: none; } }
+@container rj-list (max-width: 27.72rem) { [data-text-size="larger"] .rj-browse-list:not([data-density="dense"]) > :is(.rj-browse-row, .rj-browse-cols) { grid-template-columns: var(--browse-cols-narrow, var(--browse-cols, minmax(0, 1fr))); } [data-text-size="larger"] .rj-browse-list:not([data-density="dense"]) > * > .rj-drop-2 { display: none; } }
+@container rj-list (max-width: 22.44rem) { [data-text-size="larger"] .rj-browse-list > :is(.rj-browse-row, .rj-browse-cols) { grid-template-columns: var(--browse-cols-narrow, var(--browse-cols, minmax(0, 1fr))); } [data-text-size="larger"] .rj-browse-list > * > :is(.rj-drop-1, .rj-drop-2) { display: none; } }
+/* Places: up to eight tiles that lead somewhere */
+/* The number in a row follows the box the tiles are in, not the window: --w is the narrowest a tile may be, and it jumps to the next even split when the box is too narrow. Up to eight; more belong in a Browse list */
+@media (max-width: 560px) { .rj-places.rj-places { grid-auto-rows: auto; } } /* one under another, a long name does not stretch the rest */
+.rj-places { --w: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--w)), 1fr)); grid-auto-rows: 1fr; gap: var(--space-8); }
+.rj-places:has(> :nth-child(2):last-child) { --w: max(calc((100% - 8px) / 2 - 0.1px), min(((400px - 100%) * 999), 100%)); }
+.rj-places:has(> :nth-child(3):last-child), .rj-places:has(> :nth-child(5):last-child) { --w: max(calc((100% - 16px) / 3 - 0.1px), min(((510px - 100%) * 999), 100%)); }
+.rj-places:has(> :nth-child(4):last-child) { --w: max(calc((100% - 24px) / 4 - 0.1px), min(((850px - 100%) * 999), max(calc((100% - 8px) / 2 - 0.1px), min(((400px - 100%) * 999), 100%)))); }
+.rj-places:has(> :nth-child(6):last-child) { --w: max(calc((100% - 16px) / 3 - 0.1px), min(((510px - 100%) * 999), max(calc((100% - 8px) / 2 - 0.1px), min(((400px - 100%) * 999), 100%)))); }
+.rj-places:has(> :nth-child(7):last-child) { --w: max(calc((100% - 24px) / 4 - 0.1px), min(((650px - 100%) * 999), 100%)); }
+.rj-places:has(> :nth-child(8):last-child) { --w: max(calc((100% - 24px) / 4 - 0.1px), min(((650px - 100%) * 999), max(calc((100% - 8px) / 2 - 0.1px), min(((400px - 100%) * 999), 100%)))); }
+.rj-place { display: grid; grid-template-columns: 1fr auto; align-content: center; align-items: center; gap: 0 var(--space-8); padding: var(--space-10) var(--space-12); font-family: var(--font-sans); font-size: calc(0.9375rem * var(--text-scale, 1)); font-weight: 600; line-height: 1.5; text-align: left; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--control-line); border-radius: var(--radius-lg); cursor: pointer; }
+.rj-place > small { grid-column: 1; font-size: calc(0.8125rem * var(--text-scale, 1)); font-weight: 400; color: var(--muted); }
+.rj-place > .rj-icon { grid-row: 1 / 3; grid-column: 2; font-size: 1.25rem; color: var(--accent); }
+.rj-place:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: 2px; }
+.rj-place.rj-slim { display: flex; justify-content: space-between; min-height: calc(2rem * var(--text-scale, 1)); padding: var(--space-4) var(--space-10); font-size: calc(0.875rem * var(--text-scale, 1)); border-radius: var(--radius-md); }
+.rj-place.rj-slim + .rj-place.rj-slim { margin-top: var(--space-4); }
+.rj-place.rj-slim > small { display: none; } .rj-place.rj-slim > .rj-icon { font-size: 1em; }
+@media (pointer: coarse) { .rj-place.rj-slim { min-height: 44px; } }
+/* A menu as wide as its longest name, for one that sits in a narrow place */
+select.rj-input.rj-fit-menu { width: auto; max-width: 100%; justify-self: start; }
+/* Columns to pick from: each holds a Browse list */
+.rj-pick-columns { display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); }
+.rj-pick-column { min-width: 0; padding: var(--space-12); } :is(.rj-pick-column, .rj-browse-details) > :where(h1, h2, h3) { margin-bottom: var(--space-8); } .rj-pick-column + .rj-pick-column { border-left: 1px solid var(--line); }
+@media (max-width: 720px) { .rj-pick-columns { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); } .rj-pick-column + .rj-pick-column { border-left: 0; border-top: 1px solid var(--line); } .rj-pick-column .rj-browse-list { max-height: 14rem; } }
+/* What is not saved yet is a state, not a hint */
+.rj-save.rj-unsaved { color: var(--ink); font-weight: 600; }
+
+/* High contrast mode: colours come from the system, so what is chosen, wrong or filled needs a shape */
+@media (forced-colors: active) {
+  .rj-progress { border: 1px solid CanvasText; }
+  .rj-progress > span { forced-color-adjust: none; background: CanvasText !important; }
+  :is(.rj-tab:is([aria-current="page"], [aria-selected="true"]), .rj-popover .rj-item:is([aria-selected="true"], [aria-current="page"], [aria-current="true"]), .rj-choice-card:has(input:checked), .rj-chip[aria-pressed="true"], .rj-tree [aria-current="true"] > .rj-name, .rj-contents a[aria-current="true"], .rj-segmented button[aria-pressed="true"], .rj-rows > .rj-row:is([aria-current="true"], [aria-selected="true"]), :is(.rj-browse-row, .rj-browse-topics > button, .rj-place)[aria-current]:not([aria-current="false"]), .rj-table tr[aria-current="true"]) { outline: 2px solid Highlight; outline-offset: -2px; }
+  :is(.rj-choice-card:has(input:disabled), .rj-check:has(input:disabled), .rj-setting:has(input:disabled)), :is(.rj-choice-card, .rj-check, .rj-setting):has(input:disabled) * { color: GrayText; border-color: GrayText; }
+  .rj-setting:has(.rj-switch:disabled) :is(.rj-title, .rj-desc) { color: GrayText; }
+  .rj-switch:disabled { border-color: GrayText; } .rj-switch:disabled::after { background: GrayText; }
+  .rj-input[aria-invalid="true"], [aria-invalid="true"]:is(input, select, textarea) { border-width: 2px; }
+  .rj-reorder > li.rj-drop-before::before, .rj-reorder > li.rj-drop-after::after { forced-color-adjust: none; background: Highlight; }
+  .rj-swatch { forced-color-adjust: none; border-color: CanvasText; }
+  .rj-btn:not(.rj-secondary, .rj-danger, .rj-quiet):is(:disabled, [aria-disabled="true"]) { color: GrayText; border-color: GrayText; opacity: 1; }
+  .rj-btn:not(.rj-secondary, .rj-danger, .rj-quiet):not(:disabled, [aria-disabled="true"]) { forced-color-adjust: none; background: ButtonText; color: ButtonFace; border-color: ButtonText; }
+  .rj-btn.rj-danger { border-width: 2px; }
+  .rj-btn:not(.rj-secondary, .rj-danger, .rj-quiet):focus-visible { outline-color: Highlight; }
+  /* the ring and the chosen line are both a 2px outline here, and the band between them is a shadow, which this mode drops: the ring moves outside the item and changes colour */
+  :is(.rj-tab:is([aria-current="page"], [aria-selected="true"]), .rj-popover .rj-item:is([aria-selected="true"], [aria-current="page"], [aria-current="true"]), .rj-choice-card:has(input:checked), .rj-chip[aria-pressed="true"], .rj-tree [aria-current="true"] > .rj-name, .rj-contents a[aria-current="true"], .rj-segmented button[aria-pressed="true"], .rj-rows > .rj-row:is([aria-current="true"], [aria-selected="true"]), :is(.rj-browse-row, .rj-browse-topics > button, .rj-place)[aria-current]:not([aria-current="false"]), .rj-table tr[aria-current="true"]):not(.rj-choice-card):focus-visible { outline: 3px solid CanvasText; outline-offset: 1px; }
+  :is(.rj-browse-list, .rj-popover, .rj-split) :is(.rj-browse-row, .rj-item, button):is([aria-current], [aria-selected="true"]):not(.rj-choice-card):focus-visible:focus-visible:focus-visible:focus-visible { outline-offset: -3px; } /* inside a box that scrolls */
+  .rj-choice-card.rj-choice-card.rj-choice-card.rj-choice-card:has(input:checked:focus-visible) { outline: 3px solid CanvasText; outline-offset: 1px; }
+  :is(.rj-segmented button[aria-pressed="false"], .rj-tab:not([aria-current="page"], [aria-selected="true"])) { border-color: Canvas; }
+}
+@media (forced-colors: active) { .rj-popover.rj-tip[data-rj-pinned] { border-color: Highlight; } }

@@ -1,0 +1,227 @@
+{
+ "errors": [],
+ "textKeys": {},
+ "tables": {
+  "Building_ClassesNeededInCity": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ARMORY",
+     "BuildingClassType": "BUILDINGCLASS_FORGE"
+    },
+    {
+     "BuildingType": "BUILDING_MINT",
+     "BuildingClassType": "BUILDINGCLASS_LIBRARY"
+    },
+    {
+     "BuildingType": "BUILDING_MINT",
+     "BuildingClassType": "BUILDINGCLASS_MARKET"
+    }
+   ]
+  },
+  "Building_FreeUnits": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_MINT",
+     "UnitType": "UNIT_WARRIOR",
+     "NumUnits": 1
+    },
+    {
+     "BuildingType": "BUILDING_MINT",
+     "UnitType": "UNIT_WORKER",
+     "NumUnits": 1
+    }
+   ]
+  },
+  "Building_LocalResourceOrs": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_MINT",
+     "ResourceType": "RESOURCE_HORSE"
+    }
+   ]
+  },
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_MINT",
+     "ResourceType": "RESOURCE_GEMS",
+     "YieldType": "YIELD_GOLD",
+     "Yield": -1
+    },
+    {
+     "BuildingType": "BUILDING_MINT",
+     "ResourceType": "RESOURCE_GOLD",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 2
+    }
+   ],
+   "removed": [
+    {
+     "BuildingType": "BUILDING_MINT",
+     "ResourceType": "RESOURCE_GOLD",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    },
+    {
+     "BuildingType": "BUILDING_MINT",
+     "ResourceType": "RESOURCE_SILVER",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_SeaPlotYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_MINT",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ],
+   "removed": [
+    {
+     "BuildingType": "BUILDING_LIGHTHOUSE",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_SpecialistYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_MINT",
+     "SpecialistType": "SPECIALIST_ENGINEER",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_TerrainYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_MINT",
+     "TerrainType": "TERRAIN_DESERT",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_MINT",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_MINT",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 3
+    }
+   ]
+  },
+  "Building_YieldModifiers": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_MINT",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 10
+    }
+   ]
+  },
+  "Buildings": {
+   "changed": [
+    {
+     "key": {
+      "Type": "BUILDING_MINT"
+     },
+     "columns": {
+      "Cost": [
+       100,
+       90
+      ]
+     }
+    }
+   ]
+  },
+  "Defines": {
+   "changed": [
+    {
+     "key": {
+      "Name": "GOLDEN_AGE_LENGTH"
+     },
+     "columns": {
+      "Value": [
+       10,
+       12
+      ]
+     }
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 7
+    }
+   ],
+   "removed": [
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 2
+    }
+   ]
+  },
+  "Unit_FreePromotions": {
+   "added": [
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "PromotionType": "PROMOTION_DRILL_1"
+    },
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "PromotionType": "PROMOTION_SHOCK_1"
+    }
+   ]
+  },
+  "Unit_YieldFromKills": {
+   "added": [
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 25
+    },
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "YieldType": "YIELD_FAITH",
+     "Yield": 50
+    }
+   ],
+   "removed": [
+    {
+     "UnitType": "UNIT_CELT_PICTISH_WARRIOR",
+     "YieldType": "YIELD_FAITH",
+     "Yield": 50
+    }
+   ]
+  },
+  "Units": {
+   "changed": [
+    {
+     "key": {
+      "Type": "UNIT_WARRIOR"
+     },
+     "columns": {
+      "Combat": [
+       8,
+       9
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

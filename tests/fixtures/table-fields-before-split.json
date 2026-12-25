@@ -1,0 +1,1477 @@
+{
+ "Units": {
+  "featured": [
+   "ID",
+   "Type",
+   "Description",
+   "Help",
+   "Strategy",
+   "Civilopedia",
+   "Combat",
+   "RangedCombat",
+   "Moves",
+   "Cost",
+   "PrereqTech",
+   "ObsoleteTech",
+   "Class",
+   "IconAtlas",
+   "PortraitIndex",
+   "UnitFlagAtlas",
+   "UnitFlagIconOffset"
+  ],
+  "groups": [
+   {
+    "id": "combat",
+    "label": "Combat & defence",
+    "numbers": [
+     "Range",
+     "BaseSightRange",
+     "CombatLimit",
+     "RangedCombatLimit",
+     "XPValueAttack",
+     "XPValueDefense",
+     "NukeDamageLevel"
+    ],
+    "selects": [],
+    "texts": [
+     "CombatClass",
+     "DefaultUnitAI",
+     "Domain",
+     "CivilianAttackPriority"
+    ],
+    "flags": [
+     "IgnoreBuildingDefense",
+     "RangeAttackOnlyInDomain",
+     "RangeAttackIgnoreLOS",
+     "Mechanized",
+     "Suicide",
+     "Immobile",
+     "CaptureWhileEmbarked",
+     "NoBadGoodies",
+     "RivalTerritory"
+    ]
+   },
+   {
+    "id": "roles",
+    "label": "Roles & movement",
+    "numbers": [
+     "WorkRate",
+     "CultureBombRadius",
+     "MinAreaSize",
+     "AirUnitCap",
+     "AirInterceptRange"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "Found",
+     "FoundAbroad",
+     "Food"
+    ]
+   },
+   {
+    "id": "cargo",
+    "label": "Carried cargo",
+    "numbers": [],
+    "selects": [],
+    "texts": [
+     "Special",
+     "SpecialCargo",
+     "DomainCargo"
+    ],
+    "flags": []
+   },
+   {
+    "id": "economy",
+    "label": "Cost & support",
+    "numbers": [
+     "FaithCost",
+     "HurryCostModifier",
+     "AdvancedStartCost",
+     "ExtraMaintenanceCost",
+     "Unhappiness",
+     "Conscription"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "PurchaseOnly",
+     "MoveAfterPurchase",
+     "RequiresFaithPurchaseEnabled",
+     "NoMaintenance",
+     "MilitarySupport",
+     "MilitaryProduction",
+     "Pillage",
+     "Trade"
+    ]
+   },
+   {
+    "id": "greatperson",
+    "label": "Great Person",
+    "numbers": [
+     "BaseGold",
+     "NumGoldPerEra",
+     "NumExoticGoods",
+     "GoldenAgeTurns",
+     "FreePolicies",
+     "NumFreeTechs",
+     "BaseBeakersTurnsToCount",
+     "BaseCultureTurnsToCount",
+     "BaseHurry",
+     "HurryMultiplier",
+     "OneShotTourism",
+     "OneShotTourismPercentOthers"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "RushBuilding",
+     "CanBuyCityState"
+    ]
+   },
+   {
+    "id": "religion",
+    "label": "Religion",
+    "numbers": [
+     "ReligionSpreads",
+     "ReligiousStrength"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "SpreadReligion",
+     "RemoveHeresy",
+     "FoundReligion",
+     "RequiresEnhancedReligion",
+     "ProhibitsSpread"
+    ]
+   },
+   {
+    "id": "misc",
+    "label": "Projects, art & display",
+    "numbers": [],
+    "selects": [],
+    "texts": [
+     "Requirements",
+     "Capture",
+     "PillagePrereqTech",
+     "GoodyHutUpgradeUnitClass",
+     "PolicyType",
+     "ProjectPrereq",
+     "SpaceshipProject",
+     "LeaderPromotion",
+     "UnitArtInfo",
+     "MoveRate"
+    ],
+    "flags": [
+     "PrereqResources",
+     "LeaderExperience",
+     "UnitArtInfoCulturalVariation",
+     "UnitArtInfoEraVariation",
+     "DontShowYields",
+     "ShowInPedia"
+    ]
+   }
+  ]
+ },
+ "Buildings": {
+  "featured": [
+   "ID",
+   "Type",
+   "Description",
+   "Help",
+   "Strategy",
+   "Civilopedia",
+   "Cost",
+   "GoldMaintenance",
+   "PrereqTech",
+   "SpecialistType",
+   "SpecialistCount",
+   "GreatWorkSlotType",
+   "GreatWorkCount",
+   "EnhancedYieldTech",
+   "BuildingClass",
+   "FreeBuilding",
+   "IconAtlas",
+   "PortraitIndex",
+   "Water",
+   "River",
+   "FreshWater",
+   "NearbyMountainRequired",
+   "Mountain",
+   "Hill",
+   "Flat"
+  ],
+  "groups": [
+   {
+    "id": "happiness",
+    "label": "Happiness & defence",
+    "numbers": [
+     "Happiness",
+     "UnmoddedHappiness",
+     "HappinessPerCity",
+     "UnhappinessModifier",
+     "HappinessPerXPolicies",
+     "CityCountUnhappinessMod",
+     "FoodKept",
+     "HealRateChange",
+     "Defense",
+     "ExtraCityHitPoints",
+     "GlobalDefenseMod",
+     "MilitaryProductionModifier",
+     "AirModifier",
+     "NukeModifier",
+     "ConquestProb"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "NoOccupiedUnhappiness",
+     "AllowsRangeStrike",
+     "NukeImmune",
+     "BorderObstacle",
+     "PlayerBorderObstacle",
+     "Airlift",
+     "NeverCapture",
+     "NukeExplosionRand"
+    ]
+   },
+   {
+    "id": "empire",
+    "label": "Empire bonuses",
+    "numbers": [
+     "CultureRateModifier",
+     "GlobalCultureRateModifier",
+     "GreatPeopleRateChange",
+     "GreatPeopleRateModifier",
+     "GlobalGreatPeopleRateModifier",
+     "GreatGeneralRateModifier",
+     "GreatPersonExpendGold",
+     "GreatScientistBeakerModifier",
+     "WonderProductionModifier",
+     "BuildingProductionModifier",
+     "SpaceProductionModifier",
+     "GlobalSpaceProductionModifier",
+     "WorkerSpeedModifier",
+     "GoldenAgeModifier",
+     "Experience",
+     "GlobalExperience",
+     "UnitUpgradeCostMod",
+     "FaithCost",
+     "HurryCostModifier",
+     "FreeTechs",
+     "FreePolicies",
+     "FreeGreatPeople",
+     "GlobalPopulationChange",
+     "TechShare",
+     "MedianTechPercentChange",
+     "Gold",
+     "NumCityCostMod",
+     "CapturePlunderModifier",
+     "PolicyCostModifier",
+     "PlotCultureCostModifier",
+     "GlobalPlotCultureCostModifier",
+     "PlotBuyCostModifier",
+     "GlobalPlotBuyCostModifier",
+     "CityConnectionTradeRouteModifier"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "GoldenAge",
+     "AllowsWaterRoutes",
+     "ExtraLuxuries",
+     "AllowsFoodTradeRoutes",
+     "AllowsProductionTradeRoutes",
+     "Capital",
+     "MapCentering"
+    ]
+   },
+   {
+    "id": "faith",
+    "label": "Religion & tourism",
+    "numbers": [
+     "ExtraMissionarySpreads",
+     "ReligiousPressureModifier",
+     "EspionageModifier",
+     "GlobalEspionageModifier",
+     "ExtraSpies",
+     "SpyRankChange",
+     "InstantSpyRankChange",
+     "LandmarksTourismPercent",
+     "GreatWorksTourismModifier",
+     "TechEnhancedTourism",
+     "MinorFriendshipChange",
+     "VictoryPoints"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "IsReligious",
+     "FoundsReligion",
+     "HolyCity",
+     "UnlockedByBelief",
+     "AffectSpiesNow",
+     "Espionage"
+    ]
+   },
+   {
+    "id": "trade",
+    "label": "Trade & diplomacy",
+    "numbers": [
+     "TradeRouteRecipientBonus",
+     "TradeRouteTargetBonus",
+     "NumTradeRouteBonus",
+     "TradeRouteSeaDistanceModifier",
+     "TradeRouteSeaGoldBonus",
+     "TradeRouteLandDistanceModifier",
+     "TradeRouteLandGoldBonus",
+     "CityStateTradeRouteProductionModifier",
+     "ExtraLeagueVotes",
+     "XBuiltTriggersIdeologyChoice",
+     "LeagueCost",
+     "MutuallyExclusiveGroup"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "DiplomaticVoting",
+     "NullifyInfluenceModifier",
+     "InstantMilitaryIncrease",
+     "TeamShare",
+     "UnlockedByLeague"
+    ]
+   },
+   {
+    "id": "placement",
+    "label": "Placement & requirements",
+    "numbers": [
+     "MinAreaSize",
+     "CitiesPrereq",
+     "LevelPrereq"
+    ],
+    "selects": [],
+    "texts": [
+     "NearbyTerrainRequired",
+     "ProhibitedCityTerrain",
+     "VictoryPrereq",
+     "FreeStartEra",
+     "MaxStartEra",
+     "ObsoleteTech",
+     "PolicyBranchType",
+     "ReplacementBuildingClass"
+    ],
+    "flags": []
+   },
+   {
+    "id": "grants",
+    "label": "Grants & specialists",
+    "numbers": [
+     "SpecialistExtraCulture"
+    ],
+    "selects": [],
+    "texts": [
+     "FreeGreatWork",
+     "FreeBuildingThisCity",
+     "FreePromotion",
+     "TrainedFreePromotion",
+     "FreePromotionRemoved"
+    ],
+    "flags": [
+     "CityWall"
+    ]
+   },
+   {
+    "id": "art",
+    "label": "Art & display",
+    "numbers": [
+     "DisplayPosition"
+    ],
+    "selects": [],
+    "texts": [
+     "Quote",
+     "ThemingBonusHelp",
+     "ArtDefineTag",
+     "WonderSplashImage",
+     "WonderSplashAnchor",
+     "WonderSplashAudio"
+    ],
+    "flags": [
+     "ArtInfoCulturalVariation",
+     "ArtInfoEraVariation",
+     "ArtInfoRandomVariation"
+    ]
+   }
+  ]
+ },
+ "Technologies": {
+  "featured": [
+   "ID",
+   "Type",
+   "Description",
+   "Help",
+   "Civilopedia",
+   "Quote",
+   "Cost",
+   "Era",
+   "GridX",
+   "GridY",
+   "IconAtlas",
+   "PortraitIndex"
+  ],
+  "groups": [
+   {
+    "id": "unlocks",
+    "label": "Unlocks & bonuses",
+    "numbers": [
+     "FeatureProductionModifier",
+     "WorkerSpeedModifier",
+     "UnitFortificationModifier",
+     "UnitBaseHealModifier",
+     "EmbarkedMoveChange",
+     "ExtraWaterSeeFrom",
+     "InternationalTradeRoutesChange",
+     "InfluenceSpreadModifier",
+     "ExtraVotesPerDiplomat",
+     "FirstFreeTechs",
+     "AdvancedStartCost",
+     "AIWeight",
+     "AITradeModifier"
+    ],
+    "selects": [],
+    "texts": [
+     "FirstFreeUnitClass"
+    ],
+    "flags": [
+     "AllowsEmbarking",
+     "AllowsDefensiveEmbarking",
+     "EmbarkedAllWaterPassage",
+     "AllowsBarbarianBoats",
+     "BridgeBuilding",
+     "WaterWork",
+     "TriggersArchaeologicalSites",
+     "AllowsWorldCongress",
+     "MapVisible",
+     "GoodyTech"
+    ]
+   },
+   {
+    "id": "diplomacy",
+    "label": "Diplomacy",
+    "numbers": [],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "AllowEmbassyTradingAllowed",
+     "OpenBordersTradingAllowed",
+     "MapTrading",
+     "TechTrading",
+     "GoldTrading",
+     "DefensivePactTradingAllowed",
+     "ResearchAgreementTradingAllowed",
+     "TradeAgreementTradingAllowed",
+     "PermanentAllianceTradingAllowed"
+    ]
+   },
+   {
+    "id": "special",
+    "label": "Special & display",
+    "numbers": [
+     "ScenarioTechButton"
+    ],
+    "selects": [],
+    "texts": [
+     "AudioIntro",
+     "AudioIntroHeader"
+    ],
+    "flags": [
+     "EndsGame",
+     "Repeat",
+     "Trade",
+     "Disable",
+     "MapCentering"
+    ]
+   }
+  ]
+ },
+ "Resources": {
+  "featured": [
+   "ID",
+   "Type",
+   "Description",
+   "Civilopedia",
+   "Help",
+   "ResourceClassType",
+   "Happiness",
+   "IconAtlas",
+   "PortraitIndex"
+  ],
+  "groups": [
+   {
+    "id": "gating",
+    "label": "Reveal & trade",
+    "numbers": [
+     "StartingResourceQuantity",
+     "WonderProductionMod",
+     "AITradeModifier",
+     "AIObjective"
+    ],
+    "selects": [],
+    "texts": [
+     "TechReveal",
+     "TechCityTrade",
+     "TechObsolete",
+     "AIStopTradingEra",
+     "PolicyReveal",
+     "WonderProductionModObsoleteEra",
+     "CivilizationType"
+    ],
+    "flags": []
+   },
+   {
+    "id": "placement",
+    "label": "Map placement",
+    "numbers": [
+     "MinAreaSize",
+     "MinLatitude",
+     "MaxLatitude",
+     "PlacementOrder",
+     "ConstAppearance",
+     "TilesPer",
+     "MinLandPercent",
+     "Unique",
+     "GroupRange",
+     "GroupRand",
+     "Player",
+     "ResourceUsage",
+     "RandApp1",
+     "RandApp2",
+     "RandApp3",
+     "RandApp4"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "Hills",
+     "Flatlands",
+     "Area",
+     "NoRiverSide",
+     "OnlyMinorCivs",
+     "PresentOnAllValidPlots",
+     "Normalize"
+    ]
+   },
+   {
+    "id": "art",
+    "label": "Art",
+    "numbers": [],
+    "selects": [],
+    "texts": [
+     "ArtDefineTag",
+     "AltArtDefineTag",
+     "ArtDefineTagHeavy",
+     "AltArtDefineTagHeavy",
+     "IconString"
+    ],
+    "flags": []
+   }
+  ]
+ },
+ "Improvements": {
+  "featured": [
+   "ID",
+   "Type",
+   "Description",
+   "Civilopedia",
+   "Help",
+   "Water",
+   "PillageGold",
+   "SpecificCivRequired",
+   "CivilizationType",
+   "IconAtlas",
+   "PortraitIndex",
+   "HillsMakesValid"
+  ],
+  "groups": [
+   {
+    "id": "effects",
+    "label": "Defensive & special effects",
+    "numbers": [
+     "DefenseModifier",
+     "NearbyEnemyDamage",
+     "CultureBombRadius",
+     "ResourceExtractionMod",
+     "GoldMaintenance",
+     "LuxuryCopiesSiphonedFromMinor",
+     "RequiresXAdjacentLand"
+    ],
+    "selects": [],
+    "texts": [
+     "ImprovementPillage",
+     "ImprovementUpgrade"
+    ],
+    "flags": [
+     "RequiresImprovement"
+    ]
+   },
+   {
+    "id": "placement",
+    "label": "Placement",
+    "numbers": [],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "FreshWaterMakesValid",
+     "RiverSideMakesValid",
+     "Coastal",
+     "RequiresFlatlands",
+     "RequiresFlatlandsOrFreshWater",
+     "NoFreshWater",
+     "RequiresFeature",
+     "BuildableOnResources",
+     "NoTwoAdjacent",
+     "OutsideBorders",
+     "InAdjacentFriendly",
+     "OnlyCityStateTerritory",
+     "AdjacentLuxury",
+     "IgnoreOwnership"
+    ]
+   },
+   {
+    "id": "behaviour",
+    "label": "Behaviour & upgrades",
+    "numbers": [
+     "FeatureGrowth",
+     "UpgradeTime",
+     "RiverSideUpgradeMod",
+     "CoastalLandUpgradeMod",
+     "HillsUpgradeMod",
+     "FreshWaterUpgradeMod",
+     "GoodyRange",
+     "TilesPerGoody"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "DestroyedWhenPillaged",
+     "DisplacePillager",
+     "Permanent",
+     "CreatedByGreatPerson",
+     "RemovesResource",
+     "CultureAdjacentSameType",
+     "AllowsWalkWater",
+     "GraphicalOnly",
+     "PromptWhenComplete",
+     "BarbarianCamp",
+     "Goody"
+    ]
+   },
+   {
+    "id": "art",
+    "label": "Art",
+    "numbers": [],
+    "selects": [],
+    "texts": [
+     "ArtDefineTag",
+     "WorldSoundscapeAudioScript"
+    ],
+    "flags": []
+   }
+  ]
+ },
+ "Eras": {
+  "featured": [
+   "ID",
+   "Type",
+   "Description",
+   "ResearchPercent"
+  ],
+  "groups": [
+   {
+    "id": "start",
+    "label": "Game start and current era",
+    "numbers": [
+     "StartingGold",
+     "StartingCulture",
+     "FreePopulation",
+     "StartingUnitMultiplier",
+     "StartingDefenseUnits",
+     "StartingWorkerUnits",
+     "StartingExploreUnits",
+     "EventChancePerTurn"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "NoGoodies",
+     "NoBarbUnits",
+     "NoReligion"
+    ]
+   },
+   {
+    "id": "current",
+    "label": "While a player is in this era",
+    "numbers": [
+     "EmbarkedUnitDefense",
+     "ResearchAgreementCost",
+     "TradeRouteFoodBonusTimes100",
+     "TradeRouteProductionBonusTimes100",
+     "LaterEraBuildingConstructMod"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "SpiesGrantedForPlayer",
+     "SpiesGrantedForEveryone"
+    ]
+   },
+   {
+    "id": "pacing",
+    "label": "Pacing",
+    "numbers": [
+     "StartPercent",
+     "GrowthPercent",
+     "TrainPercent",
+     "ConstructPercent",
+     "CreatePercent",
+     "BuildPercent",
+     "ImprovementPercent",
+     "GreatPeoplePercent",
+     "CulturePercent",
+     "BuildingMaintenancePercent",
+     "LeaguePercent",
+     "WarmongerPercent",
+     "FaithCostMultiplier",
+     "DiploEmphasisReligion",
+     "DiploEmphasisLatePolicies",
+     "SoundtrackSpace"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "FirstSoundtrackFirst"
+    ]
+   },
+   {
+    "id": "art",
+    "label": "Art & audio",
+    "numbers": [],
+    "selects": [],
+    "texts": [
+     "ShortDescription",
+     "Abbreviation",
+     "ArtPrefix",
+     "Strategy",
+     "CityBombardEffectTag",
+     "AudioUnitVictoryScript",
+     "AudioUnitDefeatScript",
+     "CityArtType"
+    ],
+    "flags": []
+   }
+  ]
+ },
+ "UnitPromotions": {
+  "featured": [
+   "ID",
+   "Type",
+   "Description",
+   "Help",
+   "IconAtlas",
+   "PortraitIndex",
+   "CombatPercent",
+   "CityAttack",
+   "CityDefense",
+   "MovesChange",
+   "VisibilityChange"
+  ],
+  "groups": [
+   {
+    "id": "combat",
+    "label": "Combat bonuses",
+    "numbers": [
+     "AttackMod",
+     "DefenseMod",
+     "AdjacentMod",
+     "RangedAttackModifier",
+     "RangedDefenseMod",
+     "FlankAttackModifier",
+     "AttackFortifiedMod",
+     "AttackWoundedMod",
+     "NearbyEnemyCombatMod",
+     "NearbyEnemyCombatRange",
+     "ExtraAttacks",
+     "HPHealedIfDestroyEnemy",
+     "ExtraWithdrawal",
+     "ExperiencePercent",
+     "UpgradeDiscount",
+     "CityAttackPlunderModifier",
+     "CapitalDefenseModifier",
+     "CapitalDefenseFalloff"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "MustSetUpToRangedAttack",
+     "RangedSupportFire",
+     "NoDefensiveBonus",
+     "OnlyDefensive",
+     "CityAttackOnly",
+     "NoCapture",
+     "CaptureDefeatedEnemy",
+     "IgnoreZOC",
+     "RangeAttackIgnoreLOS",
+     "Sapper",
+     "HeavyCharge"
+    ]
+   },
+   {
+    "id": "terrain",
+    "label": "Terrain combat",
+    "numbers": [
+     "HillsAttack",
+     "HillsDefense",
+     "OpenAttack",
+     "OpenDefense",
+     "OpenRangedAttackMod",
+     "RoughAttack",
+     "RoughDefense",
+     "RoughRangedAttackMod",
+     "FriendlyLandsModifier",
+     "FriendlyLandsAttackModifier",
+     "OutsideFriendlyLandsModifier"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   },
+   {
+    "id": "movement",
+    "label": "Movement & healing",
+    "numbers": [
+     "ExtraNavalMovement",
+     "RangeChange",
+     "MoveDiscountChange",
+     "DropRange",
+     "CargoChange",
+     "EvasionChange",
+     "EnemyHealChange",
+     "NeutralHealChange",
+     "FriendlyHealChange",
+     "SameTileHealChange",
+     "AdjacentTileHealChange",
+     "EnemyDamage",
+     "NeutralDamage",
+     "EnemyDamageChance",
+     "NeutralDamageChance",
+     "EmbarkExtraVisibility",
+     "EmbarkDefenseModifier"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "Blitz",
+     "Amphib",
+     "AlwaysHeal",
+     "HealOutsideFriendly",
+     "HealOnPillage",
+     "IgnoreTerrainCost",
+     "HillsDoubleMove",
+     "CanMoveAfterAttacking",
+     "FlatMovementCost",
+     "CanMoveAllTerrain",
+     "CanMoveImpassable",
+     "HoveringUnit",
+     "RoughTerrainEndsTurn",
+     "RivalTerritory",
+     "River",
+     "EnemyRoute",
+     "FreePillageMoves",
+     "AllowsEmbarkation",
+     "EmbarkedAllWater"
+    ]
+   },
+   {
+    "id": "air",
+    "label": "Air & interception",
+    "numbers": [
+     "InterceptionCombatModifier",
+     "InterceptionDefenseDamageModifier",
+     "AirSweepCombatModifier",
+     "InterceptChanceChange",
+     "NumInterceptionChange"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "AirSweepCapable",
+     "NukeImmune"
+    ]
+   },
+   {
+    "id": "leadership",
+    "label": "Great General & missions",
+    "numbers": [
+     "GreatGeneralModifier",
+     "GreatGeneralCombatModifier",
+     "GoldenAgeValueFromKills",
+     "TradeMissionInfluenceModifier",
+     "TradeMissionGoldModifier",
+     "ReligiousStrengthLossRivalTerritory"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "GreatGeneral",
+     "GreatAdmiral",
+     "GreatGeneralReceivesMovement",
+     "Leader",
+     "IgnoreGreatGeneralBenefit"
+    ]
+   },
+   {
+    "id": "special",
+    "label": "Special abilities",
+    "numbers": [
+     "OrderPriority"
+    ],
+    "selects": [],
+    "texts": [
+     "Invisible",
+     "SeeInvisible"
+    ],
+    "flags": [
+     "InstaHeal",
+     "Recon",
+     "NoRevealMap",
+     "HiddenNationality",
+     "AlwaysHostile",
+     "HealIfDestroyExcludesBarbarians",
+     "HasPostCombatPromotions",
+     "PostCombatPromotionsExclusive",
+     "CannotBeChosen",
+     "LostWithUpgrade",
+     "NotWithUpgrade"
+    ]
+   },
+   {
+    "id": "prereqs",
+    "label": "Prerequisites & UI",
+    "numbers": [
+     "HotKeyPriority",
+     "HotKeyPriorityAlt"
+    ],
+    "selects": [],
+    "texts": [
+     "TechPrereq",
+     "PromotionPrereq",
+     "PromotionPrereqOr1",
+     "PromotionPrereqOr2",
+     "PromotionPrereqOr3",
+     "PromotionPrereqOr4",
+     "PromotionPrereqOr5",
+     "PromotionPrereqOr6",
+     "PromotionPrereqOr7",
+     "PromotionPrereqOr8",
+     "PromotionPrereqOr9",
+     "DisabledHelp",
+     "Button",
+     "Sound",
+     "LayerAnimationPath",
+     "HotKey",
+     "HotKeyAlt",
+     "PediaType",
+     "PediaEntry"
+    ],
+    "flags": [
+     "AltDown",
+     "AltDownAlt",
+     "ShiftDown",
+     "ShiftDownAlt",
+     "CtrlDown",
+     "CtrlDownAlt"
+    ]
+   }
+  ]
+ },
+ "Policies": {
+  "featured": [
+   "ID",
+   "Type",
+   "Description",
+   "Help",
+   "Strategy",
+   "Civilopedia",
+   "IconAtlas",
+   "PortraitIndex",
+   "CultureCost",
+   "GreatPeopleRateModifier",
+   "WonderProductionModifier",
+   "ExtraHappiness",
+   "GridX",
+   "GridY"
+  ],
+  "groups": [
+   {
+    "id": "yields",
+    "label": "Yields & production",
+    "numbers": [
+     "CulturePerCity",
+     "CulturePerWonder",
+     "CultureWonderMultiplier",
+     "CulturePerTechResearched",
+     "CultureImprovementChange",
+     "CultureFromKills",
+     "CultureFromBarbarianKills",
+     "GoldFromKills",
+     "BuildingProductionModifier",
+     "MilitaryProductionModifier",
+     "SpecialistProductionModifier",
+     "SpecialistUpgradeModifier",
+     "ImprovementCostModifier",
+     "ImprovementUpgradeRateModifier",
+     "AllFeatureProduction",
+     "WorkerSpeedModifier",
+     "StrategicResourceMod",
+     "MedianTechPercentChange"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   },
+   {
+    "id": "happiness",
+    "label": "Happiness & growth",
+    "numbers": [
+     "ExtraHappinessPerCity",
+     "ExtraHappinessPerLuxury",
+     "HappinessPerGarrisonedUnit",
+     "HappinessPerTradeRoute",
+     "HappinessPerXPopulation",
+     "CulturePerGarrisonedUnit",
+     "UnhappinessMod",
+     "CityCountUnhappinessMod",
+     "OccupiedPopulationUnhappinessMod",
+     "CapitalUnhappinessMod",
+     "UnhappinessFromUnitsMod",
+     "CityGrowthMod",
+     "CapitalGrowthMod",
+     "SettlerProductionModifier",
+     "CapitalSettlerProductionModifier",
+     "NewCityExtraPopulation",
+     "FreeFoodBox",
+     "HappyPerMilitaryUnit",
+     "MilitaryFoodProduction",
+     "HappinessToCulture",
+     "HappinessToScience",
+     "NumCitiesFreeCultureBuilding",
+     "NumCitiesFreeFoodBuilding"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "HalfSpecialistUnhappiness",
+     "HalfSpecialistFood"
+    ]
+   },
+   {
+    "id": "military",
+    "label": "Military & gold",
+    "numbers": [
+     "FreeExperience",
+     "MaxConscript",
+     "BaseFreeUnits",
+     "BaseFreeMilitaryUnits",
+     "FreeUnitsPopulationPercent",
+     "FreeMilitaryUnitsPopulationPercent",
+     "UnitSightRangeChange",
+     "WoundedUnitDamageMod",
+     "BarbarianCombatBonus",
+     "GarrisonedCityRangeStrikeModifier",
+     "CityStrengthMod",
+     "GoldPerUnit",
+     "GoldPerMilitaryUnit",
+     "UnitGoldMaintenanceMod",
+     "BuildingGoldMaintenanceMod",
+     "RouteGoldMaintenanceMod",
+     "UnitSupplyMod",
+     "UnitUpgradeCostMod",
+     "UnitPurchaseCostModifier",
+     "BuildingPurchaseCostModifier",
+     "NumExtraBuilders",
+     "PlotGoldCostMod",
+     "PlotCultureCostModifier",
+     "PlotCultureExponentModifier",
+     "FaithCostModifier"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   },
+   {
+    "id": "greatpeople",
+    "label": "Great People & golden ages",
+    "numbers": [
+     "GreatGeneralRateModifier",
+     "GreatAdmiralRateModifier",
+     "GreatWriterRateModifier",
+     "GreatArtistRateModifier",
+     "GreatMusicianRateModifier",
+     "GreatMerchantRateModifier",
+     "GreatScientistRateModifier",
+     "DomesticGreatGeneralRateModifier",
+     "GoldenAgeTurns",
+     "GoldenAgeMeterMod",
+     "GoldenAgeDurationMod",
+     "AttackBonusTurns",
+     "EmbarkedExtraMoves",
+     "NumFreeTechs",
+     "NumFreePolicies",
+     "NumFreeGreatPeople",
+     "FreeSpecialist",
+     "ExpModifier",
+     "ExpInBorderModifier"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "GarrisonFreeMaintenance",
+     "GoldenAgeCultureBonusDisabled",
+     "OneShot",
+     "IncludesOneShotFreeUnits",
+     "WeLoveTheKing",
+     "AbleToAnnexCityStates",
+     "AlwaysSeeBarbCamps",
+     "RevealAllCapitals"
+    ]
+   },
+   {
+    "id": "diplomacy",
+    "label": "City-states & espionage",
+    "numbers": [
+     "MinorQuestFriendshipMod",
+     "MinorGoldFriendshipMod",
+     "MinorFriendshipMinimum",
+     "MinorFriendshipDecayMod",
+     "OtherPlayersMinorFriendshipDecayMod",
+     "CityStateUnitFrequencyModifier",
+     "CityStateTradeChange",
+     "MinorGreatPeopleAllies",
+     "MinorScienceAllies",
+     "MinorResourceBonus",
+     "MilitaryUnitGiftExtraInfluence",
+     "ProtectedMinorPerTurnInfluence",
+     "AfraidMinorPerTurnInfluence",
+     "MinorBullyScoreModifier",
+     "RiggingElectionModifier",
+     "CatchSpiesModifier",
+     "StealTechSlowerModifier",
+     "StealTechFasterModifier",
+     "CulturalPlunderMultiplier",
+     "PolicyCostModifier",
+     "NumCitiesPolicyCostDiscount",
+     "Level",
+     "NumExtraBranches"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   },
+   {
+    "id": "tourism",
+    "label": "Tourism & trade routes",
+    "numbers": [
+     "CommonFoeTourismModifier",
+     "LessHappyTourismModifier",
+     "SharedIdeologyTourismModifier",
+     "SharedReligionTourismModifier",
+     "TradeRouteTourismModifier",
+     "OpenBordersTourismModifier",
+     "LandTradeRouteGoldChange",
+     "SeaTradeRouteGoldChange",
+     "SharedIdeologyTradeGoldChange",
+     "InternalTradeRouteYieldModifier",
+     "CityConnectionTradeRouteGoldModifier",
+     "TradeMissionGoldModifier",
+     "ThemingBonusMultiplier"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   },
+   {
+    "id": "special",
+    "label": "Ideology & specials",
+    "numbers": [],
+    "selects": [],
+    "texts": [
+     "PolicyBranchType",
+     "TechPrereq",
+     "FreeBuildingOnConquest",
+     "IconAtlasAchieved"
+    ],
+    "flags": [
+     "SecondReligionPantheon",
+     "AddReformationBelief",
+     "EnablesSSPartHurry",
+     "EnablesSSPartPurchase"
+    ]
+   }
+  ]
+ },
+ "Beliefs": {
+  "featured": [
+   "ID",
+   "Type",
+   "ShortDescription",
+   "Description",
+   "HappinessPerCity",
+   "PlayerHappiness",
+   "WonderProductionModifier",
+   "CityGrowthModifier"
+  ],
+  "groups": [
+   {
+    "id": "type",
+    "label": "Belief slot",
+    "numbers": [],
+    "selects": [],
+    "texts": [],
+    "flags": [
+     "Pantheon",
+     "Founder",
+     "Follower",
+     "Enhancer",
+     "Reformation"
+    ]
+   },
+   {
+    "id": "faith",
+    "label": "Faith & yields",
+    "numbers": [
+     "FaithFromKills",
+     "FaithFromDyingUnits",
+     "GoldPerFollowingCity",
+     "GoldPerXFollowers",
+     "GoldPerFirstCityConversion",
+     "SciencePerOtherReligionFollower",
+     "CityRangeStrikeModifier",
+     "CombatModifierEnemyCities",
+     "CombatModifierFriendlyCities",
+     "FriendlyHealChange",
+     "FaithBuildingTourism"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   },
+   {
+    "id": "happiness",
+    "label": "Happiness & culture",
+    "numbers": [
+     "RiverHappiness",
+     "HappinessPerFollowingCity",
+     "HappinessPerXPeacefulForeignFollowers",
+     "PlayerCultureModifier",
+     "PlotCultureCostModifier",
+     "CityStateFriendshipModifier",
+     "LandBarbarianConversionPercent"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   },
+   {
+    "id": "spread",
+    "label": "Spread & requirements",
+    "numbers": [
+     "SpreadDistanceModifier",
+     "SpreadStrengthModifier",
+     "MissionaryStrengthModifier",
+     "MissionaryCostModifier",
+     "ProphetStrengthModifier",
+     "ProphetCostModifier",
+     "FriendlyCityStateSpreadModifier",
+     "OtherReligionPressureErosion",
+     "InquisitorPressureRetention",
+     "SpyPressure",
+     "GreatPersonExpendedFaith",
+     "CityStateMinimumInfluence",
+     "CityStateInfluenceModifier",
+     "MinPopulation",
+     "MinFollowers",
+     "MaxDistance"
+    ],
+    "selects": [],
+    "texts": [
+     "ObsoleteEra",
+     "ResourceRevealed",
+     "SpreadModifierDoublingTech"
+    ],
+    "flags": [
+     "RequiresPeace",
+     "ConvertsBarbarians",
+     "FaithPurchaseAllGreatPeople"
+    ]
+   }
+  ]
+ },
+ "GameSpeeds": {
+  "featured": [
+   "ID",
+   "Type",
+   "Description",
+   "Help",
+   "IconAtlas",
+   "PortraitIndex",
+   "GrowthPercent",
+   "TrainPercent",
+   "ConstructPercent",
+   "ResearchPercent",
+   "CulturePercent",
+   "GoldenAgePercent"
+  ],
+  "groups": [
+   {
+    "id": "pacing",
+    "label": "Pacing percents",
+    "numbers": [
+     "CreatePercent",
+     "BuildPercent",
+     "ImprovementPercent",
+     "GreatPeoplePercent",
+     "FaithPercent",
+     "GoldPercent",
+     "BarbPercent",
+     "FeatureProductionPercent",
+     "UnitDiscoverPercent",
+     "UnitHurryPercent",
+     "UnitTradePercent",
+     "HurryPercent",
+     "InflationPercent",
+     "InflationOffset"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   },
+   {
+    "id": "timing",
+    "label": "Diplomacy & timing",
+    "numbers": [
+     "DealDuration",
+     "PeaceDealDuration",
+     "RelationshipDuration",
+     "OpinionDurationPercent",
+     "VictoryDelayPercent",
+     "SpyRatePercent",
+     "ReligiousPressureAdjacentCity",
+     "LeaguePercent",
+     "GoldGiftMod",
+     "MinorCivElectionFreqMod"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   }
+  ]
+ },
+ "HandicapInfos": {
+  "featured": [
+   "ID",
+   "Type",
+   "Description",
+   "Help",
+   "IconAtlas",
+   "PortraitIndex",
+   "Gold",
+   "HappinessDefault",
+   "ResearchPercent",
+   "BarbarianBonus",
+   "AIBarbarianBonus"
+  ],
+  "groups": [
+   {
+    "id": "human",
+    "label": "Human player",
+    "numbers": [
+     "StartingLocPercent",
+     "StartingPolicyPoints",
+     "AdvancedStartPointsMod",
+     "NumCitiesUnhappinessMod",
+     "PopulationUnhappinessMod",
+     "ExtraHappinessPerLuxury",
+     "GoldFreeUnits",
+     "ProductionFreeUnits",
+     "ProductionFreeUnitsPerCity",
+     "ProductionFreeUnitsPopulationPercent",
+     "RouteCostPercent",
+     "UnitCostPercent",
+     "BuildingCostPercent",
+     "PolicyPercent",
+     "ImprovementCostPercent",
+     "InflationPercent",
+     "FreeCulturePerTurn",
+     "AttitudeChange",
+     "NoTechTradeModifier",
+     "TechTradeKnownModifier",
+     "StartingDefenseUnits",
+     "StartingWorkerUnits",
+     "StartingExploreUnits"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   },
+   {
+    "id": "ai",
+    "label": "AI bonuses",
+    "numbers": [
+     "AIStartingUnitMultiplier",
+     "AIStartingDefenseUnits",
+     "AIStartingWorkerUnits",
+     "AIStartingExploreUnits",
+     "AIDeclareWarProb",
+     "AIWorkRateModifier",
+     "AIUnhappinessPercent",
+     "AIGrowthPercent",
+     "AITrainPercent",
+     "AIWorldTrainPercent",
+     "AIConstructPercent",
+     "AIWorldConstructPercent",
+     "AICreatePercent",
+     "AIWorldCreatePercent",
+     "AIBuildingCostPercent",
+     "AIUnitCostPercent",
+     "AIUnitSupplyPercent",
+     "AIUnitUpgradePercent",
+     "AIInflationPercent",
+     "AIPerEraModifier",
+     "AIAdvancedStartPercent",
+     "AIFreeXP",
+     "AIFreeXPPercent"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   },
+   {
+    "id": "barbarians",
+    "label": "Barbarians & AI counts",
+    "numbers": [
+     "BarbCampGold",
+     "BarbSpawnMod",
+     "EarliestBarbarianReleaseTurn",
+     "BarbarianLandTargetRange",
+     "BarbarianSeaTargetRange",
+     "CityProductionNumOptionsConsidered",
+     "TechNumOptionsConsidered",
+     "PolicyNumOptionsConsidered"
+    ],
+    "selects": [],
+    "texts": [],
+    "flags": []
+   }
+  ]
+ }
+}

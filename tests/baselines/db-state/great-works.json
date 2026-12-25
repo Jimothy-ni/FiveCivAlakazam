@@ -1,0 +1,1805 @@
+{
+ "baseline": "great-works",
+ "project": "Great Works",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILDING_HALL_OF_SAGAS": [
+   "BuildingClasses.Description@BUILDINGCLASS_HALL_OF_SAGAS",
+   "Buildings.Description@BUILDING_HALL_OF_SAGAS"
+  ],
+  "TXT_KEY_BUILDING_HALL_OF_SAGAS_HELP": [
+   "(under TXT_KEY_BUILDING_HALL_OF_SAGAS)",
+   "Buildings.Help@BUILDING_HALL_OF_SAGAS"
+  ],
+  "TXT_KEY_BUILDING_HALL_OF_SAGAS_PEDIA": [
+   "(under TXT_KEY_BUILDING_HALL_OF_SAGAS)",
+   "Buildings.Civilopedia@BUILDING_HALL_OF_SAGAS"
+  ],
+  "TXT_KEY_BUILDING_HALL_OF_SAGAS_STRATEGY": [
+   "(under TXT_KEY_BUILDING_HALL_OF_SAGAS)",
+   "Buildings.Strategy@BUILDING_HALL_OF_SAGAS"
+  ],
+  "TXT_KEY_GREAT_WORK_FEN_AT_DUSK": [
+   "GreatWorks.Description@GREAT_WORK_FEN_AT_DUSK"
+  ],
+  "TXT_KEY_GREAT_WORK_REED_SONG": [
+   "GreatWorks.Description@GREAT_WORK_REED_SONG"
+  ],
+  "TXT_KEY_GREAT_WORK_RIFLE_SHARD": [
+   "GreatWorks.Description@GREAT_WORK_RIFLE_SHARD"
+  ],
+  "TXT_KEY_GREAT_WORK_SAGA_OF_THE_FENS": [
+   "GreatWorks.Description@GREAT_WORK_SAGA_OF_THE_FENS"
+  ],
+  "TXT_KEY_GREAT_WORK_SAGA_OF_THE_FENS_QUOTE": [
+   "(under TXT_KEY_GREAT_WORK_SAGA_OF_THE_FENS)",
+   "GreatWorks.Quote@GREAT_WORK_SAGA_OF_THE_FENS"
+  ],
+  "TXT_KEY_RELIGION_WAY_OF_THE_FENS": [
+   "Religions.Description@RELIGION_WAY_OF_THE_FENS"
+  ],
+  "TXT_KEY_RELIGION_WAY_OF_THE_FENS_PEDIA": [
+   "(under TXT_KEY_RELIGION_WAY_OF_THE_FENS)",
+   "Religions.Civilopedia@RELIGION_WAY_OF_THE_FENS"
+  ],
+  "TXT_KEY_UNIT_ARTIST_GREAT_ARTIST_CHANGES_5CAM_UNIQUENAME__1": [
+   "Unit_UniqueNames.UniqueName@UNIT_ARTIST"
+  ],
+  "TXT_KEY_UNIT_FEN_PIPER": [
+   "UnitClasses.Description@UNITCLASS_FEN_PIPER",
+   "Units.Description@UNIT_FEN_PIPER"
+  ],
+  "TXT_KEY_UNIT_FEN_PIPER_HELP": [
+   "(under TXT_KEY_UNIT_FEN_PIPER)",
+   "Units.Help@UNIT_FEN_PIPER"
+  ],
+  "TXT_KEY_UNIT_FEN_PIPER_PEDIA": [
+   "(under TXT_KEY_UNIT_FEN_PIPER)",
+   "Units.Civilopedia@UNIT_FEN_PIPER"
+  ],
+  "TXT_KEY_UNIT_FEN_PIPER_STRATEGY": [
+   "(under TXT_KEY_UNIT_FEN_PIPER)",
+   "Units.Strategy@UNIT_FEN_PIPER"
+  ],
+  "TXT_KEY_UNIT_FEN_PIPER_UNIQUENAME__1": [
+   "(under TXT_KEY_UNIT_FEN_PIPER)",
+   "Unit_UniqueNames.UniqueName@UNIT_FEN_PIPER"
+  ],
+  "TXT_KEY_UNIT_WRITER_GREAT_WRITER_CHANGES_5CAM_UNIQUENAME__1": [
+   "Unit_UniqueNames.UniqueName@UNIT_WRITER"
+  ]
+ },
+ "tables": {
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_HALL_OF_SAGAS",
+     "Description": "«Hall of Sagas»",
+     "DefaultBuilding": "BUILDING_HALL_OF_SAGAS",
+     "MaxGlobalInstances": 1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_HALL_OF_SAGAS",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 10
+    },
+    {
+     "BuildingType": "BUILDING_HALL_OF_SAGAS",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 75
+    },
+    {
+     "BuildingType": "BUILDING_HALL_OF_SAGAS",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 20
+    }
+   ]
+  },
+  "Building_ThemingBonuses": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_HALL_OF_SAGAS",
+     "Description": "TXT_KEY_THEMING_BONUS_GREAT_LIBRARY",
+     "Bonus": 2,
+     "UniqueEras": 1,
+     "RequiresUniquePlayers": 1,
+     "AIPriority": 2
+    }
+   ],
+   "order": {
+    "BUILDING_HALL_OF_SAGAS": [
+     {
+      "Description": "TXT_KEY_THEMING_BONUS_GREAT_LIBRARY",
+      "Bonus": 2,
+      "UniqueEras": 1,
+      "RequiresUniquePlayers": 1,
+      "AIPriority": 2
+     }
+    ]
+   }
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_HALL_OF_SAGAS",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_HALL_OF_SAGAS",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 3
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_HALL_OF_SAGAS",
+     "Description": "«Hall of Sagas»",
+     "Civilopedia": "«Hall of Sagas»",
+     "Strategy": "«Hall of Sagas»",
+     "Help": "«Hall of Sagas»",
+     "ThemingBonusHelp": "TXT_KEY_GREAT_LIBRARY_THEMING_BONUS_HELP",
+     "Quote": "TXT_KEY_WONDER_GREATLIBRARY_QUOTE",
+     "GoldMaintenance": 0,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 1,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 185,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 100,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 1,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_HALL_OF_SAGAS",
+     "ArtDefineTag": "THE GREAT LIBRARY",
+     "MaxStartEra": "ERA_CLASSICAL",
+     "TechEnhancedTourism": 0,
+     "FreeBuildingThisCity": "BUILDINGCLASS_LIBRARY",
+     "PrereqTech": "TECH_WRITING",
+     "SpecialistType": "SPECIALIST_SCIENTIST",
+     "SpecialistCount": 0,
+     "GreatWorkSlotType": "GREAT_WORK_SLOT_LITERATURE",
+     "FreeGreatWork": "GREAT_WORK_SAGA_OF_THE_FENS",
+     "GreatWorkCount": 4,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 1,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 1,
+     "PortraitIndex": 1,
+     "WonderSplashImage": "WonderConceptGreatLibrary.dds",
+     "WonderSplashAnchor": "L,B",
+     "WonderSplashAudio": "AS2D_WONDER_SPEECH_THE_GREAT_LIBRARY_02",
+     "IconAtlas": "BW_ATLAS_2",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ]
+  },
+  "GreatWorks": {
+   "added": [
+    {
+     "Type": "GREAT_WORK_FEN_AT_DUSK",
+     "Description": "«Fen at Dusk»",
+     "GreatWorkClassType": "GREAT_WORK_ART",
+     "Image": "FC_AB12CD34_GreatWork_Fen_At_Dusk.dds",
+     "Audio": "AS2D_GREAT_ARTIST_ARTWORK",
+     "Quote": "",
+     "ArchaeologyOnly": 0
+    },
+    {
+     "Type": "GREAT_WORK_REED_SONG",
+     "Description": "«Reed Song»",
+     "GreatWorkClassType": "GREAT_WORK_MUSIC",
+     "Image": "GreatMusician_Background.dds",
+     "Audio": "",
+     "Quote": "",
+     "ArchaeologyOnly": 0
+    },
+    {
+     "Type": "GREAT_WORK_RIFLE_SHARD",
+     "Description": "«Rifle Shard»",
+     "GreatWorkClassType": "GREAT_WORK_ARTIFACT",
+     "ArtifactClassType": "ARTIFACT_BATTLE_RANGED",
+     "EraType": "ERA_INDUSTRIAL",
+     "Image": "",
+     "Audio": "",
+     "Quote": "",
+     "ArchaeologyOnly": 0
+    },
+    {
+     "Type": "GREAT_WORK_SAGA_OF_THE_FENS",
+     "Description": "«Saga of the Fens»",
+     "GreatWorkClassType": "GREAT_WORK_LITERATURE",
+     "Image": "GreatWriter_Background.dds",
+     "Audio": "",
+     "Quote": "«The water rose, and the people rose with it.»",
+     "ArchaeologyOnly": 0
+    }
+   ],
+   "idOrder": [
+    "GREAT_WORK_SAGA_OF_THE_FENS",
+    "GREAT_WORK_REED_SONG",
+    "GREAT_WORK_RIFLE_SHARD",
+    "GREAT_WORK_FEN_AT_DUSK"
+   ]
+  },
+  "IconTextureAtlases": {
+   "added": [
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_THE_FENS",
+     "IconSize": 128,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_The_Fens_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_THE_FENS",
+     "IconSize": 16,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_The_Fens_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_THE_FENS",
+     "IconSize": 24,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_The_Fens_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_THE_FENS",
+     "IconSize": 32,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_The_Fens_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_THE_FENS",
+     "IconSize": 48,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_The_Fens_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_THE_FENS",
+     "IconSize": 64,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_The_Fens_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RELIGION_WAY_OF_THE_FENS",
+     "IconSize": 80,
+     "Filename": "FC_AB12CD34_ReligionWay_Of_The_Fens_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": "Aelfric of the Fens"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen at Dusk"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hild of the Marsh"
+    },
+    {
+     "Text": "Reed Song"
+    },
+    {
+     "Text": "Rifle Shard"
+    },
+    {
+     "Text": "Saga of the Fens"
+    },
+    {
+     "Text": "The reeds remember."
+    },
+    {
+     "Text": "The water rose, and the people rose with it."
+    },
+    {
+     "Text": "Way of the Fens"
+    },
+    {
+     "Text": "Wulfric the Piper"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": "Aelfric of the Fens"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen at Dusk"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hild of the Marsh"
+    },
+    {
+     "Text": "Reed Song"
+    },
+    {
+     "Text": "Rifle Shard"
+    },
+    {
+     "Text": "Saga of the Fens"
+    },
+    {
+     "Text": "The reeds remember."
+    },
+    {
+     "Text": "The water rose, and the people rose with it."
+    },
+    {
+     "Text": "Way of the Fens"
+    },
+    {
+     "Text": "Wulfric the Piper"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": "Aelfric of the Fens"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen at Dusk"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hild of the Marsh"
+    },
+    {
+     "Text": "Reed Song"
+    },
+    {
+     "Text": "Rifle Shard"
+    },
+    {
+     "Text": "Saga of the Fens"
+    },
+    {
+     "Text": "The reeds remember."
+    },
+    {
+     "Text": "The water rose, and the people rose with it."
+    },
+    {
+     "Text": "Way of the Fens"
+    },
+    {
+     "Text": "Wulfric the Piper"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": "Aelfric of the Fens"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen at Dusk"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hild of the Marsh"
+    },
+    {
+     "Text": "Reed Song"
+    },
+    {
+     "Text": "Rifle Shard"
+    },
+    {
+     "Text": "Saga of the Fens"
+    },
+    {
+     "Text": "The reeds remember."
+    },
+    {
+     "Text": "The water rose, and the people rose with it."
+    },
+    {
+     "Text": "Way of the Fens"
+    },
+    {
+     "Text": "Wulfric the Piper"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": "Aelfric of the Fens"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen at Dusk"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hild of the Marsh"
+    },
+    {
+     "Text": "Reed Song"
+    },
+    {
+     "Text": "Rifle Shard"
+    },
+    {
+     "Text": "Saga of the Fens"
+    },
+    {
+     "Text": "The reeds remember."
+    },
+    {
+     "Text": "The water rose, and the people rose with it."
+    },
+    {
+     "Text": "Way of the Fens"
+    },
+    {
+     "Text": "Wulfric the Piper"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": "Aelfric of the Fens"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen at Dusk"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hild of the Marsh"
+    },
+    {
+     "Text": "Reed Song"
+    },
+    {
+     "Text": "Rifle Shard"
+    },
+    {
+     "Text": "Saga of the Fens"
+    },
+    {
+     "Text": "The reeds remember."
+    },
+    {
+     "Text": "The water rose, and the people rose with it."
+    },
+    {
+     "Text": "Way of the Fens"
+    },
+    {
+     "Text": "Wulfric the Piper"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": "Aelfric of the Fens"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen at Dusk"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hild of the Marsh"
+    },
+    {
+     "Text": "Reed Song"
+    },
+    {
+     "Text": "Rifle Shard"
+    },
+    {
+     "Text": "Saga of the Fens"
+    },
+    {
+     "Text": "The reeds remember."
+    },
+    {
+     "Text": "The water rose, and the people rose with it."
+    },
+    {
+     "Text": "Way of the Fens"
+    },
+    {
+     "Text": "Wulfric the Piper"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": "Aelfric of the Fens"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen at Dusk"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hild of the Marsh"
+    },
+    {
+     "Text": "Reed Song"
+    },
+    {
+     "Text": "Rifle Shard"
+    },
+    {
+     "Text": "Saga of the Fens"
+    },
+    {
+     "Text": "The reeds remember."
+    },
+    {
+     "Text": "The water rose, and the people rose with it."
+    },
+    {
+     "Text": "Way of the Fens"
+    },
+    {
+     "Text": "Wulfric the Piper"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": "Aelfric of the Fens"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen at Dusk"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hild of the Marsh"
+    },
+    {
+     "Text": "Reed Song"
+    },
+    {
+     "Text": "Rifle Shard"
+    },
+    {
+     "Text": "Saga of the Fens"
+    },
+    {
+     "Text": "The reeds remember."
+    },
+    {
+     "Text": "The water rose, and the people rose with it."
+    },
+    {
+     "Text": "Way of the Fens"
+    },
+    {
+     "Text": "Wulfric the Piper"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "Aelfric of the Fens"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen Piper"
+    },
+    {
+     "Text": "Fen at Dusk"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hall of Sagas"
+    },
+    {
+     "Text": "Hild of the Marsh"
+    },
+    {
+     "Text": "Reed Song"
+    },
+    {
+     "Text": "Rifle Shard"
+    },
+    {
+     "Text": "Saga of the Fens"
+    },
+    {
+     "Text": "The reeds remember."
+    },
+    {
+     "Text": "The water rose, and the people rose with it."
+    },
+    {
+     "Text": "Way of the Fens"
+    },
+    {
+     "Text": "Wulfric the Piper"
+    }
+   ]
+  },
+  "Religions": {
+   "added": [
+    {
+     "Type": "RELIGION_WAY_OF_THE_FENS",
+     "Description": "«Way of the Fens»",
+     "Civilopedia": "«The reeds remember.»",
+     "EarliestFoundDate": -1,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_RELIGION_WAY_OF_THE_FENS",
+     "IconString": "[ICON_RELIGION]"
+    }
+   ]
+  },
+  "UnitClasses": {
+   "added": [
+    {
+     "Type": "UNITCLASS_FEN_PIPER",
+     "Description": "«Fen Piper»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "InstanceCostModifier": 0,
+     "DefaultUnit": "UNIT_FEN_PIPER"
+    }
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_FEN_PIPER",
+     "SelectionSound": "AS2D_BUILD_UNIT",
+     "FirstSelectionSound": "AS2D_BUILD_UNIT"
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_FEN_PIPER",
+     "UnitAIType": "UNITAI_MUSICIAN"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_FEN_PIPER",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 1
+    }
+   ]
+  },
+  "Unit_UniqueNames": {
+   "added": [
+    {
+     "UnitType": "UNIT_ARTIST",
+     "UniqueName": "«Hild of the Marsh»",
+     "GreatWorkType": "GREAT_WORK_FEN_AT_DUSK"
+    },
+    {
+     "UnitType": "UNIT_FEN_PIPER",
+     "UniqueName": "«Wulfric the Piper»",
+     "GreatWorkType": "GREAT_WORK_REED_SONG"
+    },
+    {
+     "UnitType": "UNIT_WRITER",
+     "UniqueName": "«Aelfric of the Fens»",
+     "GreatWorkType": "GREAT_WORK_SAGA_OF_THE_FENS"
+    }
+   ],
+   "order": {
+    "UNIT_ARTIST": [
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JAN_VERMEER",
+      "GreatWorkType": "GREAT_WORK_GIRL_WITH_PEARL_EARRING"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_HANS_HOLBEIN",
+      "GreatWorkType": "GREAT_WORK_HENRY_VIII"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PIETER_BRUEGEL",
+      "GreatWorkType": "GREAT_WORK_HUNTERS_IN_THE_SNOW"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PABLO_PICASSO",
+      "GreatWorkType": "GREAT_WORK_LES_DEMOISELLES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PIERRE_AUGUSTE_ENOIR",
+      "GreatWorkType": "GREAT_WORK_LUNCHEON"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_LEONARDO_DA_VINCI",
+      "GreatWorkType": "GREAT_WORK_MONA_LISA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GEORGE_SEURAT",
+      "GreatWorkType": "GREAT_WORK_SUNDAY_AFTERNOON"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_EL_GRECO",
+      "GreatWorkType": "GREAT_WORK_VIEW_OF_TOLEDO"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_CLAUDE_MONET",
+      "GreatWorkType": "GREAT_WORK_WATER_LILIES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_VINCENT_VAN_GOGH",
+      "GreatWorkType": "GREAT_WORK_STARRY_NIGHT"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_SANDRO_BOTTICELLI",
+      "GreatWorkType": "GREAT_WORK_BIRTH_OF_VENUS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_RAFFAELLO_SANZO",
+      "GreatWorkType": "GREAT_WORK_BINDO_ALTOVITI"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PAOLO_UCCELLO",
+      "GreatWorkType": "GREAT_WORK_SAINT_GEORGE_DRAGON"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_MICHELANGELO_BUONARROTI",
+      "GreatWorkType": "GREAT_WORK_CREATION_OF_ADAM"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_SAMUEL_MORSE",
+      "GreatWorkType": "GREAT_WORK_GALLERY_OF_THE_LOUVRE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_EMANUAL_LEUTZE",
+      "GreatWorkType": "GREAT_WORK_WASHINGTON_CROSSING"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JAMES_WHISTLER",
+      "GreatWorkType": "GREAT_WORK_ARRANGEMENT_IN_GREY"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_WINSLOW_HOMER",
+      "GreatWorkType": "GREAT_WORK_BREEZING_UP"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_WANG_XIMENG",
+      "GreatWorkType": "GREAT_WORK_A_THOUSAND_LI"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_HUANG_GONGWANG",
+      "GreatWorkType": "GREAT_WORK_DWELLING_IN_THE_FUCHUN"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ZHANG_ZUDUAN",
+      "GreatWorkType": "GREAT_WORK_ALONG_THE_RIVER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JIAO_BINGZHEN",
+      "GreatWorkType": "GREAT_WORK_LEAF_2"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_YAN_LIBEN",
+      "GreatWorkType": "GREAT_WORK_EMPEROR_TAIZONG"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_QIU_YING",
+      "GreatWorkType": "GREAT_WORK_SPRING_MORNING"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_KATSUSHIKA_HOKUSAI",
+      "GreatWorkType": "GREAT_WORK_THE_GREAT_WAVE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_UTAGAWA_HIROSHIGE",
+      "GreatWorkType": "GREAT_WORK_EVENING_SHOWER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_EDGAR_DEGAS",
+      "GreatWorkType": "GREAT_WORK_L_ABSINTHE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PAUL_GAUDUIN",
+      "GreatWorkType": "GREAT_WORK_UPAUPA_SCHNEKLUD"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_EDOUARD_MANET",
+      "GreatWorkType": "GREAT_WORK_A_BAR_AT_THE_FOLIES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_HENRI_DE_TOULOUSE_LAUTREC",
+      "GreatWorkType": "GREAT_WORK_BALL_AT_THE_MOULIN"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GUSTAV_KLIMPT",
+      "GreatWorkType": "GREAT_WORK_THE_KISS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GRANT_DEVOLSON_WOOD",
+      "GreatWorkType": "GREAT_WORK_AMERICAN_GOTHIC"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_RAJA_RAVI_VARMA",
+      "GreatWorkType": "GREAT_WORK_SRI_SHANMUKAHA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_HIRANAND",
+      "GreatWorkType": "GREAT_WORK_DAUD_RECEIVES_A_ROBE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_KAMALEDDIN_BEHZAD",
+      "GreatWorkType": "GREAT_WORK_YUSEF_AND_ZULEYKHA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_SULTAN_MUHAMMAD",
+      "GreatWorkType": "GREAT_WORK_THE_ASCENT_OF_MUHAMMAD"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_EUGENE_DELACROIX",
+      "GreatWorkType": "GREAT_WORK_LIBERTY_LEADING_THE_PEOPLE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ANTONELLO_DA_MESSINA",
+      "GreatWorkType": "GREAT_WORK_SAINT_JEROME_IN_HIS_STUDY"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GUSTAVE_CAILLEBOTTE",
+      "GreatWorkType": "GREAT_WORK_RUE_DE_PARIS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_REMBRANDT",
+      "GreatWorkType": "GREAT_WORK_NIGHT_WATCH"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JACQUES_DAVID",
+      "GreatWorkType": "GREAT_WORK_DEATH_OF_MARAT"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JEAN_FOUQUET",
+      "GreatWorkType": "GREAT_WORK_ETIENNE_CHEVALIER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ZURBARAN",
+      "GreatWorkType": "GREAT_WORK_SAINT_FRANCIS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_YANAGAWA",
+      "GreatWorkType": "GREAT_WORK_HATAORI"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PAUL_DELAROCHE",
+      "GreatWorkType": "GREAT_WORK_JANE_GREY"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_CASPAR_DAVID_FRIEDRICH",
+      "GreatWorkType": "GREAT_WORK_WANDERER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PETER_BRUEGHEL",
+      "GreatWorkType": "GREAT_WORK_BABEL"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PETRUS_CHRISTUS",
+      "GreatWorkType": "GREAT_WORK_YOUNG_LADY"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ASHER_DURAND",
+      "GreatWorkType": "GREAT_WORK_KINDRED"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_THOMAS_GAINSBOROUGH",
+      "GreatWorkType": "GREAT_WORK_BLUE_BOY"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_FRANCISCO_DE_GOYA",
+      "GreatWorkType": "GREAT_WORK_SECOND_OF_MAY"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ALPHONSE_MARIE_ADOLPHE_DE_NEUVILLE",
+      "GreatWorkType": "GREAT_WORK_LAST_CART"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_QIAN_XUAN",
+      "GreatWorkType": "GREAT_WORK_EARLY_AUTUMN"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_KANO_MASANOBU",
+      "GreatWorkType": "GREAT_WORK_APPRECIATING_LOTUSES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_TITIAN",
+      "GreatWorkType": "GREAT_WORK_EQUESTRIAN_PORTRAIT"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GEORGE_GOWER",
+      "GreatWorkType": "GREAT_WORK_THE_ARMADA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JEAN_CLOUET",
+      "GreatWorkType": "GREAT_WORK_FRANCIS_I"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_BARTHOLOMEUM_SPRANGER",
+      "GreatWorkType": "GREAT_WORK_SELF_PORTRAIT"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GIUSEPPE_ARCIMBOLDO",
+      "GreatWorkType": "GREAT_WORK_VERTUMNUS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_TINTORETTO",
+      "GreatWorkType": "GREAT_WORK_LAST_SUPPER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JAN_VAN_EYCK",
+      "GreatWorkType": "GREAT_WORK_PORTRAIT_OF_A_MAN"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GIOVANNI_BELLINI",
+      "GreatWorkType": "GREAT_WORK_FRONT_OF_THE_MIRROR"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GIOTTO_DI_BONDONE",
+      "GreatWorkType": "GREAT_WORK_ADORATION"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PETER_PAUL_RUBENS",
+      "GreatWorkType": "GREAT_WORK_RUBENS_AND_ISABELLA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_MARY_CASSATT",
+      "GreatWorkType": "GREAT_WORK_CHILDS_BATH"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PAUL_CEZANNE",
+      "GreatWorkType": "GREAT_WORK_THE_CARD_PLAYERS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JEAN_HONORE_FRAGONARD",
+      "GreatWorkType": "GREAT_WORK_THE_SWING"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_MARTIN_JOHNSON_HEADE",
+      "GreatWorkType": "GREAT_WORK_GIANT_MAGNOLIAS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_BERNARDO_MARTORELL",
+      "GreatWorkType": "GREAT_WORK_SAINT_GEORGE_KILLING"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_AMEDEO_MODIGLIANI",
+      "GreatWorkType": "GREAT_WORK_JACQUES_AND_BERTHE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_FREDERIC_REMINGTON",
+      "GreatWorkType": "GREAT_WORK_DASH_FOR_TIMBER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GILBERT_STUART",
+      "GreatWorkType": "GREAT_WORK_GEORGE_WASHINGTON_PORTRAIT"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_TORAJIRO_KASAI",
+      "GreatWorkType": "GREAT_WORK_ATTACK_ON_BEIJING"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_TOYOKUNI_UTAGAWA",
+      "GreatWorkType": "GREAT_WORK_SUMO_WRESTLER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_HENRI_ROUSSEAU",
+      "GreatWorkType": "GREAT_WORK_TIGER_IN_TROPICAL_STORM"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JOZEF_BORSOS",
+      "GreatWorkType": "GREAT_WORK_THE_HOME_GUARD"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ILYA_REPIN",
+      "GreatWorkType": "GREAT_WORK_CEREMONIAL_SITTING"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_SERGEY_IVANOV",
+      "GreatWorkType": "GREAT_WORK_RUSSIAN_TSAR"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_CARAVAGGIO",
+      "GreatWorkType": "GREAT_WORK_CRUCIFIXION_OF_SAINT_PETER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_FRANS_POST",
+      "GreatWorkType": "GREAT_WORK_LANDSCAPE_WITH_ANT_BEAR"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_WILLEM_THE_YOUNGER",
+      "GreatWorkType": "GREAT_WORK_DUTCH_MEN_O_WAR"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_WILLIAM_SIMPSON",
+      "GreatWorkType": "GREAT_WORK_HARBOR_IN_BALAKLAVA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GEORGE_HEALY",
+      "GreatWorkType": "GREAT_WORK_PEACEMAKERS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_UTAGAWA_KUNIYOSHI",
+      "GreatWorkType": "GREAT_WORK_PORTRAIT_OF_CHITASEI"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ADRIEN_CARPENTIERS",
+      "GreatWorkType": "GREAT_WORK_PORTRAIT_OF_LOUIS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_BAHRAM_KIRMANSHAHI",
+      "GreatWorkType": "GREAT_WORK_PORTRAIT_OF_NASSER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_AUGUST_HAAKE",
+      "GreatWorkType": "GREAT_WORK_FIELD_WITH_SHEAFS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_WILLIAM_BOUGUEREAU",
+      "GreatWorkType": "GREAT_WORK_AT_THE_EDGE_OF_THE_BROOK"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_FRANCESCO_HAYEZ",
+      "GreatWorkType": "GREAT_WORK_THE_KISS_ALT"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_VIKTOR_VASNETSOV",
+      "GreatWorkType": "GREAT_WORK_MOVING_HOUSE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_HORACE_VERNET",
+      "GreatWorkType": "GREAT_WORK_MEXICAN_EXPEDITION"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_KARL_BRIULLOV",
+      "GreatWorkType": "GREAT_WORK_LAST_DAY_OF_POMPEII"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_EDMUND_LEIGHTON",
+      "GreatWorkType": "GREAT_WORK_THE_ACCOLADE"
+     },
+     {
+      "UniqueName": "«Hild of the Marsh»",
+      "GreatWorkType": "GREAT_WORK_FEN_AT_DUSK"
+     }
+    ],
+    "UNIT_FEN_PIPER": [
+     {
+      "UniqueName": "«Wulfric the Piper»",
+      "GreatWorkType": "GREAT_WORK_REED_SONG"
+     }
+    ],
+    "UNIT_WRITER": [
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_HOMER",
+      "GreatWorkType": "GREAT_WORK_ODYSSEY"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_AESOP",
+      "GreatWorkType": "GREAT_WORK_FABLES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_SOPHOCLES",
+      "GreatWorkType": "GREAT_WORK_OEDIPUS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ARISTOPHANES",
+      "GreatWorkType": "GREAT_WORK_LYSISTRATA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_VIRGIL",
+      "GreatWorkType": "GREAT_WORK_AENEID"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_OVID",
+      "GreatWorkType": "GREAT_WORK_METAMORPHOSES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_LUCIAN_SAMOSATA",
+      "GreatWorkType": "GREAT_WORK_TRUE_STORY"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_OMAR_KHAYYAM",
+      "GreatWorkType": "GREAT_WORK_RUBAIYAT"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_RUMI",
+      "GreatWorkType": "GREAT_WORK_MASNAVI"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_VALMIKI",
+      "GreatWorkType": "GREAT_WORK_RAMAYAMA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_VYASA",
+      "GreatWorkType": "GREAT_WORK_MAHABHARATA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_BHASA",
+      "GreatWorkType": "GREAT_WORK_URUBHANGA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_KALIDASA",
+      "GreatWorkType": "GREAT_WORK_ABHIJNANASAKUTALAM"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_QU_YUAN",
+      "GreatWorkType": "GREAT_WORK_CHU_CI"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_SHI_NAIAN",
+      "GreatWorkType": "GREAT_WORK_SHUIHU_ZHUAN"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_LANLING_XIAOXIAO_SHENG",
+      "GreatWorkType": "GREAT_WORK_JIN_PING_MEI"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_CAO_XUEQIN",
+      "GreatWorkType": "GREAT_WORK_HONG_LOU_MENG"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_KI_NO_TSURAYUKI",
+      "GreatWorkType": "GREAT_WORK_KOKIN_WAKASHU"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_MURASAKI_SHIKIBU",
+      "GreatWorkType": "GREAT_WORK_GENJI_MONOGATARI"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_YOSHIDA_KENKO",
+      "GreatWorkType": "GREAT_WORK_TSUREZUREGUSA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_CHIKAMATSU_MONZAEMON",
+      "GreatWorkType": "GREAT_WORK_SHINJUTEN_NO_AMIJIMA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_UEDA_AKINARI",
+      "GreatWorkType": "GREAT_WORK_UGETSU_MONOGATARI"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_NATSUME_SOSEKI",
+      "GreatWorkType": "GREAT_WORK_WAGAHAI_WA_NEKO"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_MIGUEL_DE_CERVANTES",
+      "GreatWorkType": "GREAT_WORK_EL_INGENIOSO"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JORGE_ISAACS",
+      "GreatWorkType": "GREAT_WORK_MARIA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JOSE_HERNANDEZ",
+      "GreatWorkType": "GREAT_WORK_MARTIN_FIERRO"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_RUBEN_DARIO",
+      "GreatWorkType": "GREAT_WORK_AZUL"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_BERTRAND_DE_BAR_SUR_AUBE",
+      "GreatWorkType": "GREAT_WORK_GIRART_DE_VIENNE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_FRANCOIS_RABELAIS",
+      "GreatWorkType": "GREAT_WORK_LA_VIE_DE_GARGANTUA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_VOLTAIRE",
+      "GreatWorkType": "GREAT_WORK_CANDIDE_OU_LOPTIMISME"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ALEXANDRE_DUMAS",
+      "GreatWorkType": "GREAT_WORK_LES_TROIS_MOUSQUETAIRES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_VICTOR_HUGO",
+      "GreatWorkType": "GREAT_WORK_LES_MISERABLES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JULES_VERNE",
+      "GreatWorkType": "GREAT_WORK_VIGNT_MILLE_LIEUES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_MARCUS_PROUST",
+      "GreatWorkType": "GREAT_WORK_A_LA_RECHERCHE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_DANTE_ALIGHIERI",
+      "GreatWorkType": "GREAT_WORK_DIVINA_COMMEDIA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_PETRARCH",
+      "GreatWorkType": "GREAT_WORK_IL_CANZONIERE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_LUDOVICO_ARIOSTO",
+      "GreatWorkType": "GREAT_WORK_ORLANDO_FURIOSO"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_VITTORIO_ALFIERI",
+      "GreatWorkType": "GREAT_WORK_SAUL"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JOHANN_FRIEDRICH_VON_SCHILLER",
+      "GreatWorkType": "GREAT_WORK_DIE_RAUBER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JOHANN_WOLFGANG_VON_GOETHE",
+      "GreatWorkType": "GREAT_WORK_FAUST"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_NIKOLAI_GOGOL",
+      "GreatWorkType": "GREAT_WORK_REVIZOR"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_FYODOR_DOSTOYEVSKY",
+      "GreatWorkType": "GREAT_WORK_PRESTIPLENIYE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_LEO_TOLSTOY",
+      "GreatWorkType": "GREAT_WORK_VOYNA_I_MIR"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ANTON_CHEKHOV",
+      "GreatWorkType": "GREAT_WORK_CHAYKA"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_MAXIM_GORKY",
+      "GreatWorkType": "GREAT_WORK_NA_DNE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_GEOFFREY_CHAUCER",
+      "GreatWorkType": "GREAT_WORK_CANTERBURY_TALES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_THOMAS_MALORY",
+      "GreatWorkType": "GREAT_WORK_LE_MORTE_DARTHUR"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_EDMUND_SPENSER",
+      "GreatWorkType": "GREAT_WORK_THE_FAERIE_QUEENE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_WILLIAM_SHAKESPEARE",
+      "GreatWorkType": "GREAT_WORK_MACBETH"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JANE_AUSTIN",
+      "GreatWorkType": "GREAT_WORK_PRIDE_AND_PREJUDICE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_MARY_SHELLEY",
+      "GreatWorkType": "GREAT_WORK_FRANKENSTEIN"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_CHARLES_DICKENS",
+      "GreatWorkType": "GREAT_WORK_A_CHRISTMAS_CAROL"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_LEWIS_CARROLL",
+      "GreatWorkType": "GREAT_WORK_ALICES_ADVANTURES"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_RUDYARD_KIPLING",
+      "GreatWorkType": "GREAT_WORK_BARRACK_ROOM_BALLADS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_H_G_WELLS",
+      "GreatWorkType": "GREAT_WORK_THE_TIME_MACHINE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_ARTHUR_CONAN_DOYLE",
+      "GreatWorkType": "GREAT_WORK_THE_SIGN_OF_THE_FOUR"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_D_H_LAWRENCE",
+      "GreatWorkType": "GREAT_WORK_LADY_CHATTERLEYS_LOVER"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_WASHINGTON_IRVING",
+      "GreatWorkType": "GREAT_WORK_THE_SKETCH_BOOK"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_JAMES_FENIMORE_COOPER",
+      "GreatWorkType": "GREAT_WORK_THE_LAST_OF_THE_MOHICANS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_EDGAR_ALLEN_POE",
+      "GreatWorkType": "GREAT_WORK_THE_RAVEN"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_NATHANIEL_HAWTHORNE",
+      "GreatWorkType": "GREAT_WORK_TWICE_TOLD_TALE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_HERMAN_MELVILLE",
+      "GreatWorkType": "GREAT_WORK_MOBY_DICK"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_HARRIET_BEECHER_STOWE",
+      "GreatWorkType": "GREAT_WORK_UNCLE_TOMS_CABIN"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_HENRY_DAVID_THOREAU",
+      "GreatWorkType": "GREAT_WORK_WALDEN"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_WALT_WHITMAN",
+      "GreatWorkType": "GREAT_WORK_LEAVES_OF_GRASS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_MARK_TWAIN",
+      "GreatWorkType": "GREAT_WORK_ADVENTURES_OF_HUCKLEBERRY"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_EMILY_DICKENSON",
+      "GreatWorkType": "GREAT_WORK_POEMS"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_STEPHEN_CRANE",
+      "GreatWorkType": "GREAT_WORK_RED_BADGE_OF_COURAGE"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_L_FRANK_BAUM",
+      "GreatWorkType": "GREAT_WORK_WONDERFUL_WIZARD_OF_OZ"
+     },
+     {
+      "UniqueName": "TXT_KEY_GREAT_PERSON_F_SCOTT_FITZGERALD",
+      "GreatWorkType": "GREAT_WORK_THE_GREAT_GATSBY"
+     },
+     {
+      "UniqueName": "«Aelfric of the Fens»",
+      "GreatWorkType": "GREAT_WORK_SAGA_OF_THE_FENS"
+     }
+    ]
+   }
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_FEN_PIPER",
+     "Description": "«Fen Piper»",
+     "Civilopedia": "«Fen Piper»",
+     "Strategy": "«Fen Piper»",
+     "Help": "«Fen Piper»",
+     "Combat": 0,
+     "RangedCombat": 0,
+     "Cost": -1,
+     "FaithCost": 0,
+     "RequiresFaithPurchaseEnabled": 0,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_FEN_PIPER",
+     "Special": "SPECIALUNIT_PEOPLE",
+     "Domain": "DOMAIN_LAND",
+     "CivilianAttackPriority": "CIVILIAN_ATTACK_PRIORITY_HIGH",
+     "DefaultUnitAI": "UNITAI_MUSICIAN",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 0,
+     "MilitaryProduction": 0,
+     "Pillage": 0,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 10,
+     "OneShotTourismPercentOthers": 20,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": -1,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 1,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 0,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 0,
+     "XPValueDefense": 0,
+     "Conscription": 0,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_GREAT_MUSICIAN",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 1,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "GREAT_PERSON",
+     "UnitFlagIconOffset": 7,
+     "PortraitIndex": 7,
+     "IconAtlas": "EXPANSION2_UNIT_ATLAS",
+     "UnitFlagAtlas": "EXPANSION2_UNIT_FLAG_ATLAS"
+    }
+   ]
+  }
+ }
+}

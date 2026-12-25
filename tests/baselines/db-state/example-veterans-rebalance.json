@@ -1,0 +1,35 @@
+{
+ "baseline": "example-veterans-rebalance",
+ "project": "Veterans' Rebalance",
+ "errors": [],
+ "textKeys": {},
+ "tables": {
+  "Unit_FreePromotions": {
+   "added": [
+    {
+     "UnitType": "UNIT_WARRIOR",
+     "PromotionType": "PROMOTION_DRILL_1"
+    }
+   ]
+  },
+  "Units": {
+   "changed": [
+    {
+     "key": {
+      "Type": "UNIT_WARRIOR"
+     },
+     "columns": {
+      "Combat": [
+       8,
+       9
+      ],
+      "Cost": [
+       40,
+       30
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

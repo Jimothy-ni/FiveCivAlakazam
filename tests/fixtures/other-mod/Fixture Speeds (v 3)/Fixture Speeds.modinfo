@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="f1f1f1f1-2222-4333-8444-555555555555" version="3">
+	<Properties>
+		<Name>Fixture Speeds</Name>
+		<Teaser>A small mod that adds game speed settings, for 5CAM's tests.</Teaser>
+		<Description>Adds three game speed columns, one unique ability column, a list of its own on each game speed and a table that belongs to no item.</Description>
+		<Authors>5CAM tests</Authors>
+		<AffectsSavedGames>1</AffectsSavedGames>
+	</Properties>
+	<Dependencies />
+	<References />
+	<Blocks />
+	<Files>
+		<File md5="00000000000000000000000000000000" import="0">SQL/Columns.sql</File>
+		<File md5="00000000000000000000000000000000" import="0">XML/Tables.xml</File>
+		<File md5="00000000000000000000000000000000" import="0">SQL/Missing.sql</File>
+	</Files>
+	<Actions>
+		<OnModActivated>
+			<UpdateDatabase>SQL/Columns.sql</UpdateDatabase>
+			<UpdateDatabase>XML/Tables.xml</UpdateDatabase>
+			<UpdateDatabase>SQL/Missing.sql</UpdateDatabase>
+		</OnModActivated>
+	</Actions>
+</Mod>

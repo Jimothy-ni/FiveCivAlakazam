@@ -1,0 +1,141 @@
+{
+ "formatVersion": 10,
+ "properties": {
+  "name": "Format ten",
+  "teaser": "Format ten — created with FiveCivAlakazam.",
+  "description": "Format ten — created with FiveCivAlakazam.",
+  "authors": "x",
+  "version": 1,
+  "guid": "5CA00010-0000-4000-8000-0000000000AA",
+  "affectsSavedGames": true,
+  "supportsSinglePlayer": true,
+  "supportsMultiplayer": true,
+  "supportsHotSeat": true,
+  "requiresGodsAndKings": false,
+  "requiresBraveNewWorld": true,
+  "typePrefix": "FT",
+  "frozenTypePrefix": "FT",
+  "modRelationships": [
+   {
+    "relation": "dependency",
+    "target": "dlc",
+    "id": "{b685d5de-7cca-4e75-81b4-2f60754e6330}"
+   },
+   {
+    "relation": "dependency",
+    "target": "mod",
+    "id": "5CA0FFFF-0000-4000-8000-0000000000BB",
+    "title": "Another mod"
+   },
+   {
+    "relation": "reference",
+    "target": "dlc",
+    "id": "0E3751A1-F840-4E1B-9706-519BF484E59D"
+   }
+  ]
+ },
+ "components": [
+  {
+   "id": "civ",
+   "area": "civilization",
+   "row": {
+    "new": null
+   },
+   "name": "Atlantis",
+   "columns": {},
+   "texts": {},
+   "assets": {},
+   "ext": {
+    "leader": {
+     "name": "Keto",
+     "columns": {},
+     "texts": {},
+     "assets": {}
+    },
+    "ability": {
+     "name": "",
+     "columns": {},
+     "texts": {},
+     "assets": {}
+    },
+    "primaryColor": {
+     "r": 30,
+     "g": 60,
+     "b": 130
+    },
+    "secondaryColor": {
+     "r": 235,
+     "g": 235,
+     "b": 235
+    },
+    "borrowArtFromCiv": "CIVILIZATION_INCA",
+    "borrowSceneFromLeader": "LEADER_WILLIAM"
+   },
+   "dbName": "ATLANTIS",
+   "lists": {
+    "Civilization_CityNames": {
+     "added": [
+      {
+       "CityName": "Atlantis"
+      },
+      {
+       "CityName": "Poseidonis"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "unit",
+   "area": "unit",
+   "row": {
+    "new": "UNIT_GREAT_ADMIRAL"
+   },
+   "name": "Sea Lord",
+   "columns": {},
+   "texts": {},
+   "assets": {},
+   "ext": {
+    "availability": {
+     "mode": "everyone"
+    }
+   },
+   "dbName": "SEA_LORD"
+  },
+  {
+   "id": "wonder",
+   "area": "building",
+   "row": {
+    "new": "BUILDING_MAUSOLEUM_HALICARNASSUS"
+   },
+   "name": "Tomb",
+   "columns": {
+    "GreatPeopleRateChange": 0
+   },
+   "texts": {},
+   "assets": {},
+   "ext": {
+    "availability": {
+     "mode": "wonder"
+    }
+   },
+   "dbName": "TOMB"
+  },
+  {
+   "id": "tweak",
+   "area": "building",
+   "row": {
+    "existing": "BUILDING_STATUE_ZEUS"
+   },
+   "name": "Zeus changes",
+   "columns": {
+    "Cost": 200
+   },
+   "texts": {},
+   "assets": {},
+   "ext": {},
+   "dbName": "ZEUS_CHANGES"
+  }
+ ],
+ "assets": []
+}

@@ -1,0 +1,92 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "Counting House",
+    "teaser": "Counting House, an example mod made with 5CAM.",
+    "description": "Counting House, an example mod made with 5CAM.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "BF659FAB-FE37-4F87-9963-05CC2237D98A",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": ""
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "building",
+      "row": {
+        "new": "BUILDING_MARKET"
+      },
+      "name": "Counting House",
+      "columns": {
+        "Cost": 120,
+        "PrereqTech": "TECH_CURRENCY",
+        "SpecialistType": "SPECIALIST_MERCHANT",
+        "SpecialistCount": 1
+      },
+      "texts": {
+        "Help": "A hub of trade and accounting."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "everyone"
+        }
+      },
+      "lists": {
+        "Building_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_GOLD",
+              "Yield": 2
+            }
+          ]
+        },
+        "Building_ResourceYieldChanges": {
+          "added": [
+            {
+              "ResourceType": "RESOURCE_GOLD",
+              "YieldType": "YIELD_GOLD",
+              "Yield": 2
+            }
+          ]
+        },
+        "Building_TerrainYieldChanges": {
+          "added": [
+            {
+              "TerrainType": "TERRAIN_DESERT",
+              "YieldType": "YIELD_GOLD",
+              "Yield": 1
+            }
+          ]
+        },
+        "Building_SeaPlotYieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_GOLD",
+              "Yield": 1
+            }
+          ]
+        },
+        "Building_SpecialistYieldChanges": {
+          "added": [
+            {
+              "SpecialistType": "SPECIALIST_MERCHANT",
+              "YieldType": "YIELD_GOLD",
+              "Yield": 1
+            }
+          ]
+        }
+      },
+      "dbName": "COUNTING_HOUSE"
+    }
+  ],
+  "assets": []
+}

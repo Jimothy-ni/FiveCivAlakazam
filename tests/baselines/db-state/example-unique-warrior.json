@@ -1,0 +1,360 @@
+{
+ "baseline": "example-unique-warrior",
+ "project": "Vanguard",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_UNIT_VANGUARD": [
+   "UnitClasses.Description@UNITCLASS_VANGUARD",
+   "Units.Description@UNIT_VANGUARD"
+  ],
+  "TXT_KEY_UNIT_VANGUARD_HELP": [
+   "(under TXT_KEY_UNIT_VANGUARD)",
+   "Units.Help@UNIT_VANGUARD"
+  ],
+  "TXT_KEY_UNIT_VANGUARD_PEDIA": [
+   "(under TXT_KEY_UNIT_VANGUARD)",
+   "Units.Civilopedia@UNIT_VANGUARD"
+  ],
+  "TXT_KEY_UNIT_VANGUARD_STRATEGY": [
+   "(under TXT_KEY_UNIT_VANGUARD)",
+   "Units.Strategy@UNIT_VANGUARD"
+  ]
+ },
+ "tables": {
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Vanguard"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Vanguard"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Vanguard"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Vanguard"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Vanguard"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Vanguard"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Vanguard"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Vanguard"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Vanguard"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Earns Science from every enemy it defeats."
+    },
+    {
+     "Text": "Vanguard"
+    }
+   ]
+  },
+  "UnitClasses": {
+   "added": [
+    {
+     "Type": "UNITCLASS_VANGUARD",
+     "Description": "«Vanguard»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "InstanceCostModifier": 0,
+     "DefaultUnit": "UNIT_VANGUARD"
+    }
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_VANGUARD",
+     "SelectionSound": "AS2D_SELECT_SWORDSMAN",
+     "FirstSelectionSound": "AS2D_BIRTH_SWORDSMAN"
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_VANGUARD",
+     "UnitAIType": "UNITAI_ATTACK"
+    },
+    {
+     "UnitType": "UNIT_VANGUARD",
+     "UnitAIType": "UNITAI_DEFENSE"
+    }
+   ]
+  },
+  "Unit_ClassUpgrades": {
+   "added": [
+    {
+     "UnitType": "UNIT_VANGUARD",
+     "UnitClassType": "UNITCLASS_LONGSWORDSMAN"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_VANGUARD",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 6
+    },
+    {
+     "UnitType": "UNIT_VANGUARD",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 6
+    }
+   ]
+  },
+  "Unit_FreePromotions": {
+   "added": [
+    {
+     "UnitType": "UNIT_VANGUARD",
+     "PromotionType": "PROMOTION_SHOCK_1"
+    }
+   ]
+  },
+  "Unit_ResourceQuantityRequirements": {
+   "added": [
+    {
+     "UnitType": "UNIT_VANGUARD",
+     "ResourceType": "RESOURCE_IRON",
+     "Cost": 1
+    }
+   ]
+  },
+  "Unit_YieldFromKills": {
+   "added": [
+    {
+     "UnitType": "UNIT_VANGUARD",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 5
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_VANGUARD",
+     "Description": "«Vanguard»",
+     "Civilopedia": "«Earns Science from every enemy it defeats.»",
+     "Strategy": "«Earns Science from every enemy it defeats.»",
+     "Help": "«Earns Science from every enemy it defeats.»",
+     "Combat": 16,
+     "RangedCombat": 0,
+     "Cost": 90,
+     "FaithCost": 150,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_VANGUARD",
+     "CombatClass": "UNITCOMBAT_MELEE",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_IRON_WORKING",
+     "ObsoleteTech": "TECH_STEEL",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_LONGSWORDSMAN",
+     "HurryCostModifier": 20,
+     "AdvancedStartCost": 20,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 1,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_SWORDSMAN",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "HEAVY_BIPED",
+     "UnitFlagIconOffset": 14,
+     "PortraitIndex": 14,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    }
+   ]
+  }
+ }
+}

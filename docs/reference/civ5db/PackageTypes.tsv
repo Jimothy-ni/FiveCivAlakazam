@@ -1,0 +1,1135 @@
+# Gameplay Types the base game does not define, and the packages that do (tools/extract-civ5-packages.mjs). Do not edit by hand.
+AICITYSTRATEGY_FIRST_FAITH_BUILDING	Brave New World expansion|Gods & Kings expansion
+AICITYSTRATEGY_FIRST_PRODUCTION_BUILDING	Brave New World expansion|Gods & Kings expansion
+AICITYSTRATEGY_GOOD_AIRLIFT_CITY	Brave New World expansion
+AICITYSTRATEGY_GOOD_GP_CITY	Brave New World expansion|Gods & Kings expansion
+AICITYSTRATEGY_INTERNATIONAL_TRADE_DESTINATION	Brave New World expansion
+AICITYSTRATEGY_INTERNATIONAL_TRADE_ORIGIN	Brave New World expansion
+AICITYSTRATEGY_KEY_SCIENCE_CITY	Brave New World expansion|Gods & Kings expansion
+AICITYSTRATEGY_MANY_TECHS_STOLEN	Brave New World expansion|Gods & Kings expansion
+AICITYSTRATEGY_NEED_CULTURE_BUILDING	Brave New World expansion
+AICITYSTRATEGY_NEED_INTERNATIONAL_LAND_TRADE_ROUTE	Brave New World expansion
+AICITYSTRATEGY_NEED_INTERNATIONAL_SEA_TRADE_ROUTE	Brave New World expansion
+AICITYSTRATEGY_NEED_TOURISM_BUILDING	Brave New World expansion
+AICITYSTRATEGY_NO_NEED_INTERNATIONAL_LAND_TRADE_ROUTE	Brave New World expansion
+AICITYSTRATEGY_NO_NEED_INTERNATIONAL_SEA_TRADE_ROUTE	Brave New World expansion
+BELIEF_ANCESTOR_WORSHIP	Brave New World expansion|Gods & Kings expansion
+BELIEF_ASCETISM	Brave New World expansion|Gods & Kings expansion
+BELIEF_CATHEDRALS	Brave New World expansion|Gods & Kings expansion
+BELIEF_CEREMONIAL_BURIAL	Brave New World expansion|Gods & Kings expansion
+BELIEF_CHARITABLE_MISSIONS	Brave New World expansion
+BELIEF_CHORAL_MUSIC	Brave New World expansion|Gods & Kings expansion
+BELIEF_CHURCH_PROPERTY	Brave New World expansion|Gods & Kings expansion
+BELIEF_DANCE_AURORA	Brave New World expansion|Gods & Kings expansion
+BELIEF_DEFENDER_FAITH	Brave New World expansion|Gods & Kings expansion
+BELIEF_DESERT_FOLKLORE	Brave New World expansion|Gods & Kings expansion
+BELIEF_DIVINE_INSPIRATION	Brave New World expansion|Gods & Kings expansion
+BELIEF_EARTH_MOTHER	Brave New World expansion
+BELIEF_EVANGELISM	Brave New World expansion
+BELIEF_FAITH_HEALERS	Brave New World expansion|Gods & Kings expansion
+BELIEF_FEED_WORLD	Brave New World expansion|Gods & Kings expansion
+BELIEF_FERTILITY_RITES	Brave New World expansion|Gods & Kings expansion
+BELIEF_FORMAL_LITURGY	Brave New World expansion|Gods & Kings expansion
+BELIEF_GODDESS_HUNT	Brave New World expansion|Gods & Kings expansion
+BELIEF_GODDESS_LOVE	Brave New World expansion|Gods & Kings expansion
+BELIEF_GODDESS_STRATEGY	Brave New World expansion|Gods & Kings expansion
+BELIEF_GOD_CRAFTSMEN	Brave New World expansion|Gods & Kings expansion
+BELIEF_GOD_FESTIVALS	Brave New World expansion|Gods & Kings expansion
+BELIEF_GOD_KING	Brave New World expansion
+BELIEF_GOD_SEA	Brave New World expansion|Gods & Kings expansion
+BELIEF_GOD_WAR	Brave New World expansion|Gods & Kings expansion
+BELIEF_GURUSHIP	Brave New World expansion|Gods & Kings expansion
+BELIEF_HEATHEN_CONVERSION	Brave New World expansion
+BELIEF_HOLY_ORDER	Brave New World expansion|Gods & Kings expansion
+BELIEF_HOLY_WARRIORS	Brave New World expansion|Gods & Kings expansion
+BELIEF_INITIATION_RITES	Brave New World expansion|Gods & Kings expansion
+BELIEF_INTERFAITH_DIALOGUE	Brave New World expansion|Gods & Kings expansion
+BELIEF_ITINERANT_PREACHERS	Brave New World expansion|Gods & Kings expansion
+BELIEF_JESUIT_EDUCATION	Brave New World expansion
+BELIEF_JUST_WAR	Brave New World expansion|Gods & Kings expansion
+BELIEF_LITURGICAL_DRAMA	Brave New World expansion|Gods & Kings expansion
+BELIEF_MESSENGER_GODS	Brave New World expansion|Gods & Kings expansion
+BELIEF_MESSIAH	Brave New World expansion|Gods & Kings expansion
+BELIEF_MISSIONARY_ZEAL	Brave New World expansion|Gods & Kings expansion
+BELIEF_MONASTERIES	Brave New World expansion|Gods & Kings expansion
+BELIEF_MONUMENT_GODS	Brave New World expansion|Gods & Kings expansion
+BELIEF_MOSQUES	Brave New World expansion|Gods & Kings expansion
+BELIEF_ONE_WITH_NATURE	Brave New World expansion|Gods & Kings expansion
+BELIEF_OPEN_SKY	Brave New World expansion|Gods & Kings expansion
+BELIEF_ORAL_TRADITION	Brave New World expansion|Gods & Kings expansion
+BELIEF_PAGODAS	Brave New World expansion|Gods & Kings expansion
+BELIEF_PAPAL_PRIMACY	Brave New World expansion|Gods & Kings expansion
+BELIEF_PEACE_GARDENS	Brave New World expansion|Gods & Kings expansion
+BELIEF_PEACE_LOVING	Brave New World expansion|Gods & Kings expansion
+BELIEF_PILGRIMAGE	Brave New World expansion|Gods & Kings expansion
+BELIEF_RELIGIOUS_ART	Brave New World expansion|Gods & Kings expansion
+BELIEF_RELIGIOUS_CENTER	Brave New World expansion|Gods & Kings expansion
+BELIEF_RELIGIOUS_COMMUNITY	Brave New World expansion|Gods & Kings expansion
+BELIEF_RELIGIOUS_FERVOR	Brave New World expansion
+BELIEF_RELIGIOUS_SETTLEMENTS	Brave New World expansion|Gods & Kings expansion
+BELIEF_RELIGIOUS_TEXTS	Brave New World expansion|Gods & Kings expansion
+BELIEF_RELIGIOUS_UNITY	Brave New World expansion|Gods & Kings expansion
+BELIEF_RELIQUARY	Brave New World expansion|Gods & Kings expansion
+BELIEF_SACRED_PATH	Brave New World expansion|Gods & Kings expansion
+BELIEF_SACRED_SITES	Brave New World expansion
+BELIEF_SACRED_WATERS	Brave New World expansion|Gods & Kings expansion
+BELIEF_STONE_CIRCLES	Brave New World expansion|Gods & Kings expansion
+BELIEF_SUN_GOD	Brave New World expansion
+BELIEF_SWORD_PLOWSHARES	Brave New World expansion|Gods & Kings expansion
+BELIEF_TEARS_OF_GODS	Brave New World expansion
+BELIEF_TITHE	Brave New World expansion|Gods & Kings expansion
+BELIEF_TO_GLORY_OF_GOD	Brave New World expansion
+BELIEF_UNDERGROUND_SECT	Brave New World expansion
+BELIEF_UNITY_OF_PROPHETS	Brave New World expansion
+BELIEF_WORLD_CHURCH	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_AIRPORT	Brave New World expansion
+BUILDINGCLASS_ALHAMBRA	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_AMPHITHEATER	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_ARTISTS_GUILD	Brave New World expansion
+BUILDINGCLASS_BOMB_SHELTER	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_BOROBUDUR	Brave New World expansion
+BUILDINGCLASS_BROADWAY	Brave New World expansion
+BUILDINGCLASS_CARAVANSARY	Brave New World expansion
+BUILDINGCLASS_CATHEDRAL	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_CN_TOWER	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_CONSTABLE	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_GLOBE_THEATER	Brave New World expansion
+BUILDINGCLASS_GRAND_TEMPLE	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_GREAT_FIREWALL	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_HOTEL	Brave New World expansion
+BUILDINGCLASS_HUBBLE	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_INTELLIGENCE_AGENCY	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_INTERNATIONAL_SPACE_STATION	Brave New World expansion
+BUILDINGCLASS_LEANING_TOWER	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_MAUSOLEUM_HALICARNASSUS	Wonders of the Ancient World DLC
+BUILDINGCLASS_MOSQUE	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_MOSQUE_OF_DJENNE	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_MUSICIANS_GUILD	Brave New World expansion
+BUILDINGCLASS_NEUSCHWANSTEIN	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_PAGODA	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_PARTHENON	Brave New World expansion
+BUILDINGCLASS_PETRA	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_POLICE_STATION	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_PRORA_RESORT	Brave New World expansion
+BUILDINGCLASS_RECYCLING_CENTER	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_RED_FORT	Brave New World expansion
+BUILDINGCLASS_SHRINE	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_STATUE_ZEUS	Brave New World expansion|Wonders of the Ancient World DLC
+BUILDINGCLASS_TEMPLE_ARTEMIS	Wonders of the Ancient World DLC
+BUILDINGCLASS_TERRACOTTA_ARMY	Brave New World expansion|Gods & Kings expansion
+BUILDINGCLASS_TOURIST_CENTER	Brave New World expansion
+BUILDINGCLASS_UFFIZI	Brave New World expansion
+BUILDINGCLASS_WRITERS_GUILD	Brave New World expansion
+BUILDING_AIRPORT	Brave New World expansion
+BUILDING_ALHAMBRA	Brave New World expansion|Gods & Kings expansion
+BUILDING_AMPHITHEATER	Brave New World expansion|Gods & Kings expansion
+BUILDING_ARTISTS_GUILD	Brave New World expansion
+BUILDING_BOMB_SHELTER	Brave New World expansion|Gods & Kings expansion
+BUILDING_BOROBUDUR	Brave New World expansion
+BUILDING_BROADWAY	Brave New World expansion
+BUILDING_CANDI	Brave New World expansion
+BUILDING_CARAVANSARY	Brave New World expansion
+BUILDING_CATHEDRAL	Brave New World expansion|Gods & Kings expansion
+BUILDING_CEILIDH_HALL	Gods & Kings expansion
+BUILDING_CN_TOWER	Brave New World expansion|Gods & Kings expansion
+BUILDING_COFFEE_HOUSE	Gods & Kings expansion
+BUILDING_CONSTABLE	Brave New World expansion|Gods & Kings expansion
+BUILDING_DUCAL_STABLE	Brave New World expansion
+BUILDING_GLOBE_THEATER	Brave New World expansion
+BUILDING_GRAND_TEMPLE	Brave New World expansion|Gods & Kings expansion
+BUILDING_GREAT_FIREWALL	Brave New World expansion|Gods & Kings expansion
+BUILDING_HANSE	Brave New World expansion
+BUILDING_HOTEL	Brave New World expansion
+BUILDING_HUBBLE	Brave New World expansion|Gods & Kings expansion
+BUILDING_IKANDA	Brave New World expansion
+BUILDING_INTELLIGENCE_AGENCY	Brave New World expansion|Gods & Kings expansion
+BUILDING_INTERNATIONAL_SPACE_STATION	Brave New World expansion
+BUILDING_LEANING_TOWER	Brave New World expansion|Gods & Kings expansion
+BUILDING_MAUSOLEUM_HALICARNASSUS	Wonders of the Ancient World DLC
+BUILDING_MAYA_PYRAMID	Gods & Kings expansion
+BUILDING_MOSQUE	Brave New World expansion|Gods & Kings expansion
+BUILDING_MOSQUE_OF_DJENNE	Brave New World expansion|Gods & Kings expansion
+BUILDING_MUSICIANS_GUILD	Brave New World expansion
+BUILDING_NEUSCHWANSTEIN	Brave New World expansion|Gods & Kings expansion
+BUILDING_PAGODA	Brave New World expansion|Gods & Kings expansion
+BUILDING_PARTHENON	Brave New World expansion
+BUILDING_PETRA	Brave New World expansion|Gods & Kings expansion
+BUILDING_POLICE_STATION	Brave New World expansion|Gods & Kings expansion
+BUILDING_PRORA_RESORT	Brave New World expansion
+BUILDING_RECYCLING_CENTER	Brave New World expansion|Gods & Kings expansion
+BUILDING_RED_FORT	Brave New World expansion
+BUILDING_ROYAL_LIBRARY	Brave New World expansion
+BUILDING_SHRINE	Brave New World expansion|Gods & Kings expansion
+BUILDING_STATUE_ZEUS	Brave New World expansion|Wonders of the Ancient World DLC
+BUILDING_STELE	Brave New World expansion|Gods & Kings expansion
+BUILDING_TEMPLE_ARTEMIS	Wonders of the Ancient World DLC
+BUILDING_TERRACOTTA_ARMY	Brave New World expansion|Gods & Kings expansion
+BUILDING_TOURIST_CENTER	Brave New World expansion
+BUILDING_UFFIZI	Brave New World expansion
+BUILDING_WALLS_OF_BABYLON	Babylon DLC
+BUILDING_WRITERS_GUILD	Brave New World expansion
+BUILD_ARCHAEOLOGY_DIG	Brave New World expansion
+BUILD_BRAZILWOOD_CAMP	Brave New World expansion
+BUILD_CHATEAU	Brave New World expansion
+BUILD_FEITORIA	Brave New World expansion
+BUILD_FISHING_BOATS_NO_KILL	Brave New World expansion
+BUILD_HOLY_SITE	Brave New World expansion|Gods & Kings expansion
+BUILD_KASBAH	Brave New World expansion
+BUILD_MOAI	Polynesia DLC
+BUILD_POLDER	Gods & Kings expansion
+BUILD_TERRACE_FARM	Spain & Inca DLC
+CIVILIZATION_ASSYRIA	Brave New World expansion
+CIVILIZATION_AUSTRIA	Gods & Kings expansion
+CIVILIZATION_BABYLON	Babylon DLC
+CIVILIZATION_BRAZIL	Brave New World expansion
+CIVILIZATION_BYZANTIUM	Gods & Kings expansion
+CIVILIZATION_CARTHAGE	Gods & Kings expansion
+CIVILIZATION_CELTS	Gods & Kings expansion
+CIVILIZATION_DENMARK	Denmark DLC
+CIVILIZATION_ETHIOPIA	Brave New World expansion|Gods & Kings expansion
+CIVILIZATION_HUNS	Gods & Kings expansion
+CIVILIZATION_INCA	Spain & Inca DLC
+CIVILIZATION_INDONESIA	Brave New World expansion
+CIVILIZATION_KOREA	Korea DLC
+CIVILIZATION_MAYA	Gods & Kings expansion
+CIVILIZATION_MONGOL	Mongolia DLC
+CIVILIZATION_MOROCCO	Brave New World expansion
+CIVILIZATION_NETHERLANDS	Gods & Kings expansion
+CIVILIZATION_POLAND	Brave New World expansion
+CIVILIZATION_POLYNESIA	Polynesia DLC
+CIVILIZATION_PORTUGAL	Brave New World expansion
+CIVILIZATION_SHOSHONE	Brave New World expansion
+CIVILIZATION_SPAIN	Gods & Kings expansion|Spain & Inca DLC
+CIVILIZATION_SWEDEN	Gods & Kings expansion
+CIVILIZATION_VENICE	Brave New World expansion
+CIVILIZATION_ZULU	Brave New World expansion
+COLOR_FADING_NEGATIVE_TEXT	Brave New World expansion|Gods & Kings expansion
+COLOR_FADING_POSITIVE_TEXT	Brave New World expansion|Gods & Kings expansion
+COLOR_PLAYER_ASSYRIA_BACKGROUND	Brave New World expansion
+COLOR_PLAYER_ASSYRIA_ICON	Brave New World expansion
+COLOR_PLAYER_AUSTRIA_BACKGROUND	Gods & Kings expansion
+COLOR_PLAYER_AUSTRIA_ICON	Gods & Kings expansion
+COLOR_PLAYER_BRAZIL_BACKGROUND	Brave New World expansion
+COLOR_PLAYER_BRAZIL_ICON	Brave New World expansion
+COLOR_PLAYER_BYZANTIUM_BACKGROUND	Gods & Kings expansion
+COLOR_PLAYER_BYZANTIUM_ICON	Gods & Kings expansion
+COLOR_PLAYER_CARTHAGE_BACKGROUND	Gods & Kings expansion
+COLOR_PLAYER_CARTHAGE_ICON	Gods & Kings expansion
+COLOR_PLAYER_CELTS_BACKGROUND	Gods & Kings expansion
+COLOR_PLAYER_CELTS_ICON	Gods & Kings expansion
+COLOR_PLAYER_DENMARK_BACKGROUND	Denmark DLC
+COLOR_PLAYER_DENMARK_ICON	Denmark DLC
+COLOR_PLAYER_ETHIOPIA_BACKGROUND	Brave New World expansion|Gods & Kings expansion
+COLOR_PLAYER_ETHIOPIA_ICON	Brave New World expansion|Gods & Kings expansion
+COLOR_PLAYER_HUNS_BACKGROUND	Gods & Kings expansion
+COLOR_PLAYER_HUNS_ICON	Gods & Kings expansion
+COLOR_PLAYER_INCA_BACKGROUND	Spain & Inca DLC
+COLOR_PLAYER_INCA_ICON	Spain & Inca DLC
+COLOR_PLAYER_INDONESIA_BACKGROUND	Brave New World expansion
+COLOR_PLAYER_INDONESIA_ICON	Brave New World expansion
+COLOR_PLAYER_KOREA_BACKGROUND	Korea DLC
+COLOR_PLAYER_KOREA_ICON	Korea DLC
+COLOR_PLAYER_MAYA_BACKGROUND	Gods & Kings expansion
+COLOR_PLAYER_MAYA_ICON	Gods & Kings expansion
+COLOR_PLAYER_MONGOL_BACKGROUND	Mongolia DLC
+COLOR_PLAYER_MONGOL_ICON	Mongolia DLC
+COLOR_PLAYER_MOROCCO_BACKGROUND	Brave New World expansion
+COLOR_PLAYER_MOROCCO_ICON	Brave New World expansion
+COLOR_PLAYER_NEBUCHADNEZZAR_BACKGROUND	Babylon DLC
+COLOR_PLAYER_NEBUCHADNEZZAR_ICON	Babylon DLC
+COLOR_PLAYER_NETHERLANDS_BACKGROUND	Gods & Kings expansion
+COLOR_PLAYER_NETHERLANDS_ICON	Gods & Kings expansion
+COLOR_PLAYER_POLAND_BACKGROUND	Brave New World expansion
+COLOR_PLAYER_POLAND_ICON	Brave New World expansion
+COLOR_PLAYER_POLYNESIA_BACKGROUND	Polynesia DLC
+COLOR_PLAYER_POLYNESIA_ICON	Polynesia DLC
+COLOR_PLAYER_PORTUGAL_BACKGROUND	Brave New World expansion
+COLOR_PLAYER_PORTUGAL_ICON	Brave New World expansion
+COLOR_PLAYER_SHOSHONE_BACKGROUND	Brave New World expansion
+COLOR_PLAYER_SHOSHONE_ICON	Brave New World expansion
+COLOR_PLAYER_SPAIN_BACKGROUND	Gods & Kings expansion|Spain & Inca DLC
+COLOR_PLAYER_SPAIN_ICON	Gods & Kings expansion|Spain & Inca DLC
+COLOR_PLAYER_SWEDEN_BACKGROUND	Gods & Kings expansion
+COLOR_PLAYER_SWEDEN_ICON	Gods & Kings expansion
+COLOR_PLAYER_VENICE_BACKGROUND	Brave New World expansion
+COLOR_PLAYER_VENICE_ICON	Brave New World expansion
+COLOR_PLAYER_ZULU_BACKGROUND	Brave New World expansion
+COLOR_PLAYER_ZULU_ICON	Brave New World expansion
+CONCEPT_CITY_STATE_BULLYING	Brave New World expansion|Gods & Kings expansion
+CONCEPT_CITY_STATE_MERCANTILE	Brave New World expansion|Gods & Kings expansion
+CONCEPT_CITY_STATE_RELIGIOUS	Brave New World expansion|Gods & Kings expansion
+CONCEPT_CITY_STATE_SPREAD_RELIGION	Brave New World expansion|Gods & Kings expansion
+CONCEPT_CONGRESS	Brave New World expansion
+CONCEPT_CONGRESS_DELEGATES	Brave New World expansion
+CONCEPT_CONGRESS_INTRIGUE	Brave New World expansion
+CONCEPT_CONGRESS_PROJECTS	Brave New World expansion
+CONCEPT_CONGRESS_RESOLUTIONS	Brave New World expansion
+CONCEPT_CONGRESS_SESSIONS	Brave New World expansion
+CONCEPT_CONGRESS_TRADING	Brave New World expansion
+CONCEPT_CONGRESS_UN	Brave New World expansion
+CONCEPT_CONGRESS_VICTORY	Brave New World expansion
+CONCEPT_CULTURE_ANTIQUITY	Brave New World expansion
+CONCEPT_CULTURE_ARCH	Brave New World expansion
+CONCEPT_CULTURE_ARTIFACTS	Brave New World expansion
+CONCEPT_CULTURE_GREAT_WORKS	Brave New World expansion
+CONCEPT_CULTURE_GREAT_WORK_ART	Brave New World expansion
+CONCEPT_CULTURE_GREAT_WORK_MUSIC	Brave New World expansion
+CONCEPT_CULTURE_GREAT_WORK_WRITING	Brave New World expansion
+CONCEPT_CULTURE_MANAGE_GREAT_WORKS	Brave New World expansion
+CONCEPT_CULTURE_TOURISM	Brave New World expansion
+CONCEPT_CULTURE_TOURISM_AND_CULTURE	Brave New World expansion
+CONCEPT_CULTURE_TOURISM_BENEFITS	Brave New World expansion
+CONCEPT_DIPLOMACY_EMBASSY	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_CANT_STEAL_ANYMORE	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_COUNTER_INTEL	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_GETTING_CAUGHT	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_GREAT_FIREWALL	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_MORE	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_MOVING_SPIES	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_NATIONAL_INTELLIGENCE	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_POLICE_STATION	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_PROMOTIONS	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_RIG_ELECTION	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_SPIES	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_STEALING_TECHS	Brave New World expansion|Gods & Kings expansion
+CONCEPT_ESPIONAGE_SURVEILLANCE	Brave New World expansion|Gods & Kings expansion
+CONCEPT_GREAT_ADMIRAL	Brave New World expansion|Gods & Kings expansion
+CONCEPT_GREAT_ADMIRAL_ABILITY	Brave New World expansion|Gods & Kings expansion
+CONCEPT_GREAT_ADMIRAL_ABILITY2	Brave New World expansion|Gods & Kings expansion
+CONCEPT_GREAT_PROPHET	Brave New World expansion|Gods & Kings expansion
+CONCEPT_GREAT_PROPHET_ABILITY	Brave New World expansion|Gods & Kings expansion
+CONCEPT_GREAT_PROPHET_IMPROVEMENT	Brave New World expansion|Gods & Kings expansion
+CONCEPT_HAPPINESS_REVOLT	Brave New World expansion
+CONCEPT_RELIGION_BELIEFS	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_BUILDINGS	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_CITY_STATE_SPREAD_RELIGION	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_DEFENDING	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_ENHANCER	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_ENHANCING_RELIGION	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_FAITH_EARNING	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_FAITH_SPENDING	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_FOLLOWER	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_FOUNDER	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_FOUNDING_RELIGION	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_MAJORITY	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_PANTHEONS	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_PANTHEON_BELIEFS	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_SPREADING_RELIGION	Brave New World expansion|Gods & Kings expansion
+CONCEPT_RELIGION_UNITS	Brave New World expansion|Gods & Kings expansion
+CONCEPT_SOCIAL_POLICY_BRANCH_AESTHETICS	Brave New World expansion
+CONCEPT_SOCIAL_POLICY_BRANCH_EXPLORATION	Brave New World expansion
+CONCEPT_SOCIAL_POLICY_BRANCH_IDEOLOGY	Brave New World expansion
+CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_ART_CREATEGW	Brave New World expansion
+CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_CONCERT_TOUR	Brave New World expansion
+CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_GREAT_MUSICIAN	Brave New World expansion
+CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_GREAT_WRITER	Brave New World expansion
+CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_MUSICIAN_CREATEGW	Brave New World expansion
+CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_TREATISE	Brave New World expansion
+CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_WRITER_CREATEGW	Brave New World expansion
+CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS_MUSICIAN	Brave New World expansion
+CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS_WRITER	Brave New World expansion
+CONCEPT_TRADE_BOOST	Brave New World expansion
+CONCEPT_TRADE_CARAVAN	Brave New World expansion
+CONCEPT_TRADE_CARGO	Brave New World expansion
+CONCEPT_TRADE_EXTENDING	Brave New World expansion
+CONCEPT_TRADE_PILLAGE	Brave New World expansion
+CONCEPT_TRADE_RELIGION	Brave New World expansion
+CONCEPT_TRADE_ROUTES	Brave New World expansion
+CONCEPT_TRADE_SCIENCE	Brave New World expansion
+CONCEPT_TRADE_WAR	Brave New World expansion
+CONTROL_ESPIONAGE_OVERVIEW	Brave New World expansion|Gods & Kings expansion
+CONTROL_RELIGION_OVERVIEW	Brave New World expansion|Gods & Kings expansion
+DOMAIN_HOVER	Brave New World expansion|Gods & Kings expansion
+ECONOMICAISTRATEGY_CONCERT_TOUR	Brave New World expansion
+ECONOMICAISTRATEGY_DEVELOPING_RELIGION	Brave New World expansion|Gods & Kings expansion
+ECONOMICAISTRATEGY_ENOUGH_ARCHAEOLOGISTS	Brave New World expansion
+ECONOMICAISTRATEGY_NEED_ARCHAEOLOGISTS	Brave New World expansion
+ECONOMICAISTRATEGY_NEED_GUILDS	Brave New World expansion
+ECONOMICAISTRATEGY_NEED_MUSEUMS	Brave New World expansion
+ECONOMICAISTRATEGY_OFFSHORE_EXPANSION_MAP	Brave New World expansion|Gods & Kings expansion
+ECONOMICAISTRATEGY_REALLY_EXPAND_TO_OTHER_CONTINENTS	Brave New World expansion|Gods & Kings expansion
+ECONOMICAISTRATEGY_STARTED_PIETY	Brave New World expansion
+ECONOMICAISTRATEGY_TECH_LEADER	Brave New World expansion|Gods & Kings expansion
+ERA_POSTMODERN	Brave New World expansion|Gods & Kings expansion
+FEATURE_KILIMANJARO	Brave New World expansion
+FEATURE_LAKE_VICTORIA	Brave New World expansion
+FEATURE_MT_KAILASH	Brave New World expansion|Gods & Kings expansion
+FEATURE_MT_SINAI	Brave New World expansion|Gods & Kings expansion
+FEATURE_SOLOMONS_MINES	Brave New World expansion
+FEATURE_SRI_PADA	Brave New World expansion|Gods & Kings expansion
+FEATURE_ULURU	Brave New World expansion|Gods & Kings expansion
+FLAVOR_AIRLIFT	Brave New World expansion
+FLAVOR_ARCHAEOLOGY	Brave New World expansion
+FLAVOR_ESPIONAGE	Brave New World expansion|Gods & Kings expansion
+FLAVOR_I_LAND_TRADE_ROUTE	Brave New World expansion
+FLAVOR_I_SEA_TRADE_ROUTE	Brave New World expansion
+FLAVOR_I_TRADE_DESTINATION	Brave New World expansion
+FLAVOR_I_TRADE_ORIGIN	Brave New World expansion
+GAMEOPTION_NO_CULTURE_OVERVIEW_UI	Brave New World expansion
+GAMEOPTION_NO_ESPIONAGE	Brave New World expansion|Gods & Kings expansion
+GAMEOPTION_NO_LEAGUES	Brave New World expansion
+GAMEOPTION_NO_RELIGION	Brave New World expansion|Gods & Kings expansion
+GOODY_PANTHEON_FAITH	Brave New World expansion|Gods & Kings expansion
+GOODY_PROPHET_FAITH	Brave New World expansion|Gods & Kings expansion
+GREAT_WORK_1812_OVERTURE	Brave New World expansion
+GREAT_WORK_ABHIJNANASAKUTALAM	Brave New World expansion
+GREAT_WORK_ADORATION	Brave New World expansion
+GREAT_WORK_ADVENTURES_OF_HUCKLEBERRY	Brave New World expansion
+GREAT_WORK_AENEID	Brave New World expansion
+GREAT_WORK_AGNUS_DEI	Brave New World expansion
+GREAT_WORK_ALICES_ADVANTURES	Brave New World expansion
+GREAT_WORK_ALONG_THE_RIVER	Brave New World expansion
+GREAT_WORK_ALSO_SPRACH_ZARATHUSTRA	Brave New World expansion
+GREAT_WORK_AL_CAPONE	Brave New World expansion
+GREAT_WORK_AMERICAN_GOTHIC	Brave New World expansion
+GREAT_WORK_ANA_HAWEET	Brave New World expansion
+GREAT_WORK_ANCIENT_ERA_ANCIENT_RUIN	Brave New World expansion
+GREAT_WORK_ANCIENT_ERA_BARBARIAN_CAMP	Brave New World expansion
+GREAT_WORK_ANCIENT_ERA_BATTLE_MELEE_1	Brave New World expansion
+GREAT_WORK_ANCIENT_ERA_BATTLE_MELEE_2	Brave New World expansion
+GREAT_WORK_ANCIENT_ERA_BATTLE_RANGED	Brave New World expansion
+GREAT_WORK_ANCIENT_ERA_RAZED_CITY	Brave New World expansion
+GREAT_WORK_APPRECIATING_LOTUSES	Brave New World expansion
+GREAT_WORK_ARRANGEMENT_IN_GREY	Brave New World expansion
+GREAT_WORK_ART	Brave New World expansion
+GREAT_WORK_ARTIFACT	Brave New World expansion
+GREAT_WORK_ATTACK_ON_BEIJING	Brave New World expansion
+GREAT_WORK_AT_THE_EDGE_OF_THE_BROOK	Brave New World expansion
+GREAT_WORK_AVE_MARIS	Brave New World expansion
+GREAT_WORK_AZUL	Brave New World expansion
+GREAT_WORK_A_BAR_AT_THE_FOLIES	Brave New World expansion
+GREAT_WORK_A_CHRISTMAS_CAROL	Brave New World expansion
+GREAT_WORK_A_LA_RECHERCHE	Brave New World expansion
+GREAT_WORK_A_THOUSAND_LI	Brave New World expansion
+GREAT_WORK_BABEL	Brave New World expansion
+GREAT_WORK_BAKHSHALI	Brave New World expansion
+GREAT_WORK_BALL_AT_THE_MOULIN	Brave New World expansion
+GREAT_WORK_BARRACK_ROOM_BALLADS	Brave New World expansion
+GREAT_WORK_BINDO_ALTOVITI	Brave New World expansion
+GREAT_WORK_BIRTH_OF_VENUS	Brave New World expansion
+GREAT_WORK_BLUE_BOY	Brave New World expansion
+GREAT_WORK_BONJOUR_MON_COEUR	Brave New World expansion
+GREAT_WORK_BRANDENBERG_CONCERTOS	Brave New World expansion
+GREAT_WORK_BREEZING_UP	Brave New World expansion
+GREAT_WORK_CANDIDE_OU_LOPTIMISME	Brave New World expansion
+GREAT_WORK_CANTERBURY_TALES	Brave New World expansion
+GREAT_WORK_CAPRICE_NO_24	Brave New World expansion
+GREAT_WORK_CARAVAN	Brave New World expansion
+GREAT_WORK_CATHEDRALE_ENGLOUTIE	Brave New World expansion
+GREAT_WORK_CEREMONIAL_SITTING	Brave New World expansion
+GREAT_WORK_CHAYKA	Brave New World expansion
+GREAT_WORK_CHILDS_BATH	Brave New World expansion
+GREAT_WORK_CHU_CI	Brave New World expansion
+GREAT_WORK_CLASSICAL_ERA_ANCIENT_RUIN	Brave New World expansion
+GREAT_WORK_CLASSICAL_ERA_BARBARIAN_CAMP	Brave New World expansion
+GREAT_WORK_CLASSICAL_ERA_BATTLE_MELEE_1	Brave New World expansion
+GREAT_WORK_CLASSICAL_ERA_BATTLE_MELEE_2	Brave New World expansion
+GREAT_WORK_CLASSICAL_ERA_BATTLE_RANGED	Brave New World expansion
+GREAT_WORK_CLASSICAL_ERA_RAZED_CITY	Brave New World expansion
+GREAT_WORK_CODEX_BORGIA	Brave New World expansion
+GREAT_WORK_CODEX_PEREZ	Brave New World expansion
+GREAT_WORK_CONTRADANZAS_CUBANAS	Brave New World expansion
+GREAT_WORK_CREATION_OF_ADAM	Brave New World expansion
+GREAT_WORK_CRUCIFIXION_OF_SAINT_PETER	Brave New World expansion
+GREAT_WORK_DAHA	Brave New World expansion
+GREAT_WORK_DASH_FOR_TIMBER	Brave New World expansion
+GREAT_WORK_DAS_VERLASSENE	Brave New World expansion
+GREAT_WORK_DAUD_RECEIVES_A_ROBE	Brave New World expansion
+GREAT_WORK_DEAD_SEA	Brave New World expansion
+GREAT_WORK_DEATH_OF_MARAT	Brave New World expansion
+GREAT_WORK_DIDGERIDOO	Brave New World expansion
+GREAT_WORK_DIE_FLEDERMAUS	Brave New World expansion
+GREAT_WORK_DIE_RAUBER	Brave New World expansion
+GREAT_WORK_DIE_WALKURE	Brave New World expansion
+GREAT_WORK_DIVINA_COMMEDIA	Brave New World expansion
+GREAT_WORK_DUTCH_MEN_O_WAR	Brave New World expansion
+GREAT_WORK_DWELLING_IN_THE_FUCHUN	Brave New World expansion
+GREAT_WORK_EARLY_AUTUMN	Brave New World expansion
+GREAT_WORK_EINE_KLEINE_NACHTMUSIC	Brave New World expansion
+GREAT_WORK_ELECTRIC_COUNTERPOINT	Brave New World expansion
+GREAT_WORK_EL_INGENIOSO	Brave New World expansion
+GREAT_WORK_EMPEROR_TAIZONG	Brave New World expansion
+GREAT_WORK_EQUESTRIAN_PORTRAIT	Brave New World expansion
+GREAT_WORK_ETIENNE_CHEVALIER	Brave New World expansion
+GREAT_WORK_ETUDE_OP_10	Brave New World expansion
+GREAT_WORK_EVENING_SHOWER	Brave New World expansion
+GREAT_WORK_FABLES	Brave New World expansion
+GREAT_WORK_FAUST	Brave New World expansion
+GREAT_WORK_FIELD_WITH_SHEAFS	Brave New World expansion
+GREAT_WORK_FIFTH_SYMPHONY	Brave New World expansion
+GREAT_WORK_FRANCIS_I	Brave New World expansion
+GREAT_WORK_FRANKENSTEIN	Brave New World expansion
+GREAT_WORK_FROM_THE_NEW_WORLD	Brave New World expansion
+GREAT_WORK_FRONT_OF_THE_MIRROR	Brave New World expansion
+GREAT_WORK_GALLERY_OF_THE_LOUVRE	Brave New World expansion
+GREAT_WORK_GENJI_MONOGATARI	Brave New World expansion
+GREAT_WORK_GEORGE_WASHINGTON_PORTRAIT	Brave New World expansion
+GREAT_WORK_GIANT_MAGNOLIAS	Brave New World expansion
+GREAT_WORK_GILGAMESH	Brave New World expansion
+GREAT_WORK_GIRART_DE_VIENNE	Brave New World expansion
+GREAT_WORK_GIRL_WITH_PEARL_EARRING	Brave New World expansion
+GREAT_WORK_GLORIA_LAUS_ET_HONOR	Brave New World expansion
+GREAT_WORK_GUANGLING_SAN	Brave New World expansion
+GREAT_WORK_HAMMURABI	Brave New World expansion
+GREAT_WORK_HARBOR_IN_BALAKLAVA	Brave New World expansion
+GREAT_WORK_HATAORI	Brave New World expansion
+GREAT_WORK_HENRY_VIII	Brave New World expansion
+GREAT_WORK_HONG_LOU_MENG	Brave New World expansion
+GREAT_WORK_HUNGARIAN_DANCES	Brave New World expansion
+GREAT_WORK_HUNGARIAN_RHAPSODY	Brave New World expansion
+GREAT_WORK_HUNTERS_IN_THE_SNOW	Brave New World expansion
+GREAT_WORK_HYMN_TO_THE_MUSE	Brave New World expansion
+GREAT_WORK_IL_CANZONIERE	Brave New World expansion
+GREAT_WORK_IN_A_LANDSCAPE	Brave New World expansion
+GREAT_WORK_I_GOT_RHYTHM	Brave New World expansion
+GREAT_WORK_JACQUES_AND_BERTHE	Brave New World expansion
+GREAT_WORK_JANE_GREY	Brave New World expansion
+GREAT_WORK_JHAPTAL	Brave New World expansion
+GREAT_WORK_JIN_PING_MEI	Brave New World expansion
+GREAT_WORK_JUSHICHIJO_KEMPO	Brave New World expansion
+GREAT_WORK_KATCINA_DANCES	Brave New World expansion
+GREAT_WORK_KEDUKAN_BUKRIT	Brave New World expansion
+GREAT_WORK_KELLS	Brave New World expansion
+GREAT_WORK_KINDRED	Brave New World expansion
+GREAT_WORK_KOKIN_WAKASHU	Brave New World expansion
+GREAT_WORK_LADRANG_SRI_DUHITO	Brave New World expansion
+GREAT_WORK_LADY_CHATTERLEYS_LOVER	Brave New World expansion
+GREAT_WORK_LAMMA_BADA_YATATHANNA	Brave New World expansion
+GREAT_WORK_LANDSCAPE_WITH_ANT_BEAR	Brave New World expansion
+GREAT_WORK_LAST_CART	Brave New World expansion
+GREAT_WORK_LAST_DAY_OF_POMPEII	Brave New World expansion
+GREAT_WORK_LAST_SUPPER	Brave New World expansion
+GREAT_WORK_LAU_DUANG_DUEN	Brave New World expansion
+GREAT_WORK_LA_FORZA_DEL_DESTINO	Brave New World expansion
+GREAT_WORK_LA_VIE_DE_GARGANTUA	Brave New World expansion
+GREAT_WORK_LEAF_2	Brave New World expansion
+GREAT_WORK_LEAVES_OF_GRASS	Brave New World expansion
+GREAT_WORK_LES_DEMOISELLES	Brave New World expansion
+GREAT_WORK_LES_MISERABLES	Brave New World expansion
+GREAT_WORK_LES_TROIS_MOUSQUETAIRES	Brave New World expansion
+GREAT_WORK_LE_MORTE_DARTHUR	Brave New World expansion
+GREAT_WORK_LIBERTY_LEADING_THE_PEOPLE	Brave New World expansion
+GREAT_WORK_LINEAR_B	Brave New World expansion
+GREAT_WORK_LITERATURE	Brave New World expansion
+GREAT_WORK_LULU	Brave New World expansion
+GREAT_WORK_LUNCHEON	Brave New World expansion
+GREAT_WORK_LYSISTRATA	Brave New World expansion
+GREAT_WORK_L_ABSINTHE	Brave New World expansion
+GREAT_WORK_MACBETH	Brave New World expansion
+GREAT_WORK_MAHABHARATA	Brave New World expansion
+GREAT_WORK_MARIA	Brave New World expansion
+GREAT_WORK_MARTIN_FIERRO	Brave New World expansion
+GREAT_WORK_MASNAVI	Brave New World expansion
+GREAT_WORK_MAWANGDUI	Brave New World expansion
+GREAT_WORK_MBUBE	Brave New World expansion
+GREAT_WORK_MEDIEVAL_ERA_ANCIENT_RUIN	Brave New World expansion
+GREAT_WORK_MEDIEVAL_ERA_BARBARIAN_CAMP	Brave New World expansion
+GREAT_WORK_MEDIEVAL_ERA_BATTLE_MELEE_1	Brave New World expansion
+GREAT_WORK_MEDIEVAL_ERA_BATTLE_MELEE_2	Brave New World expansion
+GREAT_WORK_MEDIEVAL_ERA_BATTLE_RANGED	Brave New World expansion
+GREAT_WORK_MEDIEVAL_ERA_RAZED_CITY	Brave New World expansion
+GREAT_WORK_MESSE_DE_NOSTRE_DAME	Brave New World expansion
+GREAT_WORK_METAMORPHOSES	Brave New World expansion
+GREAT_WORK_MEXICAN_EXPEDITION	Brave New World expansion
+GREAT_WORK_MISSA_PAPAE_MARCELLI	Brave New World expansion
+GREAT_WORK_MOBY_DICK	Brave New World expansion
+GREAT_WORK_MONA_LISA	Brave New World expansion
+GREAT_WORK_MORNING_STAR	Brave New World expansion
+GREAT_WORK_MOVING_HOUSE	Brave New World expansion
+GREAT_WORK_MUSIC	Brave New World expansion
+GREAT_WORK_NAG_HAMMADI	Brave New World expansion
+GREAT_WORK_NA_DNE	Brave New World expansion
+GREAT_WORK_NIGHT_ON_BALD_MOUNTAIN	Brave New World expansion
+GREAT_WORK_NIGHT_WATCH	Brave New World expansion
+GREAT_WORK_NIN_ME_SCHARA	Brave New World expansion
+GREAT_WORK_NYMPHES_DES_BOIS	Brave New World expansion
+GREAT_WORK_ODYSSEY	Brave New World expansion
+GREAT_WORK_OEDIPUS	Brave New World expansion
+GREAT_WORK_ORLANDO_FURIOSO	Brave New World expansion
+GREAT_WORK_OTHER_ERA_ANCIENT_RUIN	Brave New World expansion
+GREAT_WORK_OTHER_ERA_BARBARIAN_CAMP	Brave New World expansion
+GREAT_WORK_OTHER_ERA_BATTLE_MELEE_1	Brave New World expansion
+GREAT_WORK_OTHER_ERA_BATTLE_MELEE_2	Brave New World expansion
+GREAT_WORK_OTHER_ERA_BATTLE_RANGED	Brave New World expansion
+GREAT_WORK_OTHER_ERA_RAZED_CITY	Brave New World expansion
+GREAT_WORK_O_MAGNUM_MYSTERIUM	Brave New World expansion
+GREAT_WORK_PAPYRUS_ANI	Brave New World expansion
+GREAT_WORK_PARADE	Brave New World expansion
+GREAT_WORK_PARTHENON_FRIEZE	Brave New World expansion
+GREAT_WORK_PAYOJI_MAINE	Brave New World expansion
+GREAT_WORK_PEACEMAKERS	Brave New World expansion
+GREAT_WORK_POEMS	Brave New World expansion
+GREAT_WORK_POICHE_LAVIDA	Brave New World expansion
+GREAT_WORK_PORTRAIT_OF_A_MAN	Brave New World expansion
+GREAT_WORK_PORTRAIT_OF_CHITASEI	Brave New World expansion
+GREAT_WORK_PORTRAIT_OF_LOUIS	Brave New World expansion
+GREAT_WORK_PORTRAIT_OF_NASSER	Brave New World expansion
+GREAT_WORK_PRESTIPLENIYE	Brave New World expansion
+GREAT_WORK_PRIDE_AND_PREJUDICE	Brave New World expansion
+GREAT_WORK_RAMAYAMA	Brave New World expansion
+GREAT_WORK_RED_BADGE_OF_COURAGE	Brave New World expansion
+GREAT_WORK_RENAISSANCE_ERA_ANCIENT_RUIN	Brave New World expansion
+GREAT_WORK_RENAISSANCE_ERA_BARBARIAN_CAMP	Brave New World expansion
+GREAT_WORK_RENAISSANCE_ERA_BATTLE_MELEE_1	Brave New World expansion
+GREAT_WORK_RENAISSANCE_ERA_BATTLE_MELEE_2	Brave New World expansion
+GREAT_WORK_RENAISSANCE_ERA_BATTLE_RANGED	Brave New World expansion
+GREAT_WORK_RENAISSANCE_ERA_RAZED_CITY	Brave New World expansion
+GREAT_WORK_REQUIEM_KYRIE	Brave New World expansion
+GREAT_WORK_REVIZOR	Brave New World expansion
+GREAT_WORK_ROKUDAN_NO_SHIRABE	Brave New World expansion
+GREAT_WORK_ROSETTA	Brave New World expansion
+GREAT_WORK_RUBAIYAT	Brave New World expansion
+GREAT_WORK_RUBENS_AND_ISABELLA	Brave New World expansion
+GREAT_WORK_RUE_DE_PARIS	Brave New World expansion
+GREAT_WORK_RUNESTONE	Brave New World expansion
+GREAT_WORK_RUSSIAN_TSAR	Brave New World expansion
+GREAT_WORK_SAINT_FRANCIS	Brave New World expansion
+GREAT_WORK_SAINT_GEORGE_DRAGON	Brave New World expansion
+GREAT_WORK_SAINT_GEORGE_KILLING	Brave New World expansion
+GREAT_WORK_SAINT_JEROME_IN_HIS_STUDY	Brave New World expansion
+GREAT_WORK_SAKURAGARI	Brave New World expansion
+GREAT_WORK_SALVE_REGINA	Brave New World expansion
+GREAT_WORK_SALVE_REGINA_A_4	Brave New World expansion
+GREAT_WORK_SATURN	Brave New World expansion
+GREAT_WORK_SAUL	Brave New World expansion
+GREAT_WORK_SECOND_OF_MAY	Brave New World expansion
+GREAT_WORK_SELF_PORTRAIT	Brave New World expansion
+GREAT_WORK_SENSEMAYA	Brave New World expansion
+GREAT_WORK_SERMON_OF_SADNESS	Brave New World expansion
+GREAT_WORK_SHAKER_LOOPS	Brave New World expansion
+GREAT_WORK_SHINJUTEN_NO_AMIJIMA	Brave New World expansion
+GREAT_WORK_SHUIHU_ZHUAN	Brave New World expansion
+GREAT_WORK_SINFONIA_INDIA	Brave New World expansion
+GREAT_WORK_SPEM_IN_ALIUM	Brave New World expansion
+GREAT_WORK_SPRING_MORNING	Brave New World expansion
+GREAT_WORK_SRI_SHANMUKAHA	Brave New World expansion
+GREAT_WORK_STARRY_NIGHT	Brave New World expansion
+GREAT_WORK_STRING_QUARTET	Brave New World expansion
+GREAT_WORK_SUMO_WRESTLER	Brave New World expansion
+GREAT_WORK_SUNDAY_AFTERNOON	Brave New World expansion
+GREAT_WORK_SYMPHONE_NO_93	Brave New World expansion
+GREAT_WORK_SYMPHONY_NO_1	Brave New World expansion
+GREAT_WORK_SYMPHONY_NO_3	Brave New World expansion
+GREAT_WORK_SYMPHONY_NO_5	Brave New World expansion
+GREAT_WORK_TE_DEUM	Brave New World expansion
+GREAT_WORK_THE_ACCOLADE	Brave New World expansion
+GREAT_WORK_THE_ARMADA	Brave New World expansion
+GREAT_WORK_THE_ASCENT_OF_MUHAMMAD	Brave New World expansion
+GREAT_WORK_THE_CARD_PLAYERS	Brave New World expansion
+GREAT_WORK_THE_FAERIE_QUEENE	Brave New World expansion
+GREAT_WORK_THE_GREAT_GATSBY	Brave New World expansion
+GREAT_WORK_THE_GREAT_WAVE	Brave New World expansion
+GREAT_WORK_THE_HOME_GUARD	Brave New World expansion
+GREAT_WORK_THE_KISS	Brave New World expansion
+GREAT_WORK_THE_KISS_ALT	Brave New World expansion
+GREAT_WORK_THE_LAST_OF_THE_MOHICANS	Brave New World expansion
+GREAT_WORK_THE_RAVEN	Brave New World expansion
+GREAT_WORK_THE_SIGN_OF_THE_FOUR	Brave New World expansion
+GREAT_WORK_THE_SKETCH_BOOK	Brave New World expansion
+GREAT_WORK_THE_SWING	Brave New World expansion
+GREAT_WORK_THE_TIME_MACHINE	Brave New World expansion
+GREAT_WORK_TIGER_IN_TROPICAL_STORM	Brave New World expansion
+GREAT_WORK_TRUE_STORY	Brave New World expansion
+GREAT_WORK_TSUREZUREGUSA	Brave New World expansion
+GREAT_WORK_TWICE_TOLD_TALE	Brave New World expansion
+GREAT_WORK_UGETSU_MONOGATARI	Brave New World expansion
+GREAT_WORK_UNCLE_TOMS_CABIN	Brave New World expansion
+GREAT_WORK_UPAUPA_SCHNEKLUD	Brave New World expansion
+GREAT_WORK_URUBHANGA	Brave New World expansion
+GREAT_WORK_UT_QUEANT_LAXIS	Brave New World expansion
+GREAT_WORK_VARIATIONS_ON_AMERICA	Brave New World expansion
+GREAT_WORK_VERTUMNUS	Brave New World expansion
+GREAT_WORK_VIEW_OF_TOLEDO	Brave New World expansion
+GREAT_WORK_VIGNT_MILLE_LIEUES	Brave New World expansion
+GREAT_WORK_VOYNA_I_MIR	Brave New World expansion
+GREAT_WORK_WAGAHAI_WA_NEKO	Brave New World expansion
+GREAT_WORK_WALDEN	Brave New World expansion
+GREAT_WORK_WANDERER	Brave New World expansion
+GREAT_WORK_WASHINGTON_CROSSING	Brave New World expansion
+GREAT_WORK_WATER_LILIES	Brave New World expansion
+GREAT_WORK_WATER_MUSIC	Brave New World expansion
+GREAT_WORK_WHIRLING_DERVISH	Brave New World expansion
+GREAT_WORK_WONDERFUL_WIZARD_OF_OZ	Brave New World expansion
+GREAT_WORK_XICOCHI	Brave New World expansion
+GREAT_WORK_YOUNG_LADY	Brave New World expansion
+GREAT_WORK_YOUNG_PERSONS_GUIDE	Brave New World expansion
+GREAT_WORK_YUSEF_AND_ZULEYKHA	Brave New World expansion
+HANDICAP_AI_DEFAULT	Brave New World expansion
+IMPROVEMENT_ARCHAEOLOGICAL_DIG	Brave New World expansion
+IMPROVEMENT_BRAZILWOOD_CAMP	Brave New World expansion
+IMPROVEMENT_CHATEAU	Brave New World expansion
+IMPROVEMENT_FEITORIA	Brave New World expansion
+IMPROVEMENT_HOLY_SITE	Brave New World expansion|Gods & Kings expansion
+IMPROVEMENT_KASBAH	Brave New World expansion
+IMPROVEMENT_MOAI	Polynesia DLC
+IMPROVEMENT_POLDER	Gods & Kings expansion
+IMPROVEMENT_TERRACE_FARM	Spain & Inca DLC
+INTERFACEMODE_GIFT_TILE_IMPROVEMENT	Gods & Kings expansion
+LEADER_AHMAD_ALMANSUR	Brave New World expansion
+LEADER_ASHURBANIPAL	Brave New World expansion
+LEADER_ATTILA	Gods & Kings expansion
+LEADER_BOUDICCA	Gods & Kings expansion
+LEADER_CASIMIR	Brave New World expansion
+LEADER_DIDO	Gods & Kings expansion
+LEADER_ENRICO_DANDOLO	Brave New World expansion
+LEADER_GAJAH_MADA	Brave New World expansion
+LEADER_GENGHIS_KHAN	Mongolia DLC
+LEADER_GUSTAVUS_ADOLPHUS	Gods & Kings expansion
+LEADER_HARALD	Denmark DLC
+LEADER_ISABELLA	Gods & Kings expansion|Spain & Inca DLC
+LEADER_KAMEHAMEHA	Polynesia DLC
+LEADER_MARIA	Gods & Kings expansion
+LEADER_MARIA_I	Brave New World expansion
+LEADER_NEBUCHADNEZZAR	Babylon DLC
+LEADER_PACAL	Gods & Kings expansion
+LEADER_PACHACUTI	Spain & Inca DLC
+LEADER_PEDRO	Brave New World expansion
+LEADER_POCATELLO	Brave New World expansion
+LEADER_SEJONG	Korea DLC
+LEADER_SELASSIE	Brave New World expansion|Gods & Kings expansion
+LEADER_SHAKA	Brave New World expansion
+LEADER_THEODORA	Gods & Kings expansion
+LEADER_WILLIAM	Gods & Kings expansion
+LEAGUE_NAME_CONFERENCE	Brave New World expansion
+LEAGUE_NAME_CONGRESS	Brave New World expansion
+LEAGUE_NAME_COUNCIL	Brave New World expansion
+LEAGUE_PROJECT_INTERNATIONAL_SPACE_STATION	Brave New World expansion
+LEAGUE_PROJECT_REWARD_ISS_1	Brave New World expansion
+LEAGUE_PROJECT_REWARD_ISS_2	Brave New World expansion
+LEAGUE_PROJECT_REWARD_ISS_3	Brave New World expansion
+LEAGUE_PROJECT_REWARD_WORLD_FAIR_1	Brave New World expansion
+LEAGUE_PROJECT_REWARD_WORLD_FAIR_2	Brave New World expansion
+LEAGUE_PROJECT_REWARD_WORLD_FAIR_3	Brave New World expansion
+LEAGUE_PROJECT_REWARD_WORLD_GAMES_1	Brave New World expansion
+LEAGUE_PROJECT_REWARD_WORLD_GAMES_2	Brave New World expansion
+LEAGUE_PROJECT_REWARD_WORLD_GAMES_3	Brave New World expansion
+LEAGUE_PROJECT_WORLD_FAIR	Brave New World expansion
+LEAGUE_PROJECT_WORLD_GAMES	Brave New World expansion
+LEAGUE_SPECIAL_SESSION_LEADERSHIP_COUNCIL	Brave New World expansion
+LEAGUE_SPECIAL_SESSION_START_UNITED_NATIONS	Brave New World expansion
+LEAGUE_SPECIAL_SESSION_START_WORLD_CONGRESS	Brave New World expansion
+LEAGUE_SPECIAL_SESSION_WELCOME_CITY_STATES	Brave New World expansion
+MILITARYAISTRATEGY_NEED_AIR_CARRIER	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_ANTANANARIVO	Brave New World expansion
+MINOR_CIV_ANTWERP	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_APPROACH_BULLY	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_BOGOTA	Brave New World expansion
+MINOR_CIV_BRATISLAVA	Brave New World expansion
+MINOR_CIV_BUENOS_AIRES	Brave New World expansion
+MINOR_CIV_BYBLOS	Brave New World expansion
+MINOR_CIV_CAHOKIA	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_CAPE_TOWN	Brave New World expansion
+MINOR_CIV_COLOMBO	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_HONG_KONG	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_IFE	Brave New World expansion
+MINOR_CIV_JERUSALEM	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_KABUL	Brave New World expansion
+MINOR_CIV_KATHMANDU	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_KIEV	Brave New World expansion
+MINOR_CIV_KYZYL	Brave New World expansion
+MINOR_CIV_LA_VENTA	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_MALACCA	Brave New World expansion
+MINOR_CIV_MANILA	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_MBANZA_KONGO	Brave New World expansion
+MINOR_CIV_MELBOURNE	Brave New World expansion
+MINOR_CIV_MILAN	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_MOGADISHU	Brave New World expansion
+MINOR_CIV_MOMBASA	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_ORMUS	Brave New World expansion
+MINOR_CIV_PANAMA_CITY	Brave New World expansion
+MINOR_CIV_PRAGUE	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_QUEBEC_CITY	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_RIGA	Brave New World expansion
+MINOR_CIV_SAMARKAND	Brave New World expansion
+MINOR_CIV_SIDON	Brave New World expansion
+MINOR_CIV_SOFIA	Brave New World expansion
+MINOR_CIV_SYDNEY	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_TYRE	Brave New World expansion
+MINOR_CIV_UR	Brave New World expansion
+MINOR_CIV_VALLETTA	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_VANCOUVER	Brave New World expansion
+MINOR_CIV_VATICAN_CITY	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_VILNIUS	Brave New World expansion
+MINOR_CIV_WELLINGTON	Brave New World expansion
+MINOR_CIV_WITTENBERG	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_YEREVAN	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_ZANZIBAR	Brave New World expansion|Gods & Kings expansion
+MINOR_CIV_ZURICH	Brave New World expansion|Gods & Kings expansion
+MINOR_FRIENDSHIP_STATUS_AFRAID	Brave New World expansion|Gods & Kings expansion
+MINOR_FRIENDSHIP_STATUS_ALLIES	Brave New World expansion|Gods & Kings expansion
+MINOR_FRIENDSHIP_STATUS_ANGRY	Brave New World expansion|Gods & Kings expansion
+MINOR_FRIENDSHIP_STATUS_FRIENDS	Brave New World expansion|Gods & Kings expansion
+MINOR_FRIENDSHIP_STATUS_NEUTRAL	Brave New World expansion|Gods & Kings expansion
+MINOR_FRIENDSHIP_STATUS_WAR	Brave New World expansion|Gods & Kings expansion
+MINOR_TRAIT_MERCANTILE	Brave New World expansion|Gods & Kings expansion
+MINOR_TRAIT_RELIGIOUS	Brave New World expansion|Gods & Kings expansion
+MISSION_BUY_CITY_STATE	Brave New World expansion
+MISSION_CHANGE_ADMIRAL_PORT	Brave New World expansion
+MISSION_CHANGE_TRADE_UNIT_HOME_CITY	Brave New World expansion
+MISSION_CREATE_GREAT_WORK	Brave New World expansion
+MISSION_ENHANCE_RELIGION	Brave New World expansion|Gods & Kings expansion
+MISSION_ESTABLISH_TRADE_ROUTE	Brave New World expansion
+MISSION_FOUND_RELIGION	Brave New World expansion|Gods & Kings expansion
+MISSION_GIVE_POLICIES	Brave New World expansion
+MISSION_ONE_SHOT_TOURISM	Brave New World expansion
+MISSION_PLUNDER_TRADE_ROUTE	Brave New World expansion
+MISSION_REMOVE_HERESY	Brave New World expansion|Gods & Kings expansion
+MISSION_REPAIR_FLEET	Brave New World expansion|Gods & Kings expansion
+MISSION_SELL_EXOTIC_GOODS	Brave New World expansion
+MISSION_SPREAD_RELIGION	Brave New World expansion|Gods & Kings expansion
+MUFORMATION_BIGGER_CITY_ATTACK_FORCE	Brave New World expansion|Gods & Kings expansion
+MUFORMATION_CONCERT_TOUR	Brave New World expansion
+MUFORMATION_NAVAL_BOMBARDMENT	Brave New World expansion|Gods & Kings expansion
+MUFORMATION_PURE_NAVAL_CITY_ATTACK	Brave New World expansion|Gods & Kings expansion
+PLAYERCOLOR_ASSYRIA	Brave New World expansion
+PLAYERCOLOR_AUSTRIA	Gods & Kings expansion
+PLAYERCOLOR_BABYLON	Babylon DLC
+PLAYERCOLOR_BRAZIL	Brave New World expansion
+PLAYERCOLOR_BYZANTIUM	Gods & Kings expansion
+PLAYERCOLOR_CARTHAGE	Gods & Kings expansion
+PLAYERCOLOR_CELTS	Gods & Kings expansion
+PLAYERCOLOR_DENMARK	Denmark DLC
+PLAYERCOLOR_ETHIOPIA	Brave New World expansion|Gods & Kings expansion
+PLAYERCOLOR_HUNS	Gods & Kings expansion
+PLAYERCOLOR_INCA	Spain & Inca DLC
+PLAYERCOLOR_INDONESIA	Brave New World expansion
+PLAYERCOLOR_KOREA	Korea DLC
+PLAYERCOLOR_MAYA	Gods & Kings expansion
+PLAYERCOLOR_MONGOL	Mongolia DLC
+PLAYERCOLOR_MOROCCO	Brave New World expansion
+PLAYERCOLOR_NETHERLANDS	Gods & Kings expansion
+PLAYERCOLOR_POLAND	Brave New World expansion
+PLAYERCOLOR_POLYNESIA	Polynesia DLC
+PLAYERCOLOR_PORTUGAL	Brave New World expansion
+PLAYERCOLOR_SHOSHONE	Brave New World expansion
+PLAYERCOLOR_SPAIN	Gods & Kings expansion|Spain & Inca DLC
+PLAYERCOLOR_SWEDEN	Gods & Kings expansion
+PLAYERCOLOR_VENICE	Brave New World expansion
+PLAYERCOLOR_ZULU	Brave New World expansion
+POLICY_ACADEMY_SCIENCES	Brave New World expansion
+POLICY_AESTHETICS_FINISHER	Brave New World expansion
+POLICY_ARSENAL_DEMOCRACY	Brave New World expansion
+POLICY_ARTISTIC_GENIUS	Brave New World expansion
+POLICY_BRANCH_AESTHETICS	Brave New World expansion
+POLICY_BRANCH_EXPLORATION	Brave New World expansion
+POLICY_CAPITALISM	Brave New World expansion
+POLICY_CARAVANS	Brave New World expansion
+POLICY_CONSULATES	Brave New World expansion
+POLICY_COVERT_ACTION	Brave New World expansion
+POLICY_CREATIVE_EXPRESSION	Brave New World expansion
+POLICY_CULTURAL_CENTERS	Brave New World expansion
+POLICY_CULTURAL_REVOLUTION	Brave New World expansion
+POLICY_CULT_PERSONALITY	Brave New World expansion
+POLICY_DICTATORSHIP_PROLETARIAT	Brave New World expansion
+POLICY_DOUBLE_AGENTS	Brave New World expansion
+POLICY_ECONOMIC_UNION	Brave New World expansion
+POLICY_ELITE_FORCES	Brave New World expansion
+POLICY_ENTREPRENEURSHIP	Brave New World expansion
+POLICY_ETHICS	Brave New World expansion
+POLICY_EXPLORATION	Brave New World expansion
+POLICY_EXPLORATION_FINISHER	Brave New World expansion
+POLICY_FINE_ARTS	Brave New World expansion
+POLICY_FIVE_YEAR_PLAN	Brave New World expansion
+POLICY_FLOURISHING_OF_ARTS	Brave New World expansion
+POLICY_FORTIFIED_BORDERS	Brave New World expansion
+POLICY_FUTURISM	Brave New World expansion
+POLICY_GUNBOAT_DIPLOMACY	Brave New World expansion
+POLICY_HERO_OF_THE_PEOPLE	Brave New World expansion
+POLICY_INDUSTRIAL_ESPIONAGE	Brave New World expansion
+POLICY_IRON_CURTAIN	Brave New World expansion
+POLICY_LIGHTNING_WARFARE	Brave New World expansion
+POLICY_MARITIME_INFRASTRUCTURE	Brave New World expansion
+POLICY_MEDIA_CULTURE	Brave New World expansion
+POLICY_MERCHANT_CONFEDERACY	Brave New World expansion
+POLICY_MOBILIZATION	Brave New World expansion
+POLICY_NAVIGATION_SCHOOL	Brave New World expansion
+POLICY_NEW_DEAL	Brave New World expansion
+POLICY_NEW_ORDER	Brave New World expansion
+POLICY_OPEN_SOCIETY	Brave New World expansion
+POLICY_PARTY_LEADERSHIP	Brave New World expansion
+POLICY_PATRIOTIC_WAR	Brave New World expansion
+POLICY_RESETTLEMENT	Brave New World expansion
+POLICY_SKYSCRAPERS	Brave New World expansion
+POLICY_SOCIALIST_REALISM	Brave New World expansion
+POLICY_SPACEFLIGHT_PIONEERS	Brave New World expansion
+POLICY_SPACE_PROCUREMENTS	Brave New World expansion
+POLICY_THEIR_FINEST_HOUR	Brave New World expansion
+POLICY_THIRD_ALTERNATIVE	Brave New World expansion
+POLICY_TREASURE_FLEETS	Brave New World expansion
+POLICY_TREATY_ORGANIZATION	Brave New World expansion
+POLICY_UNIVERSAL_HEALTHCARE_A	Brave New World expansion
+POLICY_UNIVERSAL_HEALTHCARE_F	Brave New World expansion
+POLICY_UNIVERSAL_HEALTHCARE_O	Brave New World expansion
+POLICY_URBANIZATION	Brave New World expansion
+POLICY_VOLUNTEER_ARMY	Brave New World expansion
+POLICY_WORKERS_FACULTIES	Brave New World expansion
+POLICY_YOUNG_PIONEERS	Brave New World expansion
+PROCESS_INTERNATIONAL_SPACE_STATION	Brave New World expansion
+PROCESS_WORLD_FAIR	Brave New World expansion
+PROCESS_WORLD_GAMES	Brave New World expansion
+PROMOTION_ALTITUDE_TRAINING	Brave New World expansion
+PROMOTION_AMBITION	Brave New World expansion
+PROMOTION_ANTI_AIR_II	Brave New World expansion|Gods & Kings expansion
+PROMOTION_ANTI_GUNPOWDER	Brave New World expansion
+PROMOTION_ARMOR_PLATING_1	Brave New World expansion
+PROMOTION_ARMOR_PLATING_2	Brave New World expansion
+PROMOTION_ARMOR_PLATING_3	Brave New World expansion
+PROMOTION_BOARDING_PARTY_1	Brave New World expansion|Gods & Kings expansion
+PROMOTION_BOARDING_PARTY_2	Brave New World expansion|Gods & Kings expansion
+PROMOTION_BOARDING_PARTY_3	Brave New World expansion|Gods & Kings expansion
+PROMOTION_BUFFALO_CHEST	Brave New World expansion
+PROMOTION_BUFFALO_HORNS	Brave New World expansion
+PROMOTION_BUFFALO_LOINS	Brave New World expansion
+PROMOTION_CITY_SIEGE_II	Brave New World expansion
+PROMOTION_COASTAL_RAIDER_1	Brave New World expansion|Gods & Kings expansion
+PROMOTION_COASTAL_RAIDER_2	Brave New World expansion|Gods & Kings expansion
+PROMOTION_COASTAL_RAIDER_3	Brave New World expansion|Gods & Kings expansion
+PROMOTION_DEFEND_NEAR_CAPITAL	Brave New World expansion|Gods & Kings expansion
+PROMOTION_DESERT_WARRIOR	Brave New World expansion
+PROMOTION_DOUBLE_PLUNDER	Brave New World expansion
+PROMOTION_EMBARKED_SIGHT	Brave New World expansion|Gods & Kings expansion
+PROMOTION_ENEMY_BLADE	Brave New World expansion
+PROMOTION_EVIL_SPIRITS	Brave New World expansion
+PROMOTION_EXTENDED_PARADROP	Brave New World expansion
+PROMOTION_FAST_ADMIRAL	Brave New World expansion|Gods & Kings expansion
+PROMOTION_FAST_GENERAL	Brave New World expansion|Gods & Kings expansion
+PROMOTION_FEARED_ELEPHANT	Brave New World expansion|Gods & Kings expansion
+PROMOTION_FIRE_SUPPORT	Brave New World expansion|Gods & Kings expansion
+PROMOTION_FLANK_ATTACK_BONUS	Brave New World expansion|Gods & Kings expansion
+PROMOTION_FLIGHT_DECK_1	Brave New World expansion
+PROMOTION_FLIGHT_DECK_2	Brave New World expansion
+PROMOTION_FLIGHT_DECK_3	Brave New World expansion
+PROMOTION_GAIN_EXPERIENCE	Mongolia DLC
+PROMOTION_GENERAL_STACKING	Brave New World expansion|Gods & Kings expansion
+PROMOTION_GOLDEN_AGE_POINTS	Brave New World expansion
+PROMOTION_GOODY_HUT_PICKER	Brave New World expansion
+PROMOTION_GREAT_ADMIRAL	Brave New World expansion|Gods & Kings expansion
+PROMOTION_HAKA_WAR_DANCE	Polynesia DLC
+PROMOTION_HEAVY_CHARGE	Brave New World expansion
+PROMOTION_HEAVY_PAYLOAD	Brave New World expansion|Gods & Kings expansion
+PROMOTION_HEROISM	Brave New World expansion
+PROMOTION_HOMELAND_GUARDIAN	Brave New World expansion
+PROMOTION_HOMELAND_GUARDIAN_BOOGALOO	Brave New World expansion
+PROMOTION_INVULNERABIILITY	Brave New World expansion
+PROMOTION_LIGHTNING_WARFARE	Brave New World expansion
+PROMOTION_MEDIC_GENERAL	Mongolia DLC
+PROMOTION_MEDIC_II	Brave New World expansion|Gods & Kings expansion
+PROMOTION_MOON_STRIKER	Brave New World expansion
+PROMOTION_MOVEMENT_TO_GENERAL	Brave New World expansion|Gods & Kings expansion
+PROMOTION_MYSTIC_BLADE	Brave New World expansion
+PROMOTION_NAVAL_BONUS	Brave New World expansion|Gods & Kings expansion
+PROMOTION_ONLY_ATTACKS_CITIES	Brave New World expansion|Gods & Kings expansion
+PROMOTION_PRIZE_SHIPS	Brave New World expansion|Gods & Kings expansion
+PROMOTION_RECRUITMENT	Brave New World expansion
+PROMOTION_RESTLESSNESS	Brave New World expansion
+PROMOTION_SAPPER	Brave New World expansion
+PROMOTION_SELL_EXOTIC_GOODS	Brave New World expansion
+PROMOTION_SILENT_HUNTER	Brave New World expansion|Gods & Kings expansion
+PROMOTION_SKI_INFANTRY	Denmark DLC
+PROMOTION_SNEAK_ATTACK	Brave New World expansion
+PROMOTION_STATUE_ZEUS	Brave New World expansion|Wonders of the Ancient World DLC
+PROMOTION_STEAM_POWERED	Brave New World expansion|Gods & Kings expansion
+PROMOTION_TRADE_MISSION_BONUS	Brave New World expansion
+PROMOTION_UNWELCOME_EVANGELIST	Brave New World expansion|Gods & Kings expansion
+PROMOTION_WAR_CANOES	Brave New World expansion|Gods & Kings expansion
+PROMOTION_WITHDRAW_BEFORE_MELEE	Brave New World expansion|Gods & Kings expansion|Spain & Inca DLC
+PROMOTION_WOLFPACK_1	Brave New World expansion
+PROMOTION_WOLFPACK_2	Brave New World expansion
+PROMOTION_WOLFPACK_3	Brave New World expansion
+RELIGION_BUDDHISM	Brave New World expansion|Gods & Kings expansion
+RELIGION_CHRISTIANITY	Brave New World expansion|Gods & Kings expansion
+RELIGION_CONFUCIANISM	Brave New World expansion|Gods & Kings expansion
+RELIGION_HINDUISM	Brave New World expansion|Gods & Kings expansion
+RELIGION_ISLAM	Brave New World expansion|Gods & Kings expansion
+RELIGION_JUDAISM	Brave New World expansion|Gods & Kings expansion
+RELIGION_ORTHODOXY	Brave New World expansion
+RELIGION_PANTHEON	Brave New World expansion|Gods & Kings expansion
+RELIGION_PROTESTANTISM	Brave New World expansion
+RELIGION_SHINTO	Brave New World expansion|Gods & Kings expansion
+RELIGION_SIKHISM	Brave New World expansion|Gods & Kings expansion
+RELIGION_TAOISM	Brave New World expansion|Gods & Kings expansion
+RELIGION_TENGRIISM	Brave New World expansion|Gods & Kings expansion
+RELIGION_ZOROASTRIANISM	Brave New World expansion|Gods & Kings expansion
+RESOLUTION_ALL_CITY_STATES_EMBARGO	Brave New World expansion
+RESOLUTION_ARTS_FUNDING	Brave New World expansion
+RESOLUTION_BAN_LUXURY_HAPPINESS	Brave New World expansion
+RESOLUTION_CHANGE_LEAGUE_HOST	Brave New World expansion
+RESOLUTION_CULTURAL_HERITAGE_SITES	Brave New World expansion
+RESOLUTION_DECISION_ANY_LUXURY_RESOURCE	Brave New World expansion
+RESOLUTION_DECISION_ANY_MEMBER	Brave New World expansion
+RESOLUTION_DECISION_CITY	Brave New World expansion
+RESOLUTION_DECISION_IDEOLOGY	Brave New World expansion
+RESOLUTION_DECISION_MAJOR_CIV_MEMBER	Brave New World expansion
+RESOLUTION_DECISION_NONE	Brave New World expansion
+RESOLUTION_DECISION_OTHER_MAJOR_CIV_MEMBER	Brave New World expansion
+RESOLUTION_DECISION_RELIGION	Brave New World expansion
+RESOLUTION_DECISION_REPEAL	Brave New World expansion
+RESOLUTION_DECISION_YES_OR_NO	Brave New World expansion
+RESOLUTION_DIPLOMATIC_VICTORY	Brave New World expansion
+RESOLUTION_HISTORICAL_LANDMARKS	Brave New World expansion
+RESOLUTION_INTERNATIONAL_SPACE_STATION	Brave New World expansion
+RESOLUTION_MEMBER_DISCOVERED_TECH_DISCOUNT	Brave New World expansion
+RESOLUTION_NATURAL_HERITAGE_SITES	Brave New World expansion
+RESOLUTION_NUCLEAR_NON_PROLIFERATION	Brave New World expansion
+RESOLUTION_PLAYER_EMBARGO	Brave New World expansion
+RESOLUTION_SCIENCES_FUNDING	Brave New World expansion
+RESOLUTION_STANDING_ARMY_TAX	Brave New World expansion
+RESOLUTION_WORLD_FAIR	Brave New World expansion
+RESOLUTION_WORLD_GAMES	Brave New World expansion
+RESOLUTION_WORLD_IDEOLOGY	Brave New World expansion
+RESOLUTION_WORLD_RELIGION	Brave New World expansion
+RESOURCE_ARTIFACTS	Brave New World expansion
+RESOURCE_BISON	Brave New World expansion
+RESOURCE_CITRUS	Brave New World expansion|Gods & Kings expansion
+RESOURCE_CLOVES	Brave New World expansion
+RESOURCE_COCOA	Brave New World expansion
+RESOURCE_COPPER	Brave New World expansion|Gods & Kings expansion
+RESOURCE_CRAB	Brave New World expansion|Gods & Kings expansion
+RESOURCE_HIDDEN_ARTIFACTS	Brave New World expansion
+RESOURCE_JEWELRY	Brave New World expansion|Gods & Kings expansion
+RESOURCE_NUTMEG	Brave New World expansion
+RESOURCE_PEPPER	Brave New World expansion
+RESOURCE_PORCELAIN	Brave New World expansion|Gods & Kings expansion
+RESOURCE_SALT	Brave New World expansion|Gods & Kings expansion
+RESOURCE_TRUFFLES	Brave New World expansion|Gods & Kings expansion
+SPECIALIST_MUSICIAN	Brave New World expansion
+SPECIALIST_WRITER	Brave New World expansion
+TACTICAL_DEFENSIVE_AIRLIFT	Brave New World expansion
+TACTICAL_ESCORT_EMBARKED_UNIT	Brave New World expansion|Gods & Kings expansion
+TACTICAL_OFFENSIVE_POSTURE_MOVES	Brave New World expansion|Gods & Kings expansion
+TACTICAL_PARK_ON_TRADE_ROUTE	Brave New World expansion
+TACTICAL_PILLAGE_CITADEL	Brave New World expansion
+TACTICAL_PILLAGE_CITADEL_NEXT_TURN	Brave New World expansion
+TACTICAL_PILLAGE_NEXT_TURN	Brave New World expansion
+TACTICAL_PILLAGE_RESOURCE	Brave New World expansion
+TACTICAL_PILLAGE_RESOURCE_NEXT_TURN	Brave New World expansion
+TACTICAL_PLUNDER_TRADE_UNIT	Brave New World expansion
+TECH_ARCHITECTURE	Brave New World expansion|Gods & Kings expansion
+TECH_BALLISTICS	Brave New World expansion|Gods & Kings expansion
+TECH_COMBINED_ARMS	Brave New World expansion|Gods & Kings expansion
+TECH_DRAMA	Brave New World expansion|Gods & Kings expansion
+TECH_GUILDS	Brave New World expansion|Gods & Kings expansion
+TECH_INDUSTRIALIZATION	Brave New World expansion|Gods & Kings expansion
+TECH_INTERNET	Brave New World expansion
+TECH_MOBILE_TACTICS	Brave New World expansion|Gods & Kings expansion
+TECH_TELECOM	Brave New World expansion|Gods & Kings expansion
+TRAIT_ANNEX_CITY_STATE	Gods & Kings expansion
+TRAIT_BONUS_AGAINST_TECH	Brave New World expansion|Gods & Kings expansion
+TRAIT_BUFFALO_HORNS	Brave New World expansion
+TRAIT_CARNIVAL	Brave New World expansion
+TRAIT_DIPLOMACY_GREAT_PEOPLE	Gods & Kings expansion
+TRAIT_EXTRA_BELIEF	Gods & Kings expansion
+TRAIT_EXTRA_TRADE	Brave New World expansion
+TRAIT_FAITH_FROM_NATURE	Gods & Kings expansion
+TRAIT_GATEWAY_AFRICA	Brave New World expansion
+TRAIT_GREAT_ANDEAN_ROAD	Spain & Inca DLC
+TRAIT_GREAT_EXPANSE	Brave New World expansion
+TRAIT_INGENIOUS	Babylon DLC
+TRAIT_LONG_COUNT	Gods & Kings expansion
+TRAIT_LUXURY_RETENTION	Gods & Kings expansion
+TRAIT_PHOENICIAN_HERITAGE	Gods & Kings expansion
+TRAIT_RAZE_AND_HORSES	Gods & Kings expansion
+TRAIT_SCHOLARS_JADE_HALL	Korea DLC
+TRAIT_SEVEN_CITIES	Gods & Kings expansion|Spain & Inca DLC
+TRAIT_SLAYER_OF_TIAMAT	Brave New World expansion
+TRAIT_SOLIDARITY	Brave New World expansion
+TRAIT_SPICE	Brave New World expansion
+TRAIT_SUPER_CITY_STATE	Brave New World expansion
+TRAIT_TERROR	Mongolia DLC
+TRAIT_VIKING_FURY	Denmark DLC
+TRAIT_WAYFINDING	Polynesia DLC
+UNITAI_ADMIRAL	Brave New World expansion|Gods & Kings expansion
+UNITAI_ARCHAEOLOGIST	Brave New World expansion
+UNITAI_INQUISITOR	Brave New World expansion|Gods & Kings expansion
+UNITAI_MISSIONARY	Brave New World expansion|Gods & Kings expansion
+UNITAI_MUSICIAN	Brave New World expansion
+UNITAI_PROPHET	Brave New World expansion|Gods & Kings expansion
+UNITAI_TRADE_UNIT	Brave New World expansion
+UNITAI_WRITER	Brave New World expansion
+UNITCLASS_ARCHAEOLOGIST	Brave New World expansion
+UNITCLASS_BAZOOKA	Brave New World expansion
+UNITCLASS_CARAVAN	Brave New World expansion
+UNITCLASS_CARGO_SHIP	Brave New World expansion
+UNITCLASS_COMPOSITE_BOWMAN	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_FOREIGNLEGION	Brave New World expansion
+UNITCLASS_GALLEASS	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_GATLINGGUN	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_GREAT_ADMIRAL	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_GREAT_WAR_INFANTRY	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_INQUISITOR	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_LANDSKNECHT	Brave New World expansion
+UNITCLASS_MACHINE_GUN	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_MARINE	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_MISSIONARY	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_MUSICIAN	Brave New World expansion
+UNITCLASS_PRIVATEER	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_PROPHET	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_TRIPLANE	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_WRITER	Brave New World expansion
+UNITCLASS_WWI_BOMBER	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_WWI_TANK	Brave New World expansion|Gods & Kings expansion
+UNITCLASS_XCOM_SQUAD	Brave New World expansion
+UNITCOMBAT_CARRIER	Brave New World expansion
+UNITCOMBAT_NAVALMELEE	Brave New World expansion|Gods & Kings expansion
+UNITCOMBAT_NAVALRANGED	Brave New World expansion|Gods & Kings expansion
+UNITCOMBAT_SUBMARINE	Brave New World expansion
+UNIT_ARCHAEOLOGIST	Brave New World expansion
+UNIT_ASSYRIAN_SIEGE_TOWER	Brave New World expansion
+UNIT_AUSTRIAN_HUSSAR	Gods & Kings expansion
+UNIT_BABYLONIAN_BOWMAN	Babylon DLC
+UNIT_BARBARIAN_AXMAN	Brave New World expansion
+UNIT_BARBARIAN_HORSEMAN	Brave New World expansion
+UNIT_BAZOOKA	Brave New World expansion
+UNIT_BERBER_CAVALRY	Brave New World expansion
+UNIT_BRAZILIAN_PRACINHA	Brave New World expansion
+UNIT_BYZANTINE_CATAPHRACT	Gods & Kings expansion
+UNIT_BYZANTINE_DROMON	Gods & Kings expansion
+UNIT_CARAVAN	Brave New World expansion
+UNIT_CARGO_SHIP	Brave New World expansion
+UNIT_CARTHAGINIAN_FOREST_ELEPHANT	Gods & Kings expansion
+UNIT_CARTHAGINIAN_QUINQUEREME	Gods & Kings expansion
+UNIT_CELT_PICTISH_WARRIOR	Gods & Kings expansion
+UNIT_COMPOSITE_BOWMAN	Brave New World expansion|Gods & Kings expansion
+UNIT_DANISH_BERSERKER	Denmark DLC
+UNIT_DANISH_SKI_INFANTRY	Denmark DLC
+UNIT_DUTCH_SEA_BEGGAR	Gods & Kings expansion
+UNIT_ETHIOPIAN_MEHAL_SEFARI	Brave New World expansion|Gods & Kings expansion
+UNIT_GALLEASS	Brave New World expansion|Gods & Kings expansion
+UNIT_GATLINGGUN	Brave New World expansion|Gods & Kings expansion
+UNIT_GREAT_ADMIRAL	Brave New World expansion|Gods & Kings expansion
+UNIT_GREAT_WAR_INFANTRY	Brave New World expansion|Gods & Kings expansion
+UNIT_HUN_BATTERING_RAM	Gods & Kings expansion
+UNIT_HUN_HORSE_ARCHER	Gods & Kings expansion
+UNIT_INCAN_SLINGER	Spain & Inca DLC
+UNIT_INQUISITOR	Brave New World expansion|Gods & Kings expansion
+UNIT_KOREAN_HWACHA	Korea DLC
+UNIT_KOREAN_TURTLE_SHIP	Korea DLC
+UNIT_KRIS_SWORDSMAN	Brave New World expansion
+UNIT_MACHINE_GUN	Brave New World expansion|Gods & Kings expansion
+UNIT_MARINE	Brave New World expansion|Gods & Kings expansion
+UNIT_MAYAN_ATLATLIST	Gods & Kings expansion
+UNIT_MISSIONARY	Brave New World expansion|Gods & Kings expansion
+UNIT_MONGOLIAN_KESHIK	Mongolia DLC
+UNIT_MONGOLIAN_KHAN	Mongolia DLC
+UNIT_MUSICIAN	Brave New World expansion
+UNIT_POLISH_WINGED_HUSSAR	Brave New World expansion
+UNIT_POLYNESIAN_MAORI_WARRIOR	Polynesia DLC
+UNIT_PORTUGUESE_NAU	Brave New World expansion
+UNIT_PRIVATEER	Brave New World expansion|Gods & Kings expansion
+UNIT_PROPHET	Brave New World expansion|Gods & Kings expansion
+UNIT_SHOSHONE_COMANCHE_RIDERS	Brave New World expansion
+UNIT_SHOSHONE_PATHFINDER	Brave New World expansion
+UNIT_SPANISH_CONQUISTADOR	Gods & Kings expansion|Spain & Inca DLC
+UNIT_SPANISH_TERCIO	Gods & Kings expansion|Spain & Inca DLC
+UNIT_SWEDISH_CAROLEAN	Gods & Kings expansion
+UNIT_SWEDISH_HAKKAPELIITTA	Gods & Kings expansion
+UNIT_TRIPLANE	Brave New World expansion|Gods & Kings expansion
+UNIT_VENETIAN_GALLEASS	Brave New World expansion
+UNIT_VENETIAN_MERCHANT	Brave New World expansion
+UNIT_WRITER	Brave New World expansion
+UNIT_WWI_BOMBER	Brave New World expansion|Gods & Kings expansion
+UNIT_WWI_TANK	Brave New World expansion|Gods & Kings expansion
+UNIT_XCOM_SQUAD	Brave New World expansion
+UNIT_ZULU_IMPI	Brave New World expansion
+YIELD_CULTURE	Brave New World expansion|Gods & Kings expansion
+YIELD_FAITH	Brave New World expansion|Gods & Kings expansion

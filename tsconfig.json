@@ -1,0 +1,20 @@
+{
+  // The whole program: Electron main and preload, the engine (src/core), the
+  // renderer and the tests, with Node types. Strictness comes from
+  // tsconfig.base.json, the strict baseline; put project settings here, not
+  // there. tsconfig.web.json checks the renderer again without Node types.
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": ["src", "tests", "electron.vite.config.ts", "vitest.config.ts", "tools/web-preview"]
+}

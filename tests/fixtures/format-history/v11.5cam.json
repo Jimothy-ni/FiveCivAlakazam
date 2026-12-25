@@ -1,0 +1,46 @@
+{
+ "formatVersion": 11,
+ "properties": {
+  "name": "Format eleven",
+  "teaser": "Format eleven — created with FiveCivAlakazam.",
+  "description": "Format eleven — created with FiveCivAlakazam.",
+  "authors": "A",
+  "version": 1,
+  "guid": "5CA00011-0000-4000-8000-0000000000AA",
+  "affectsSavedGames": true,
+  "supportsSinglePlayer": true,
+  "supportsMultiplayer": true,
+  "supportsHotSeat": true,
+  "packages": {
+   "braveNewWorld": "require"
+  },
+  "typePrefix": ""
+ },
+ "components": [
+  {
+   "id": "awards",
+   "area": "victory",
+   "row": {
+    "existing": "VICTORY_SPACE_RACE"
+   },
+   "name": "Victory awards",
+   "columns": {},
+   "texts": {},
+   "assets": {},
+   "ext": {},
+   "lists": {
+    "VictoryPointAwards": {
+     "added": [
+      {
+       "VictoryPoints": 3
+      },
+      {
+       "VictoryPoints": 1
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "assets": []
+}

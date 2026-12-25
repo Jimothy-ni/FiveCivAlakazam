@@ -1,0 +1,61 @@
+# Release packaging config for electron-builder.
+# Produces installable / portable apps for end users — no Node, npm or dev
+# server required. Run `npm run package` (current OS) or `npm run package:win`
+# / `:linux`. Output lands in dist/.
+#
+# electron-vite builds the app into out/, so that is all electron-builder needs
+# to ship (it also folds in the production dependencies from node_modules
+# automatically). The app's icon is build/icon.ico (Windows)
+# and build/icons/<size>.png (Linux), made by tools/make-icon.mjs from the drawings in
+# tools/icon/.
+appId: io.github.jimothy-ni.fivecivalakazam
+productName: FiveCivAlakazam
+copyright: Copyright © Jimothy-ni. Licensed under GPL-3.0-or-later.
+
+# The app has no updater, so none of the files electron-builder makes for one.
+publish: null
+
+directories:
+  output: dist
+  buildResources: build
+
+files:
+  - out/**
+  - package.json
+  - LICENSE
+
+# The licences as plain files a person can open, in the app's resources folder.
+extraResources:
+  - LICENSE
+  - THIRD-PARTY-NOTICES.txt
+
+# Keep the app version display friendly across platforms.
+artifactName: ${productName}-${version}-${os}-${arch}.${ext}
+
+win:
+  target:
+    - nsis
+    - portable
+
+# Both Windows targets emit a .exe, so the global artifactName above would
+# resolve them to the same file. Give each a distinct name.
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  perMachine: false
+  # elevate.exe serves electron-updater, which 5CAM does not have; the setup asks for rights through its UAC plug-in.
+  packElevateHelper: false
+  artifactName: ${productName}-${version}-${os}-${arch}-setup.${ext}
+
+portable:
+  artifactName: ${productName}-${version}-${os}-${arch}-portable.${ext}
+
+linux:
+  # The folder of sizes in build/: the small ones are drawings of their own.
+  icon: icons
+  category: Development
+  # The window and the menu entry belong together by this name (package.json desktopName).
+  syncDesktopName: true
+  # AppImage only.
+  target:
+    - AppImage

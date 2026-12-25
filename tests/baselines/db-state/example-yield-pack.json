@@ -1,0 +1,419 @@
+{
+ "baseline": "example-yield-pack",
+ "project": "Counting House",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILDING_COUNTING_HOUSE": [
+   "BuildingClasses.Description@BUILDINGCLASS_COUNTING_HOUSE",
+   "Buildings.Description@BUILDING_COUNTING_HOUSE"
+  ],
+  "TXT_KEY_BUILDING_COUNTING_HOUSE_HELP": [
+   "(under TXT_KEY_BUILDING_COUNTING_HOUSE)",
+   "Buildings.Help@BUILDING_COUNTING_HOUSE"
+  ],
+  "TXT_KEY_BUILDING_COUNTING_HOUSE_PEDIA": [
+   "(under TXT_KEY_BUILDING_COUNTING_HOUSE)",
+   "Buildings.Civilopedia@BUILDING_COUNTING_HOUSE"
+  ],
+  "TXT_KEY_BUILDING_COUNTING_HOUSE_STRATEGY": [
+   "(under TXT_KEY_BUILDING_COUNTING_HOUSE)",
+   "Buildings.Strategy@BUILDING_COUNTING_HOUSE"
+  ]
+ },
+ "tables": {
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_COUNTING_HOUSE",
+     "Description": "«Counting House»",
+     "DefaultBuilding": "BUILDING_COUNTING_HOUSE",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_COUNTING_HOUSE",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 25
+    },
+    {
+     "BuildingType": "BUILDING_COUNTING_HOUSE",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 2
+    },
+    {
+     "BuildingType": "BUILDING_COUNTING_HOUSE",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 25
+    },
+    {
+     "BuildingType": "BUILDING_COUNTING_HOUSE",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 25
+    }
+   ]
+  },
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_COUNTING_HOUSE",
+     "ResourceType": "RESOURCE_GOLD",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_SeaPlotYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_COUNTING_HOUSE",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_SpecialistYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_COUNTING_HOUSE",
+     "SpecialistType": "SPECIALIST_MERCHANT",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_TerrainYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_COUNTING_HOUSE",
+     "TerrainType": "TERRAIN_DESERT",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_COUNTING_HOUSE",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_YieldModifiers": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_COUNTING_HOUSE",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 25
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_COUNTING_HOUSE",
+     "Description": "«Counting House»",
+     "Civilopedia": "«A hub of trade and accounting.»",
+     "Strategy": "«A hub of trade and accounting.»",
+     "Help": "«A hub of trade and accounting.»",
+     "GoldMaintenance": 0,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 120,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": -1,
+     "ConquestProb": 66,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 1,
+     "TradeRouteTargetBonus": 1,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_COUNTING_HOUSE",
+     "ArtDefineTag": "ART_DEF_BUILDING_MARKET",
+     "FreeStartEra": "ERA_INDUSTRIAL",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_CURRENCY",
+     "SpecialistType": "SPECIALIST_MERCHANT",
+     "SpecialistCount": 1,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 16,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "Counting House"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "Counting House"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "Counting House"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "Counting House"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "Counting House"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "Counting House"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "Counting House"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "Counting House"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "Counting House"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "A hub of trade and accounting."
+    },
+    {
+     "Text": "Counting House"
+    }
+   ]
+  }
+ }
+}

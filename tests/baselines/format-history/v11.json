@@ -1,0 +1,18 @@
+{
+ "errors": [],
+ "textKeys": {},
+ "tables": {
+  "VictoryPointAwards": {
+   "added": [
+    {
+     "VictoryType": "VICTORY_SPACE_RACE",
+     "VictoryPoints": 1
+    },
+    {
+     "VictoryType": "VICTORY_SPACE_RACE",
+     "VictoryPoints": 3
+    }
+   ]
+  }
+ }
+}

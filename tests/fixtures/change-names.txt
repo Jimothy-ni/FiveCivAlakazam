@@ -1,0 +1,2339 @@
+automation|AUTOMATE_BUILD|Automate (worker) changes
+automation|AUTOMATE_EXPLORE|Explore changes
+belief|BELIEF_ANCESTOR_WORSHIP|Ancestor Worship changes
+belief|BELIEF_ASCETISM|Asceticism changes
+belief|BELIEF_CATHEDRALS|Cathedrals changes
+belief|BELIEF_CEREMONIAL_BURIAL|Ceremonial Burial changes
+belief|BELIEF_CHARITABLE_MISSIONS|Charitable Missions changes
+belief|BELIEF_CHORAL_MUSIC|Choral Music changes
+belief|BELIEF_CHURCH_PROPERTY|Church Property changes
+belief|BELIEF_DANCE_AURORA|Dance of the Aurora changes
+belief|BELIEF_DEFENDER_FAITH|Defender of the Faith changes
+belief|BELIEF_DESERT_FOLKLORE|Desert Folklore changes
+belief|BELIEF_DIVINE_INSPIRATION|Divine Inspiration changes
+belief|BELIEF_EARTH_MOTHER|Earth Mother changes
+belief|BELIEF_EVANGELISM|Evangelism changes
+belief|BELIEF_FAITH_HEALERS|Faith Healers changes
+belief|BELIEF_FEED_WORLD|Feed the World changes
+belief|BELIEF_FERTILITY_RITES|Fertility Rites changes
+belief|BELIEF_FORMAL_LITURGY|Religious Idols changes
+belief|BELIEF_GODDESS_HUNT|Goddess of the Hunt changes
+belief|BELIEF_GODDESS_LOVE|Goddess of Love changes
+belief|BELIEF_GODDESS_STRATEGY|Goddess of Protection changes
+belief|BELIEF_GOD_CRAFTSMEN|God of Craftsmen changes
+belief|BELIEF_GOD_FESTIVALS|Goddess of Festivals changes
+belief|BELIEF_GOD_KING|God-King changes
+belief|BELIEF_GOD_SEA|God of the Sea changes
+belief|BELIEF_GOD_WAR|God of War changes
+belief|BELIEF_GURUSHIP|Guruship changes
+belief|BELIEF_HEATHEN_CONVERSION|Heathen Conversion changes
+belief|BELIEF_HOLY_ORDER|Holy Order changes
+belief|BELIEF_HOLY_WARRIORS|Holy Warriors changes
+belief|BELIEF_INITIATION_RITES|Initiation Rites changes
+belief|BELIEF_INTERFAITH_DIALOGUE|Interfaith Dialogue changes
+belief|BELIEF_ITINERANT_PREACHERS|Itinerant Preachers changes
+belief|BELIEF_JESUIT_EDUCATION|Jesuit Education changes
+belief|BELIEF_JUST_WAR|Just War changes
+belief|BELIEF_LITURGICAL_DRAMA|Liturgical Drama changes
+belief|BELIEF_MESSENGER_GODS|Messenger of the Gods changes
+belief|BELIEF_MESSIAH|Messiah changes
+belief|BELIEF_MISSIONARY_ZEAL|Missionary Zeal changes
+belief|BELIEF_MONASTERIES|Monasteries changes
+belief|BELIEF_MONUMENT_GODS|Monument to the Gods changes
+belief|BELIEF_MOSQUES|Mosques changes
+belief|BELIEF_ONE_WITH_NATURE|One with Nature changes
+belief|BELIEF_OPEN_SKY|God of the Open Sky changes
+belief|BELIEF_ORAL_TRADITION|Oral Tradition changes
+belief|BELIEF_PAGODAS|Pagodas changes
+belief|BELIEF_PAPAL_PRIMACY|Papal Primacy changes
+belief|BELIEF_PEACE_GARDENS|Peace Gardens changes
+belief|BELIEF_PEACE_LOVING|Peace Loving changes
+belief|BELIEF_PILGRIMAGE|Pilgrimage changes
+belief|BELIEF_RELIGIOUS_ART|Religious Art changes
+belief|BELIEF_RELIGIOUS_CENTER|Religious Center changes
+belief|BELIEF_RELIGIOUS_COMMUNITY|Religious Community changes
+belief|BELIEF_RELIGIOUS_FERVOR|Religious Fervor changes
+belief|BELIEF_RELIGIOUS_SETTLEMENTS|Religious Settlements changes
+belief|BELIEF_RELIGIOUS_TEXTS|Religious Texts changes
+belief|BELIEF_RELIGIOUS_UNITY|Religious Unity changes
+belief|BELIEF_RELIQUARY|Reliquary changes
+belief|BELIEF_SACRED_PATH|Sacred Path changes
+belief|BELIEF_SACRED_SITES|Sacred Sites changes
+belief|BELIEF_SACRED_WATERS|Sacred Waters changes
+belief|BELIEF_STONE_CIRCLES|Stone Circles changes
+belief|BELIEF_SUN_GOD|Sun God changes
+belief|BELIEF_SWORD_PLOWSHARES|Swords into Plowshares changes
+belief|BELIEF_TEARS_OF_GODS|Tears of the Gods changes
+belief|BELIEF_TITHE|Tithe changes
+belief|BELIEF_TO_GLORY_OF_GOD|To the Glory of God changes
+belief|BELIEF_UNDERGROUND_SECT|Underground Sect changes
+belief|BELIEF_UNITY_OF_PROPHETS|Unity of the Prophets changes
+belief|BELIEF_WORLD_CHURCH|World Church changes
+building|BUILDING_AIRPORT|Airport changes
+building|BUILDING_ALHAMBRA|Alhambra changes
+building|BUILDING_AMPHITHEATER|Amphitheater changes
+building|BUILDING_ANGKOR_WAT|Angkor Wat changes
+building|BUILDING_AQUEDUCT|Aqueduct changes
+building|BUILDING_ARMORY|Armory changes
+building|BUILDING_ARSENAL|Arsenal changes
+building|BUILDING_ARTISTS_GUILD|Artists’ Guild changes
+building|BUILDING_BANK|Bank changes
+building|BUILDING_BARRACKS|Barracks changes
+building|BUILDING_BAZAAR|Bazaar changes
+building|BUILDING_BIG_BEN|Big Ben changes
+building|BUILDING_BOMB_SHELTER|Bomb Shelter changes
+building|BUILDING_BOROBUDUR|Borobudur changes
+building|BUILDING_BRANDENBURG_GATE|Brandenburg Gate changes
+building|BUILDING_BROADCAST_TOWER|Broadcast Tower changes
+building|BUILDING_BROADWAY|Broadway changes
+building|BUILDING_BURIAL_TOMB|Burial Tomb changes
+building|BUILDING_CANDI|Candi changes
+building|BUILDING_CARAVANSARY|Caravansary changes
+building|BUILDING_CASTLE|Castle changes
+building|BUILDING_CATHEDRAL|Cathedral changes
+building|BUILDING_CEILIDH_HALL|Ceilidh Hall changes
+building|BUILDING_CHICHEN_ITZA|Chichen Itza changes
+building|BUILDING_CIRCUS_MAXIMUS|Circus Maximus changes
+building|BUILDING_CIRCUS|Circus changes
+building|BUILDING_CN_TOWER|CN Tower changes
+building|BUILDING_COFFEE_HOUSE|Coffee House changes
+building|BUILDING_COLOSSEUM|Colosseum changes
+building|BUILDING_COLOSSUS|Colossus changes
+building|BUILDING_CONSTABLE|Constabulary changes
+building|BUILDING_COURTHOUSE|Courthouse changes
+building|BUILDING_CRISTO_REDENTOR|Cristo Redentor changes
+building|BUILDING_DUCAL_STABLE|Ducal Stable changes
+building|BUILDING_EIFFEL_TOWER|Eiffel Tower changes
+building|BUILDING_FACTORY|Factory changes
+building|BUILDING_FLOATING_GARDENS|Floating Gardens changes
+building|BUILDING_FORBIDDEN_PALACE|Forbidden Palace changes
+building|BUILDING_FORGE|Forge changes
+building|BUILDING_GARDEN|Garden changes
+building|BUILDING_GLOBE_THEATER|Globe Theatre changes
+building|BUILDING_GRANARY|Granary changes
+building|BUILDING_GRAND_TEMPLE|Grand Temple changes
+building|BUILDING_GREAT_FIREWALL|Great Firewall changes
+building|BUILDING_GREAT_LIBRARY|Great Library changes
+building|BUILDING_GREAT_LIGHTHOUSE|Great Lighthouse changes
+building|BUILDING_GREAT_WALL|Great Wall changes
+building|BUILDING_HAGIA_SOPHIA|Hagia Sophia changes
+building|BUILDING_HANGING_GARDEN|Hanging Gardens changes
+building|BUILDING_HANSE|Hanse changes
+building|BUILDING_HARBOR|Harbor changes
+building|BUILDING_HERMITAGE|Hermitage changes
+building|BUILDING_HEROIC_EPIC|Heroic Epic changes
+building|BUILDING_HIMEJI_CASTLE|Himeji Castle changes
+building|BUILDING_HOSPITAL|Hospital changes
+building|BUILDING_HOTEL|Hotel changes
+building|BUILDING_HUBBLE|Hubble Space Telescope changes
+building|BUILDING_HYDRO_PLANT|Hydro Plant changes
+building|BUILDING_IKANDA|Ikanda changes
+building|BUILDING_INTELLIGENCE_AGENCY|National Intelligence Agency changes
+building|BUILDING_INTERNATIONAL_SPACE_STATION|International Space Station changes
+building|BUILDING_IRONWORKS|Ironworks changes
+building|BUILDING_KREMLIN|Kremlin changes
+building|BUILDING_KREPOST|Krepost changes
+building|BUILDING_LABORATORY|Research Lab changes
+building|BUILDING_LEANING_TOWER|Leaning Tower of Pisa changes
+building|BUILDING_LIBRARY|Library changes
+building|BUILDING_LIGHTHOUSE|Lighthouse changes
+building|BUILDING_LONGHOUSE|Longhouse changes
+building|BUILDING_LOUVRE|Louvre changes
+building|BUILDING_MACHU_PICHU|Machu Picchu changes
+building|BUILDING_MARKET|Market changes
+building|BUILDING_MAUSOLEUM_HALICARNASSUS|Mausoleum of Halicarnassus changes
+building|BUILDING_MAYA_PYRAMID|Maya Pyramid changes
+building|BUILDING_MEDICAL_LAB|Medical Lab changes
+building|BUILDING_MILITARY_ACADEMY|Military Academy changes
+building|BUILDING_MILITARY_BASE|Military Base changes
+building|BUILDING_MINT|Mint changes
+building|BUILDING_MONASTERY|Monastery changes
+building|BUILDING_MONUMENT|Monument changes
+building|BUILDING_MOSQUE_OF_DJENNE|Great Mosque of Djenne changes
+building|BUILDING_MOSQUE|Mosque changes
+building|BUILDING_MUD_PYRAMID_MOSQUE|Mud Pyramid Mosque changes
+building|BUILDING_MUGHAL_FORT|Mughal Fort changes
+building|BUILDING_MUSEUM|Museum changes
+building|BUILDING_MUSICIANS_GUILD|Musicians’ Guild changes
+building|BUILDING_NATIONAL_COLLEGE|National College changes
+building|BUILDING_NATIONAL_EPIC|National Epic changes
+building|BUILDING_NATIONAL_TREASURY|East India Company changes
+building|BUILDING_NEUSCHWANSTEIN|Neuschwanstein changes
+building|BUILDING_NOTRE_DAME|Notre Dame changes
+building|BUILDING_NUCLEAR_PLANT|Nuclear Plant changes
+building|BUILDING_OBSERVATORY|Observatory changes
+building|BUILDING_OPERA_HOUSE|Opera House changes
+building|BUILDING_ORACLE|Oracle changes
+building|BUILDING_OXFORD_UNIVERSITY|Oxford University changes
+building|BUILDING_PAGODA|Pagoda changes
+building|BUILDING_PALACE|Palace changes
+building|BUILDING_PAPER_MAKER|Paper Maker changes
+building|BUILDING_PARTHENON|Parthenon changes
+building|BUILDING_PENTAGON|Pentagon changes
+building|BUILDING_PETRA|Petra changes
+building|BUILDING_POLICE_STATION|Police Station changes
+building|BUILDING_PORCELAIN_TOWER|Porcelain Tower changes
+building|BUILDING_PRORA_RESORT|Prora changes
+building|BUILDING_PUBLIC_SCHOOL|Public School changes
+building|BUILDING_PYRAMID|Pyramids changes
+building|BUILDING_RECYCLING_CENTER|Recycling Center changes
+building|BUILDING_RED_FORT|Red Fort changes
+building|BUILDING_ROYAL_LIBRARY|Royal Library changes
+building|BUILDING_SATRAPS_COURT|Satrap’s Court changes
+building|BUILDING_SEAPORT|Seaport changes
+building|BUILDING_SHRINE|Shrine changes
+building|BUILDING_SISTINE_CHAPEL|Sistine Chapel changes
+building|BUILDING_SOLAR_PLANT|Solar Plant changes
+building|BUILDING_SPACESHIP_FACTORY|Spaceship Factory changes
+building|BUILDING_STABLE|Stable changes
+building|BUILDING_STADIUM|Stadium changes
+building|BUILDING_STATUE_OF_LIBERTY|Statue of Liberty changes
+building|BUILDING_STATUE_ZEUS|Statue of Zeus changes
+building|BUILDING_STELE|Stele changes
+building|BUILDING_STOCK_EXCHANGE|Stock Exchange changes
+building|BUILDING_STONEHENGE|Stonehenge changes
+building|BUILDING_STONE_WORKS|Stone Works changes
+building|BUILDING_SYDNEY_OPERA_HOUSE|Sydney Opera House changes
+building|BUILDING_TAJ_MAHAL|Taj Mahal changes
+building|BUILDING_TEMPLE_ARTEMIS|Temple of Artemis changes
+building|BUILDING_TEMPLE|Temple changes
+building|BUILDING_TERRACOTTA_ARMY|Terracotta Army changes
+building|BUILDING_THEATRE|Zoo changes
+building|BUILDING_TOURIST_CENTER|National Visitor Center changes
+building|BUILDING_UFFIZI|Uffizi changes
+building|BUILDING_UNIVERSITY|University changes
+building|BUILDING_WALLS_OF_BABYLON|Walls of Babylon changes
+building|BUILDING_WALLS|Walls changes
+building|BUILDING_WATERMILL|Water Mill changes
+building|BUILDING_WAT|Wat changes
+building|BUILDING_WINDMILL|Windmill changes
+building|BUILDING_WORKSHOP|Workshop changes
+building|BUILDING_WRITERS_GUILD|Writers’ Guild changes
+build|BUILD_ACADEMY|Academy changes
+build|BUILD_ARCHAEOLOGY_DIG|Archaeological Dig changes
+build|BUILD_BRAZILWOOD_CAMP|Brazilwood Camp changes
+build|BUILD_CAMP|Camp changes
+build|BUILD_CHATEAU|Chateau changes
+build|BUILD_CITADEL|Citadel changes
+build|BUILD_CUSTOMS_HOUSE|Customs House changes
+build|BUILD_FARM|Farm changes
+build|BUILD_FEITORIA|Feitoria changes
+build|BUILD_FISHING_BOATS_NO_KILL|Fishing Boats (keeps the unit) changes
+build|BUILD_FISHING_BOATS|Fishing Boats changes
+build|BUILD_FORT|Fort changes
+build|BUILD_HOLY_SITE|Holy Site changes
+build|BUILD_KASBAH|Kasbah changes
+build|BUILD_LANDMARK|Landmark changes
+build|BUILD_LUMBERMILL|Lumber Mill changes
+build|BUILD_MANUFACTORY|Manufactory changes
+build|BUILD_MINE|Mine changes
+build|BUILD_MOAI|Moai changes
+build|BUILD_OFFSHORE_PLATFORM|Offshore Platform changes
+build|BUILD_PASTURE|Pasture changes
+build|BUILD_PLANTATION|Plantation changes
+build|BUILD_POLDER|Polder changes
+build|BUILD_QUARRY|Quarry changes
+build|BUILD_RAILROAD|Railroad changes
+build|BUILD_REMOVE_FOREST|Remove Forest changes
+build|BUILD_REMOVE_JUNGLE|Remove Jungle changes
+build|BUILD_REMOVE_MARSH|Remove Marsh changes
+build|BUILD_REMOVE_ROUTE|Remove road or railroad changes
+build|BUILD_REPAIR|Repair a pillaged tile changes
+build|BUILD_ROAD|Road changes
+build|BUILD_SCRUB_FALLOUT|Scrub Fallout changes
+build|BUILD_TERRACE_FARM|Terrace Farm changes
+build|BUILD_TRADING_POST|Trading Post changes
+build|BUILD_WELL|Oil Well changes
+citySpecialization|CITYSPECIALIZATION_COMMERCE|Makes gold changes
+citySpecialization|CITYSPECIALIZATION_EMERGENCY_UNITS|Trains units in an emergency changes
+citySpecialization|CITYSPECIALIZATION_GENERAL_ECONOMIC|A bit of everything changes
+citySpecialization|CITYSPECIALIZATION_MILITARY_NAVAL|Builds the navy changes
+citySpecialization|CITYSPECIALIZATION_MILITARY_TRAINING|Trains the army changes
+citySpecialization|CITYSPECIALIZATION_PRODUCTION_SPACESHIP|Builds spaceship parts changes
+citySpecialization|CITYSPECIALIZATION_PRODUCTION_WONDER|Builds wonders changes
+citySpecialization|CITYSPECIALIZATION_SCIENCE|Makes science changes
+citySpecialization|CITYSPECIALIZATION_SETTLER_PUMP|Grows and trains settlers (food) changes
+cityStateKind|MINOR_TRAIT_CULTURED|Cultured changes
+cityStateKind|MINOR_TRAIT_MARITIME|Maritime changes
+cityStateKind|MINOR_TRAIT_MERCANTILE|Mercantile changes
+cityStateKind|MINOR_TRAIT_MILITARISTIC|Militaristic changes
+cityStateKind|MINOR_TRAIT_RELIGIOUS|Religious changes
+cityStateStatus|MINOR_FRIENDSHIP_STATUS_AFRAID|Afraid (you could demand tribute) changes
+cityStateStatus|MINOR_FRIENDSHIP_STATUS_ALLIES|Allies changes
+cityStateStatus|MINOR_FRIENDSHIP_STATUS_ANGRY|Angry changes
+cityStateStatus|MINOR_FRIENDSHIP_STATUS_FRIENDS|Friends changes
+cityStateStatus|MINOR_FRIENDSHIP_STATUS_NEUTRAL|Neutral changes
+cityStateStatus|MINOR_FRIENDSHIP_STATUS_WAR|At war changes
+cityState|MINOR_CIV_ALMATY|Almaty changes
+cityState|MINOR_CIV_ANTANANARIVO|Antananarivo changes
+cityState|MINOR_CIV_ANTWERP|Antwerp changes
+cityState|MINOR_CIV_BELGRADE|Belgrade changes
+cityState|MINOR_CIV_BOGOTA|Bogota changes
+cityState|MINOR_CIV_BRATISLAVA|Bratislava changes
+cityState|MINOR_CIV_BRUSSELS|Brussels changes
+cityState|MINOR_CIV_BUCHAREST|Bucharest changes
+cityState|MINOR_CIV_BUDAPEST|Budapest changes
+cityState|MINOR_CIV_BUENOS_AIRES|Buenos Aires changes
+cityState|MINOR_CIV_BYBLOS|Byblos changes
+cityState|MINOR_CIV_CAHOKIA|Cahokia changes
+cityState|MINOR_CIV_CAPE_TOWN|Cape Town changes
+cityState|MINOR_CIV_COLOMBO|Colombo changes
+cityState|MINOR_CIV_FLORENCE|Florence changes
+cityState|MINOR_CIV_GENEVA|Geneva changes
+cityState|MINOR_CIV_GENOA|Genoa changes
+cityState|MINOR_CIV_HANOI|Hanoi changes
+cityState|MINOR_CIV_HONG_KONG|Hong Kong changes
+cityState|MINOR_CIV_IFE|Ife changes
+cityState|MINOR_CIV_JERUSALEM|Jerusalem changes
+cityState|MINOR_CIV_KABUL|Kabul changes
+cityState|MINOR_CIV_KATHMANDU|Kathmandu changes
+cityState|MINOR_CIV_KIEV|Kiev changes
+cityState|MINOR_CIV_KUALA_LUMPUR|Kuala Lumpur changes
+cityState|MINOR_CIV_KYZYL|Kyzyl changes
+cityState|MINOR_CIV_LA_VENTA|La Venta changes
+cityState|MINOR_CIV_LHASA|Lhasa changes
+cityState|MINOR_CIV_MALACCA|Malacca changes
+cityState|MINOR_CIV_MANILA|Manila changes
+cityState|MINOR_CIV_MBANZA_KONGO|M’banza-Kongo changes
+cityState|MINOR_CIV_MELBOURNE|Melbourne changes
+cityState|MINOR_CIV_MILAN|Milan changes
+cityState|MINOR_CIV_MOGADISHU|Mogadishu changes
+cityState|MINOR_CIV_MOMBASA|Mombasa changes
+cityState|MINOR_CIV_MONACO|Monaco changes
+cityState|MINOR_CIV_ORMUS|Ormus changes
+cityState|MINOR_CIV_PANAMA_CITY|Panama City changes
+cityState|MINOR_CIV_PRAGUE|Prague changes
+cityState|MINOR_CIV_QUEBEC_CITY|Quebec City changes
+cityState|MINOR_CIV_RAGUSA|Ragusa changes
+cityState|MINOR_CIV_RIGA|Riga changes
+cityState|MINOR_CIV_SAMARKAND|Samarkand changes
+cityState|MINOR_CIV_SIDON|Sidon changes
+cityState|MINOR_CIV_SINGAPORE|Singapore changes
+cityState|MINOR_CIV_SOFIA|Sofia changes
+cityState|MINOR_CIV_SYDNEY|Sydney changes
+cityState|MINOR_CIV_TYRE|Tyre changes
+cityState|MINOR_CIV_UR|Ur changes
+cityState|MINOR_CIV_VALLETTA|Valletta changes
+cityState|MINOR_CIV_VANCOUVER|Vancouver changes
+cityState|MINOR_CIV_VATICAN_CITY|Vatican City changes
+cityState|MINOR_CIV_VILNIUS|Vilnius changes
+cityState|MINOR_CIV_WELLINGTON|Wellington changes
+cityState|MINOR_CIV_WITTENBERG|Wittenberg changes
+cityState|MINOR_CIV_YEREVAN|Yerevan changes
+cityState|MINOR_CIV_ZANZIBAR|Zanzibar changes
+cityState|MINOR_CIV_ZURICH|Zurich changes
+cityStrategy|AICITYSTRATEGY_CAPITAL_NEED_SETTLER|Capital needs a settler changes
+cityStrategy|AICITYSTRATEGY_CAPITAL_UNDER_THREAT|Capital under threat changes
+cityStrategy|AICITYSTRATEGY_COAST_CITY|Coastal city changes
+cityStrategy|AICITYSTRATEGY_ENOUGH_NAVAL_TILE_IMPROVEMENT|Has enough work boats changes
+cityStrategy|AICITYSTRATEGY_ENOUGH_TILE_IMPROVERS|Has enough workers changes
+cityStrategy|AICITYSTRATEGY_FIRST_CULTURE_BUILDING_EMERGENCY|First culture building, urgently changes
+cityStrategy|AICITYSTRATEGY_FIRST_CULTURE_BUILDING|First culture building changes
+cityStrategy|AICITYSTRATEGY_FIRST_FAITH_BUILDING|First faith building changes
+cityStrategy|AICITYSTRATEGY_FIRST_GOLD_BUILDING|First gold building changes
+cityStrategy|AICITYSTRATEGY_FIRST_PRODUCTION_BUILDING|First production building changes
+cityStrategy|AICITYSTRATEGY_FIRST_SCIENCE_BUILDING|First science building changes
+cityStrategy|AICITYSTRATEGY_FOREST_CITY|Forest city changes
+cityStrategy|AICITYSTRATEGY_GOOD_AIRLIFT_CITY|Good airlift city changes
+cityStrategy|AICITYSTRATEGY_GOOD_GP_CITY|Good Great People city changes
+cityStrategy|AICITYSTRATEGY_HAVE_TRAINING_FACILITY|Has a training building changes
+cityStrategy|AICITYSTRATEGY_HILL_CITY|Hill city changes
+cityStrategy|AICITYSTRATEGY_INTERNATIONAL_TRADE_DESTINATION|Foreign trade routes end here changes
+cityStrategy|AICITYSTRATEGY_INTERNATIONAL_TRADE_ORIGIN|Foreign trade routes start here changes
+cityStrategy|AICITYSTRATEGY_IS_PUPPET|Puppet city changes
+cityStrategy|AICITYSTRATEGY_JUNGLE_CITY|Jungle city changes
+cityStrategy|AICITYSTRATEGY_KEY_SCIENCE_CITY|Key science city changes
+cityStrategy|AICITYSTRATEGY_LANDLOCKED|Landlocked city changes
+cityStrategy|AICITYSTRATEGY_LARGE_CITY|Large city changes
+cityStrategy|AICITYSTRATEGY_MANY_TECHS_STOLEN|Technologies stolen here changes
+cityStrategy|AICITYSTRATEGY_MEDIUM_CITY_HIGH_DIFFICULTY|Medium city at a high difficulty level changes
+cityStrategy|AICITYSTRATEGY_MEDIUM_CITY|Medium city changes
+cityStrategy|AICITYSTRATEGY_MOUNTAIN_CITY|Mountain city changes
+cityStrategy|AICITYSTRATEGY_NEED_CULTURE_BUILDING|Needs a Great Work building changes
+cityStrategy|AICITYSTRATEGY_NEED_IMPROVEMENT_FOOD|Needs food from its tiles changes
+cityStrategy|AICITYSTRATEGY_NEED_IMPROVEMENT_PRODUCTION|Needs production from its tiles changes
+cityStrategy|AICITYSTRATEGY_NEED_INTERNATIONAL_LAND_TRADE_ROUTE|Can start a land trade route changes
+cityStrategy|AICITYSTRATEGY_NEED_INTERNATIONAL_SEA_TRADE_ROUTE|Can start a sea trade route changes
+cityStrategy|AICITYSTRATEGY_NEED_NAVAL_GROWTH|Needs growth from the sea changes
+cityStrategy|AICITYSTRATEGY_NEED_NAVAL_TILE_IMPROVEMENT|Needs work boats changes
+cityStrategy|AICITYSTRATEGY_NEED_TILE_IMPROVERS|Empire needs workers changes
+cityStrategy|AICITYSTRATEGY_NEED_TOURISM_BUILDING|Needs a tourism building changes
+cityStrategy|AICITYSTRATEGY_NO_NEED_INTERNATIONAL_LAND_TRADE_ROUTE|Cannot start a land trade route changes
+cityStrategy|AICITYSTRATEGY_NO_NEED_INTERNATIONAL_SEA_TRADE_ROUTE|Cannot start a sea trade route changes
+cityStrategy|AICITYSTRATEGY_ORIGINAL_CAPITAL|Original capital changes
+cityStrategy|AICITYSTRATEGY_RIVER_CITY|River city changes
+cityStrategy|AICITYSTRATEGY_SMALL_CITY|Small city changes
+cityStrategy|AICITYSTRATEGY_TINY_CITY|Tiny city changes
+cityStrategy|AICITYSTRATEGY_UNDER_BLOCKADE|Under blockade changes
+cityStrategy|AICITYSTRATEGY_WANT_TILE_IMPROVERS|Wants more workers changes
+civilization|CIVILIZATION_AMERICA|America changes
+civilization|CIVILIZATION_ARABIA|Arabia changes
+civilization|CIVILIZATION_ASSYRIA|Assyria changes
+civilization|CIVILIZATION_AUSTRIA|Austria changes
+civilization|CIVILIZATION_AZTEC|Aztecs changes
+civilization|CIVILIZATION_BABYLON|Babylon changes
+civilization|CIVILIZATION_BRAZIL|Brazil changes
+civilization|CIVILIZATION_BYZANTIUM|Byzantium changes
+civilization|CIVILIZATION_CARTHAGE|Carthage changes
+civilization|CIVILIZATION_CELTS|Celts changes
+civilization|CIVILIZATION_CHINA|China changes
+civilization|CIVILIZATION_DENMARK|Denmark changes
+civilization|CIVILIZATION_EGYPT|Egypt changes
+civilization|CIVILIZATION_ENGLAND|England changes
+civilization|CIVILIZATION_ETHIOPIA|Ethiopia changes
+civilization|CIVILIZATION_FRANCE|France changes
+civilization|CIVILIZATION_GERMANY|Germany changes
+civilization|CIVILIZATION_GREECE|Greece changes
+civilization|CIVILIZATION_HUNS|Huns changes
+civilization|CIVILIZATION_INCA|Inca changes
+civilization|CIVILIZATION_INDIA|India changes
+civilization|CIVILIZATION_INDONESIA|Indonesia changes
+civilization|CIVILIZATION_IROQUOIS|Iroquois changes
+civilization|CIVILIZATION_JAPAN|Japan changes
+civilization|CIVILIZATION_KOREA|Korea changes
+civilization|CIVILIZATION_MAYA|Maya changes
+civilization|CIVILIZATION_MONGOL|Mongolia changes
+civilization|CIVILIZATION_MOROCCO|Morocco changes
+civilization|CIVILIZATION_NETHERLANDS|Netherlands changes
+civilization|CIVILIZATION_OTTOMAN|Ottomans changes
+civilization|CIVILIZATION_PERSIA|Persia changes
+civilization|CIVILIZATION_POLAND|Poland changes
+civilization|CIVILIZATION_POLYNESIA|Polynesia changes
+civilization|CIVILIZATION_PORTUGAL|Portugal changes
+civilization|CIVILIZATION_ROME|Rome changes
+civilization|CIVILIZATION_RUSSIA|Russia changes
+civilization|CIVILIZATION_SHOSHONE|Shoshone changes
+civilization|CIVILIZATION_SIAM|Siam changes
+civilization|CIVILIZATION_SONGHAI|Songhai changes
+civilization|CIVILIZATION_SPAIN|Spain changes
+civilization|CIVILIZATION_SWEDEN|Sweden changes
+civilization|CIVILIZATION_VENICE|Venice changes
+civilization|CIVILIZATION_ZULU|Zulus changes
+command|COMMAND_AUTOMATE|Automate changes
+command|COMMAND_CANCEL_ALL|Cancel all changes
+command|COMMAND_CANCEL|Cancel changes
+command|COMMAND_DELETE|Delete changes
+command|COMMAND_GIFT|Gift changes
+command|COMMAND_HOTKEY|Hotkey changes
+command|COMMAND_PROMOTION|Promotion changes
+command|COMMAND_STOP_AUTOMATION|Stop automation changes
+command|COMMAND_UPGRADE|Upgrade changes
+command|COMMAND_WAKE|Wake changes
+concept|CONCEPT_ADVISORS_CONTACTING|Advisors: contacting changes
+concept|CONCEPT_ADVISORS_ECONOMIC|Advisors: economic changes
+concept|CONCEPT_ADVISORS_FOREIGN|Advisors: foreign changes
+concept|CONCEPT_ADVISORS_MILITARY|Advisors: military changes
+concept|CONCEPT_ADVISORS_SCIENCE|Advisors: science changes
+concept|CONCEPT_ADVISORS_TURNINGOFF|Advisors: turning them off changes
+concept|CONCEPT_ADVISORS|Advisors changes
+concept|CONCEPT_AIR_POWER_AIR_STRIKE_RULES|Air power: air strike rules changes
+concept|CONCEPT_AIR_POWER_AIR_STRIKE|Air power: air strike changes
+concept|CONCEPT_AIR_POWER_AIR_SWEEPS_RULES|Air power: air sweeps rules changes
+concept|CONCEPT_AIR_POWER_AIR_SWEEP|Air power: air sweep changes
+concept|CONCEPT_AIR_POWER_AIR_UNITS|Air power: air units changes
+concept|CONCEPT_AIR_POWER_ATOMIC_BOMBS_RULES|Air power: atomic bombs rules changes
+concept|CONCEPT_AIR_POWER_BASES_ATOMIC|Air bases: atomic changes
+concept|CONCEPT_AIR_POWER_BASES_BOMBERS|Air bases: bombers changes
+concept|CONCEPT_AIR_POWER_BASES_FIGHTERS|Air bases: fighters changes
+concept|CONCEPT_AIR_POWER_BASES_LOCATION|Air bases: location changes
+concept|CONCEPT_AIR_POWER_BASES_MISSILES|Air bases: missiles changes
+concept|CONCEPT_AIR_POWER_BASES_NAVAL_UNIT_CARRIER|Air bases: ships, Carrier changes
+concept|CONCEPT_AIR_POWER_BASES_NAVAL_UNIT_MISSLE_CRUISER|Air bases: ships, Missile Cruiser changes
+concept|CONCEPT_AIR_POWER_BASES_NAVAL_UNIT_NUCLEAR_SUBMARINE|Air bases: ships, Nuclear Submarine changes
+concept|CONCEPT_AIR_POWER_BASES_NAVAL_UNIT|Air bases: ships changes
+concept|CONCEPT_AIR_POWER_BASES_STEALTH|Air bases: stealth changes
+concept|CONCEPT_AIR_POWER_BASES|Air bases changes
+concept|CONCEPT_AIR_POWER_HELICOPTER_GUNSHIPS_ANTI_TANK|Air power: helicopter gunships anti tank changes
+concept|CONCEPT_AIR_POWER_HELICOPTER_GUNSHIPS_MOVEMENT|Air power: helicopter gunships movement changes
+concept|CONCEPT_AIR_POWER_HELICOPTER_GUNSHIPS|Air power: helicopter gunships changes
+concept|CONCEPT_AIR_POWER_INTERCEPTION_RULES|Air power: interception rules changes
+concept|CONCEPT_AIR_POWER_INTERCEPTION|Air power: interception changes
+concept|CONCEPT_AIR_POWER_MISSILES_RULES|Air power: missiles rules changes
+concept|CONCEPT_AIR_POWER_MISSIONS|Air power: missions changes
+concept|CONCEPT_AIR_POWER_NUCLEAR_MISSILES_RULES|Air power: nuclear missiles rules changes
+concept|CONCEPT_AIR_POWER_RANGE|Air power: range changes
+concept|CONCEPT_AIR_POWER_REBASE|Air power: rebase changes
+concept|CONCEPT_AIR_POWER_RECON|Air power: recon changes
+concept|CONCEPT_AIR_POWER_STACKING|Air power: stacking changes
+concept|CONCEPT_AIR_POWER|Air power changes
+concept|CONCEPT_ANCIENT_RUINS_BENEFITS_CULTURE|Ancient ruins: culture changes
+concept|CONCEPT_ANCIENT_RUINS_BENEFITS_FREE_TECHNOLOGY|Ancient ruins: free technology changes
+concept|CONCEPT_ANCIENT_RUINS_BENEFITS_MAP|Ancient ruins: map changes
+concept|CONCEPT_ANCIENT_RUINS_BENEFITS_SETTLERS_AND_WORKERS|Ancient ruins: settlers and workers changes
+concept|CONCEPT_ANCIENT_RUINS_BENEFITS_SURVIVORS|Ancient ruins: survivors changes
+concept|CONCEPT_ANCIENT_RUINS_BENEFITS_TREASURE|Ancient ruins: treasure changes
+concept|CONCEPT_ANCIENT_RUINS_BENEFITS_WEAPONS|Ancient ruins: weapons changes
+concept|CONCEPT_ANCIENT_RUINS_BENEFITS|Ancient ruins: what they give changes
+concept|CONCEPT_ANCIENT_RUINS|Ancient ruins changes
+concept|CONCEPT_BARBARIANS_AND_ANCIENT_RUINS|Barbarians: and ancient ruins changes
+concept|CONCEPT_BARBARIANS_CAPTURING_CIVILIANS|Barbarians: capturing civilians changes
+concept|CONCEPT_BARBARIANS_ENCAMPMENTS_DESTROYING|Barbarians: encampments destroying changes
+concept|CONCEPT_BARBARIANS_ENCAMPMENTS_NEW|Barbarians: encampments new changes
+concept|CONCEPT_BARBARIANS_ENCAMPMENTS|Barbarians: encampments changes
+concept|CONCEPT_BARBARIANS_EXPERIENCE_POINT_LIMITS|Barbarians: experience point limits changes
+concept|CONCEPT_BARBARIANS_THE_END|Barbarians: when they end changes
+concept|CONCEPT_BARBARIANS_UNITS_NAVAL|Barbarians: units naval changes
+concept|CONCEPT_BARBARIANS_UNITS|Barbarians: units changes
+concept|CONCEPT_BARBARIANS|Barbarians changes
+concept|CONCEPT_BUILDINGS_CAPTURED_CITIES|Buildings: captured cities changes
+concept|CONCEPT_BUILDINGS_CONSTRUCTION|Buildings: construction changes
+concept|CONCEPT_BUILDINGS_MAINTENANCE|Buildings: maintenance changes
+concept|CONCEPT_BUILDINGS_PALACE|Buildings: palace changes
+concept|CONCEPT_BUILDINGS_PREREQUISITES|Buildings: prerequisites changes
+concept|CONCEPT_BUILDINGS_PURCHASING|Buildings: purchasing changes
+concept|CONCEPT_BUILDINGS_SPECIALISTS|Buildings: specialists changes
+concept|CONCEPT_BUILDINGS|Buildings changes
+concept|CONCEPT_CITIES|Cities changes
+concept|CONCEPT_CITY_ANNEX|City: annex changes
+concept|CONCEPT_CITY_ASSIGNINGCITIZENS|City: assigning citizens changes
+concept|CONCEPT_CITY_ATTACKING_MELEE|City: attacking melee changes
+concept|CONCEPT_CITY_ATTACKING_RANGED|City: attacking ranged changes
+concept|CONCEPT_CITY_BANNER|City: banner changes
+concept|CONCEPT_CITY_BUILD|City: build changes
+concept|CONCEPT_CITY_CHANGE_BUILD|City: change build changes
+concept|CONCEPT_CITY_COMBATUNITS|City: combat units changes
+concept|CONCEPT_CITY_COMBAT|City: combat changes
+concept|CONCEPT_CITY_CONQUERING|City: conquering changes
+concept|CONCEPT_CITY_CONSTRUCTING_BUILDINGS|City: constructing buildings changes
+concept|CONCEPT_CITY_CONSTRUCTING_UNITS|City: constructing units changes
+concept|CONCEPT_CITY_CONSTRUCTING_WONDERS|City: constructing wonders changes
+concept|CONCEPT_CITY_CONSTRUCTION|City: construction changes
+concept|CONCEPT_CITY_DEFENDING|City: defending changes
+concept|CONCEPT_CITY_DESTROY|City: destroy changes
+concept|CONCEPT_CITY_IMPROVINGLAND|City: improving the land changes
+concept|CONCEPT_CITY_INDESTRUCTABLE|City: cities that cannot be destroyed changes
+concept|CONCEPT_CITY_PUPPET|City: puppet changes
+concept|CONCEPT_CITY_PURCHASEITEM|City: buying something changes
+concept|CONCEPT_CITY_SCREEN|City: screen changes
+concept|CONCEPT_CITY_SPECIALISTS_BENEFIT|City: specialists benefit changes
+concept|CONCEPT_CITY_SPECIALISTS_NOTWORKTILE|City: specialists work no tile changes
+concept|CONCEPT_CITY_SPECIALISTS|City: specialists changes
+concept|CONCEPT_CITY_STATE_BULLYING|City-states: bullying changes
+concept|CONCEPT_CITY_STATE_COMMUNICATION|City-states: communication changes
+concept|CONCEPT_CITY_STATE_DIPLOMACY_VICTORY|City-states: diplomacy victory changes
+concept|CONCEPT_CITY_STATE_INFLUENCE_DO_NOTHING|City-state influence: do nothing changes
+concept|CONCEPT_CITY_STATE_INFLUENCE_GIVE_GOLD|City-state influence: give gold changes
+concept|CONCEPT_CITY_STATE_INFLUENCE_GIVE_UNITS|City-state influence: give units changes
+concept|CONCEPT_CITY_STATE_INFLUENCE_LEVELS_ALLIES|City-state influence: allies changes
+concept|CONCEPT_CITY_STATE_INFLUENCE_LEVELS_FRIENDS|City-state influence: friends changes
+concept|CONCEPT_CITY_STATE_INFLUENCE_LEVELS_NEUTRAL|City-state influence: neutral changes
+concept|CONCEPT_CITY_STATE_INFLUENCE_LEVELS_PERMANENT_WAR|City-state influence: permanent war changes
+concept|CONCEPT_CITY_STATE_INFLUENCE_LEVELS_WAR|City-state influence: war changes
+concept|CONCEPT_CITY_STATE_INFLUENCE_LEVELS|City-state influence: levels changes
+concept|CONCEPT_CITY_STATE_INFLUENCE|City-state influence changes
+concept|CONCEPT_CITY_STATE_LIBERATING|City-states: liberating changes
+concept|CONCEPT_CITY_STATE_MERCANTILE|City-states: mercantile changes
+concept|CONCEPT_CITY_STATE_MISSIONS|City-states: missions changes
+concept|CONCEPT_CITY_STATE_RELIGIOUS|City-states: religious changes
+concept|CONCEPT_CITY_STATE_SPREAD_RELIGION|City-states: spread religion changes
+concept|CONCEPT_CITY_STATE_TYPES_CULTURED|City-states: cultured changes
+concept|CONCEPT_CITY_STATE_TYPES_MARITIME|City-states: maritime changes
+concept|CONCEPT_CITY_STATE_TYPES_MILITARISTIC|City-states: militaristic changes
+concept|CONCEPT_CITY_STATE_TYPES|City-states: kinds changes
+concept|CONCEPT_CITY_STATE_WAR|City-states: war changes
+concept|CONCEPT_CITY_STATE|City-states changes
+concept|CONCEPT_CITY_UNEMPLOYED_CITIZENS|City: unemployed citizens changes
+concept|CONCEPT_CITY_WORKINGLAND|City: working the land changes
+concept|CONCEPT_COMBAT_ALERT|Combat: alert changes
+concept|CONCEPT_COMBAT_BONUSES_FORTIFICATION|Combat: bonuses fortification changes
+concept|CONCEPT_COMBAT_BONUSES_FORT|Combat: bonuses fort changes
+concept|CONCEPT_COMBAT_BONUSES_TERRAIN|Combat: bonuses terrain changes
+concept|CONCEPT_COMBAT_BONUSES|Combat: bonuses changes
+concept|CONCEPT_COMBAT_CITY_ATTACKING_WITH_MELEE_UNITS|Combat: city attacking with melee units changes
+concept|CONCEPT_COMBAT_CITY_ATTACKING_WITH_RANGED_UNITS|Combat: city attacking with ranged units changes
+concept|CONCEPT_COMBAT_CITY_BOMBARD|Combat: city bombard changes
+concept|CONCEPT_COMBAT_CITY_CAPTURE_MORE|Combat: city capture more changes
+concept|CONCEPT_COMBAT_CITY_CAPTURE|Combat: city capture changes
+concept|CONCEPT_COMBAT_CITY_COMBAT_STRENGTH|Combat: city combat strength changes
+concept|CONCEPT_COMBAT_CITY_GARRISON|Combat: city garrison changes
+concept|CONCEPT_COMBAT_CITY_HEALING_DAMAGE|Combat: city healing damage changes
+concept|CONCEPT_COMBAT_CITY_HIT_POINTS|Combat: city hit points changes
+concept|CONCEPT_COMBAT_COMBAT_INFORMATION_TABLE|Combat: combat information table changes
+concept|CONCEPT_COMBAT_DECLARE_WAR_ATTACK_UNIT|Combat: declare war attack unit changes
+concept|CONCEPT_COMBAT_DECLARE_WAR_DIPLOMATICALLY|Combat: declare war diplomatically changes
+concept|CONCEPT_COMBAT_DECLARE_WAR_ENTER_TERRITORY|Combat: declare war enter territory changes
+concept|CONCEPT_COMBAT_DECLARE_WAR_RECEIVED|Combat: declare war received changes
+concept|CONCEPT_COMBAT_DECLARE_WAR|Combat: declare war changes
+concept|CONCEPT_COMBAT_END_WAR|Combat: end war changes
+concept|CONCEPT_COMBAT_EXPERIENCE_ACCUMULATING_COMBAT|Combat: experience accumulating combat changes
+concept|CONCEPT_COMBAT_EXPERIENCE_ACCUMULATING_OTHER|Combat: experience accumulating other changes
+concept|CONCEPT_COMBAT_EXPERIENCE_AND_PROMOTIONS|Combat: experience and promotions changes
+concept|CONCEPT_COMBAT_EXPERIENCE_SPENDING|Combat: experience spending changes
+concept|CONCEPT_COMBAT_FORTIFICATION_EXPLANATION|Combat: fortification explanation changes
+concept|CONCEPT_COMBAT_FORTIFICATION_WHICH_UNITS_CAN_FORTIFY|Combat: fortification which units can fortify changes
+concept|CONCEPT_COMBAT_FORTIFY_UNTIL_HEALED|Combat: fortify until healed changes
+concept|CONCEPT_COMBAT_GREAT_GENERAL|Combat: Great General changes
+concept|CONCEPT_COMBAT_MELEE_COMBAT_RESOLVE|Combat: melee combat resolve changes
+concept|CONCEPT_COMBAT_MELEE_COMBAT|Combat: melee combat changes
+concept|CONCEPT_COMBAT_MELEE_INITIATING_COMBAT|Combat: melee initiating combat changes
+concept|CONCEPT_COMBAT_MELEE_MULTIPLE_UNITS|Combat: melee multiple units changes
+concept|CONCEPT_COMBAT_MELEE_RESULTS|Combat: melee results changes
+concept|CONCEPT_COMBAT_NAVAL|Combat: naval changes
+concept|CONCEPT_COMBAT_PROMOTIONS|Combat: promotions changes
+concept|CONCEPT_COMBAT_RANGED_COMBAT_RANGE|Combat: ranged combat range changes
+concept|CONCEPT_COMBAT_RANGED_COMBAT_STRENGTH|Combat: ranged combat strength changes
+concept|CONCEPT_COMBAT_RANGED_COMBAT|Combat: ranged combat changes
+concept|CONCEPT_COMBAT_RANGED_INITIATING_COMBAT|Combat: ranged initiating combat changes
+concept|CONCEPT_COMBAT_RANGED_LINE_OF_SIGHT|Combat: ranged line of sight changes
+concept|CONCEPT_COMBAT_RANGED_RESULTS|Combat: ranged results changes
+concept|CONCEPT_COMBAT_SIEGE|Combat: siege changes
+concept|CONCEPT_COMBAT_UNIT_COMBAT_DAMAGE|Combat: unit combat damage changes
+concept|CONCEPT_COMBAT_UNIT_GROUND_HEALING_DAMAGE|Combat: unit ground healing damage changes
+concept|CONCEPT_COMBAT_UNIT_NAVAL_HEALING_DAMAGE|Combat: unit naval healing damage changes
+concept|CONCEPT_COMBAT_UNIT_STATS_COMBAT_STRENGTH|Combat: unit stats combat strength changes
+concept|CONCEPT_COMBAT_UNIT_STATS_HIT_POINTS|Combat: unit stats hit points changes
+concept|CONCEPT_COMBAT_UNIT_STATS_RANGED_COMBAT_STRENGTH|Combat: unit stats ranged combat strength changes
+concept|CONCEPT_COMBAT_UNIT_STATS_RANGE|Combat: unit stats range changes
+concept|CONCEPT_COMBAT_UNIT_STATS|Combat: unit stats changes
+concept|CONCEPT_COMBAT_WHICH_UNITS_CAN_FIGHT|Combat: which units can fight changes
+concept|CONCEPT_COMBAT|Combat changes
+concept|CONCEPT_CONGRESS_DELEGATES|World Congress: delegates changes
+concept|CONCEPT_CONGRESS_INTRIGUE|World Congress: intrigue changes
+concept|CONCEPT_CONGRESS_PROJECTS|World Congress: projects changes
+concept|CONCEPT_CONGRESS_RESOLUTIONS|World Congress: resolutions changes
+concept|CONCEPT_CONGRESS_SESSIONS|World Congress: sessions changes
+concept|CONCEPT_CONGRESS_TRADING|World Congress: trading changes
+concept|CONCEPT_CONGRESS_UN|World Congress: the United Nations changes
+concept|CONCEPT_CONGRESS_VICTORY|World Congress: victory changes
+concept|CONCEPT_CONGRESS|World Congress changes
+concept|CONCEPT_CULTURE_ACQUIRING_SOCIAL_POLICY|Culture: acquiring social policy changes
+concept|CONCEPT_CULTURE_ANTIQUITY|Culture: antiquity sites changes
+concept|CONCEPT_CULTURE_ARCH|Culture: archaeology changes
+concept|CONCEPT_CULTURE_ARTIFACTS|Culture: artifacts changes
+concept|CONCEPT_CULTURE_EXPANDING_TERRITORY|Culture: expanding territory changes
+concept|CONCEPT_CULTURE_GAINING|Culture: gaining changes
+concept|CONCEPT_CULTURE_GREAT_WORKS|Culture: Great Works changes
+concept|CONCEPT_CULTURE_GREAT_WORK_ART|Culture: Great Work art changes
+concept|CONCEPT_CULTURE_GREAT_WORK_MUSIC|Culture: Great Work music changes
+concept|CONCEPT_CULTURE_GREAT_WORK_WRITING|Culture: Great Work writing changes
+concept|CONCEPT_CULTURE_MANAGE_GREAT_WORKS|Culture: manage Great Works changes
+concept|CONCEPT_CULTURE_TOURISM_AND_CULTURE|Culture: tourism and culture changes
+concept|CONCEPT_CULTURE_TOURISM_BENEFITS|Culture: tourism benefits changes
+concept|CONCEPT_CULTURE_TOURISM|Culture: tourism changes
+concept|CONCEPT_CULTURE_VICTORY|Culture: the cultural victory changes
+concept|CONCEPT_CULTURE|Culture changes
+concept|CONCEPT_DIPLOMACY_CITY_STATE|Diplomacy: city-state changes
+concept|CONCEPT_DIPLOMACY_DECLARE_WAR|Diplomacy: declare war changes
+concept|CONCEPT_DIPLOMACY_DECLARING_WAR|Diplomacy: declaring war changes
+concept|CONCEPT_DIPLOMACY_DEFENSIVE_PACT|Diplomacy: defensive pact changes
+concept|CONCEPT_DIPLOMACY_DEMAND|Diplomacy: demand changes
+concept|CONCEPT_DIPLOMACY_DENOUNCE|Diplomacy: denounce changes
+concept|CONCEPT_DIPLOMACY_DISCUSS|Diplomacy: discuss changes
+concept|CONCEPT_DIPLOMACY_EMBASSY|Diplomacy: embassy changes
+concept|CONCEPT_DIPLOMACY_EXIT|Diplomacy: exit changes
+concept|CONCEPT_DIPLOMACY_FRIENDSHIP|Diplomacy: friendship changes
+concept|CONCEPT_DIPLOMACY_INITIATING|Diplomacy: initiating changes
+concept|CONCEPT_DIPLOMACY_NEGOTIATE_PEACE|Diplomacy: negotiate peace changes
+concept|CONCEPT_DIPLOMACY_OPEN_BORDERS|Diplomacy: open borders changes
+concept|CONCEPT_DIPLOMACY_OTHER_PLAYERS|Diplomacy: other players changes
+concept|CONCEPT_DIPLOMACY_PEACE|Diplomacy: peace changes
+concept|CONCEPT_DIPLOMACY_RESEARCH_AGREEMENT|Diplomacy: research agreement changes
+concept|CONCEPT_DIPLOMACY_RESOURCES|Diplomacy: resources changes
+concept|CONCEPT_DIPLOMACY_TRADE_CITIES|Diplomacy: trade cities changes
+concept|CONCEPT_DIPLOMACY_TRADE_SCREEN|Diplomacy: trade screen changes
+concept|CONCEPT_DIPLOMACY_TRADE|Diplomacy: trade changes
+concept|CONCEPT_DIPLOMACY_WHO_CAN_CONDUCT|Diplomacy: who can conduct changes
+concept|CONCEPT_DIPLOMACY_WITH_CIVS|Diplomacy: with civs changes
+concept|CONCEPT_DIPLOMACY|Diplomacy changes
+concept|CONCEPT_ESPIONAGE_CANT_STEAL_ANYMORE|Espionage: nothing left to steal changes
+concept|CONCEPT_ESPIONAGE_COUNTER_INTEL|Espionage: guarding against spies changes
+concept|CONCEPT_ESPIONAGE_GETTING_CAUGHT|Espionage: getting caught changes
+concept|CONCEPT_ESPIONAGE_GREAT_FIREWALL|Espionage: Great Firewall changes
+concept|CONCEPT_ESPIONAGE_MORE|Espionage: more spies changes
+concept|CONCEPT_ESPIONAGE_MOVING_SPIES|Espionage: moving spies changes
+concept|CONCEPT_ESPIONAGE_NATIONAL_INTELLIGENCE|Espionage: national intelligence changes
+concept|CONCEPT_ESPIONAGE_POLICE_STATION|Espionage: police station changes
+concept|CONCEPT_ESPIONAGE_PROMOTIONS|Espionage: promotions changes
+concept|CONCEPT_ESPIONAGE_RIG_ELECTION|Espionage: rig election changes
+concept|CONCEPT_ESPIONAGE_SPIES|Espionage: spies changes
+concept|CONCEPT_ESPIONAGE_STEALING_TECHS|Espionage: stealing techs changes
+concept|CONCEPT_ESPIONAGE_SURVEILLANCE|Espionage: surveillance changes
+concept|CONCEPT_FOG_OF_WAR_INDIRECT_FIRE|Fog of war: indirect fire changes
+concept|CONCEPT_FOG_OF_WAR_OBSCURING_TERRAIN|Fog of war: obscuring terrain changes
+concept|CONCEPT_FOG_OF_WAR_SEEN|Fog of war: seen changes
+concept|CONCEPT_FOG_OF_WAR_STATE_FOG_OF_WAR|Fog of war: the fog itself changes
+concept|CONCEPT_FOG_OF_WAR_STATE_REVEALED|Fog of war: state revealed changes
+concept|CONCEPT_FOG_OF_WAR_STATE_VISIBLE|Fog of war: state visible changes
+concept|CONCEPT_FOG_OF_WAR_THREE_STATES|Fog of war: three states changes
+concept|CONCEPT_FOG_OF_WAR|Fog of war changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_BEST_FOOD_TILES|Food and city growth: best food tiles changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_BONUS|Food and city growth: bonus changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_BUILDINGS_WONDERS_SOCIAL_POLICIES|Food and city growth: buildings wonders social policies changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_FLOOD_PLAINS|Food and city growth: flood plains changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_GETTING_MORE_FOOD|Food and city growth: getting more food changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_GRASSLAND_AND_JUNGLE|Food and city growth: grassland and jungle changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_GROWTH_BUCKET|Food and city growth: the food a city stores changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_GROWTH|Food and city growth: how a city grows changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_IMPROVEMENTS|Food and city growth: improvements changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_MARITIME_CITY_STATES|Food and city growth: maritime city-states changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_MECHANICS|Food and city growth: mechanics changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_OASIS|Food and city growth: oasis changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_SETTLERS|Food and city growth: settlers changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_UNHAPPINESS|Food and city growth: unhappiness changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH_WE_LOVE_THE_KING_DAY|Food and city growth: we love the king day changes
+concept|CONCEPT_FOOD_AND_CITY_GROWTH|Food and city growth changes
+concept|CONCEPT_FOUNDING_CITIES|Founding cities changes
+concept|CONCEPT_GOLD_ANCIENT_RUINS|Gold: ancient ruins changes
+concept|CONCEPT_GOLD_BARBARIAN_CAMPS|Gold: barbarian camps changes
+concept|CONCEPT_GOLD_BUILDINGS|Gold: buildings changes
+concept|CONCEPT_GOLD_BUY_CITY_STATE_INFLUENCE|Gold: buy city-state influence changes
+concept|CONCEPT_GOLD_CITY_CAPTURED_BY_BARBARIANS|Gold: city captured by barbarians changes
+concept|CONCEPT_GOLD_CITY_CAPTURED_BY_CIV|Gold: city captured by civ changes
+concept|CONCEPT_GOLD_CITY_CAPTURE|Gold: city capture changes
+concept|CONCEPT_GOLD_CITY_STATES|Gold: city-states changes
+concept|CONCEPT_GOLD_DIPLOMACY_FLAT_FEE|Gold: diplomacy flat fee changes
+concept|CONCEPT_GOLD_DIPLOMACY_PER_TURN|Gold: diplomacy per turn changes
+concept|CONCEPT_GOLD_DIPLOMACY|Gold: diplomacy changes
+concept|CONCEPT_GOLD_PILLAGE_IMPROVEMENTS|Gold: pillage improvements changes
+concept|CONCEPT_GOLD_PURCHASE_TILES|Gold: purchase tiles changes
+concept|CONCEPT_GOLD_PURCHASE_UNITS_BUILDINGS_WONDERS|Gold: purchase units buildings wonders changes
+concept|CONCEPT_GOLD_RESOURCES|Gold: resources changes
+concept|CONCEPT_GOLD_ROAD_MAINTENANCE|Gold: road maintenance changes
+concept|CONCEPT_GOLD_RUNNING_DEFICIT|Gold: running deficit changes
+concept|CONCEPT_GOLD_SPENDING_ON_DIPLOMACY|Gold: spending on diplomacy changes
+concept|CONCEPT_GOLD_SPENDING|Gold: spending changes
+concept|CONCEPT_GOLD_TERRAIN|Gold: terrain changes
+concept|CONCEPT_GOLD_TRADE_MISSION|Gold: trade mission changes
+concept|CONCEPT_GOLD_TRADE_ROUTES_BLOCKADE|Gold: trade routes blockade changes
+concept|CONCEPT_GOLD_TRADE_ROUTES|Gold: trade routes changes
+concept|CONCEPT_GOLD_TRADING_POST|Gold: trading post changes
+concept|CONCEPT_GOLD_UNIT_BUILDING_MAINTENANCE|Gold: unit building maintenance changes
+concept|CONCEPT_GOLD_UPGRADE_UNITS|Gold: upgrade units changes
+concept|CONCEPT_GOLD_WHERE_TO_GET|Gold: where to get changes
+concept|CONCEPT_GOLD_WONDERS|Gold: wonders changes
+concept|CONCEPT_GOLD|Gold changes
+concept|CONCEPT_GREAT_ADMIRAL_ABILITY2|Great Admiral: second ability changes
+concept|CONCEPT_GREAT_ADMIRAL_ABILITY|Great Admiral: ability changes
+concept|CONCEPT_GREAT_ADMIRAL|Great Admiral changes
+concept|CONCEPT_GREAT_PROPHET_ABILITY|Great Prophet: ability changes
+concept|CONCEPT_GREAT_PROPHET_IMPROVEMENT|Great Prophet: improvement changes
+concept|CONCEPT_GREAT_PROPHET|Great Prophet changes
+concept|CONCEPT_HAPPINESS_CAUSES_HAPPINESS|Happiness: causes happiness changes
+concept|CONCEPT_HAPPINESS_CAUSES_UNHAPPINESS|Happiness: causes unhappiness changes
+concept|CONCEPT_HAPPINESS_HAPPINESS_LEVELS|Happiness: levels changes
+concept|CONCEPT_HAPPINESS_REVOLT|Happiness: revolt changes
+concept|CONCEPT_HAPPINESS_STARTING|Happiness: starting changes
+concept|CONCEPT_HAPPINESS_UNHAHPPY|Happiness: unhappy changes
+concept|CONCEPT_HAPPINESS_VERY_UNHAPPY|Happiness: very unhappy changes
+concept|CONCEPT_HAPPINESS|Happiness changes
+concept|CONCEPT_MOVEMENT_COMBAT_ATTACK_ORDERS|Movement: combat attack orders changes
+concept|CONCEPT_MOVEMENT_COMBAT_ZONES_OF_CONTROL|Movement: combat zones of control changes
+concept|CONCEPT_MOVEMENT_COMBAT|Movement: combat changes
+concept|CONCEPT_MOVEMENT_EMBARKING|Movement: embarking changes
+concept|CONCEPT_MOVEMENT_EXPENDING_MOVEMENT_POINTS|Movement: expending movement points changes
+concept|CONCEPT_MOVEMENT_HOW_TO_ORDER|Movement: how to order changes
+concept|CONCEPT_MOVEMENT_ILLEGAL_MOVES|Movement: illegal moves changes
+concept|CONCEPT_MOVEMENT_LEGAL_MOVES|Movement: legal moves changes
+concept|CONCEPT_MOVEMENT_MOVEMENT_POINTS|Movement: movement points changes
+concept|CONCEPT_MOVEMENT_MOVE_MODE|Movement: move mode changes
+concept|CONCEPT_MOVEMENT_MULTIPLE_TURN_MOVES|Movement: multiple turn moves changes
+concept|CONCEPT_MOVEMENT_NAVAL|Movement: naval changes
+concept|CONCEPT_MOVEMENT_RIGHT_CLICK|Movement: right click changes
+concept|CONCEPT_MOVEMENT_ROADS_AND_RAILROADS_AND_RIVERS|Movement: roads and railroads and rivers changes
+concept|CONCEPT_MOVEMENT_ROADS_AND_RAILROADS|Movement: roads and railroads changes
+concept|CONCEPT_MOVEMENT_STACKING_LIMITS|Movement: stacking limits changes
+concept|CONCEPT_MOVEMENT|Movement changes
+concept|CONCEPT_RELIGION_BELIEFS|Religion: beliefs changes
+concept|CONCEPT_RELIGION_BUILDINGS|Religion: buildings changes
+concept|CONCEPT_RELIGION_CITY_STATE_SPREAD_RELIGION|Religion: spreading it to city-states changes
+concept|CONCEPT_RELIGION_DEFENDING|Religion: defending changes
+concept|CONCEPT_RELIGION_ENHANCER|Religion: enhancer changes
+concept|CONCEPT_RELIGION_ENHANCING_RELIGION|Religion: enhancing religion changes
+concept|CONCEPT_RELIGION_FAITH_EARNING|Religion: faith earning changes
+concept|CONCEPT_RELIGION_FAITH_SPENDING|Religion: faith spending changes
+concept|CONCEPT_RELIGION_FOLLOWER|Religion: follower changes
+concept|CONCEPT_RELIGION_FOUNDER|Religion: founder changes
+concept|CONCEPT_RELIGION_FOUNDING_RELIGION|Religion: founding religion changes
+concept|CONCEPT_RELIGION_MAJORITY|Religion: majority changes
+concept|CONCEPT_RELIGION_PANTHEONS|Religion: pantheons changes
+concept|CONCEPT_RELIGION_PANTHEON_BELIEFS|Religion: pantheon beliefs changes
+concept|CONCEPT_RELIGION_SPREADING_RELIGION|Religion: spreading religion changes
+concept|CONCEPT_RELIGION_UNITS|Religion: units changes
+concept|CONCEPT_RESOURCES_BONUS|Resources: bonus changes
+concept|CONCEPT_RESOURCES_CITY_REQUESTS|Resources: city requests changes
+concept|CONCEPT_RESOURCES_LUXURY|Resources: luxury changes
+concept|CONCEPT_RESOURCES_STRATEGIC|Resources: strategic changes
+concept|CONCEPT_RESOURCES|Resources changes
+concept|CONCEPT_SCORE_CURRENT_SCORE|Score: current score changes
+concept|CONCEPT_SCORE_ELIMINATION|Score: elimination changes
+concept|CONCEPT_SCORE_MAP_SIZE|Score: map size changes
+concept|CONCEPT_SCORE_TIME_TO_VICTORY|Score: time to victory changes
+concept|CONCEPT_SCORE_VICTORY_POINTS|Score: victory points changes
+concept|CONCEPT_SCORE|Score changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCHES|Social policies: branches changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_AESTHETICS|Policy branch: Aesthetics changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_AUTOCRACY|Policy branch: Autocracy changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_COMMERCE|Policy branch: Commerce changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_EXPLORATION|Policy branch: Exploration changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_FREEDOM|Policy branch: Freedom changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_HONOR|Policy branch: Honor changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_IDEOLOGY|Policy branch: ideology changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_LIBERTY|Policy branch: Liberty changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_ORDER|Policy branch: Order changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_PATRONAGE|Policy branch: Patronage changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_PIETY|Policy branch: Piety changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_RATIONALISM|Policy branch: Rationalism changes
+concept|CONCEPT_SOCIAL_POLICY_BRANCH_TRADITION|Policy branch: Tradition changes
+concept|CONCEPT_SOCIAL_POLICY_GAINING|Social policies: gaining changes
+concept|CONCEPT_SOCIAL_POLICY_VICTORY|Social policies: victory changes
+concept|CONCEPT_SOCIAL_POLICY|Social policies changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_ABILITIES|Great People: abilities changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_ACADEMY|Great People: academy changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_ART_CREATEGW|Great People: an artist creates a Great Work changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_CITADEL|Great People: citadel changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_COMBAT_BONUS|Great People: combat bonus changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_CONCERT_TOUR|Great People: concert tour changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_CULTURE_BOMB|Great People: culture bomb changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_CUSTOMS_HOUSE|Great People: customs house changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_GENERATING|Great People: generating changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_GREAT_ARTIST|Great People: Great Artist changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_GREAT_ENGINEER|Great People: Great Engineer changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_GREAT_GENERAL|Great People: Great General changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_GREAT_MERCHANT|Great People: Great Merchant changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_GREAT_MUSICIAN|Great People: Great Musician changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_GREAT_SCIENTIST|Great People: Great Scientist changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_GREAT_WRITER|Great People: Great Writer changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_HURRY_PRODUCTION|Great People: hurry production changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_LANDMARK|Great People: landmark changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_LEARN_NEW_TECH|Great People: learn new tech changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_MANUFACTORY|Great People: manufactory changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_MOVING_GREAT_PEOPLE|Great People: moving them changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_MUSICIAN_CREATEGW|Great People: a musician creates a Great Work changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_SPECIAL_ABILITY|Great People: special ability changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_SPECIAL_IMPROVEMENT|Great People: special improvement changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_TRADE_MISSION|Great People: trade mission changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_TREATISE|Great People: treatise changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE_WRITER_CREATEGW|Great People: a writer creates a Great Work changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_GREAT_PEOPLE|Great People changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS_ARTIST|Specialists: artist changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS_ASSIGNING|Specialists: assigning changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS_EFFECT|Specialists: effect changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS_ENGINEER|Specialists: engineer changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS_MERCHANT|Specialists: merchant changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS_MUSICIAN|Specialists: musician changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS_SCIENTIST|Specialists: scientist changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS_WRITER|Specialists: writer changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE_SPECIALISTS|Specialists changes
+concept|CONCEPT_SPECIALISTS_AND_GREAT_PEOPLE|Specialists and Great People changes
+concept|CONCEPT_TECHNOLOGY_ANCIENT_RUINS|Technology: ancient ruins changes
+concept|CONCEPT_TECHNOLOGY_AVAILABLE|Technology: available changes
+concept|CONCEPT_TECHNOLOGY_BEAKERS|Technology: beakers changes
+concept|CONCEPT_TECHNOLOGY_BUILDINGS|Technology: buildings changes
+concept|CONCEPT_TECHNOLOGY_CHANGE_RESEARCH|Technology: change research changes
+concept|CONCEPT_TECHNOLOGY_CHOOSE_RESEARCH_MENU|Technology: choose research menu changes
+concept|CONCEPT_TECHNOLOGY_CHOOSING_TECH|Technology: choosing tech changes
+concept|CONCEPT_TECHNOLOGY_GREAT_SCIENTIST|Technology: Great Scientist changes
+concept|CONCEPT_TECHNOLOGY_SOCIAL_POLICIES|Technology: social policies changes
+concept|CONCEPT_TECHNOLOGY_SPEEDING_UP_RESEARCH|Technology: speeding up research changes
+concept|CONCEPT_TECHNOLOGY_TECH_AND_BEAKERS|Technology: tech and beakers changes
+concept|CONCEPT_TECHNOLOGY_TECH_TREE|Technology: tech tree changes
+concept|CONCEPT_TECHNOLOGY_TRADE|Technology: trade changes
+concept|CONCEPT_TECHNOLOGY_VICTORY|Technology: victory changes
+concept|CONCEPT_TECHNOLOGY_WONDERS|Technology: wonders changes
+concept|CONCEPT_TECHNOLOGY|Technology changes
+concept|CONCEPT_TERRAIN_COAST|Terrain: coast changes
+concept|CONCEPT_TERRAIN_DESERT|Terrain: desert changes
+concept|CONCEPT_TERRAIN_FEATURES|Features changes
+concept|CONCEPT_TERRAIN_FEATURE_FALLOUT|Features: fallout changes
+concept|CONCEPT_TERRAIN_FEATURE_FLOOD_PLAINS|Features: flood plains changes
+concept|CONCEPT_TERRAIN_FEATURE_FORESTS|Features: forests changes
+concept|CONCEPT_TERRAIN_FEATURE_ICE|Features: ice changes
+concept|CONCEPT_TERRAIN_FEATURE_JUNGLE|Features: jungle changes
+concept|CONCEPT_TERRAIN_FEATURE_MARSH|Features: marsh changes
+concept|CONCEPT_TERRAIN_FEATURE_NATURAL_WONDER|Features: natural wonder changes
+concept|CONCEPT_TERRAIN_FEATURE_OASIS|Features: oasis changes
+concept|CONCEPT_TERRAIN_FEATURE_VALUES|Features: values changes
+concept|CONCEPT_TERRAIN_GRASSLAND|Terrain: grassland changes
+concept|CONCEPT_TERRAIN_HILLS|Terrain: hills changes
+concept|CONCEPT_TERRAIN_MOUNTAINS|Terrain: mountains changes
+concept|CONCEPT_TERRAIN_OCEANS|Terrain: oceans changes
+concept|CONCEPT_TERRAIN_PLAINS|Terrain: plains changes
+concept|CONCEPT_TERRAIN_RESOURCES|Terrain: resources changes
+concept|CONCEPT_TERRAIN_RIVERS_COMBAT|Rivers: combat changes
+concept|CONCEPT_TERRAIN_RIVERS_MOVEMENT|Rivers: movement changes
+concept|CONCEPT_TERRAIN_RIVERS_TILES|Rivers: tiles changes
+concept|CONCEPT_TERRAIN_RIVERS_YIELD|Rivers: yield changes
+concept|CONCEPT_TERRAIN_RIVERS|Rivers changes
+concept|CONCEPT_TERRAIN_SNOW|Terrain: snow changes
+concept|CONCEPT_TERRAIN_TABLES|Terrain: tables changes
+concept|CONCEPT_TERRAIN_TUNDRA|Terrain: tundra changes
+concept|CONCEPT_TERRAIN_TYPES|Terrain: types changes
+concept|CONCEPT_TERRAIN_VALUES|Terrain: values changes
+concept|CONCEPT_TERRAIN|Terrain changes
+concept|CONCEPT_TRADE_BOOST|Trade routes: boost changes
+concept|CONCEPT_TRADE_CARAVAN|Trade routes: caravan changes
+concept|CONCEPT_TRADE_CARGO|Trade routes: cargo ships changes
+concept|CONCEPT_TRADE_EXTENDING|Trade routes: extending changes
+concept|CONCEPT_TRADE_PILLAGE|Trade routes: pillage changes
+concept|CONCEPT_TRADE_RELIGION|Trade routes: religion changes
+concept|CONCEPT_TRADE_ROUTES|Trade routes: routes changes
+concept|CONCEPT_TRADE_SCIENCE|Trade routes: science changes
+concept|CONCEPT_TRADE_WAR|Trade routes: war changes
+concept|CONCEPT_UNITS_AIR_UNITS|Units: air units changes
+concept|CONCEPT_UNITS_CHARACTERISTICS|Units: characteristics changes
+concept|CONCEPT_UNITS_COMBAT_STRENGTH|Units: combat strength changes
+concept|CONCEPT_UNITS_COMBAT_UNITS|Units: combat units changes
+concept|CONCEPT_UNITS_COMBAT|Units: combat changes
+concept|CONCEPT_UNITS_CONSTRUCTING|Units: constructing changes
+concept|CONCEPT_UNITS_MOVEMENT_SPEED|Units: movement speed changes
+concept|CONCEPT_UNITS_MOVEMENT|Units: movement changes
+concept|CONCEPT_UNITS_NATIONAL_UNITS|Units: national units changes
+concept|CONCEPT_UNITS_NAVAL_UNITS|Units: naval units changes
+concept|CONCEPT_UNITS_NON_COMBAT_UNITS|Units: non combat units changes
+concept|CONCEPT_UNITS_SPECIAL_ABILITIES|Units: special abilities changes
+concept|CONCEPT_UNITS|Units changes
+concept|CONCEPT_VICTORY_CAPITAL_AND_ORIGINAL_CAPITAL|Victory: capital and original capital changes
+concept|CONCEPT_VICTORY_CITY_STATES|Victory: city-states changes
+concept|CONCEPT_VICTORY_DEFEAT_ANOTHER_WINNER|Victory: defeat another winner changes
+concept|CONCEPT_VICTORY_DEFEAT_LOSING_LAST_CITY|Victory: defeat losing last city changes
+concept|CONCEPT_VICTORY_DEFEAT_TIME_OUT|Victory: defeat time out changes
+concept|CONCEPT_VICTORY_DEFEAT|Victory: defeat changes
+concept|CONCEPT_VICTORY_DIPLOMATIC_VOTING|Victory: diplomatic voting changes
+concept|CONCEPT_VICTORY_END_OF_TIME|Victory: end of time changes
+concept|CONCEPT_VICTORY_MINOR_CIV_LIBERATION|Victory: minor civ liberation changes
+concept|CONCEPT_VICTORY_POINTS|Victory: points changes
+concept|CONCEPT_VICTORY_RAZING_ORIGINAL_CAPITAL|Victory: razing original capital changes
+concept|CONCEPT_VICTORY_SPACESHIP_PARTS|Victory: spaceship parts changes
+concept|CONCEPT_VICTORY_VICTORY_CULTURAL|Victory: culture changes
+concept|CONCEPT_VICTORY_VICTORY_DIPLOMATIC|Victory: diplomacy changes
+concept|CONCEPT_VICTORY_VICTORY_DOMINATION|Victory: domination changes
+concept|CONCEPT_VICTORY_VICTORY_SCIENCE|Victory: science changes
+concept|CONCEPT_VICTORY_VICTORY|Victory: how to win changes
+concept|CONCEPT_VICTORY|Victory changes
+concept|CONCEPT_WHERE_TO_FOUND_CITIES|Where to found cities changes
+concept|CONCEPT_WORKERS_ACTION_PANEL|Workers: action panel changes
+concept|CONCEPT_WORKERS_CLEARINGLAND_TIME|Workers: time to clear land changes
+concept|CONCEPT_WORKERS_CLEARINGLAND|Workers: clearing land changes
+concept|CONCEPT_WORKERS_COMBAT|Workers: combat changes
+concept|CONCEPT_WORKERS_CREATING|Workers: creating changes
+concept|CONCEPT_WORKERS_GREAT_PEOPLE|Workers: Great People changes
+concept|CONCEPT_WORKERS_IMPROVEMENTS_FARM|Improvements: farm changes
+concept|CONCEPT_WORKERS_IMPROVEMENTS_FORT|Improvements: fort changes
+concept|CONCEPT_WORKERS_IMPROVEMENTS_LEAVING|Improvements: leaving changes
+concept|CONCEPT_WORKERS_IMPROVEMENTS_MINE|Improvements: mine changes
+concept|CONCEPT_WORKERS_IMPROVEMENTS_TIME_LEFT|Improvements: time left changes
+concept|CONCEPT_WORKERS_IMPROVEMENTS_TIME|Improvements: time changes
+concept|CONCEPT_WORKERS_IMPROVEMENTS_WHERE|Improvements: where changes
+concept|CONCEPT_WORKERS_IMPROVEMENTS|Improvements changes
+concept|CONCEPT_WORKERS_PILLAGE|Workers: pillage changes
+concept|CONCEPT_WORKERS_REPAIR_WATER|Workers: repair water changes
+concept|CONCEPT_WORKERS_REPAIR|Workers: repair changes
+concept|CONCEPT_WORKERS_ROADS_TIME|Roads: time changes
+concept|CONCEPT_WORKERS_ROADS_TRADE_ROUTES|Roads: trade routes changes
+concept|CONCEPT_WORKERS_ROADS|Roads changes
+concept|CONCEPT_WORKERS_WORKBOATS|Workers: work boats changes
+concept|CONCEPT_WORKERS|Workers changes
+control|CONTROL_ADVISOR_COUNSEL|Advisor counsel changes
+control|CONTROL_AUTOMOVES|Automatic moves changes
+control|CONTROL_CENTERONSELECTION|Centre on the selected unit changes
+control|CONTROL_CIVILOPEDIA|Civilopedia changes
+control|CONTROL_CYCLEUNIT_ALT|Cycle units (second key) changes
+control|CONTROL_CYCLEUNIT|Cycle units changes
+control|CONTROL_CYCLEWORKER|Cycle workers changes
+control|CONTROL_DOMESTIC_SCREEN|Economic screen changes
+control|CONTROL_ENDTURN_ALT|End turn (second key) changes
+control|CONTROL_ENDTURN|End turn changes
+control|CONTROL_ESPIONAGE_OVERVIEW|Espionage overview changes
+control|CONTROL_FORCEENDTURN|Force the end of turn changes
+control|CONTROL_FOREIGN_SCREEN|Diplomacy screen changes
+control|CONTROL_INFO|Info changes
+control|CONTROL_LASTUNIT|Last unit changes
+control|CONTROL_LOAD_GAME|Load a game changes
+control|CONTROL_MILITARY_SCREEN|Military screen changes
+control|CONTROL_NEXTCITY|Next city changes
+control|CONTROL_NEXTUNIT|Next unit changes
+control|CONTROL_OPTIONS_SCREEN|Options screen changes
+control|CONTROL_PING|Ping changes
+control|CONTROL_POLICIES_SCREEN|Social policies screen changes
+control|CONTROL_PREVCITY|Previous city changes
+control|CONTROL_PREVUNIT|Previous unit changes
+control|CONTROL_QUICK_LOAD|Quick load changes
+control|CONTROL_QUICK_SAVE|Quick save changes
+control|CONTROL_RELIGION_OVERVIEW|Religion overview changes
+control|CONTROL_RESOURCE_ALL|Show resources changes
+control|CONTROL_RETIRE|Retire changes
+control|CONTROL_SAVE_GROUP|Save (group) changes
+control|CONTROL_SAVE_NORMAL|Save changes
+control|CONTROL_SCORES|Show scores changes
+control|CONTROL_SELECTCAPITAL|Select the capital changes
+control|CONTROL_SELECTCITY|Select the city changes
+control|CONTROL_SELECTYUNITALL|Select every unit changes
+control|CONTROL_SELECTYUNITTYPE|Select every unit of its kind changes
+control|CONTROL_SELECT_HEALTHY|Select healthy units changes
+control|CONTROL_TECH_CHOOSER|Technology tree changes
+control|CONTROL_TOGGLE_STRATEGIC_VIEW|Strategic view changes
+control|CONTROL_TURN_LOG|Notification log changes
+control|CONTROL_UNIT_ICONS|Show unit icons changes
+control|CONTROL_VICTORY_SCREEN|Victory progress screen changes
+control|CONTROL_YIELDS|Show tile yields changes
+economicStrategy|ECONOMICAISTRATEGY_CITIES_NEED_NAVAL_GROWTH|Cities need growth from the sea changes
+economicStrategy|ECONOMICAISTRATEGY_CITIES_NEED_NAVAL_TILE_IMPROVEMENT|Cities need work boats changes
+economicStrategy|ECONOMICAISTRATEGY_CONCERT_TOUR|Sending a Great Musician on tour changes
+economicStrategy|ECONOMICAISTRATEGY_DEVELOPING_RELIGION|Building up a religion changes
+economicStrategy|ECONOMICAISTRATEGY_EARLY_EXPANSION|Early expansion changes
+economicStrategy|ECONOMICAISTRATEGY_ENOUGH_ARCHAEOLOGISTS|Has enough archaeologists changes
+economicStrategy|ECONOMICAISTRATEGY_ENOUGH_EXPANSION|Has expanded enough changes
+economicStrategy|ECONOMICAISTRATEGY_ENOUGH_RECON_SEA|Has enough sea scouts changes
+economicStrategy|ECONOMICAISTRATEGY_ENOUGH_RECON|Has enough land scouts changes
+economicStrategy|ECONOMICAISTRATEGY_EXPAND_LIKE_CRAZY|Expanding hard changes
+economicStrategy|ECONOMICAISTRATEGY_EXPAND_TO_OTHER_CONTINENTS|Expanding to other continents changes
+economicStrategy|ECONOMICAISTRATEGY_FOUND_CITY|Founding a city changes
+economicStrategy|ECONOMICAISTRATEGY_GROW_LIKE_CRAZY|Growing hard changes
+economicStrategy|ECONOMICAISTRATEGY_GS_CONQUEST|Going for a domination victory changes
+economicStrategy|ECONOMICAISTRATEGY_GS_CULTURE|Going for a cultural victory changes
+economicStrategy|ECONOMICAISTRATEGY_GS_DIPLOMACY|Going for a diplomatic victory changes
+economicStrategy|ECONOMICAISTRATEGY_GS_SPACESHIP_HOMESTRETCH|Science victory, last stretch changes
+economicStrategy|ECONOMICAISTRATEGY_GS_SPACESHIP|Going for a science victory changes
+economicStrategy|ECONOMICAISTRATEGY_HALT_GROWTH_BUILDINGS|Holding off a growth building a wonder will give changes
+economicStrategy|ECONOMICAISTRATEGY_ISLAND_START|Started on an island changes
+economicStrategy|ECONOMICAISTRATEGY_LOSING_MONEY|Losing money changes
+economicStrategy|ECONOMICAISTRATEGY_MOSTLY_ON_THE_COAST|Mostly on the coast changes
+economicStrategy|ECONOMICAISTRATEGY_NAVAL_MAP|On a water map changes
+economicStrategy|ECONOMICAISTRATEGY_NEED_ARCHAEOLOGISTS|Needs archaeologists changes
+economicStrategy|ECONOMICAISTRATEGY_NEED_GUILDS|Needs guilds changes
+economicStrategy|ECONOMICAISTRATEGY_NEED_HAPPINESS_CRITICAL|Needs happiness badly changes
+economicStrategy|ECONOMICAISTRATEGY_NEED_HAPPINESS|Needs happiness changes
+economicStrategy|ECONOMICAISTRATEGY_NEED_IMPROVEMENT_FOOD|Needs improvements that give food changes
+economicStrategy|ECONOMICAISTRATEGY_NEED_IMPROVEMENT_PRODUCTION|Needs improvements that give production changes
+economicStrategy|ECONOMICAISTRATEGY_NEED_MUSEUMS|Needs museums changes
+economicStrategy|ECONOMICAISTRATEGY_NEED_RECON_SEA|Needs sea scouts changes
+economicStrategy|ECONOMICAISTRATEGY_NEED_RECON|Needs land scouts changes
+economicStrategy|ECONOMICAISTRATEGY_OFFSHORE_EXPANSION_MAP|On a map for settling overseas changes
+economicStrategy|ECONOMICAISTRATEGY_ONE_OR_FEWER_COASTAL_CITIES|One coastal city or none changes
+economicStrategy|ECONOMICAISTRATEGY_REALLY_EXPAND_TO_OTHER_CONTINENTS|Expanding to other continents, strongly changes
+economicStrategy|ECONOMICAISTRATEGY_REALLY_NEED_RECON_SEA|Needs ocean scouts badly changes
+economicStrategy|ECONOMICAISTRATEGY_STARTED_PIETY|Opened Piety changes
+economicStrategy|ECONOMICAISTRATEGY_TECH_LEADER|Leading in technology changes
+economicStrategy|ECONOMICAISTRATEGY_TOO_MANY_UNITS|Too many units changes
+economicStrategy|ECONOMICAISTRATEGY_TRADE_WITH_CITY_STATE|Sending a Great Merchant to a city-state changes
+era|ERA_ANCIENT|Ancient changes
+era|ERA_CLASSICAL|Classical changes
+era|ERA_FUTURE|Information changes
+era|ERA_INDUSTRIAL|Industrial changes
+era|ERA_MEDIEVAL|Medieval changes
+era|ERA_MODERN|Modern changes
+era|ERA_POSTMODERN|Atomic changes
+era|ERA_RENAISSANCE|Renaissance changes
+feature|FEATURE_ATOLL|Atoll changes
+feature|FEATURE_CRATER|Barringer Crater changes
+feature|FEATURE_EL_DORADO|El Dorado changes
+feature|FEATURE_FALLOUT|Fallout changes
+feature|FEATURE_FLOOD_PLAINS|Flood Plains changes
+feature|FEATURE_FOREST|Forest changes
+feature|FEATURE_FOUNTAIN_YOUTH|Fountain of Youth changes
+feature|FEATURE_FUJI|Mt. Fuji changes
+feature|FEATURE_GEYSER|Old Faithful changes
+feature|FEATURE_GIBRALTAR|Rock of Gibraltar changes
+feature|FEATURE_ICE|Ice changes
+feature|FEATURE_JUNGLE|Jungle changes
+feature|FEATURE_KILIMANJARO|Mt. Kilimanjaro changes
+feature|FEATURE_LAKE_VICTORIA|Lake Victoria changes
+feature|FEATURE_MARSH|Marsh changes
+feature|FEATURE_MESA|Grand Mesa changes
+feature|FEATURE_MT_KAILASH|Mt. Kailash changes
+feature|FEATURE_MT_SINAI|Mt. Sinai changes
+feature|FEATURE_OASIS|Oasis changes
+feature|FEATURE_POTOSI|Cerro de Potosi changes
+feature|FEATURE_REEF|Great Barrier Reef changes
+feature|FEATURE_SOLOMONS_MINES|King Solomon’s Mines changes
+feature|FEATURE_SRI_PADA|Sri Pada changes
+feature|FEATURE_ULURU|Uluru changes
+feature|FEATURE_VOLCANO|Krakatoa changes
+formation|MUFORMATION_ANTI_BARBARIAN_TEAM|Barbarian hunters changes
+formation|MUFORMATION_BASIC_CITY_ATTACK_FORCE|City strike force changes
+formation|MUFORMATION_BIGGER_CITY_ATTACK_FORCE|Big city strike force changes
+formation|MUFORMATION_CITY_STATE_ATTACK_FORCE|City-state strike force changes
+formation|MUFORMATION_CITY_STATE_INVASION|City-state invasion by sea changes
+formation|MUFORMATION_CLOSE_CITY_DEFENSE|Close city defence changes
+formation|MUFORMATION_COLONIZATION_PARTY|Settlers by sea changes
+formation|MUFORMATION_CONCERT_TOUR|Concert tour changes
+formation|MUFORMATION_EARLY_RUSH|Early rush changes
+formation|MUFORMATION_FAST_PILLAGERS|Fast pillagers changes
+formation|MUFORMATION_MERCHANT_ESCORT|Merchant escort changes
+formation|MUFORMATION_NAVAL_BOMBARDMENT|Naval bombardment changes
+formation|MUFORMATION_NAVAL_INVASION|Invasion by sea changes
+formation|MUFORMATION_NAVAL_SQUADRON|Naval squadron changes
+formation|MUFORMATION_NUKE_ATTACK|Nuclear attack changes
+formation|MUFORMATION_PURE_NAVAL_CITY_ATTACK|City strike by sea only changes
+formation|MUFORMATION_QUICK_COLONY_SETTLER|Quick settler by sea changes
+formation|MUFORMATION_RAPID_RESPONSE_FORCE|Rapid response force changes
+formation|MUFORMATION_SETTLER_ESCORT|Settler escort changes
+formation|MUFORMATION_SMALL_CITY_ATTACK_FORCE|Small city strike force changes
+gameOption|GAMEOPTION_ALWAYS_PEACE|Always peace changes
+gameOption|GAMEOPTION_ALWAYS_WAR|Always war changes
+gameOption|GAMEOPTION_COMPLETE_KILLS|Complete kills changes
+gameOption|GAMEOPTION_DISABLE_START_BIAS|No start bias changes
+gameOption|GAMEOPTION_DYNAMIC_TURNS|Hybrid turns changes
+gameOption|GAMEOPTION_END_TURN_TIMER_ENABLED|Turn timer changes
+gameOption|GAMEOPTION_LOCK_MODS|Lock mods changes
+gameOption|GAMEOPTION_NEW_RANDOM_SEED|New random seed when a game is loaded changes
+gameOption|GAMEOPTION_NO_BARBARIANS|No barbarians changes
+gameOption|GAMEOPTION_NO_CHANGING_WAR_PEACE|No changing war or peace changes
+gameOption|GAMEOPTION_NO_CITY_RAZING|No city razing changes
+gameOption|GAMEOPTION_NO_CULTURE_OVERVIEW_UI|No culture overview screen changes
+gameOption|GAMEOPTION_NO_ESPIONAGE|No espionage changes
+gameOption|GAMEOPTION_NO_GOODY_HUTS|No ancient ruins changes
+gameOption|GAMEOPTION_NO_HAPPINESS|No happiness changes
+gameOption|GAMEOPTION_NO_LEAGUES|No World Congress changes
+gameOption|GAMEOPTION_NO_POLICIES|No social policies changes
+gameOption|GAMEOPTION_NO_RELIGION|No religion changes
+gameOption|GAMEOPTION_NO_SCIENCE|No science changes
+gameOption|GAMEOPTION_NO_TUTORIAL|No tutorial changes
+gameOption|GAMEOPTION_ONE_CITY_CHALLENGE|One-city challenge changes
+gameOption|GAMEOPTION_PITBOSS|Pitboss (a long multiplayer game) changes
+gameOption|GAMEOPTION_POLICY_SAVING|Allow saving policy choices changes
+gameOption|GAMEOPTION_PROMOTION_SAVING|Allow saving promotions changes
+gameOption|GAMEOPTION_QUICK_COMBAT|Quick combat changes
+gameOption|GAMEOPTION_QUICK_MOVEMENT|Quick movement changes
+gameOption|GAMEOPTION_RAGING_BARBARIANS|Raging barbarians changes
+gameOption|GAMEOPTION_RANDOM_PERSONALITIES|Random leader personalities changes
+gameOption|GAMEOPTION_SIMULTANEOUS_TURNS|Simultaneous turns changes
+gameSpeed|GAMESPEED_EPIC|Epic changes
+gameSpeed|GAMESPEED_MARATHON|Marathon changes
+gameSpeed|GAMESPEED_QUICK|Quick changes
+gameSpeed|GAMESPEED_STANDARD|Standard changes
+goodyHut|GOODY_BARBARIANS_STRONG|Many barbarians changes
+goodyHut|GOODY_BARBARIANS_WEAK|A few barbarians changes
+goodyHut|GOODY_CULTURE|Culture changes
+goodyHut|GOODY_EXPERIENCE|Experience for the unit changes
+goodyHut|GOODY_GOLD|Gold changes
+goodyHut|GOODY_HEALING|Heals the unit changes
+goodyHut|GOODY_HIGH_GOLD|A lot of gold changes
+goodyHut|GOODY_LOW_GOLD|A little gold changes
+goodyHut|GOODY_MAP|Part of the map changes
+goodyHut|GOODY_PANTHEON_FAITH|Faith for a pantheon changes
+goodyHut|GOODY_POPULATION|Population changes
+goodyHut|GOODY_PROPHET_FAITH|Faith towards a Great Prophet changes
+goodyHut|GOODY_REVEAL_NEARBY_BARBS|Shows nearby barbarian camps changes
+goodyHut|GOODY_REVEAL_RESOURCE|Shows a hidden resource changes
+goodyHut|GOODY_SCOUT|A Scout changes
+goodyHut|GOODY_SETTLER|A Settler changes
+goodyHut|GOODY_TECH|A technology changes
+goodyHut|GOODY_UPGRADE_UNIT|Upgrades the unit changes
+goodyHut|GOODY_WARRIOR|A Warrior changes
+goodyHut|GOODY_WORKER|A Worker changes
+grandStrategy|AIGRANDSTRATEGY_CONQUEST|Domination victory changes
+grandStrategy|AIGRANDSTRATEGY_CULTURE|Cultural victory changes
+grandStrategy|AIGRANDSTRATEGY_SPACESHIP|Science victory changes
+grandStrategy|AIGRANDSTRATEGY_UNITED_NATIONS|Diplomatic victory changes
+greatWorkSlot|GREAT_WORK_SLOT_ART_ARTIFACT|Art or artifact slots changes
+greatWorkSlot|GREAT_WORK_SLOT_LITERATURE|Writing slots changes
+greatWorkSlot|GREAT_WORK_SLOT_MUSIC|Music slots changes
+handicap|HANDICAP_AI_DEFAULT|AI Default changes
+handicap|HANDICAP_CHIEFTAIN|Chieftain changes
+handicap|HANDICAP_DEITY|Deity changes
+handicap|HANDICAP_EMPEROR|Emperor changes
+handicap|HANDICAP_IMMORTAL|Immortal changes
+handicap|HANDICAP_KING|King changes
+handicap|HANDICAP_PRINCE|Prince changes
+handicap|HANDICAP_SETTLER|Settler changes
+handicap|HANDICAP_WARLORD|Warlord changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_10|Rank 10 (1,300 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_11|Rank 11 (1,200 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_12|Rank 12 (1,100 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_13|Rank 13 (1,000 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_14|Rank 14 (900 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_15|Rank 15 (800 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_16|Rank 16 (700 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_17|Rank 17 (600 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_18|Rank 18 (500 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_19|Rank 19 (400 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_1|Rank 1 (2,500 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_20|Rank 20 (300 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_21|Rank 21 (0 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_2|Rank 2 (2,250 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_3|Rank 3 (2,000 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_4|Rank 4 (1,900 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_5|Rank 5 (1,800 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_6|Rank 6 (1,700 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_7|Rank 7 (1,600 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_8|Rank 8 (1,500 points) changes
+historicRanking|TXT_KEY_DQ_LEADER_NAME_9|Rank 9 (1,400 points) changes
+improvement|IMPROVEMENT_ACADEMY|Academy changes
+improvement|IMPROVEMENT_ARCHAEOLOGICAL_DIG|Archaeological Dig changes
+improvement|IMPROVEMENT_BARBARIAN_CAMP|Encampment changes
+improvement|IMPROVEMENT_BRAZILWOOD_CAMP|Brazilwood Camp changes
+improvement|IMPROVEMENT_CAMP|Camp changes
+improvement|IMPROVEMENT_CHATEAU|Chateau changes
+improvement|IMPROVEMENT_CITADEL|Citadel changes
+improvement|IMPROVEMENT_CITY_RUINS|City Ruins changes
+improvement|IMPROVEMENT_CUSTOMS_HOUSE|Customs House changes
+improvement|IMPROVEMENT_FARM|Farm changes
+improvement|IMPROVEMENT_FEITORIA|Feitoria changes
+improvement|IMPROVEMENT_FISHING_BOATS|Fishing Boats changes
+improvement|IMPROVEMENT_FORT|Fort changes
+improvement|IMPROVEMENT_GOODY_HUT|Ancient Ruins changes
+improvement|IMPROVEMENT_HOLY_SITE|Holy Site changes
+improvement|IMPROVEMENT_KASBAH|Kasbah changes
+improvement|IMPROVEMENT_LANDMARK|Landmark changes
+improvement|IMPROVEMENT_LUMBERMILL|Lumber Mill changes
+improvement|IMPROVEMENT_MANUFACTORY|Manufactory changes
+improvement|IMPROVEMENT_MINE|Mine changes
+improvement|IMPROVEMENT_MOAI|Moai changes
+improvement|IMPROVEMENT_OFFSHORE_PLATFORM|Offshore Platform changes
+improvement|IMPROVEMENT_PASTURE|Pasture changes
+improvement|IMPROVEMENT_PLANTATION|Plantation changes
+improvement|IMPROVEMENT_POLDER|Polder changes
+improvement|IMPROVEMENT_QUARRY|Quarry changes
+improvement|IMPROVEMENT_TERRACE_FARM|Terrace Farm changes
+improvement|IMPROVEMENT_TRADING_POST|Trading Post changes
+improvement|IMPROVEMENT_WELL|Oil Well changes
+interfaceMode|INTERFACEMODE_AIRLIFT|Airlift changes
+interfaceMode|INTERFACEMODE_AIRSTRIKE|Air strike changes
+interfaceMode|INTERFACEMODE_AIR_SWEEP|Air sweep changes
+interfaceMode|INTERFACEMODE_ATTACK|Attack changes
+interfaceMode|INTERFACEMODE_CITY_PLOT_SELECTION|Choose a tile for a city changes
+interfaceMode|INTERFACEMODE_CITY_RANGE_ATTACK|City ranged attack changes
+interfaceMode|INTERFACEMODE_DEBUG|Debug changes
+interfaceMode|INTERFACEMODE_DISEMBARK|Disembark changes
+interfaceMode|INTERFACEMODE_EMBARK|Embark changes
+interfaceMode|INTERFACEMODE_GIFT_TILE_IMPROVEMENT|Gift a tile improvement changes
+interfaceMode|INTERFACEMODE_GIFT_UNIT|Gift a unit changes
+interfaceMode|INTERFACEMODE_MOVE_TO_ALL|Move all to changes
+interfaceMode|INTERFACEMODE_MOVE_TO_TYPE|Move all of a kind to changes
+interfaceMode|INTERFACEMODE_MOVE_TO|Move to changes
+interfaceMode|INTERFACEMODE_NUKE|Nuclear strike changes
+interfaceMode|INTERFACEMODE_PARADROP|Paradrop changes
+interfaceMode|INTERFACEMODE_PING|Pinging the map changes
+interfaceMode|INTERFACEMODE_PLACE_UNIT|Place a unit changes
+interfaceMode|INTERFACEMODE_PURCHASE_PLOT|Buy a tile changes
+interfaceMode|INTERFACEMODE_RANGE_ATTACK|Ranged attack changes
+interfaceMode|INTERFACEMODE_REBASE|Rebase changes
+interfaceMode|INTERFACEMODE_ROUTE_TO|Build a road to changes
+interfaceMode|INTERFACEMODE_SELECTION|Selecting changes
+lakeRiver|FEATURE_LAKE|Lakes changes
+lakeRiver|FEATURE_RIVER|Rivers changes
+leader|LEADER_AHMAD_ALMANSUR|Morocco (Ahmad al-Mansur) changes
+leader|LEADER_ALEXANDER|Greece (Alexander) changes
+leader|LEADER_ASHURBANIPAL|Assyria (Ashurbanipal) changes
+leader|LEADER_ASKIA|Songhai (Askia) changes
+leader|LEADER_ATTILA|Huns (Attila) changes
+leader|LEADER_AUGUSTUS|Rome (Augustus Caesar) changes
+leader|LEADER_BISMARCK|Germany (Bismarck) changes
+leader|LEADER_BOUDICCA|Celts (Boudicca) changes
+leader|LEADER_CASIMIR|Poland (Casimir III) changes
+leader|LEADER_CATHERINE|Russia (Catherine) changes
+leader|LEADER_DARIUS|Persia (Darius I) changes
+leader|LEADER_DIDO|Carthage (Dido) changes
+leader|LEADER_ELIZABETH|England (Elizabeth) changes
+leader|LEADER_ENRICO_DANDOLO|Venice (Enrico Dandolo) changes
+leader|LEADER_GAJAH_MADA|Indonesia (Gajah Mada) changes
+leader|LEADER_GANDHI|India (Gandhi) changes
+leader|LEADER_GENGHIS_KHAN|Mongolia (Genghis Khan) changes
+leader|LEADER_GUSTAVUS_ADOLPHUS|Sweden (Gustavus Adolphus) changes
+leader|LEADER_HARALD|Denmark (Harald Bluetooth) changes
+leader|LEADER_HARUN_AL_RASHID|Arabia (Harun al-Rashid) changes
+leader|LEADER_HIAWATHA|Iroquois (Hiawatha) changes
+leader|LEADER_ISABELLA|Spain (Isabella) changes
+leader|LEADER_KAMEHAMEHA|Polynesia (Kamehameha) changes
+leader|LEADER_MARIA_I|Portugal (Maria I) changes
+leader|LEADER_MARIA|Austria (Maria Theresa) changes
+leader|LEADER_MONTEZUMA|Aztecs (Montezuma) changes
+leader|LEADER_NAPOLEON|France (Napoleon) changes
+leader|LEADER_NEBUCHADNEZZAR|Babylon (Nebuchadnezzar II) changes
+leader|LEADER_ODA_NOBUNAGA|Japan (Oda Nobunaga) changes
+leader|LEADER_PACAL|Maya (Pacal) changes
+leader|LEADER_PACHACUTI|Inca (Pachacuti) changes
+leader|LEADER_PEDRO|Brazil (Pedro II) changes
+leader|LEADER_POCATELLO|Shoshone (Pocatello) changes
+leader|LEADER_RAMESSES|Egypt (Ramesses II) changes
+leader|LEADER_RAMKHAMHAENG|Siam (Ramkhamhaeng) changes
+leader|LEADER_SEJONG|Korea (Sejong) changes
+leader|LEADER_SELASSIE|Ethiopia (Haile Selassie) changes
+leader|LEADER_SHAKA|Zulus (Shaka) changes
+leader|LEADER_SULEIMAN|Ottomans (Suleiman) changes
+leader|LEADER_THEODORA|Byzantium (Theodora) changes
+leader|LEADER_WASHINGTON|America (Washington) changes
+leader|LEADER_WILLIAM|Netherlands (William) changes
+leader|LEADER_WU_ZETIAN|China (Wu Zetian) changes
+leagueName|LEAGUE_NAME_CONFERENCE|1st (the host’s capital) Conference changes
+leagueName|LEAGUE_NAME_CONGRESS|1st Congress of (the host’s capital) changes
+leagueName|LEAGUE_NAME_COUNCIL|1st Council of (the host’s capital) changes
+leagueProject|LEAGUE_PROJECT_INTERNATIONAL_SPACE_STATION|International Space Station changes
+leagueProject|LEAGUE_PROJECT_WORLD_FAIR|World’s Fair changes
+leagueProject|LEAGUE_PROJECT_WORLD_GAMES|International Games changes
+leagueReward|LEAGUE_PROJECT_REWARD_ISS_1|Constructed Parts (Space Station, first reward) changes
+leagueReward|LEAGUE_PROJECT_REWARD_ISS_2|Crew On Board (Space Station, second reward) changes
+leagueReward|LEAGUE_PROJECT_REWARD_ISS_3|Mission Control (Space Station, top reward) changes
+leagueReward|LEAGUE_PROJECT_REWARD_WORLD_FAIR_1|Exhibitor (World’s Fair, first reward) changes
+leagueReward|LEAGUE_PROJECT_REWARD_WORLD_FAIR_2|Groundbreaking Invention (World’s Fair, second reward) changes
+leagueReward|LEAGUE_PROJECT_REWARD_WORLD_FAIR_3|Hosted Fair (World’s Fair, top reward) changes
+leagueReward|LEAGUE_PROJECT_REWARD_WORLD_GAMES_1|Parade of Nations (International Games, first reward) changes
+leagueReward|LEAGUE_PROJECT_REWARD_WORLD_GAMES_2|Won Medals (International Games, second reward) changes
+leagueReward|LEAGUE_PROJECT_REWARD_WORLD_GAMES_3|Hosted Games (International Games, top reward) changes
+leagueSession|LEAGUE_SPECIAL_SESSION_LEADERSHIP_COUNCIL|World Congress Expands Infrastructure changes
+leagueSession|LEAGUE_SPECIAL_SESSION_START_UNITED_NATIONS|World Congress Becomes United Nations changes
+leagueSession|LEAGUE_SPECIAL_SESSION_START_WORLD_CONGRESS|World Congress Founded changes
+leagueSession|LEAGUE_SPECIAL_SESSION_WELCOME_CITY_STATES|World Congress Welcomes City-States changes
+militaryStrategy|MILITARYAISTRATEGY_AT_WAR|At war changes
+militaryStrategy|MILITARYAISTRATEGY_EMPIRE_DEFENSE_CRITICAL|Defending the empire, urgently changes
+militaryStrategy|MILITARYAISTRATEGY_EMPIRE_DEFENSE|Defending the empire changes
+militaryStrategy|MILITARYAISTRATEGY_ENOUGH_AIR|Has enough aircraft changes
+militaryStrategy|MILITARYAISTRATEGY_ENOUGH_ANTIAIR|Has enough anti-aircraft units changes
+militaryStrategy|MILITARYAISTRATEGY_ENOUGH_MILITARY_UNITS|Has enough military units changes
+militaryStrategy|MILITARYAISTRATEGY_ENOUGH_MOBILE|Has enough fast units changes
+militaryStrategy|MILITARYAISTRATEGY_ENOUGH_NAVAL_UNITS|Has enough ships changes
+militaryStrategy|MILITARYAISTRATEGY_ENOUGH_RANGED|Has enough ranged units changes
+militaryStrategy|MILITARYAISTRATEGY_ERADICATE_BARBARIANS|Clearing out barbarians changes
+militaryStrategy|MILITARYAISTRATEGY_LOSING_WARS|Losing its wars changes
+militaryStrategy|MILITARYAISTRATEGY_MINOR_CIV_GENERAL_DEFENSE|City-state: everyday defence changes
+militaryStrategy|MILITARYAISTRATEGY_MINOR_CIV_THREAT_CRITICAL|City-state: in danger changes
+militaryStrategy|MILITARYAISTRATEGY_MINOR_CIV_THREAT_ELEVATED|City-state: under threat changes
+militaryStrategy|MILITARYAISTRATEGY_NEED_AIR_CARRIER|Needs carriers changes
+militaryStrategy|MILITARYAISTRATEGY_NEED_AIR|Needs aircraft changes
+militaryStrategy|MILITARYAISTRATEGY_NEED_ANTIAIR|Needs anti-aircraft units changes
+militaryStrategy|MILITARYAISTRATEGY_NEED_MOBILE|Needs fast units changes
+militaryStrategy|MILITARYAISTRATEGY_NEED_NAVAL_UNITS_CRITICAL|Needs ships badly changes
+militaryStrategy|MILITARYAISTRATEGY_NEED_NAVAL_UNITS|Needs ships changes
+militaryStrategy|MILITARYAISTRATEGY_NEED_NUKE|Wants nuclear weapons changes
+militaryStrategy|MILITARYAISTRATEGY_NEED_RANGED_EARLY|Needs ranged units early changes
+militaryStrategy|MILITARYAISTRATEGY_NEED_RANGED|Needs ranged units changes
+militaryStrategy|MILITARYAISTRATEGY_WAR_MOBILIZATION|Getting ready for war changes
+militaryStrategy|MILITARYAISTRATEGY_WINNING_WARS|Winning its wars changes
+month|MONTH_APRIL|April changes
+month|MONTH_AUGUST|August changes
+month|MONTH_DECEMBER|December changes
+month|MONTH_FEBRUARY|February changes
+month|MONTH_JANUARY|January changes
+month|MONTH_JULY|July changes
+month|MONTH_JUNE|June changes
+month|MONTH_MARCH|March changes
+month|MONTH_MAY|May changes
+month|MONTH_NOVEMBER|November changes
+month|MONTH_OCTOBER|October changes
+month|MONTH_SEPTEMBER|September changes
+movementRate|AIR_REBASE__10|Aircraft, 10 tiles changes
+movementRate|AIR_REBASE__11|Aircraft, 11 tiles changes
+movementRate|AIR_REBASE__12|Aircraft, 12 tiles changes
+movementRate|AIR_REBASE__1|Aircraft, 1 tile changes
+movementRate|AIR_REBASE__2|Aircraft, 2 tiles changes
+movementRate|AIR_REBASE__3|Aircraft, 3 tiles changes
+movementRate|AIR_REBASE__4|Aircraft, 4 tiles changes
+movementRate|AIR_REBASE__5|Aircraft, 5 tiles changes
+movementRate|AIR_REBASE__6|Aircraft, 6 tiles changes
+movementRate|AIR_REBASE__7|Aircraft, 7 tiles changes
+movementRate|AIR_REBASE__8|Aircraft, 8 tiles changes
+movementRate|AIR_REBASE__9|Aircraft, 9 tiles changes
+movementRate|ARTILLERY__10|Artillery, 10 tiles changes
+movementRate|ARTILLERY__11|Artillery, 11 tiles changes
+movementRate|ARTILLERY__12|Artillery, 12 tiles changes
+movementRate|ARTILLERY__1|Artillery, 1 tile changes
+movementRate|ARTILLERY__2|Artillery, 2 tiles changes
+movementRate|ARTILLERY__3|Artillery, 3 tiles changes
+movementRate|ARTILLERY__4|Artillery, 4 tiles changes
+movementRate|ARTILLERY__5|Artillery, 5 tiles changes
+movementRate|ARTILLERY__6|Artillery, 6 tiles changes
+movementRate|ARTILLERY__7|Artillery, 7 tiles changes
+movementRate|ARTILLERY__8|Artillery, 8 tiles changes
+movementRate|ARTILLERY__9|Artillery, 9 tiles changes
+movementRate|BIPED__10|On foot, 10 tiles changes
+movementRate|BIPED__11|On foot, 11 tiles changes
+movementRate|BIPED__12|On foot, 12 tiles changes
+movementRate|BIPED__1|On foot, 1 tile changes
+movementRate|BIPED__2|On foot, 2 tiles changes
+movementRate|BIPED__3|On foot, 3 tiles changes
+movementRate|BIPED__4|On foot, 4 tiles changes
+movementRate|BIPED__5|On foot, 5 tiles changes
+movementRate|BIPED__6|On foot, 6 tiles changes
+movementRate|BIPED__7|On foot, 7 tiles changes
+movementRate|BIPED__8|On foot, 8 tiles changes
+movementRate|BIPED__9|On foot, 9 tiles changes
+movementRate|BOAT__10|Ship, 10 tiles changes
+movementRate|BOAT__11|Ship, 11 tiles changes
+movementRate|BOAT__12|Ship, 12 tiles changes
+movementRate|BOAT__1|Ship, 1 tile changes
+movementRate|BOAT__2|Ship, 2 tiles changes
+movementRate|BOAT__3|Ship, 3 tiles changes
+movementRate|BOAT__4|Ship, 4 tiles changes
+movementRate|BOAT__5|Ship, 5 tiles changes
+movementRate|BOAT__6|Ship, 6 tiles changes
+movementRate|BOAT__7|Ship, 7 tiles changes
+movementRate|BOAT__8|Ship, 8 tiles changes
+movementRate|BOAT__9|Ship, 9 tiles changes
+movementRate|GREAT_PERSON__10|Great Person, 10 tiles changes
+movementRate|GREAT_PERSON__11|Great Person, 11 tiles changes
+movementRate|GREAT_PERSON__12|Great Person, 12 tiles changes
+movementRate|GREAT_PERSON__1|Great Person, 1 tile changes
+movementRate|GREAT_PERSON__2|Great Person, 2 tiles changes
+movementRate|GREAT_PERSON__3|Great Person, 3 tiles changes
+movementRate|GREAT_PERSON__4|Great Person, 4 tiles changes
+movementRate|GREAT_PERSON__5|Great Person, 5 tiles changes
+movementRate|GREAT_PERSON__6|Great Person, 6 tiles changes
+movementRate|GREAT_PERSON__7|Great Person, 7 tiles changes
+movementRate|GREAT_PERSON__8|Great Person, 8 tiles changes
+movementRate|GREAT_PERSON__9|Great Person, 9 tiles changes
+movementRate|HEAVY_BIPED__10|On foot, heavy, 10 tiles changes
+movementRate|HEAVY_BIPED__11|On foot, heavy, 11 tiles changes
+movementRate|HEAVY_BIPED__12|On foot, heavy, 12 tiles changes
+movementRate|HEAVY_BIPED__1|On foot, heavy, 1 tile changes
+movementRate|HEAVY_BIPED__2|On foot, heavy, 2 tiles changes
+movementRate|HEAVY_BIPED__3|On foot, heavy, 3 tiles changes
+movementRate|HEAVY_BIPED__4|On foot, heavy, 4 tiles changes
+movementRate|HEAVY_BIPED__5|On foot, heavy, 5 tiles changes
+movementRate|HEAVY_BIPED__6|On foot, heavy, 6 tiles changes
+movementRate|HEAVY_BIPED__7|On foot, heavy, 7 tiles changes
+movementRate|HEAVY_BIPED__8|On foot, heavy, 8 tiles changes
+movementRate|HEAVY_BIPED__9|On foot, heavy, 9 tiles changes
+movementRate|PHANT__10|Elephant, 10 tiles changes
+movementRate|PHANT__11|Elephant, 11 tiles changes
+movementRate|PHANT__12|Elephant, 12 tiles changes
+movementRate|PHANT__1|Elephant, 1 tile changes
+movementRate|PHANT__2|Elephant, 2 tiles changes
+movementRate|PHANT__3|Elephant, 3 tiles changes
+movementRate|PHANT__4|Elephant, 4 tiles changes
+movementRate|PHANT__5|Elephant, 5 tiles changes
+movementRate|PHANT__6|Elephant, 6 tiles changes
+movementRate|PHANT__7|Elephant, 7 tiles changes
+movementRate|PHANT__8|Elephant, 8 tiles changes
+movementRate|PHANT__9|Elephant, 9 tiles changes
+movementRate|QUADRUPED__10|Horse, 10 tiles changes
+movementRate|QUADRUPED__11|Horse, 11 tiles changes
+movementRate|QUADRUPED__12|Horse, 12 tiles changes
+movementRate|QUADRUPED__1|Horse, 1 tile changes
+movementRate|QUADRUPED__2|Horse, 2 tiles changes
+movementRate|QUADRUPED__3|Horse, 3 tiles changes
+movementRate|QUADRUPED__4|Horse, 4 tiles changes
+movementRate|QUADRUPED__5|Horse, 5 tiles changes
+movementRate|QUADRUPED__6|Horse, 6 tiles changes
+movementRate|QUADRUPED__7|Horse, 7 tiles changes
+movementRate|QUADRUPED__8|Horse, 8 tiles changes
+movementRate|QUADRUPED__9|Horse, 9 tiles changes
+movementRate|ROBOT__10|Robot, 10 tiles changes
+movementRate|ROBOT__11|Robot, 11 tiles changes
+movementRate|ROBOT__12|Robot, 12 tiles changes
+movementRate|ROBOT__1|Robot, 1 tile changes
+movementRate|ROBOT__2|Robot, 2 tiles changes
+movementRate|ROBOT__3|Robot, 3 tiles changes
+movementRate|ROBOT__4|Robot, 4 tiles changes
+movementRate|ROBOT__5|Robot, 5 tiles changes
+movementRate|ROBOT__6|Robot, 6 tiles changes
+movementRate|ROBOT__7|Robot, 7 tiles changes
+movementRate|ROBOT__8|Robot, 8 tiles changes
+movementRate|ROBOT__9|Robot, 9 tiles changes
+movementRate|SUB__10|Submarine, 10 tiles changes
+movementRate|SUB__11|Submarine, 11 tiles changes
+movementRate|SUB__12|Submarine, 12 tiles changes
+movementRate|SUB__1|Submarine, 1 tile changes
+movementRate|SUB__2|Submarine, 2 tiles changes
+movementRate|SUB__3|Submarine, 3 tiles changes
+movementRate|SUB__4|Submarine, 4 tiles changes
+movementRate|SUB__5|Submarine, 5 tiles changes
+movementRate|SUB__6|Submarine, 6 tiles changes
+movementRate|SUB__7|Submarine, 7 tiles changes
+movementRate|SUB__8|Submarine, 8 tiles changes
+movementRate|SUB__9|Submarine, 9 tiles changes
+movementRate|WHEELED__10|Wheels, 10 tiles changes
+movementRate|WHEELED__11|Wheels, 11 tiles changes
+movementRate|WHEELED__12|Wheels, 12 tiles changes
+movementRate|WHEELED__1|Wheels, 1 tile changes
+movementRate|WHEELED__2|Wheels, 2 tiles changes
+movementRate|WHEELED__3|Wheels, 3 tiles changes
+movementRate|WHEELED__4|Wheels, 4 tiles changes
+movementRate|WHEELED__5|Wheels, 5 tiles changes
+movementRate|WHEELED__6|Wheels, 6 tiles changes
+movementRate|WHEELED__7|Wheels, 7 tiles changes
+movementRate|WHEELED__8|Wheels, 8 tiles changes
+movementRate|WHEELED__9|Wheels, 9 tiles changes
+movementRate|WOODEN_BOAT__10|Wooden ship, 10 tiles changes
+movementRate|WOODEN_BOAT__11|Wooden ship, 11 tiles changes
+movementRate|WOODEN_BOAT__12|Wooden ship, 12 tiles changes
+movementRate|WOODEN_BOAT__1|Wooden ship, 1 tile changes
+movementRate|WOODEN_BOAT__2|Wooden ship, 2 tiles changes
+movementRate|WOODEN_BOAT__3|Wooden ship, 3 tiles changes
+movementRate|WOODEN_BOAT__4|Wooden ship, 4 tiles changes
+movementRate|WOODEN_BOAT__5|Wooden ship, 5 tiles changes
+movementRate|WOODEN_BOAT__6|Wooden ship, 6 tiles changes
+movementRate|WOODEN_BOAT__7|Wooden ship, 7 tiles changes
+movementRate|WOODEN_BOAT__8|Wooden ship, 8 tiles changes
+movementRate|WOODEN_BOAT__9|Wooden ship, 9 tiles changes
+naturalWonder|FEATURE_CRATER|Barringer Crater changes
+naturalWonder|FEATURE_EL_DORADO|El Dorado changes
+naturalWonder|FEATURE_FOUNTAIN_YOUTH|Fountain of Youth changes
+naturalWonder|FEATURE_FUJI|Mt. Fuji changes
+naturalWonder|FEATURE_GEYSER|Old Faithful changes
+naturalWonder|FEATURE_GIBRALTAR|Rock of Gibraltar changes
+naturalWonder|FEATURE_KILIMANJARO|Mt. Kilimanjaro changes
+naturalWonder|FEATURE_LAKE_VICTORIA|Lake Victoria changes
+naturalWonder|FEATURE_MESA|Grand Mesa changes
+naturalWonder|FEATURE_MT_KAILASH|Mt. Kailash changes
+naturalWonder|FEATURE_MT_SINAI|Mt. Sinai changes
+naturalWonder|FEATURE_POTOSI|Cerro de Potosi changes
+naturalWonder|FEATURE_REEF|Great Barrier Reef changes
+naturalWonder|FEATURE_SOLOMONS_MINES|King Solomon’s Mines changes
+naturalWonder|FEATURE_SRI_PADA|Sri Pada changes
+naturalWonder|FEATURE_ULURU|Uluru changes
+naturalWonder|FEATURE_VOLCANO|Krakatoa changes
+policyBranch|POLICY_BRANCH_AESTHETICS|Aesthetics changes
+policyBranch|POLICY_BRANCH_AUTOCRACY|Autocracy changes
+policyBranch|POLICY_BRANCH_COMMERCE|Commerce changes
+policyBranch|POLICY_BRANCH_EXPLORATION|Exploration changes
+policyBranch|POLICY_BRANCH_FREEDOM|Freedom changes
+policyBranch|POLICY_BRANCH_HONOR|Honor changes
+policyBranch|POLICY_BRANCH_LIBERTY|Liberty changes
+policyBranch|POLICY_BRANCH_ORDER|Order changes
+policyBranch|POLICY_BRANCH_PATRONAGE|Patronage changes
+policyBranch|POLICY_BRANCH_PIETY|Piety changes
+policyBranch|POLICY_BRANCH_RATIONALISM|Rationalism changes
+policyBranch|POLICY_BRANCH_TRADITION|Tradition changes
+policy|POLICY_ACADEMY_SCIENCES|Academy of Sciences changes
+policy|POLICY_AESTHETICS_FINISHER|Aesthetics Finisher changes
+policy|POLICY_AESTHETICS|Aesthetics changes
+policy|POLICY_ARISTOCRACY|Aristocracy changes
+policy|POLICY_ARSENAL_DEMOCRACY|Arsenal of Democracy changes
+policy|POLICY_ARTISTIC_GENIUS|Artistic Genius changes
+policy|POLICY_CAPITALISM|Capitalism changes
+policy|POLICY_CARAVANS|Wagon Trains changes
+policy|POLICY_CITIZENSHIP|Citizenship changes
+policy|POLICY_CIVIL_SOCIETY|Civil Society changes
+policy|POLICY_COLLECTIVE_RULE|Collective Rule changes
+policy|POLICY_COMMERCE_FINISHER|Commerce Finisher changes
+policy|POLICY_COMMERCE|Commerce changes
+policy|POLICY_CONSULATES|Consulates changes
+policy|POLICY_COVERT_ACTION|Covert Action changes
+policy|POLICY_CREATIVE_EXPRESSION|Creative Expression changes
+policy|POLICY_CULTURAL_CENTERS|Cultural Centers changes
+policy|POLICY_CULTURAL_DIPLOMACY|Cultural Diplomacy changes
+policy|POLICY_CULTURAL_REVOLUTION|Cultural Revolution changes
+policy|POLICY_CULT_PERSONALITY|Cult of Personality changes
+policy|POLICY_DICTATORSHIP_PROLETARIAT|Dictatorship of the Proletariat changes
+policy|POLICY_DISCIPLINE|Discipline changes
+policy|POLICY_DOUBLE_AGENTS|Double Agents changes
+policy|POLICY_ECONOMIC_UNION|Economic Union changes
+policy|POLICY_ELITE_FORCES|Elite Forces changes
+policy|POLICY_ENTREPRENEURSHIP|Entrepreneurship changes
+policy|POLICY_ETHICS|Cultural Exchange changes
+policy|POLICY_EXPLORATION_FINISHER|Exploration Finisher changes
+policy|POLICY_EXPLORATION|Exploration changes
+policy|POLICY_FINE_ARTS|Fine Arts changes
+policy|POLICY_FIVE_YEAR_PLAN|Five-Year Plan changes
+policy|POLICY_FLOURISHING_OF_ARTS|Flourishing of the Arts changes
+policy|POLICY_FORTIFIED_BORDERS|Fortified Borders changes
+policy|POLICY_FREE_RELIGION|Religious Tolerance changes
+policy|POLICY_FREE_THOUGHT|Free Thought changes
+policy|POLICY_FUTURISM|Futurism changes
+policy|POLICY_GUNBOAT_DIPLOMACY|Gunboat Diplomacy changes
+policy|POLICY_HERO_OF_THE_PEOPLE|Hero of the People changes
+policy|POLICY_HONOR_FINISHER|Honor Finisher changes
+policy|POLICY_HONOR|Honor changes
+policy|POLICY_HUMANISM|Humanism changes
+policy|POLICY_INDUSTRIAL_ESPIONAGE|Industrial Espionage changes
+policy|POLICY_IRON_CURTAIN|Iron Curtain changes
+policy|POLICY_LANDED_ELITE|Landed Elite changes
+policy|POLICY_LEGALISM|Legalism changes
+policy|POLICY_LIBERTY_FINISHER|Liberty Finisher changes
+policy|POLICY_LIBERTY|Liberty changes
+policy|POLICY_LIGHTNING_WARFARE|Lightning Warfare changes
+policy|POLICY_MANDATE_OF_HEAVEN|Mandate of Heaven changes
+policy|POLICY_MARITIME_INFRASTRUCTURE|Maritime Infrastructure changes
+policy|POLICY_MEDIA_CULTURE|Media Culture changes
+policy|POLICY_MERCANTILISM|Mercantilism changes
+policy|POLICY_MERCHANT_CONFEDERACY|Merchant Confederacy changes
+policy|POLICY_MERCHANT_NAVY|Merchant Navy changes
+policy|POLICY_MERITOCRACY|Meritocracy changes
+policy|POLICY_MILITARISM|Militarism changes
+policy|POLICY_MILITARY_CASTE|Military Caste changes
+policy|POLICY_MILITARY_TRADITION|Military Tradition changes
+policy|POLICY_MOBILIZATION|Mobilization changes
+policy|POLICY_MONARCHY|Monarchy changes
+policy|POLICY_NATIONALISM|Nationalism changes
+policy|POLICY_NAVAL_TRADITION|Naval Tradition changes
+policy|POLICY_NAVIGATION_SCHOOL|Navigation School changes
+policy|POLICY_NEW_DEAL|New Deal changes
+policy|POLICY_NEW_ORDER|Clausewitz’s Legacy changes
+policy|POLICY_OLIGARCHY|Oligarchy changes
+policy|POLICY_OPEN_SOCIETY|Avant Garde changes
+policy|POLICY_ORGANIZED_RELIGION|Organized Religion changes
+policy|POLICY_PARTY_LEADERSHIP|Party Leadership changes
+policy|POLICY_PATRIOTIC_WAR|Patriotic War changes
+policy|POLICY_PATRONAGE_FINISHER|Patronage Finisher changes
+policy|POLICY_PATRONAGE|Patronage changes
+policy|POLICY_PHILANTHROPY|Philanthropy changes
+policy|POLICY_PIETY_FINISHER|Piety Finisher changes
+policy|POLICY_PIETY|Piety changes
+policy|POLICY_POLICE_STATE|Police State changes
+policy|POLICY_PROFESSIONAL_ARMY|Professional Army changes
+policy|POLICY_PROTECTIONISM|Protectionism changes
+policy|POLICY_RATIONALISM_FINISHER|Rationalism Finisher changes
+policy|POLICY_RATIONALISM|Rationalism changes
+policy|POLICY_REFORMATION|Reformation changes
+policy|POLICY_REPRESENTATION|Representation changes
+policy|POLICY_REPUBLIC|Republic changes
+policy|POLICY_RESETTLEMENT|Resettlement changes
+policy|POLICY_SCHOLASTICISM|Scholasticism changes
+policy|POLICY_SCIENTIFIC_REVOLUTION|Scientific Revolution changes
+policy|POLICY_SECULARISM|Secularism changes
+policy|POLICY_SKYSCRAPERS|Skyscrapers changes
+policy|POLICY_SOCIALIST_REALISM|Socialist Realism changes
+policy|POLICY_SOVEREIGNTY|Sovereignty changes
+policy|POLICY_SPACEFLIGHT_PIONEERS|Spaceflight Pioneers changes
+policy|POLICY_SPACE_PROCUREMENTS|Space Procurements changes
+policy|POLICY_THEIR_FINEST_HOUR|Their Finest Hour changes
+policy|POLICY_THEOCRACY|Theocracy changes
+policy|POLICY_THIRD_ALTERNATIVE|Third Alternative changes
+policy|POLICY_TOTAL_WAR|Total War changes
+policy|POLICY_TRADE_UNIONS|Mercenary Army changes
+policy|POLICY_TRADITION_FINISHER|Tradition Finisher changes
+policy|POLICY_TRADITION|Tradition changes
+policy|POLICY_TREASURE_FLEETS|Treasure Fleets changes
+policy|POLICY_TREATY_ORGANIZATION|Treaty Organization changes
+policy|POLICY_UNITED_FRONT|United Front changes
+policy|POLICY_UNIVERSAL_HEALTHCARE_A|Universal Healthcare (Autocracy) changes
+policy|POLICY_UNIVERSAL_HEALTHCARE_F|Universal Healthcare (Freedom) changes
+policy|POLICY_UNIVERSAL_HEALTHCARE_O|Universal Healthcare (Order) changes
+policy|POLICY_UNIVERSAL_SUFFRAGE|Universal Suffrage changes
+policy|POLICY_URBANIZATION|Urbanization changes
+policy|POLICY_VOLUNTEER_ARMY|Volunteer Army changes
+policy|POLICY_WARRIOR_CODE|Warrior Code changes
+policy|POLICY_WORKERS_FACULTIES|Workers’ Faculties changes
+policy|POLICY_YOUNG_PIONEERS|Young Pioneers changes
+postDefine|AI_HANDICAP|Difficulty every computer player plays at changes
+postDefine|ARTIFACT_RESOURCE|Antiquity site changes
+postDefine|BARBARIAN_CAMP_IMPROVEMENT|Barbarian encampment changes
+postDefine|BARBARIAN_CIVILIZATION|Civilization the barbarians play as changes
+postDefine|BARBARIAN_HANDICAP|Barbarians’ difficulty changes
+postDefine|BARBARIAN_LEADER|Leader of the barbarians and of every city-state changes
+postDefine|CAPITAL_BUILDINGCLASS|Building every capital gets changes
+postDefine|DEEP_WATER_TERRAIN|Water far from land (the ocean) changes
+postDefine|DEFAULT_SPECIALIST|What a citizen with no job is changes
+postDefine|HIDDEN_ARTIFACT_RESOURCE|Hidden antiquity site changes
+postDefine|INITIAL_CITY_ROUTE_TYPE|Road under a city before its owner knows one changes
+postDefine|LAND_TERRAIN|Land a tile becomes when water turns into land changes
+postDefine|LAST_BRIDGE_ART_ERA|Era from which bridges look newer changes
+postDefine|LAST_EMBARK_ART_ERA|The last era in which embarked units change their look changes
+postDefine|LAST_UNIT_ART_ERA|The last era in which units change their look changes
+postDefine|MINOR_CIVILIZATION|Civilization every city-state plays as changes
+postDefine|MINOR_CIV_HANDICAP|City-states’ difficulty changes
+postDefine|MULTIPLAYER_HANDICAP|Difficulty a multiplayer game starts set to changes
+postDefine|NUKE_FEATURE|What a nuclear strike leaves on tiles changes
+postDefine|POLICY_BRANCH_AUTOCRACY|The ideology the game treats as Autocracy changes
+postDefine|POLICY_BRANCH_FREEDOM|The ideology the game treats as Freedom changes
+postDefine|POLICY_BRANCH_ORDER|The ideology the game treats as Order changes
+postDefine|PROMOTION_ALLWATER_EMBARKATION|Promotion for embarking onto the ocean changes
+postDefine|PROMOTION_DEFENSIVE_EMBARKATION|Promotion for embarking with better defence changes
+postDefine|PROMOTION_EMBARKATION|Promotion that lets land units embark changes
+postDefine|PROMOTION_GOODY_HUT_PICKER|Promotion that lets a unit choose its ruin reward changes
+postDefine|PROMOTION_OCEAN_IMPASSABLE_UNTIL_ASTRONOMY|“Cannot enter the ocean before Astronomy” promotion changes
+postDefine|PROMOTION_OCEAN_IMPASSABLE|“Cannot enter the ocean” promotion changes
+postDefine|PROMOTION_ONLY_DEFENSIVE|“Defends only” promotion changes
+postDefine|PROMOTION_UNWELCOME_EVANGELIST|“Unwelcome evangelist” promotion changes
+postDefine|RUINS_IMPROVEMENT|What a destroyed city leaves on its tile changes
+postDefine|SHALLOW_WATER_TERRAIN|Water next to land (the coast) changes
+postDefine|SPACESHIP_BOOSTER|Spaceship part: the booster changes
+postDefine|SPACESHIP_CAPSULE|Spaceship part: the cockpit changes
+postDefine|SPACESHIP_ENGINE|Spaceship part: the engine changes
+postDefine|SPACESHIP_STASIS|Spaceship part: the stasis chamber changes
+postDefine|SPACE_RACE_TRIGGER_PROJECT|Project that starts the spaceship on the map changes
+postDefine|STANDARD_ERA|Era a new game starts set to changes
+postDefine|STANDARD_GAMESPEED|Game pace a new game starts set to changes
+postDefine|STANDARD_HANDICAP|Difficulty a single-player game starts set to changes
+postDefine|WALLS_BUILDINGCLASS|Building that gives a city walls on the map changes
+process|PROCESS_INTERNATIONAL_SPACE_STATION|International Space Station changes
+process|PROCESS_RESEARCH|Research changes
+process|PROCESS_WEALTH|Wealth changes
+process|PROCESS_WORLD_FAIR|World’s Fair changes
+process|PROCESS_WORLD_GAMES|International Games changes
+project|PROJECT_APOLLO_PROGRAM|Apollo Program changes
+project|PROJECT_MANHATTAN_PROJECT|Manhattan Project changes
+project|PROJECT_SS_BOOSTER|Spaceship booster changes
+project|PROJECT_SS_COCKPIT|Spaceship cockpit changes
+project|PROJECT_SS_ENGINE|Spaceship engine changes
+project|PROJECT_SS_STASIS_CHAMBER|Spaceship stasis chamber changes
+promotion|PROMOTION_ACCURACY_1|Accuracy I changes
+promotion|PROMOTION_ACCURACY_2|Accuracy II changes
+promotion|PROMOTION_ACCURACY_3|Accuracy III changes
+promotion|PROMOTION_ADJACENT_BONUS|Discipline changes
+promotion|PROMOTION_AIR_AMBUSH_1|Air Ambush I changes
+promotion|PROMOTION_AIR_AMBUSH_2|Air Ambush II changes
+promotion|PROMOTION_AIR_LOGISTICS|Air Logistics changes
+promotion|PROMOTION_AIR_RANGE|Air Range changes
+promotion|PROMOTION_AIR_RECON|Air Recon changes
+promotion|PROMOTION_AIR_REPAIR|Air Repair changes
+promotion|PROMOTION_AIR_SIEGE_1|Air Siege I changes
+promotion|PROMOTION_AIR_SIEGE_2|Air Siege II changes
+promotion|PROMOTION_AIR_SIEGE_3|Air Siege III changes
+promotion|PROMOTION_AIR_SWEEP|Air Sweep changes
+promotion|PROMOTION_AIR_TARGETING_1|Air Targeting I changes
+promotion|PROMOTION_AIR_TARGETING_2|Air Targeting II changes
+promotion|PROMOTION_ALLWATER_EMBARKATION|Embarkation with Ocean Movement changes
+promotion|PROMOTION_ALTITUDE_TRAINING|Altitude Training changes
+promotion|PROMOTION_AMBITION|Ambition changes
+promotion|PROMOTION_AMBUSH_1|Ambush I changes
+promotion|PROMOTION_AMBUSH_2|Ambush II changes
+promotion|PROMOTION_AMPHIBIOUS|Amphibious changes
+promotion|PROMOTION_ANTI_AIR_II|Bonus vs Bombers/Helicopters (150) changes
+promotion|PROMOTION_ANTI_AIR|Bonus vs Aircraft/Helicopters (150) changes
+promotion|PROMOTION_ANTI_FIGHTER|Bonus vs Fighters (33) changes
+promotion|PROMOTION_ANTI_GUNPOWDER|Spear Throw changes
+promotion|PROMOTION_ANTI_HELICOPTER|Bonus vs Helicopters changes
+promotion|PROMOTION_ANTI_MOUNTED_II|Bonus vs Mounted (100) changes
+promotion|PROMOTION_ANTI_MOUNTED_I|Bonus vs Mounted (50) changes
+promotion|PROMOTION_ANTI_SUBMARINE_II|Attack vs Submarines (100) changes
+promotion|PROMOTION_ANTI_SUBMARINE_I|Attack vs Submarines (33) changes
+promotion|PROMOTION_ANTI_TANK|Bonus vs Tanks (100) changes
+promotion|PROMOTION_ARMOR_PLATING_1|Armor Plating I changes
+promotion|PROMOTION_ARMOR_PLATING_2|Armor Plating II changes
+promotion|PROMOTION_ARMOR_PLATING_3|Armor Plating III changes
+promotion|PROMOTION_ATTACK_BONUS|Combat Bonus When Attacking (25) changes
+promotion|PROMOTION_BARRAGE_1|Barrage I changes
+promotion|PROMOTION_BARRAGE_2|Barrage II changes
+promotion|PROMOTION_BARRAGE_3|Barrage III changes
+promotion|PROMOTION_BLITZ|Blitz changes
+promotion|PROMOTION_BOARDING_PARTY_1|Boarding Party I changes
+promotion|PROMOTION_BOARDING_PARTY_2|Boarding Party II changes
+promotion|PROMOTION_BOARDING_PARTY_3|Boarding Party III changes
+promotion|PROMOTION_BOMBARDMENT_1|Bombardment I changes
+promotion|PROMOTION_BOMBARDMENT_2|Bombardment II changes
+promotion|PROMOTION_BOMBARDMENT_3|Bombardment III changes
+promotion|PROMOTION_BUFFALO_CHEST|Buffalo Chest changes
+promotion|PROMOTION_BUFFALO_HORNS|Buffalo Horns changes
+promotion|PROMOTION_BUFFALO_LOINS|Buffalo Loins changes
+promotion|PROMOTION_CAN_MOVE_AFTER_ATTACKING|Can Move After Attacking changes
+promotion|PROMOTION_CAN_MOVE_IMPASSABLE|May Enter Ice Tiles changes
+promotion|PROMOTION_CARGO_III|Can Carry 3 Cargo changes
+promotion|PROMOTION_CARGO_II|Can Carry 2 Cargo changes
+promotion|PROMOTION_CARGO_IV|Can Carry 4 Cargo changes
+promotion|PROMOTION_CARGO_I|Can Carry 1 Cargo changes
+promotion|PROMOTION_CHARGE|Charge changes
+promotion|PROMOTION_CITY_ASSAULT|Bonus vs Cities (300) changes
+promotion|PROMOTION_CITY_PENALTY|Penalty Attacking Cities (33) changes
+promotion|PROMOTION_CITY_SIEGE_II|Bonus vs Cities (250) changes
+promotion|PROMOTION_CITY_SIEGE|Bonus vs Cities (200) changes
+promotion|PROMOTION_COASTAL_RAIDER_1|Coastal Raider I changes
+promotion|PROMOTION_COASTAL_RAIDER_2|Coastal Raider II changes
+promotion|PROMOTION_COASTAL_RAIDER_3|Coastal Raider III changes
+promotion|PROMOTION_COVER_1|Cover I changes
+promotion|PROMOTION_COVER_2|Cover II changes
+promotion|PROMOTION_DEFEND_NEAR_CAPITAL|Near Capital Bonus changes
+promotion|PROMOTION_DEFENSE_PENALTY|Penalty on Defence (33) changes
+promotion|PROMOTION_DEFENSIVE_EMBARKATION|Embarkation with Defence changes
+promotion|PROMOTION_DESERT_WARRIOR|Desert Warrior changes
+promotion|PROMOTION_DOGFIGHTING_1|Dogfighting I changes
+promotion|PROMOTION_DOGFIGHTING_2|Dogfighting II changes
+promotion|PROMOTION_DOGFIGHTING_3|Dogfighting III changes
+promotion|PROMOTION_DOUBLE_PLUNDER|City Plunder changes
+promotion|PROMOTION_DRILL_1|Drill I changes
+promotion|PROMOTION_DRILL_2|Drill II changes
+promotion|PROMOTION_DRILL_3|Drill III changes
+promotion|PROMOTION_EMBARKATION|Embarkation changes
+promotion|PROMOTION_EMBARKED_SIGHT|Extra Sight While Embarked changes
+promotion|PROMOTION_ENEMY_BLADE|Enemy Blade changes
+promotion|PROMOTION_EVASION_II|Evasion (100) changes
+promotion|PROMOTION_EVASION_I|Evasion (50) changes
+promotion|PROMOTION_EVASION|Evasion changes
+promotion|PROMOTION_EVIL_SPIRITS|Evil Spirits changes
+promotion|PROMOTION_EXTENDED_PARADROP|Skyranger changes
+promotion|PROMOTION_EXTRA_MOVES_I|1 Extra Movement changes
+promotion|PROMOTION_EXTRA_SIGHT_III|Extra Sight (3) changes
+promotion|PROMOTION_EXTRA_SIGHT_II|Extra Sight (2) changes
+promotion|PROMOTION_EXTRA_SIGHT_IV|Extra Sight (4) changes
+promotion|PROMOTION_EXTRA_SIGHT_I|Extra Sight (1) changes
+promotion|PROMOTION_FASTER_HEAL|Heals at Double Rate changes
+promotion|PROMOTION_FAST_ADMIRAL|Mobile Admiral changes
+promotion|PROMOTION_FAST_GENERAL|Mobile General changes
+promotion|PROMOTION_FEARED_ELEPHANT|Feared Elephant changes
+promotion|PROMOTION_FIRE_SUPPORT|Bonus vs Cities (33) changes
+promotion|PROMOTION_FLANK_ATTACK_BONUS|Enhanced Flank Attack changes
+promotion|PROMOTION_FLAT_MOVEMENT_COST|All Tiles Cost 1 Move changes
+promotion|PROMOTION_FLIGHT_DECK_1|Flight Deck I changes
+promotion|PROMOTION_FLIGHT_DECK_2|Flight Deck II changes
+promotion|PROMOTION_FLIGHT_DECK_3|Flight Deck III changes
+promotion|PROMOTION_FOLIAGE_IMPASSABLE|Cannot Enter Forest or Jungle changes
+promotion|PROMOTION_FOREIGN_LANDS|Foreign Lands Bonus changes
+promotion|PROMOTION_FORMATION_1|Formation I changes
+promotion|PROMOTION_FORMATION_2|Formation II changes
+promotion|PROMOTION_FREE_PILLAGE_MOVES|No Movement Cost to Pillage changes
+promotion|PROMOTION_GAIN_EXPERIENCE|Quick Study changes
+promotion|PROMOTION_GENERAL_STACKING|Great General Combat Bonus changes
+promotion|PROMOTION_GOLDEN_AGE_POINTS|Golden Age from Victories changes
+promotion|PROMOTION_GOODY_HUT_PICKER|Native Tongue changes
+promotion|PROMOTION_GREAT_ADMIRAL|Naval Leadership changes
+promotion|PROMOTION_GREAT_GENERAL|Leadership changes
+promotion|PROMOTION_GREAT_LIGHTHOUSE|Great Lighthouse changes
+promotion|PROMOTION_HAKA_WAR_DANCE|Haka War Dance changes
+promotion|PROMOTION_HEAL_IF_DESTROY_ENEMY|Heal 50 Damage If Kills a Unit changes
+promotion|PROMOTION_HEAVY_CHARGE|Heavy Charge changes
+promotion|PROMOTION_HEAVY_PAYLOAD|Bonus vs Cities (50) changes
+promotion|PROMOTION_HELI_AMBUSH_1|Heli Ambush I changes
+promotion|PROMOTION_HELI_AMBUSH_2|Heli Ambush II changes
+promotion|PROMOTION_HELI_MOBILITY_1|Heli Mobility I changes
+promotion|PROMOTION_HELI_MOBILITY_2|Heli Mobility II changes
+promotion|PROMOTION_HELI_REPAIR|Heli Repair changes
+promotion|PROMOTION_HEROISM|Heroism changes
+promotion|PROMOTION_HIMEJI_CASTLE|Himeji Castle changes
+promotion|PROMOTION_HOMELAND_GUARDIAN_BOOGALOO|Pride of the Ancestors changes
+promotion|PROMOTION_HOMELAND_GUARDIAN|Homeland Guardian changes
+promotion|PROMOTION_HOVERING_UNIT|Hovering Unit changes
+promotion|PROMOTION_IGNORE_TERRAIN_COST|Ignores Terrain Cost changes
+promotion|PROMOTION_INDIRECT_FIRE|Indirect Fire changes
+promotion|PROMOTION_INSTA_HEAL|Heal Instantly changes
+promotion|PROMOTION_INTERCEPTION_1|Interception I changes
+promotion|PROMOTION_INTERCEPTION_2|Interception II changes
+promotion|PROMOTION_INTERCEPTION_3|Interception III changes
+promotion|PROMOTION_INTERCEPTION_III|Interception (50) changes
+promotion|PROMOTION_INTERCEPTION_II|Interception (40) changes
+promotion|PROMOTION_INTERCEPTION_IV|Interception (100) changes
+promotion|PROMOTION_INTERCEPTION_I|Interception (20) changes
+promotion|PROMOTION_INVISIBLE_SUBMARINE|Is Invisible (Submarine) changes
+promotion|PROMOTION_INVULNERABIILITY|Invulnerability changes
+promotion|PROMOTION_JAGUAR|Jaguar changes
+promotion|PROMOTION_LIGHTNING_WARFARE|Lightning Warfare changes
+promotion|PROMOTION_LOGISTICS|Logistics changes
+promotion|PROMOTION_MARCH|March changes
+promotion|PROMOTION_MEDIC_GENERAL|Enhanced Medic changes
+promotion|PROMOTION_MEDIC_II|Medic II changes
+promotion|PROMOTION_MEDIC|Medic changes
+promotion|PROMOTION_MOBILITY|Mobility changes
+promotion|PROMOTION_MOHAWK|Mohawk changes
+promotion|PROMOTION_MOON_STRIKER|Full Moon Striker changes
+promotion|PROMOTION_MORALE|Morale changes
+promotion|PROMOTION_MOUNTED_PENALTY|Penalty vs Mounted (33) changes
+promotion|PROMOTION_MOVEMENT_TO_GENERAL|Transfer Movement to General changes
+promotion|PROMOTION_MUST_SET_UP|Must Set Up to Ranged Attack changes
+promotion|PROMOTION_MYSTIC_BLADE|Mystic Blade changes
+promotion|PROMOTION_NATIONALISM|Patriotic War changes
+promotion|PROMOTION_NAVAL_BONUS|Bonus vs Naval changes
+promotion|PROMOTION_NAVAL_PENALTY|Penalty vs Naval (50) changes
+promotion|PROMOTION_NAVAL_TRADITION|Exploration changes
+promotion|PROMOTION_NO_CAPTURE|Unable to Capture Cities changes
+promotion|PROMOTION_NO_DEFENSIVE_BONUSES|No Defensive Terrain Bonuses changes
+promotion|PROMOTION_OCEAN_IMPASSABLE_UNTIL_ASTRONOMY|Cannot Enter Deep Ocean Until Astronomy changes
+promotion|PROMOTION_OCEAN_IMPASSABLE|Cannot Enter Deep Ocean changes
+promotion|PROMOTION_OCEAN_MOVEMENT|Naval Movement changes
+promotion|PROMOTION_ONLY_ATTACKS_CITIES|City Attack Only changes
+promotion|PROMOTION_ONLY_DEFENSIVE|May Not Melee Attack changes
+promotion|PROMOTION_OPEN_TERRAIN|Combat Bonus in Open Terrain changes
+promotion|PROMOTION_PARADROP|May Paradrop changes
+promotion|PROMOTION_PARTIAL_HEAL_IF_DESTROY_ENEMY|Heals 25 Damage If Kills a Unit changes
+promotion|PROMOTION_PRIZE_SHIPS|Prize Ships changes
+promotion|PROMOTION_RANGED_SUPPORT_FIRE|Ranged Support Fire changes
+promotion|PROMOTION_RANGE|Range changes
+promotion|PROMOTION_RECRUITMENT|Recruitment changes
+promotion|PROMOTION_REPAIR|Repair changes
+promotion|PROMOTION_RESTLESSNESS|Restlessness changes
+promotion|PROMOTION_RIVAL_TERRITORY|Can Enter Rival Territory changes
+promotion|PROMOTION_ROUGH_TERRAIN_ENDS_TURN|Rough Terrain Penalty changes
+promotion|PROMOTION_SAPPER|Sapper changes
+promotion|PROMOTION_SCOUTING_1|Scouting I changes
+promotion|PROMOTION_SCOUTING_2|Scouting II changes
+promotion|PROMOTION_SCOUTING_3|Scouting III changes
+promotion|PROMOTION_SECOND_ATTACK|May Attack Twice changes
+promotion|PROMOTION_SEE_INVISIBLE_SUBMARINE|Can See Submarines changes
+promotion|PROMOTION_SELL_EXOTIC_GOODS|Exotic Cargo changes
+promotion|PROMOTION_SENTRY|Sentry changes
+promotion|PROMOTION_SHOCK_1|Shock I changes
+promotion|PROMOTION_SHOCK_2|Shock II changes
+promotion|PROMOTION_SHOCK_3|Shock III changes
+promotion|PROMOTION_SIEGE|Siege changes
+promotion|PROMOTION_SIGHT_PENALTY|Limited Visibility changes
+promotion|PROMOTION_SILENT_HUNTER|Bonus when Attacking (75) changes
+promotion|PROMOTION_SKI_INFANTRY|Bonuses in Snow, Tundra, and Hills changes
+promotion|PROMOTION_SMALL_CITY_PENALTY|Penalty Attacking Cities (25) changes
+promotion|PROMOTION_SNEAK_ATTACK|Sneak Attack changes
+promotion|PROMOTION_SORTIE|Sortie changes
+promotion|PROMOTION_SPAWN_GENERALS_II|Great Generals II changes
+promotion|PROMOTION_SPAWN_GENERALS_I|Great Generals I changes
+promotion|PROMOTION_STATUE_ZEUS|Statue of Zeus changes
+promotion|PROMOTION_STEAM_POWERED|Double movement in Coast changes
+promotion|PROMOTION_STRONGER_VS_DAMAGED|Damaged Enemy Bonus (33) changes
+promotion|PROMOTION_SUPPLY|Supply changes
+promotion|PROMOTION_SURVIVALISM_1|Survivalism I changes
+promotion|PROMOTION_SURVIVALISM_2|Survivalism II changes
+promotion|PROMOTION_SURVIVALISM_3|Survivalism III changes
+promotion|PROMOTION_TARGETING_1|Targeting I changes
+promotion|PROMOTION_TARGETING_2|Targeting II changes
+promotion|PROMOTION_TARGETING_3|Targeting III changes
+promotion|PROMOTION_TRADE_MISSION_BONUS|Trade Mission Bonus changes
+promotion|PROMOTION_UNWELCOME_EVANGELIST|Unwelcome Evangelist changes
+promotion|PROMOTION_VOLLEY|Volley changes
+promotion|PROMOTION_WAR_CANOES|War Canoes changes
+promotion|PROMOTION_WEAK_RANGED|Weak Ranged Attack changes
+promotion|PROMOTION_WITHDRAW_BEFORE_MELEE|Withdraw Before Melee changes
+promotion|PROMOTION_WOLFPACK_1|Wolfpack I changes
+promotion|PROMOTION_WOLFPACK_2|Wolfpack II changes
+promotion|PROMOTION_WOLFPACK_3|Wolfpack III changes
+promotion|PROMOTION_WOODSMAN|Woodsman changes
+replayGraph|REPLAYDATASET_BUILDINGMAINTENANCE|Building upkeep changes
+replayGraph|REPLAYDATASET_CITYCOUNT|Number of cities changes
+replayGraph|REPLAYDATASET_CULTUREPERTURN|Culture per turn changes
+replayGraph|REPLAYDATASET_EXCESSHAPINESS|Excess happiness changes
+replayGraph|REPLAYDATASET_FOODPERTURN|Food per turn changes
+replayGraph|REPLAYDATASET_GOLDENAGETURNS|Golden age turns changes
+replayGraph|REPLAYDATASET_GOLDPERTURN|Gold per turn changes
+replayGraph|REPLAYDATASET_GPTCITYCONNECTIONS|Gold per turn from city connections changes
+replayGraph|REPLAYDATASET_GPTDEALS|Gold per turn from deals changes
+replayGraph|REPLAYDATASET_HAPPINESS|Happiness changes
+replayGraph|REPLAYDATASET_IMPROVEDTILES|Improved tiles changes
+replayGraph|REPLAYDATASET_IMPROVEMENTMAINTENANCE|Improvement upkeep changes
+replayGraph|REPLAYDATASET_MILITARYMIGHT|Military might changes
+replayGraph|REPLAYDATASET_NUMBEROFPOLICIES|Number of social policies changes
+replayGraph|REPLAYDATASET_NUMBEROFWORKERS|Number of workers changes
+replayGraph|REPLAYDATASET_POPULATION|Population changes
+replayGraph|REPLAYDATASET_PRODUCTIONPERTURN|Production per turn changes
+replayGraph|REPLAYDATASET_SCIENCEPERTURN|Science per turn changes
+replayGraph|REPLAYDATASET_SCORE|Score changes
+replayGraph|REPLAYDATASET_TECHSKNOWN|Technologies known changes
+replayGraph|REPLAYDATASET_TOTALCULTURE|Total culture changes
+replayGraph|REPLAYDATASET_TOTALGOLD|Total gold changes
+replayGraph|REPLAYDATASET_TOTALLAND|Total land changes
+replayGraph|REPLAYDATASET_UNHAPPINESS|Unhappiness changes
+replayGraph|REPLAYDATASET_UNITMAINTENANCE|Unit upkeep changes
+replayGraph|REPLAYDATASET_WORKEDTILES|Worked tiles changes
+resolution|RESOLUTION_ALL_CITY_STATES_EMBARGO|Embargo City-States changes
+resolution|RESOLUTION_ARTS_FUNDING|Arts Funding changes
+resolution|RESOLUTION_BAN_LUXURY_HAPPINESS|Ban Luxury changes
+resolution|RESOLUTION_CHANGE_LEAGUE_HOST|Choose Host changes
+resolution|RESOLUTION_CULTURAL_HERITAGE_SITES|Cultural Heritage Sites changes
+resolution|RESOLUTION_DIPLOMATIC_VICTORY|World Leader changes
+resolution|RESOLUTION_HISTORICAL_LANDMARKS|Historical Landmarks changes
+resolution|RESOLUTION_INTERNATIONAL_SPACE_STATION|International Space Station changes
+resolution|RESOLUTION_MEMBER_DISCOVERED_TECH_DISCOUNT|Scholars In Residence changes
+resolution|RESOLUTION_NATURAL_HERITAGE_SITES|Natural Heritage Sites changes
+resolution|RESOLUTION_NUCLEAR_NON_PROLIFERATION|Nuclear Non-Proliferation changes
+resolution|RESOLUTION_PLAYER_EMBARGO|Embargo changes
+resolution|RESOLUTION_SCIENCES_FUNDING|Sciences Funding changes
+resolution|RESOLUTION_STANDING_ARMY_TAX|Standing Army Tax changes
+resolution|RESOLUTION_WORLD_FAIR|World’s Fair changes
+resolution|RESOLUTION_WORLD_GAMES|International Games changes
+resolution|RESOLUTION_WORLD_IDEOLOGY|World Ideology changes
+resolution|RESOLUTION_WORLD_RELIGION|World Religion changes
+resource|RESOURCE_ALUMINUM|Aluminum changes
+resource|RESOURCE_ARTIFACTS|Antiquity Site changes
+resource|RESOURCE_BANANA|Bananas changes
+resource|RESOURCE_BISON|Bison changes
+resource|RESOURCE_CITRUS|Citrus changes
+resource|RESOURCE_CLOVES|Cloves changes
+resource|RESOURCE_COAL|Coal changes
+resource|RESOURCE_COCOA|Cocoa changes
+resource|RESOURCE_COPPER|Copper changes
+resource|RESOURCE_COTTON|Cotton changes
+resource|RESOURCE_COW|Cattle changes
+resource|RESOURCE_CRAB|Crab changes
+resource|RESOURCE_DEER|Deer changes
+resource|RESOURCE_DYE|Dyes changes
+resource|RESOURCE_FISH|Fish changes
+resource|RESOURCE_FUR|Furs changes
+resource|RESOURCE_GEMS|Gems changes
+resource|RESOURCE_GOLD|Gold changes
+resource|RESOURCE_HIDDEN_ARTIFACTS|Hidden Antiquity Site changes
+resource|RESOURCE_HORSE|Horses changes
+resource|RESOURCE_INCENSE|Incense changes
+resource|RESOURCE_IRON|Iron changes
+resource|RESOURCE_IVORY|Ivory changes
+resource|RESOURCE_JEWELRY|Jewelry changes
+resource|RESOURCE_MARBLE|Marble changes
+resource|RESOURCE_NUTMEG|Nutmeg changes
+resource|RESOURCE_OIL|Oil changes
+resource|RESOURCE_PEARLS|Pearls changes
+resource|RESOURCE_PEPPER|Pepper changes
+resource|RESOURCE_PORCELAIN|Porcelain changes
+resource|RESOURCE_SALT|Salt changes
+resource|RESOURCE_SHEEP|Sheep changes
+resource|RESOURCE_SILK|Silk changes
+resource|RESOURCE_SILVER|Silver changes
+resource|RESOURCE_SPICES|Spices changes
+resource|RESOURCE_STONE|Stone changes
+resource|RESOURCE_SUGAR|Sugar changes
+resource|RESOURCE_TRUFFLES|Truffles changes
+resource|RESOURCE_URANIUM|Uranium changes
+resource|RESOURCE_WHALE|Whales changes
+resource|RESOURCE_WHEAT|Wheat changes
+resource|RESOURCE_WINE|Wine changes
+route|ROUTE_RAILROAD|Railroad changes
+route|ROUTE_ROAD|Road changes
+specialUnit|SPECIALUNIT_FIGHTER|Aircraft changes
+specialUnit|SPECIALUNIT_MISSILE|Missiles changes
+specialUnit|SPECIALUNIT_PEOPLE|Great People changes
+specialUnit|SPECIALUNIT_STEALTH|Stealth aircraft changes
+specialist|SPECIALIST_ARTIST|Artist changes
+specialist|SPECIALIST_ENGINEER|Engineer changes
+specialist|SPECIALIST_MERCHANT|Merchant changes
+specialist|SPECIALIST_MUSICIAN|Musician changes
+specialist|SPECIALIST_SCIENTIST|Scientist changes
+specialist|SPECIALIST_WRITER|Writer changes
+tacticalMove|TACTICAL_AIR_INTERCEPT|Set aircraft to intercept changes
+tacticalMove|TACTICAL_AIR_REBASE|Rebase aircraft changes
+tacticalMove|TACTICAL_AIR_SWEEP|Air sweep changes
+tacticalMove|TACTICAL_ANCIENT_RUINS|Take ancient ruins changes
+tacticalMove|TACTICAL_ATTACK_HIGH_PRIORITY_CIVILIAN|Capture a civilian (important) changes
+tacticalMove|TACTICAL_ATTACK_LOW_PRIORITY_CIVILIAN|Capture a civilian (least important) changes
+tacticalMove|TACTICAL_ATTACK_MEDIUM_PRIORITY_CIVILIAN|Capture a civilian (somewhat important) changes
+tacticalMove|TACTICAL_ATTACK_VERY_HIGH_PRIORITY_CIVILIAN|Capture a civilian (very important) changes
+tacticalMove|TACTICAL_ATTRIT_HIGH_UNIT|Wear down an enemy unit, first importance (could take a city, or holds a citadel) changes
+tacticalMove|TACTICAL_ATTRIT_LOW_UNIT|Wear down any other enemy unit changes
+tacticalMove|TACTICAL_ATTRIT_MEDIUM_UNIT|Wear down an enemy unit, second importance (can hurt a city, or attacks from range) changes
+tacticalMove|TACTICAL_BARBARIAN_CAMP|Clear a barbarian camp changes
+tacticalMove|TACTICAL_BASTION_1_TURN|Hold a strong point (one turn away) changes
+tacticalMove|TACTICAL_BASTION_ALREADY_THERE|Hold a strong point (already there) changes
+tacticalMove|TACTICAL_CAPTURE_CITY|Capture a city changes
+tacticalMove|TACTICAL_CLOSE_ON_TARGET|Battle area: close in on the target changes
+tacticalMove|TACTICAL_DAMAGE_CITY|Damage a city changes
+tacticalMove|TACTICAL_DEFENSIVE_AIRLIFT|Battle area: airlift units in to defend changes
+tacticalMove|TACTICAL_DESTROY_HIGH_UNIT|Destroy an enemy unit, first importance (could take a city, or holds a citadel) changes
+tacticalMove|TACTICAL_DESTROY_LOW_UNIT|Destroy any other enemy unit changes
+tacticalMove|TACTICAL_DESTROY_MEDIUM_UNIT|Destroy an enemy unit, second importance (can hurt a city, or attacks from range) changes
+tacticalMove|TACTICAL_EMERGENCY_PURCHASES|Battle area: buy units in an emergency changes
+tacticalMove|TACTICAL_ESCORT_EMBARKED_UNIT|Escort an embarked unit changes
+tacticalMove|TACTICAL_GARRISON_1_TURN|Garrison a city (one turn away) changes
+tacticalMove|TACTICAL_GARRISON_ALREADY_THERE|Garrison a city (already there) changes
+tacticalMove|TACTICAL_GARRISON_TO_ALLOW_BOMBARD|Garrison a city so it can attack changes
+tacticalMove|TACTICAL_GUARD_IMPROVEMENT_1_TURN|Guard an improvement (one turn away) changes
+tacticalMove|TACTICAL_GUARD_IMPROVEMENT_ALREADY_THERE|Guard an improvement (already there) changes
+tacticalMove|TACTICAL_HEAL|Heal hurt units changes
+tacticalMove|TACTICAL_MOVE_NONCOMBATANTS_TO_SAFETY|Move civilians to safety changes
+tacticalMove|TACTICAL_MOVE_OPERATIONS|Move armies on their missions changes
+tacticalMove|TACTICAL_OFFENSIVE_POSTURE_MOVES|Battle area: attack as the area calls for changes
+tacticalMove|TACTICAL_PARK_ON_TRADE_ROUTE|Guard a trade route changes
+tacticalMove|TACTICAL_PILLAGE_CITADEL_NEXT_TURN|Pillage a citadel next turn changes
+tacticalMove|TACTICAL_PILLAGE_CITADEL|Pillage a citadel changes
+tacticalMove|TACTICAL_PILLAGE_NEXT_TURN|Pillage an improvement next turn changes
+tacticalMove|TACTICAL_PILLAGE_RESOURCE_NEXT_TURN|Pillage an improved resource next turn changes
+tacticalMove|TACTICAL_PILLAGE_RESOURCE|Pillage an improved resource changes
+tacticalMove|TACTICAL_PILLAGE|Pillage an improvement changes
+tacticalMove|TACTICAL_PLUNDER_TRADE_UNIT|Plunder a trade unit changes
+tacticalMove|TACTICAL_POSTURE_ATTRIT_FROM_RANGE|Attack plan: wear down from range changes
+tacticalMove|TACTICAL_POSTURE_COUNTERATTACK|Attack plan: counterattack changes
+tacticalMove|TACTICAL_POSTURE_EXPLOIT_FLANKS|Attack plan: use the flanks changes
+tacticalMove|TACTICAL_POSTURE_HEDGEHOG|Battle area: dig in around a city changes
+tacticalMove|TACTICAL_POSTURE_SHORE_BOMBARDMENT|Battle area: bombard from the sea changes
+tacticalMove|TACTICAL_POSTURE_SIT_AND_BOMBARD|Attack plan: stay and bombard changes
+tacticalMove|TACTICAL_POSTURE_STEAMROLL|Attack plan: overrun changes
+tacticalMove|TACTICAL_POSTURE_SURGICAL_CITY_STRIKE|Attack plan: strike the city changes
+tacticalMove|TACTICAL_POSTURE_WITHDRAW|Battle area: withdraw changes
+tacticalMove|TACTICAL_REPOSITION|Move idle units to better places changes
+tacticalMove|TACTICAL_SAFE_BOMBARDS|Ranged attacks that are safe to make changes
+tacticalMove|TACTICAL_TO_SAFETY|Pull hurt units back to safety changes
+tacticalMove|TACTICAL_UNASSIGNED|Units with no move yet changes
+technology|TECH_ACOUSTICS|Acoustics changes
+technology|TECH_ADVANCED_BALLISTICS|Advanced Ballistics changes
+technology|TECH_AGRICULTURE|Agriculture changes
+technology|TECH_ANIMAL_HUSBANDRY|Animal Husbandry changes
+technology|TECH_ARCHAEOLOGY|Archaeology changes
+technology|TECH_ARCHERY|Archery changes
+technology|TECH_ARCHITECTURE|Architecture changes
+technology|TECH_ASTRONOMY|Astronomy changes
+technology|TECH_ATOMIC_THEORY|Atomic Theory changes
+technology|TECH_BALLISTICS|Ballistics changes
+technology|TECH_BANKING|Banking changes
+technology|TECH_BIOLOGY|Biology changes
+technology|TECH_BRONZE_WORKING|Bronze Working changes
+technology|TECH_CALENDAR|Calendar changes
+technology|TECH_CHEMISTRY|Chemistry changes
+technology|TECH_CHIVALRY|Chivalry changes
+technology|TECH_CIVIL_SERVICE|Civil Service changes
+technology|TECH_COMBINED_ARMS|Combined Arms changes
+technology|TECH_COMBUSTION|Combustion changes
+technology|TECH_COMPASS|Compass changes
+technology|TECH_COMPUTERS|Computers changes
+technology|TECH_CONSTRUCTION|Construction changes
+technology|TECH_CURRENCY|Currency changes
+technology|TECH_DRAMA|Drama and Poetry changes
+technology|TECH_DYNAMITE|Dynamite changes
+technology|TECH_ECOLOGY|Ecology changes
+technology|TECH_ECONOMICS|Economics changes
+technology|TECH_EDUCATION|Education changes
+technology|TECH_ELECTRICITY|Electricity changes
+technology|TECH_ELECTRONICS|Electronics changes
+technology|TECH_ENGINEERING|Engineering changes
+technology|TECH_FERTILIZER|Fertilizer changes
+technology|TECH_FLIGHT|Flight changes
+technology|TECH_FUTURE_TECH|Future Tech changes
+technology|TECH_GLOBALIZATION|Globalization changes
+technology|TECH_GUILDS|Guilds changes
+technology|TECH_GUNPOWDER|Gunpowder changes
+technology|TECH_HORSEBACK_RIDING|Horseback Riding changes
+technology|TECH_INDUSTRIALIZATION|Industrialization changes
+technology|TECH_INTERNET|The Internet changes
+technology|TECH_IRON_WORKING|Iron Working changes
+technology|TECH_LASERS|Lasers changes
+technology|TECH_MACHINERY|Machinery changes
+technology|TECH_MASONRY|Masonry changes
+technology|TECH_MATHEMATICS|Mathematics changes
+technology|TECH_METALLURGY|Metallurgy changes
+technology|TECH_METAL_CASTING|Metal Casting changes
+technology|TECH_MILITARY_SCIENCE|Military Science changes
+technology|TECH_MINING|Mining changes
+technology|TECH_MOBILE_TACTICS|Mobile Tactics changes
+technology|TECH_NANOTECHNOLOGY|Nanotechnology changes
+technology|TECH_NAVIGATION|Navigation changes
+technology|TECH_NUCLEAR_FISSION|Nuclear Fission changes
+technology|TECH_NUCLEAR_FUSION|Nuclear Fusion changes
+technology|TECH_OPTICS|Optics changes
+technology|TECH_PARTICLE_PHYSICS|Particle Physics changes
+technology|TECH_PENICILIN|Penicillin changes
+technology|TECH_PHILOSOPHY|Philosophy changes
+technology|TECH_PHYSICS|Physics changes
+technology|TECH_PLASTIC|Plastics changes
+technology|TECH_POTTERY|Pottery changes
+technology|TECH_PRINTING_PRESS|Printing Press changes
+technology|TECH_RADAR|Radar changes
+technology|TECH_RADIO|Radio changes
+technology|TECH_RAILROAD|Railroad changes
+technology|TECH_REFRIGERATION|Refrigeration changes
+technology|TECH_REPLACEABLE_PARTS|Replaceable Parts changes
+technology|TECH_RIFLING|Rifling changes
+technology|TECH_ROBOTICS|Robotics changes
+technology|TECH_ROCKETRY|Rocketry changes
+technology|TECH_SAILING|Sailing changes
+technology|TECH_SATELLITES|Satellites changes
+technology|TECH_SCIENTIFIC_THEORY|Scientific Theory changes
+technology|TECH_STEALTH|Stealth changes
+technology|TECH_STEAM_POWER|Steam Power changes
+technology|TECH_STEEL|Steel changes
+technology|TECH_TELECOM|Telecommunications changes
+technology|TECH_THEOLOGY|Theology changes
+technology|TECH_THE_WHEEL|The Wheel changes
+technology|TECH_TRAPPING|Trapping changes
+technology|TECH_WRITING|Writing changes
+terrain|TERRAIN_COAST|Coast changes
+terrain|TERRAIN_DESERT|Desert changes
+terrain|TERRAIN_GRASS|Grassland changes
+terrain|TERRAIN_OCEAN|Ocean changes
+terrain|TERRAIN_PLAINS|Plains changes
+terrain|TERRAIN_SNOW|Snow changes
+terrain|TERRAIN_TUNDRA|Tundra changes
+trait|TRAIT_AMPHIB_WARLORD|River Warlord changes
+trait|TRAIT_ANNEX_CITY_STATE|Diplomatic Marriage changes
+trait|TRAIT_ART_OF_WAR|Art of War changes
+trait|TRAIT_BONUS_AGAINST_TECH|Spirit of Adwa changes
+trait|TRAIT_BUFFALO_HORNS|Iklwa changes
+trait|TRAIT_CAPITAL_BUILDINGS_CHEAPER|The Glory of Rome changes
+trait|TRAIT_CARNIVAL|Carnival changes
+trait|TRAIT_CITY_STATE_BONUSES|Father Governs Children changes
+trait|TRAIT_CITY_STATE_FRIENDSHIP|Hellenic League changes
+trait|TRAIT_CONVERTS_LAND_BARBARIANS|Furor Teutonicus changes
+trait|TRAIT_CONVERTS_SEA_BARBARIANS|Barbary Corsairs changes
+trait|TRAIT_CULTURE_FROM_KILLS|Sacrificial Captives changes
+trait|TRAIT_DIPLOMACY_GREAT_PEOPLE|Nobel Prize changes
+trait|TRAIT_ENHANCED_CULTURE|City of Light changes
+trait|TRAIT_ENHANCED_GOLDEN_AGES|Achaemenid Legacy changes
+trait|TRAIT_EXTRA_BELIEF|Patriarchate of Constantinople changes
+trait|TRAIT_EXTRA_TRADE|Mare Clausum changes
+trait|TRAIT_FAITH_FROM_NATURE|Druidic Lore changes
+trait|TRAIT_FIGHT_WELL_DAMAGED|Bushido changes
+trait|TRAIT_GATEWAY_AFRICA|Gateway to Africa changes
+trait|TRAIT_GREAT_ANDEAN_ROAD|Great Andean Road changes
+trait|TRAIT_GREAT_EXPANSE|Great Expanse changes
+trait|TRAIT_IGNORE_TERRAIN_IN_FOREST|The Great Warpath changes
+trait|TRAIT_INGENIOUS|Ingenuity changes
+trait|TRAIT_LAND_TRADE_GOLD|Ships of the Desert changes
+trait|TRAIT_LONG_COUNT|The Long Count changes
+trait|TRAIT_LUXURY_RETENTION|Dutch East India Company changes
+trait|TRAIT_OCEAN_MOVEMENT|Sun Never Sets changes
+trait|TRAIT_PHOENICIAN_HERITAGE|Phoenician Heritage changes
+trait|TRAIT_POPULATION_GROWTH|Population Growth changes
+trait|TRAIT_RAZE_AND_HORSES|Scourge of God changes
+trait|TRAIT_RIVER_EXPANSION|Manifest Destiny changes
+trait|TRAIT_SCHOLARS_JADE_HALL|Scholars of the Jade Hall changes
+trait|TRAIT_SEVEN_CITIES|Seven Cities of Gold changes
+trait|TRAIT_SLAYER_OF_TIAMAT|Treasures of Nineveh changes
+trait|TRAIT_SOLIDARITY|Solidarity changes
+trait|TRAIT_SPICE|Spice Islanders changes
+trait|TRAIT_STRATEGIC_RICHES|Siberian Riches changes
+trait|TRAIT_SUPER_CITY_STATE|Serenissima changes
+trait|TRAIT_TERROR|Mongol Terror changes
+trait|TRAIT_VIKING_FURY|Viking Fury changes
+trait|TRAIT_WAYFINDING|Wayfinding changes
+trait|TRAIT_WONDER_BUILDER|Monument Builders changes
+turnTimer|TURNTIMER_FAST|Timed turns (the timer the game’s code points to) changes
+unitAction|MISSION_AIRPATROL|Air patrol (intercept) changes
+unitAction|MISSION_ALERT|Alert changes
+unitAction|MISSION_BUY_CITY_STATE|Buy a city-state changes
+unitAction|MISSION_CHANGE_ADMIRAL_PORT|Change port changes
+unitAction|MISSION_CHANGE_TRADE_UNIT_HOME_CITY|Change home city changes
+unitAction|MISSION_CREATE_GREAT_WORK|Create a Great Work changes
+unitAction|MISSION_CULTURE_BOMB|Culture bomb (take nearby tiles) changes
+unitAction|MISSION_DISCOVER|Discover technology changes
+unitAction|MISSION_ENHANCE_RELIGION|Enhance a religion changes
+unitAction|MISSION_ESTABLISH_TRADE_ROUTE|Establish trade route changes
+unitAction|MISSION_FORTIFY|Fortify changes
+unitAction|MISSION_FOUND_RELIGION|Found a religion changes
+unitAction|MISSION_FOUND|Found city changes
+unitAction|MISSION_GARRISON|Garrison changes
+unitAction|MISSION_GIVE_POLICIES|Give policies (Great Diplomat) changes
+unitAction|MISSION_GOLDEN_AGE|Start a golden age changes
+unitAction|MISSION_HEAL|Heal changes
+unitAction|MISSION_HURRY|Hurry production changes
+unitAction|MISSION_ONE_SHOT_TOURISM|Concert tour (tourism) changes
+unitAction|MISSION_PILLAGE|Pillage changes
+unitAction|MISSION_PLUNDER_TRADE_ROUTE|Plunder trade route changes
+unitAction|MISSION_REMOVE_HERESY|Remove other religions changes
+unitAction|MISSION_REPAIR_FLEET|Repair fleet changes
+unitAction|MISSION_SELL_EXOTIC_GOODS|Sell exotic goods changes
+unitAction|MISSION_SET_UP_FOR_RANGED_ATTACK|Set up for ranged attack changes
+unitAction|MISSION_SKIP|Skip turn changes
+unitAction|MISSION_SLEEP|Sleep changes
+unitAction|MISSION_SPACESHIP|Add to spaceship changes
+unitAction|MISSION_SPREAD_RELIGION|Spread religion changes
+unitAction|MISSION_TRADE|Trade mission changes
+unitCombat|UNITCOMBAT_ARCHER|Archers changes
+unitCombat|UNITCOMBAT_ARMOR|Armour changes
+unitCombat|UNITCOMBAT_BOMBER|Bombers changes
+unitCombat|UNITCOMBAT_CARRIER|Carriers changes
+unitCombat|UNITCOMBAT_FIGHTER|Fighters changes
+unitCombat|UNITCOMBAT_GUN|Gunpowder changes
+unitCombat|UNITCOMBAT_HELICOPTER|Helicopters changes
+unitCombat|UNITCOMBAT_MELEE|Melee changes
+unitCombat|UNITCOMBAT_MOUNTED|Mounted changes
+unitCombat|UNITCOMBAT_NAVALMELEE|Naval melee changes
+unitCombat|UNITCOMBAT_NAVALRANGED|Naval ranged changes
+unitCombat|UNITCOMBAT_RECON|Scouts changes
+unitCombat|UNITCOMBAT_SIEGE|Siege changes
+unitCombat|UNITCOMBAT_SUBMARINE|Submarines changes
+unit|UNIT_AMERICAN_B17|B17 changes
+unit|UNIT_AMERICAN_MINUTEMAN|Minuteman changes
+unit|UNIT_ANTI_AIRCRAFT_GUN|Anti-Aircraft Gun changes
+unit|UNIT_ANTI_TANK_GUN|Anti-Tank Gun changes
+unit|UNIT_ARABIAN_CAMELARCHER|Camel Archer changes
+unit|UNIT_ARCHAEOLOGIST|Archaeologist changes
+unit|UNIT_ARCHER|Archer changes
+unit|UNIT_ARTILLERY|Artillery changes
+unit|UNIT_ARTIST|Great Artist changes
+unit|UNIT_ASSYRIAN_SIEGE_TOWER|Siege Tower changes
+unit|UNIT_ATOMIC_BOMB|Atomic Bomb changes
+unit|UNIT_AUSTRIAN_HUSSAR|Hussar changes
+unit|UNIT_AZTEC_JAGUAR|Jaguar changes
+unit|UNIT_BABYLONIAN_BOWMAN|Bowman changes
+unit|UNIT_BATTLESHIP|Battleship changes
+unit|UNIT_BAZOOKA|Bazooka changes
+unit|UNIT_BERBER_CAVALRY|Berber Cavalry changes
+unit|UNIT_BOMBER|Bomber changes
+unit|UNIT_BRAZILIAN_PRACINHA|Pracinha changes
+unit|UNIT_BYZANTINE_CATAPHRACT|Cataphract changes
+unit|UNIT_BYZANTINE_DROMON|Dromon changes
+unit|UNIT_CANNON|Cannon changes
+unit|UNIT_CARAVAN|Caravan changes
+unit|UNIT_CARAVEL|Caravel changes
+unit|UNIT_CARGO_SHIP|Cargo Ship changes
+unit|UNIT_CARRIER|Carrier changes
+unit|UNIT_CARTHAGINIAN_FOREST_ELEPHANT|African Forest Elephant changes
+unit|UNIT_CARTHAGINIAN_QUINQUEREME|Quinquereme changes
+unit|UNIT_CATAPULT|Catapult changes
+unit|UNIT_CAVALRY|Cavalry changes
+unit|UNIT_CELT_PICTISH_WARRIOR|Pictish Warrior changes
+unit|UNIT_CHARIOT_ARCHER|Chariot Archer changes
+unit|UNIT_CHINESE_CHUKONU|Chu-Ko-Nu changes
+unit|UNIT_COMPOSITE_BOWMAN|Composite Bowman changes
+unit|UNIT_CROSSBOWMAN|Crossbowman changes
+unit|UNIT_DANISH_BERSERKER|Berserker changes
+unit|UNIT_DANISH_SKI_INFANTRY|Norwegian Ski Infantry changes
+unit|UNIT_DESTROYER|Destroyer changes
+unit|UNIT_DUTCH_SEA_BEGGAR|Sea Beggar changes
+unit|UNIT_EGYPTIAN_WARCHARIOT|War Chariot changes
+unit|UNIT_ENGINEER|Great Engineer changes
+unit|UNIT_ENGLISH_LONGBOWMAN|Longbowman changes
+unit|UNIT_ENGLISH_SHIPOFTHELINE|Ship of the Line changes
+unit|UNIT_ETHIOPIAN_MEHAL_SEFARI|Mehal Sefari changes
+unit|UNIT_FIGHTER|Fighter changes
+unit|UNIT_FRENCH_FOREIGNLEGION|Foreign Legion changes
+unit|UNIT_FRENCH_MUSKETEER|Musketeer changes
+unit|UNIT_FRIGATE|Frigate changes
+unit|UNIT_GALLEASS|Galleass changes
+unit|UNIT_GATLINGGUN|Gatling Gun changes
+unit|UNIT_GERMAN_LANDSKNECHT|Landsknecht changes
+unit|UNIT_GERMAN_PANZER|Panzer changes
+unit|UNIT_GREAT_ADMIRAL|Great Admiral changes
+unit|UNIT_GREAT_GENERAL|Great General changes
+unit|UNIT_GREAT_WAR_INFANTRY|Great War Infantry changes
+unit|UNIT_GREEK_COMPANIONCAVALRY|Companion Cavalry changes
+unit|UNIT_GREEK_HOPLITE|Hoplite changes
+unit|UNIT_GUIDED_MISSILE|Guided Missile changes
+unit|UNIT_HELICOPTER_GUNSHIP|Helicopter Gunship changes
+unit|UNIT_HORSEMAN|Horseman changes
+unit|UNIT_HUN_BATTERING_RAM|Battering Ram changes
+unit|UNIT_HUN_HORSE_ARCHER|Horse Archer changes
+unit|UNIT_INCAN_SLINGER|Slinger changes
+unit|UNIT_INDIAN_WARELEPHANT|War Elephant changes
+unit|UNIT_INFANTRY|Infantry changes
+unit|UNIT_INQUISITOR|Inquisitor changes
+unit|UNIT_IRONCLAD|Ironclad changes
+unit|UNIT_IROQUOIAN_MOHAWKWARRIOR|Mohawk Warrior changes
+unit|UNIT_JAPANESE_SAMURAI|Samurai changes
+unit|UNIT_JAPANESE_ZERO|Zero changes
+unit|UNIT_JET_FIGHTER|Jet Fighter changes
+unit|UNIT_KNIGHT|Knight changes
+unit|UNIT_KOREAN_HWACHA|Hwach’a changes
+unit|UNIT_KOREAN_TURTLE_SHIP|Turtle Ship changes
+unit|UNIT_KRIS_SWORDSMAN|Kris Swordsman changes
+unit|UNIT_LANCER|Lancer changes
+unit|UNIT_LONGSWORDSMAN|Longswordsman changes
+unit|UNIT_MACHINE_GUN|Machine Gun changes
+unit|UNIT_MARINE|Marine changes
+unit|UNIT_MAYAN_ATLATLIST|Atlatlist changes
+unit|UNIT_MECHANIZED_INFANTRY|Mechanized Infantry changes
+unit|UNIT_MECH|Giant Death Robot changes
+unit|UNIT_MERCHANT|Great Merchant changes
+unit|UNIT_MISSILE_CRUISER|Missile Cruiser changes
+unit|UNIT_MISSIONARY|Missionary changes
+unit|UNIT_MOBILE_SAM|Mobile SAM changes
+unit|UNIT_MODERN_ARMOR|Modern Armor changes
+unit|UNIT_MONGOLIAN_KESHIK|Keshik changes
+unit|UNIT_MONGOLIAN_KHAN|Khan changes
+unit|UNIT_MUSICIAN|Great Musician changes
+unit|UNIT_MUSKETMAN|Musketman changes
+unit|UNIT_NUCLEAR_MISSILE|Nuclear Missile changes
+unit|UNIT_NUCLEAR_SUBMARINE|Nuclear Submarine changes
+unit|UNIT_OTTOMAN_JANISSARY|Janissary changes
+unit|UNIT_OTTOMAN_SIPAHI|Sipahi changes
+unit|UNIT_PARATROOPER|Paratrooper changes
+unit|UNIT_PERSIAN_IMMORTAL|Immortal changes
+unit|UNIT_PIKEMAN|Pikeman changes
+unit|UNIT_POLISH_WINGED_HUSSAR|Winged Hussar changes
+unit|UNIT_POLYNESIAN_MAORI_WARRIOR|Maori Warrior changes
+unit|UNIT_PORTUGUESE_NAU|Nau changes
+unit|UNIT_PRIVATEER|Privateer changes
+unit|UNIT_PROPHET|Great Prophet changes
+unit|UNIT_RIFLEMAN|Rifleman changes
+unit|UNIT_ROCKET_ARTILLERY|Rocket Artillery changes
+unit|UNIT_ROMAN_BALLISTA|Ballista changes
+unit|UNIT_ROMAN_LEGION|Legion changes
+unit|UNIT_RUSSIAN_COSSACK|Cossack changes
+unit|UNIT_SCIENTIST|Great Scientist changes
+unit|UNIT_SCOUT|Scout changes
+unit|UNIT_SETTLER|Settler changes
+unit|UNIT_SHOSHONE_COMANCHE_RIDERS|Comanche Riders changes
+unit|UNIT_SHOSHONE_PATHFINDER|Pathfinder changes
+unit|UNIT_SIAMESE_WARELEPHANT|Naresuan’s Elephant changes
+unit|UNIT_SONGHAI_MUSLIMCAVALRY|Mandekalu Cavalry changes
+unit|UNIT_SPANISH_CONQUISTADOR|Conquistador changes
+unit|UNIT_SPANISH_TERCIO|Tercio changes
+unit|UNIT_SPEARMAN|Spearman changes
+unit|UNIT_SS_BOOSTER|SS Booster changes
+unit|UNIT_SS_COCKPIT|SS Cockpit changes
+unit|UNIT_SS_ENGINE|SS Engine changes
+unit|UNIT_SS_STASIS_CHAMBER|SS Stasis Chamber changes
+unit|UNIT_STEALTH_BOMBER|Stealth Bomber changes
+unit|UNIT_SUBMARINE|Submarine changes
+unit|UNIT_SWEDISH_CAROLEAN|Carolean changes
+unit|UNIT_SWEDISH_HAKKAPELIITTA|Hakkapeliitta changes
+unit|UNIT_SWORDSMAN|Swordsman changes
+unit|UNIT_TANK|Tank changes
+unit|UNIT_TREBUCHET|Trebuchet changes
+unit|UNIT_TRIPLANE|Triplane changes
+unit|UNIT_TRIREME|Trireme changes
+unit|UNIT_VENETIAN_GALLEASS|Great Galleass changes
+unit|UNIT_VENETIAN_MERCHANT|Merchant of Venice changes
+unit|UNIT_WARRIOR|Warrior changes
+unit|UNIT_WORKBOAT|Work Boat changes
+unit|UNIT_WORKER|Worker changes
+unit|UNIT_WRITER|Great Writer changes
+unit|UNIT_WWI_BOMBER|Great War Bomber changes
+unit|UNIT_WWI_TANK|Landship changes
+unit|UNIT_XCOM_SQUAD|XCOM Squad changes
+unit|UNIT_ZULU_IMPI|Impi changes
+victory|VICTORY_CULTURAL|Cultural victory changes
+victory|VICTORY_DIPLOMATIC|Diplomatic victory changes
+victory|VICTORY_DOMINATION|Domination victory changes
+victory|VICTORY_SPACE_RACE|Science victory changes
+victory|VICTORY_TIME|Time victory changes
+worldSize|WORLDSIZE_DUEL|Duel changes
+worldSize|WORLDSIZE_HUGE|Huge changes
+worldSize|WORLDSIZE_LARGE|Large changes
+worldSize|WORLDSIZE_SMALL|Small changes
+worldSize|WORLDSIZE_STANDARD|Standard changes
+worldSize|WORLDSIZE_TINY|Tiny changes
+yield|YIELD_CULTURE|Culture changes
+yield|YIELD_FAITH|Faith changes
+yield|YIELD_FOOD|Food changes
+yield|YIELD_GOLD|Gold changes
+yield|YIELD_PRODUCTION|Production changes
+yield|YIELD_SCIENCE|Science changes

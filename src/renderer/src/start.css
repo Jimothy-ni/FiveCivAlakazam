@@ -1,0 +1,108 @@
+/* The start page, and the examples' cards there and in "Add to your mod" (the tokens of tokens.css only, as in styles.css). */
+
+.fc-welcome-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8) var(--space-16);
+}
+
+/* Making a project and opening one, side by side; the examples under them. At 1100x700 all of it is in sight. */
+.fc-welcome-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+  gap: var(--space-16);
+  align-items: stretch;
+}
+/* The first-time line and the lead stand closer, so the examples' buttons are in sight at 1100x700. */
+.fc-welcome > .fc-tips-line { margin-block: calc(-1 * var(--space-8)); }
+.fc-welcome > h1 + .fc-intro { margin-top: calc(-1 * var(--space-16)); }
+/* Both headings on one line, beside a button or not. */
+.fc-welcome-top .fc-card-head { min-height: calc(2.25rem * var(--text-scale, 1)); }
+.fc-new-names { --col-min: 180px; }
+.fc-new-folder-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6) var(--space-12);
+  margin-top: var(--space-2);
+}
+.fc-new-folder-line > code {
+  flex: 1 1 12rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.fc-new-folder > :is(.rj-note, .rj-error):empty { display: none; }
+.fc-new-folder-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--space-6) var(--space-12);
+  margin-top: var(--space-6);
+}
+.fc-new-folder-name > .rj-field { flex: 1 1 12rem; }
+.fc-new-folder > .rj-check { margin-top: var(--space-6); }
+.fc-new-folder > .rj-notice { margin-top: var(--space-6); }
+
+/* A project: its name over its folder, its buttons at the right. */
+.fc-recent-item { flex-wrap: nowrap; }
+.fc-recent-name {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  overflow-wrap: anywhere;
+}
+.fc-recent-actions {
+  flex: none;
+  display: flex;
+  gap: var(--space-6);
+}
+.fc-recent-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8) var(--space-12);
+}
+@media (max-width: 560px) {
+  .fc-recent-item { flex-wrap: wrap; }
+  .fc-recent-name { flex-basis: 100%; }
+}
+
+/* An example: its picture beside its words, above them where there is no room for both. */
+.fc-examples {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: var(--space-16);
+}
+.fc-example {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+  align-items: flex-start;
+}
+.fc-example-picture {
+  display: block;
+  width: 176px;
+  max-width: 100%;
+  height: auto;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+.fc-example-words {
+  flex: 1 1 180px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-6);
+}
+.fc-example-words > * { margin: 0; }
+dialog.fc-example-dialog { width: min(520px, calc(100vw - 32px)); }
+/* In a search result: small, before its words. */
+.fc-example-picture.fc-in-result { width: 64px; border-radius: var(--radius-sm); }

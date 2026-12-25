@@ -1,0 +1,156 @@
+{
+  "formatVersion": 12,
+  "properties": {
+    "name": "Frontier Folk",
+    "teaser": "Frontier Folk — a worked FiveCivAlakazam example.",
+    "description": "Frontier Folk. A small, self-contained example mod built with FiveCivAlakazam.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "6A56F772-385B-431D-9D14-EB76D14A65E0",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": ""
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "civilization",
+      "row": {
+        "new": null
+      },
+      "name": "Frontier Folk",
+      "columns": {},
+      "texts": {
+        "Adjective": "Frontier"
+      },
+      "assets": {},
+      "ext": {
+        "leader": {
+          "name": "Calamity Jane",
+          "columns": {},
+          "texts": {},
+          "assets": {},
+          "dbName": "CALAMITY_JANE"
+        },
+        "ability": {
+          "name": "Pioneers",
+          "columns": {
+            "FreeBuilding": "BUILDING_GRANARY"
+          },
+          "texts": {
+            "Description": "Every city begins with a free Granary."
+          },
+          "assets": {},
+          "dbName": "PIONEERS"
+        },
+        "primaryColor": {
+          "r": 30,
+          "g": 60,
+          "b": 130
+        },
+        "secondaryColor": {
+          "r": 235,
+          "g": 235,
+          "b": 235
+        },
+        "borrowArtFromCiv": "CIVILIZATION_AMERICA",
+        "borrowSceneFromLeader": "LEADER_WASHINGTON"
+      },
+      "lists": {
+        "Civilization_CityNames": {
+          "added": [
+            {
+              "CityName": "Homestead"
+            },
+            {
+              "CityName": "Prairie"
+            },
+            {
+              "CityName": "Gulch"
+            }
+          ]
+        },
+        "Diplomacy_Responses": {
+          "added": [
+            {
+              "ResponseType": "RESPONSE_FIRST_GREETING",
+              "Response": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+            },
+            {
+              "ResponseType": "RESPONSE_GREETING_NEUTRAL_HELLO",
+              "Response": "Speak your piece, partner."
+            },
+            {
+              "ResponseType": "RESPONSE_DOW_GENERIC",
+              "Response": "This land is not big enough for the both of us. Saddle up."
+            },
+            {
+              "ResponseType": "RESPONSE_DEFEATED",
+              "Response": "Well, that is the end of the trail for us. Ride on."
+            }
+          ]
+        }
+      },
+      "dbName": "FRONTIER_FOLK"
+    },
+    {
+      "id": "c1",
+      "area": "unit",
+      "row": {
+        "new": "UNIT_MUSKETMAN"
+      },
+      "name": "Ranger",
+      "columns": {
+        "Combat": 26
+      },
+      "texts": {
+        "Help": "A frontier marksman."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "unique",
+          "civilizationComponentId": "c0"
+        }
+      },
+      "dbName": "RANGER"
+    },
+    {
+      "id": "c2",
+      "area": "building",
+      "row": {
+        "new": "BUILDING_MARKET"
+      },
+      "name": "Trading Post",
+      "columns": {},
+      "texts": {
+        "Help": "A bustling frontier market."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "unique",
+          "civilizationComponentId": "c0"
+        }
+      },
+      "lists": {
+        "Building_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_GOLD",
+              "Yield": 3
+            }
+          ]
+        }
+      },
+      "dbName": "TRADING_POST"
+    }
+  ],
+  "assets": []
+}

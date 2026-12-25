@@ -1,0 +1,638 @@
+{
+ "formatVersion": 8,
+ "properties": {
+  "name": "Format eight",
+  "teaser": "",
+  "description": "",
+  "authors": "x",
+  "version": 1,
+  "guid": "5CA00008-0000-4000-8000-0000000000AA",
+  "affectsSavedGames": true,
+  "supportsSinglePlayer": true,
+  "supportsMultiplayer": true,
+  "supportsHotSeat": true,
+  "requiresGodsAndKings": false,
+  "requiresBraveNewWorld": true,
+  "typePrefix": "FE",
+  "frozenTypePrefix": "FE"
+ },
+ "components": [
+  {
+   "id": "ua",
+   "kind": "unit",
+   "name": "U ua",
+   "dbName": "U_UA",
+   "cloneFromUnit": "UNIT_SWORDSMAN",
+   "availability": {
+    "mode": "everyone"
+   },
+   "combat": 0,
+   "rangedCombat": null,
+   "moves": 3,
+   "cost": 75,
+   "prereqTech": "TECH_IRON_WORKING",
+   "obsoleteTech": "",
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "extraColumns": {
+    "Range": 1,
+    "BaseSightRange": 3
+   }
+  },
+  {
+   "id": "ub",
+   "kind": "unit",
+   "name": "U ub",
+   "dbName": "U_UB",
+   "cloneFromUnit": "UNIT_SWORDSMAN",
+   "availability": {
+    "mode": "unique",
+    "civilizationComponentId": "cva"
+   },
+   "prereqTech": "TECH_FE_T_TA",
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "uc",
+   "kind": "unit",
+   "name": "U uc",
+   "dbName": "U_UC",
+   "cloneFromUnit": "UNIT_SWORDSMAN",
+   "availability": {
+    "mode": "everyone"
+   },
+   "combat": 9,
+   "rangedCombat": 0,
+   "moves": null,
+   "cost": -1,
+   "prereqTech": null,
+   "obsoleteTech": "TECH_FE_T_TB",
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "extraColumns": {
+    "Combat": 12
+   }
+  },
+  {
+   "id": "ba",
+   "kind": "building",
+   "name": "B ba",
+   "dbName": "B_BA",
+   "cloneFromBuilding": "BUILDING_LIBRARY",
+   "availability": {
+    "mode": "everyone"
+   },
+   "cost": 120,
+   "goldMaintenance": 0,
+   "prereqTech": "TECH_CURRENCY",
+   "specialistType": "SPECIALIST_MERCHANT",
+   "specialistCount": 0,
+   "greatWorkSlotType": "GREAT_WORK_SLOT_ART_ARTIFACT",
+   "greatWorkCount": 2,
+   "placement": [
+    "coastal",
+    "river"
+   ],
+   "enhancedYieldTech": "TECH_ARCHAEOLOGY",
+   "grantsFreeBuilding": "BUILDING_MONUMENT",
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "placementRules": {
+    "river": false,
+    "nearMountain": true
+   },
+   "childRows": {
+    "Building_TechEnhancedYieldChanges": {
+     "added": [
+      {
+       "YieldType": "YIELD_CULTURE",
+       "Yield": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bb",
+   "kind": "building",
+   "name": "B bb",
+   "dbName": "B_BB",
+   "cloneFromBuilding": "BUILDING_MUSEUM",
+   "availability": {
+    "mode": "freeOnly"
+   },
+   "cost": 50,
+   "goldMaintenance": 1,
+   "prereqTech": null,
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": 0,
+   "placement": [],
+   "enhancedYieldTech": null,
+   "grantsFreeBuilding": null,
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "bc",
+   "kind": "building",
+   "name": "B bc",
+   "dbName": "B_BC",
+   "cloneFromBuilding": "BUILDING_LIBRARY",
+   "availability": {
+    "mode": "everyone"
+   },
+   "prereqTech": null,
+   "specialistType": "",
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": null,
+   "placement": [
+    "freshWater"
+   ],
+   "enhancedYieldTech": null,
+   "grantsFreeBuilding": "BUILDING_FE_B_BA",
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "placementRules": {}
+  },
+  {
+   "id": "bd",
+   "kind": "building",
+   "name": "B bd",
+   "dbName": "B_BD",
+   "cloneFromBuilding": "BUILDING_STONEHENGE",
+   "availability": {
+    "mode": "wonder"
+   },
+   "cost": 0,
+   "goldMaintenance": null,
+   "prereqTech": null,
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": null,
+   "placement": [],
+   "enhancedYieldTech": null,
+   "grantsFreeBuilding": "BUILDING_MAUSOLEUM_HALICARNASSUS",
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "extraColumns": {
+    "GreatPeopleRateChange": 0,
+    "HurryCostModifier": 10
+   }
+  },
+  {
+   "id": "be",
+   "kind": "building",
+   "name": "B be",
+   "dbName": "B_BE",
+   "cloneFromBuilding": "BUILDING_MARKET",
+   "availability": {
+    "mode": "unique",
+    "civilizationComponentId": "cva"
+   },
+   "cost": null,
+   "goldMaintenance": null,
+   "prereqTech": "TECH_FE_T_TA",
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": null,
+   "enhancedYieldTech": "",
+   "grantsFreeBuilding": "BUILDING_LIGHTHOUSE",
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "bf",
+   "kind": "building",
+   "name": "B bf",
+   "dbName": "B_BF",
+   "cloneFromBuilding": "BUILDING_LIBRARY",
+   "availability": {
+    "mode": "freeOnly"
+   },
+   "goldMaintenance": null,
+   "prereqTech": "TECH_WRITING",
+   "specialistType": null,
+   "specialistCount": null,
+   "greatWorkSlotType": null,
+   "greatWorkCount": 3,
+   "placement": [],
+   "enhancedYieldTech": null,
+   "grantsFreeBuilding": null,
+   "helpText": "",
+   "strategyText": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "ra",
+   "kind": "resource",
+   "name": "R ra",
+   "dbName": "R_RA",
+   "cloneFromResource": "RESOURCE_TRUFFLES",
+   "resourceClass": "RESOURCECLASS_LUXURY",
+   "happiness": null,
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "rb",
+   "kind": "resource",
+   "name": "R rb",
+   "dbName": "R_RB",
+   "cloneFromResource": "RESOURCE_WHEAT",
+   "resourceClass": "RESOURCECLASS_BONUS",
+   "happiness": 2,
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "rc",
+   "kind": "resource",
+   "name": "R rc",
+   "dbName": "R_RC",
+   "cloneFromResource": "RESOURCE_SILK",
+   "resourceClass": null,
+   "happiness": 0,
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "rd",
+   "kind": "resource",
+   "name": "R rd",
+   "dbName": "R_RD",
+   "cloneFromResource": "RESOURCE_WHEAT",
+   "resourceClass": "RESOURCECLASS_RUSH",
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "extraColumns": {
+    "Happiness": 1
+   }
+  },
+  {
+   "id": "ea",
+   "kind": "era",
+   "name": "E ea",
+   "dbName": "E_EA",
+   "cloneFromEra": "ERA_FUTURE",
+   "researchPercent": 1
+  },
+  {
+   "id": "eb",
+   "kind": "era",
+   "name": "E eb",
+   "dbName": "E_EB",
+   "cloneFromEra": "ERA_FUTURE",
+   "extraColumns": {
+    "StartingUnitMultiplier": 2
+   }
+  },
+  {
+   "id": "ia",
+   "kind": "improvement",
+   "name": "I ia",
+   "dbName": "I_IA",
+   "cloneFromImprovement": "IMPROVEMENT_FARM",
+   "availability": {
+    "mode": "everyone"
+   },
+   "builderUnits": [
+    "UNIT_WORKER"
+   ],
+   "prereqTech": null,
+   "childRows": {
+    "Improvement_ValidTerrains": {
+     "added": [
+      {
+       "TerrainType": "TERRAIN_GRASS"
+      }
+     ]
+    }
+   },
+   "pillageGold": 0,
+   "buildTime": null,
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "hillsMakesValid": true
+  },
+  {
+   "id": "ib",
+   "kind": "improvement",
+   "name": "I ib",
+   "dbName": "I_IB",
+   "cloneFromImprovement": "IMPROVEMENT_MINE",
+   "availability": {
+    "mode": "everyone"
+   },
+   "builderUnits": [
+    "UNIT_WORKER"
+   ],
+   "prereqTech": null,
+   "childRows": {
+    "Improvement_ValidTerrains": {
+     "added": [
+      {
+       "TerrainType": "TERRAIN_GRASS"
+      }
+     ]
+    }
+   },
+   "buildTime": null,
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "hillsMakesValid": false
+  },
+  {
+   "id": "ic",
+   "kind": "improvement",
+   "name": "I ic",
+   "dbName": "I_IC",
+   "cloneFromImprovement": "IMPROVEMENT_FARM",
+   "availability": {
+    "mode": "everyone"
+   },
+   "builderUnits": [
+    "UNIT_WORKER"
+   ],
+   "prereqTech": null,
+   "childRows": {
+    "Improvement_ValidTerrains": {
+     "added": [
+      {
+       "TerrainType": "TERRAIN_GRASS"
+      }
+     ]
+    }
+   },
+   "pillageGold": 15,
+   "buildTime": null,
+   "helpText": "",
+   "civilopediaText": "",
+   "iconAssetId": null,
+   "hillsMakesValid": null
+  },
+  {
+   "id": "ta",
+   "kind": "technology",
+   "name": "T ta",
+   "dbName": "T_TA",
+   "cost": 80,
+   "era": "ERA_ANCIENT",
+   "gridX": 1,
+   "gridY": 9,
+   "childRows": {
+    "Technology_PrereqTechs": {
+     "added": [
+      {
+       "PrereqTech": "TECH_AGRICULTURE"
+      }
+     ]
+    }
+   },
+   "helpText": "",
+   "quote": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "tb",
+   "kind": "technology",
+   "name": "T tb",
+   "dbName": "T_TB",
+   "era": "ERA_ANCIENT",
+   "childRows": {},
+   "helpText": "",
+   "quote": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "tc",
+   "kind": "technology",
+   "name": "T tc",
+   "dbName": "T_TC",
+   "cost": null,
+   "era": "ERA_FE_E_EA",
+   "gridX": 18,
+   "gridY": 3,
+   "childRows": {
+    "Technology_PrereqTechs": {
+     "added": [
+      {
+       "PrereqTech": "TECH_FUTURE_TECH"
+      }
+     ]
+    }
+   },
+   "helpText": "",
+   "quote": "",
+   "civilopediaText": "",
+   "iconAssetId": null
+  },
+  {
+   "id": "cva",
+   "kind": "civilization",
+   "name": "Civ cva",
+   "dbName": "CIV_CVA",
+   "adjective": "",
+   "shortDescription": "",
+   "leaderName": "Leader cva",
+   "leaderDbName": "LEADER_CVA",
+   "personality": {
+    "victoryCompetitiveness": 9,
+    "boldness": 6,
+    "warmongerHate": 1,
+    "chattiness": 12,
+    "meanness": 5
+   },
+   "trait": {
+    "name": "Way A",
+    "dbName": "WAY_CVA",
+    "description": "Carrier.",
+    "modifiers": {
+     "GreatGeneralRateModifier": 25,
+     "FreeBuilding": "BUILDING_HARBOR"
+    },
+    "freeBuilding": "BUILDING_FE_B_BB",
+    "freeUnit": "UNIT_FE_U_UB",
+    "freeUnitPrereqTech": "TECH_WRITING"
+   },
+   "primaryColor": {
+    "r": 30,
+    "g": 60,
+    "b": 130
+   },
+   "secondaryColor": {
+    "r": 235,
+    "g": 235,
+    "b": 235
+   },
+   "dawnOfManQuote": "",
+   "civilopediaText": "",
+   "borrowArtFromCiv": "CIVILIZATION_ENGLAND",
+   "borrowSceneFromLeader": "",
+   "iconAssetId": null,
+   "alphaIconAssetId": null,
+   "leaderIconAssetId": null,
+   "dawnOfManImageAssetId": null,
+   "childRows": {
+    "Civilization_CityNames": {
+     "added": [
+      {
+       "CityName": "Alpha cva"
+      },
+      {
+       "CityName": "Beta cva"
+      }
+     ]
+    }
+   },
+   "extraColumns": {
+    "SoundtrackTag": "England"
+   }
+  },
+  {
+   "id": "cvb",
+   "kind": "civilization",
+   "name": "Civ cvb",
+   "dbName": "CIV_CVB",
+   "adjective": "",
+   "shortDescription": "",
+   "leaderName": "Leader cvb",
+   "leaderDbName": "LEADER_CVB",
+   "trait": {
+    "name": "Way B",
+    "dbName": "WAY_CVB",
+    "description": "Scientist.",
+    "modifiers": {},
+    "freeUnit": "UNIT_SCIENTIST",
+    "freeUnitPrereqTech": null
+   },
+   "primaryColor": {
+    "r": 30,
+    "g": 60,
+    "b": 130
+   },
+   "secondaryColor": {
+    "r": 235,
+    "g": 235,
+    "b": 235
+   },
+   "dawnOfManQuote": "",
+   "civilopediaText": "",
+   "borrowArtFromCiv": "CIVILIZATION_ENGLAND",
+   "borrowSceneFromLeader": "",
+   "iconAssetId": null,
+   "alphaIconAssetId": null,
+   "leaderIconAssetId": null,
+   "dawnOfManImageAssetId": null,
+   "childRows": {
+    "Civilization_CityNames": {
+     "added": [
+      {
+       "CityName": "Alpha cvb"
+      },
+      {
+       "CityName": "Beta cvb"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "cvc",
+   "kind": "civilization",
+   "name": "Civ cvc",
+   "dbName": "CIV_CVC",
+   "adjective": "",
+   "shortDescription": "",
+   "leaderName": "Leader cvc",
+   "leaderDbName": "LEADER_CVC",
+   "personality": {
+    "victoryCompetitiveness": 6,
+    "wonderCompetitiveness": 6,
+    "minorCivCompetitiveness": 5,
+    "boldness": 6,
+    "diploBalance": 6,
+    "warmongerHate": 6,
+    "denounceWillingness": 5,
+    "dofWillingness": 6,
+    "loyalty": 6,
+    "neediness": 5,
+    "forgiveness": 5,
+    "chattiness": 5,
+    "meanness": 5
+   },
+   "trait": {
+    "name": "Way C",
+    "dbName": "WAY_CVC",
+    "description": "Nothing yet.",
+    "modifiers": {
+     "CityCultureBonus": 0
+    },
+    "freeBuilding": "",
+    "freeUnit": null,
+    "freeUnitPrereqTech": null
+   },
+   "primaryColor": {
+    "r": 30,
+    "g": 60,
+    "b": 130
+   },
+   "secondaryColor": {
+    "r": 235,
+    "g": 235,
+    "b": 235
+   },
+   "dawnOfManQuote": "",
+   "civilopediaText": "",
+   "borrowArtFromCiv": "CIVILIZATION_ENGLAND",
+   "borrowSceneFromLeader": "",
+   "iconAssetId": null,
+   "alphaIconAssetId": null,
+   "leaderIconAssetId": null,
+   "dawnOfManImageAssetId": null,
+   "childRows": {
+    "Civilization_CityNames": {
+     "added": [
+      {
+       "CityName": "Alpha cvc"
+      },
+      {
+       "CityName": "Beta cvc"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "assets": []
+}

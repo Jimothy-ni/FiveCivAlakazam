@@ -1,0 +1,62 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "Vanguard",
+    "teaser": "Vanguard, an example mod made with 5CAM.",
+    "description": "Vanguard, an example mod made with 5CAM.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "C5822393-DF87-4B4B-A92B-703DB17164F2",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": ""
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "unit",
+      "row": {
+        "new": "UNIT_SWORDSMAN"
+      },
+      "name": "Vanguard",
+      "columns": {
+        "Combat": 16,
+        "Cost": 90
+      },
+      "texts": {
+        "Help": "Earns Science from every enemy it defeats."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "everyone"
+        }
+      },
+      "lists": {
+        "Unit_FreePromotions": {
+          "added": [
+            {
+              "PromotionType": "PROMOTION_SHOCK_1"
+            }
+          ]
+        },
+        "Unit_YieldFromKills": {
+          "added": [
+            {
+              "YieldType": "YIELD_SCIENCE",
+              "Yield": 5
+            }
+          ]
+        }
+      },
+      "dbName": "VANGUARD"
+    }
+  ],
+  "assets": []
+}

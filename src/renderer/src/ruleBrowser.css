@@ -1,0 +1,137 @@
+.fc-rule-browser {
+  flex-basis: 100%;
+  min-width: 0;
+}
+.fc-rule-browser .rj-actions {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+.fc-rule-search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+  align-items: center;
+}
+.fc-rule-search .rj-field {
+  flex: 1 1 20rem;
+}
+.fc-rule-topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: var(--space-16);
+}
+.fc-rule-goals {
+  display: grid;
+  gap: var(--space-8);
+}
+.fc-rule-goals .rj-btn {
+  text-align: start;
+  white-space: normal;
+}
+.fc-rule-browser :is(h2, h3) {
+  margin-block: var(--space-8);
+}
+
+/* Give the value and its owner room to wrap at larger text sizes. */
+.fc-rule-browser .column-grid { --col-min: calc(15rem * var(--text-scale, 1)); }
+.fc-rule-topics > section { min-width: 0; }
+.fc-rule-browser :is(.rj-field, [data-rule]) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.fc-rule-browser .rj-btn {
+  white-space: normal;
+}
+/* Leave room below each field for links, a note and an earlier value. */
+.fc-rule-browser .column-grid > [data-rule] {
+  display: grid;
+  grid-row: span 8;
+  grid-template-rows: subgrid;
+  align-self: stretch;
+  align-items: start;
+  justify-items: start;
+}
+.fc-rule-browser [data-rule] > .rj-field {
+  grid-row: 1 / 6;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  width: 100%;
+}
+.fc-rule-browser [data-rule] .rj-hint {
+  grid-row: 2;
+}
+.fc-rule-browser [data-rule] .rj-name {
+  grid-row: 1;
+  align-self: end;
+}
+.fc-rule-browser [data-rule] > .rj-field > input {
+  grid-row: 3;
+  align-self: end;
+}
+.fc-rule-browser [data-rule] > .rj-field > :is(.rj-error, .rj-visually-hidden) {
+  grid-row: 4;
+}
+.fc-rule-browser [data-rule] > .rj-field > .rj-note {
+  grid-row: 5;
+}
+
+/* Keep the focus ring clear of the pane edges. */
+.fc-rule-browser :is(h2, button, input, select) {
+  scroll-margin-block: var(--space-8);
+}
+
+/* The topics beside the boxes: the column stays in sight and scrolls on its own while the pane scrolls the boxes. */
+.fc-rule-columns {
+  display: grid;
+  grid-template-columns: 13.5rem minmax(0, 1fr);
+  gap: var(--space-24);
+  align-items: start;
+}
+.fc-rule-boxes > .rj-actions { margin-block: var(--space-4) var(--space-8); align-items: center; }
+.fc-rule-boxes > .rj-actions > .rj-name { font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; }
+.fc-rule-boxes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  min-width: 0;
+}
+.fc-rule-list {
+  position: sticky;
+  top: var(--space-8);
+  max-height: calc(100dvh - var(--topbar-h, 0px) - var(--space-24));
+  /* At its end the wheel goes on to the pane, which brings the column's own end in sight. */
+  overflow-y: auto;
+  padding: var(--space-8);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+.fc-rule-list .rj-browse-list {
+  max-height: none;
+  overflow: visible;
+  container-type: normal;
+}
+.fc-rule-list .rj-browse-group {
+  position: static;
+}
+.fc-rule-list .rj-browse-row {
+  --browse-cols: minmax(0, 1fr) auto;
+  padding-block: var(--space-4);
+  overflow-wrap: break-word;
+}
+.fc-rule-list .rj-browse-row > :last-child:not(:first-child) {
+  color: var(--muted);
+}
+.fc-rule-mine {
+  display: block;
+}
+@media (max-width: 720px) {
+  .fc-rule-columns { grid-template-columns: minmax(0, 1fr); }
+  .fc-rule-list { position: static; max-height: 18rem; }
+}
+
+/* The topic of a rule found by a search: where it is, under its hint. */
+.fc-rule-topic {
+  font-size: calc(0.75rem * var(--text-scale, 1));
+}

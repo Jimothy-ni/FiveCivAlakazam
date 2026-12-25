@@ -1,0 +1,1489 @@
+{
+ "baseline": "typed-edge-cases",
+ "project": "Typed Edge Cases",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILDING_EMPTY_GRANARY": [
+   "BuildingClasses.Description@BUILDINGCLASS_EMPTY_GRANARY",
+   "Buildings.Description@BUILDING_EMPTY_GRANARY"
+  ],
+  "TXT_KEY_BUILDING_EMPTY_GRANARY_HELP": [
+   "(under TXT_KEY_BUILDING_EMPTY_GRANARY)",
+   "Buildings.Help@BUILDING_EMPTY_GRANARY"
+  ],
+  "TXT_KEY_BUILDING_EMPTY_GRANARY_PEDIA": [
+   "(under TXT_KEY_BUILDING_EMPTY_GRANARY)",
+   "Buildings.Civilopedia@BUILDING_EMPTY_GRANARY"
+  ],
+  "TXT_KEY_BUILDING_EMPTY_GRANARY_STRATEGY": [
+   "(under TXT_KEY_BUILDING_EMPTY_GRANARY)",
+   "Buildings.Strategy@BUILDING_EMPTY_GRANARY"
+  ],
+  "TXT_KEY_BUILDING_GIFT_THEATRE": [
+   "BuildingClasses.Description@BUILDINGCLASS_GIFT_THEATRE",
+   "Buildings.Description@BUILDING_GIFT_THEATRE"
+  ],
+  "TXT_KEY_BUILDING_GIFT_THEATRE_HELP": [
+   "(under TXT_KEY_BUILDING_GIFT_THEATRE)",
+   "Buildings.Help@BUILDING_GIFT_THEATRE"
+  ],
+  "TXT_KEY_BUILDING_GIFT_THEATRE_PEDIA": [
+   "(under TXT_KEY_BUILDING_GIFT_THEATRE)",
+   "Buildings.Civilopedia@BUILDING_GIFT_THEATRE"
+  ],
+  "TXT_KEY_BUILDING_GIFT_THEATRE_STRATEGY": [
+   "(under TXT_KEY_BUILDING_GIFT_THEATRE)",
+   "Buildings.Strategy@BUILDING_GIFT_THEATRE"
+  ],
+  "TXT_KEY_RESOURCE_COMMON_SILK": [
+   "Resources.Description@RESOURCE_COMMON_SILK"
+  ],
+  "TXT_KEY_RESOURCE_COMMON_SILK_HELP": [
+   "(under TXT_KEY_RESOURCE_COMMON_SILK)",
+   "Resources.Help@RESOURCE_COMMON_SILK"
+  ],
+  "TXT_KEY_RESOURCE_COMMON_SILK_PEDIA": [
+   "(under TXT_KEY_RESOURCE_COMMON_SILK)",
+   "Resources.Civilopedia@RESOURCE_COMMON_SILK"
+  ],
+  "TXT_KEY_UNIT_BRUISER": [
+   "UnitClasses.Description@UNITCLASS_BRUISER",
+   "Units.Description@UNIT_BRUISER"
+  ],
+  "TXT_KEY_UNIT_BRUISER_HELP": [
+   "(under TXT_KEY_UNIT_BRUISER)",
+   "Units.Help@UNIT_BRUISER"
+  ],
+  "TXT_KEY_UNIT_BRUISER_PEDIA": [
+   "(under TXT_KEY_UNIT_BRUISER)",
+   "Units.Civilopedia@UNIT_BRUISER"
+  ],
+  "TXT_KEY_UNIT_BRUISER_STRATEGY": [
+   "(under TXT_KEY_UNIT_BRUISER)",
+   "Units.Strategy@UNIT_BRUISER"
+  ],
+  "TXT_KEY_UNIT_CALM_WARRIOR": [
+   "UnitClasses.Description@UNITCLASS_CALM_WARRIOR",
+   "Units.Description@UNIT_CALM_WARRIOR"
+  ],
+  "TXT_KEY_UNIT_CALM_WARRIOR_HELP": [
+   "(under TXT_KEY_UNIT_CALM_WARRIOR)",
+   "Units.Help@UNIT_CALM_WARRIOR"
+  ],
+  "TXT_KEY_UNIT_CALM_WARRIOR_PEDIA": [
+   "(under TXT_KEY_UNIT_CALM_WARRIOR)",
+   "Units.Civilopedia@UNIT_CALM_WARRIOR"
+  ],
+  "TXT_KEY_UNIT_CALM_WARRIOR_STRATEGY": [
+   "(under TXT_KEY_UNIT_CALM_WARRIOR)",
+   "Units.Strategy@UNIT_CALM_WARRIOR"
+  ]
+ },
+ "tables": {
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_EMPTY_GRANARY",
+     "Description": "«Empty Granary»",
+     "DefaultBuilding": "BUILDING_EMPTY_GRANARY",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    },
+    {
+     "Type": "BUILDINGCLASS_GIFT_THEATRE",
+     "Description": "«Gift Theatre»",
+     "DefaultBuilding": "BUILDING_GIFT_THEATRE",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    }
+   ],
+   "idOrder": [
+    "BUILDINGCLASS_EMPTY_GRANARY",
+    "BUILDINGCLASS_GIFT_THEATRE"
+   ]
+  },
+  "Building_ClassesNeededInCity": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_GIFT_THEATRE",
+     "BuildingClassType": "BUILDINGCLASS_MONUMENT"
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_EMPTY_GRANARY",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_EMPTY_GRANARY",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 18
+    },
+    {
+     "BuildingType": "BUILDING_EMPTY_GRANARY",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_EMPTY_GRANARY",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_EMPTY_GRANARY",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_EMPTY_GRANARY",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_GIFT_THEATRE",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 20
+    },
+    {
+     "BuildingType": "BUILDING_GIFT_THEATRE",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 2
+    }
+   ]
+  },
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_EMPTY_GRANARY",
+     "ResourceType": "RESOURCE_BANANA",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_EMPTY_GRANARY",
+     "ResourceType": "RESOURCE_DEER",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_GIFT_THEATRE",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 1
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_EMPTY_GRANARY",
+     "Description": "«Empty Granary»",
+     "Civilopedia": "«Empty Granary»",
+     "Strategy": "«Empty Granary»",
+     "Help": "«Empty Granary»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 60,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": -1,
+     "ConquestProb": 66,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 1,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_EMPTY_GRANARY",
+     "ArtDefineTag": "ART_DEF_BUILDING_GRANARY",
+     "FreeStartEra": "ERA_RENAISSANCE",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_POTTERY",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 0,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    },
+    {
+     "Type": "BUILDING_GIFT_THEATRE",
+     "Description": "«Gift Theatre»",
+     "Civilopedia": "«Gift Theatre»",
+     "Strategy": "«Gift Theatre»",
+     "Help": "«Gift Theatre»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 1,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": -1,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 0,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_GIFT_THEATRE",
+     "ArtDefineTag": "COLESSEUM",
+     "TechEnhancedTourism": 0,
+     "SpecialistCount": 0,
+     "GreatWorkSlotType": "GREAT_WORK_SLOT_LITERATURE",
+     "GreatWorkCount": 1,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 0,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "EXPANSION_BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ],
+   "idOrder": [
+    "BUILDING_EMPTY_GRANARY",
+    "BUILDING_GIFT_THEATRE"
+   ]
+  },
+  "Improvement_ResourceType_Yields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_PLANTATION",
+     "ResourceType": "RESOURCE_COMMON_SILK",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvement_ResourceTypes": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_PLANTATION",
+     "ResourceType": "RESOURCE_COMMON_SILK",
+     "ResourceMakesValid": 1,
+     "ResourceTrade": 1,
+     "DiscoveryRand": 0,
+     "QuantityRequirement": 0
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Bruiser"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Calm Warrior"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Common Silk"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Empty Granary"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    },
+    {
+     "Text": "Gift Theatre"
+    }
+   ]
+  },
+  "Resource_FeatureBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_COMMON_SILK",
+     "FeatureType": "FEATURE_FOREST"
+    }
+   ]
+  },
+  "Resource_FeatureTerrainBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_COMMON_SILK",
+     "TerrainType": "TERRAIN_GRASS"
+    },
+    {
+     "ResourceType": "RESOURCE_COMMON_SILK",
+     "TerrainType": "TERRAIN_PLAINS"
+    }
+   ]
+  },
+  "Resource_Flavors": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_COMMON_SILK",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Resource_YieldChanges": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_COMMON_SILK",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Resources": {
+   "added": [
+    {
+     "Type": "RESOURCE_COMMON_SILK",
+     "Description": "«Common Silk»",
+     "Civilopedia": "«Common Silk»",
+     "Help": "«Common Silk»",
+     "ResourceClassType": "RESOURCECLASS_BONUS",
+     "ArtDefineTag": "ART_DEF_RESOURCE_SILK",
+     "TechCityTrade": "TECH_CALENDAR",
+     "Happiness": 0,
+     "WonderProductionMod": 0,
+     "StartingResourceQuantity": 0,
+     "AITradeModifier": 0,
+     "AIObjective": 0,
+     "PlacementOrder": 3,
+     "ConstAppearance": 50,
+     "MinAreaSize": 3,
+     "MinLatitude": 0,
+     "MaxLatitude": 90,
+     "RandApp1": 25,
+     "RandApp2": 25,
+     "RandApp3": 0,
+     "RandApp4": 0,
+     "Player": 67,
+     "TilesPer": 0,
+     "MinLandPercent": 0,
+     "Unique": 0,
+     "GroupRange": 3,
+     "GroupRand": 15,
+     "ResourceUsage": 0,
+     "PresentOnAllValidPlots": 0,
+     "Area": 0,
+     "Hills": 0,
+     "Flatlands": 1,
+     "NoRiverSide": 0,
+     "Normalize": 0,
+     "OnlyMinorCivs": 0,
+     "IconString": "[ICON_RES_SILK]",
+     "PortraitIndex": 18,
+     "IconAtlas": "RESOURCE_ATLAS"
+    }
+   ]
+  },
+  "UnitClasses": {
+   "added": [
+    {
+     "Type": "UNITCLASS_BRUISER",
+     "Description": "«Bruiser»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "InstanceCostModifier": 0,
+     "DefaultUnit": "UNIT_BRUISER"
+    },
+    {
+     "Type": "UNITCLASS_CALM_WARRIOR",
+     "Description": "«Calm Warrior»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "InstanceCostModifier": 0,
+     "DefaultUnit": "UNIT_CALM_WARRIOR"
+    }
+   ],
+   "idOrder": [
+    "UNITCLASS_CALM_WARRIOR",
+    "UNITCLASS_BRUISER"
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_BRUISER",
+     "SelectionSound": "AS2D_SELECT_WARRIER",
+     "FirstSelectionSound": "AS2D_BIRTH_WARRIER"
+    },
+    {
+     "UnitType": "UNIT_CALM_WARRIOR",
+     "SelectionSound": "AS2D_SELECT_WARRIER",
+     "FirstSelectionSound": "AS2D_BIRTH_WARRIER"
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_BRUISER",
+     "UnitAIType": "UNITAI_ATTACK"
+    },
+    {
+     "UnitType": "UNIT_BRUISER",
+     "UnitAIType": "UNITAI_DEFENSE"
+    },
+    {
+     "UnitType": "UNIT_BRUISER",
+     "UnitAIType": "UNITAI_EXPLORE"
+    },
+    {
+     "UnitType": "UNIT_CALM_WARRIOR",
+     "UnitAIType": "UNITAI_ATTACK"
+    },
+    {
+     "UnitType": "UNIT_CALM_WARRIOR",
+     "UnitAIType": "UNITAI_DEFENSE"
+    },
+    {
+     "UnitType": "UNIT_CALM_WARRIOR",
+     "UnitAIType": "UNITAI_EXPLORE"
+    }
+   ]
+  },
+  "Unit_ClassUpgrades": {
+   "added": [
+    {
+     "UnitType": "UNIT_BRUISER",
+     "UnitClassType": "UNITCLASS_SWORDSMAN"
+    },
+    {
+     "UnitType": "UNIT_CALM_WARRIOR",
+     "UnitClassType": "UNITCLASS_SWORDSMAN"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_BRUISER",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 2
+    },
+    {
+     "UnitType": "UNIT_BRUISER",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 2
+    },
+    {
+     "UnitType": "UNIT_BRUISER",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 1
+    },
+    {
+     "UnitType": "UNIT_CALM_WARRIOR",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 2
+    },
+    {
+     "UnitType": "UNIT_CALM_WARRIOR",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 0
+    },
+    {
+     "UnitType": "UNIT_CALM_WARRIOR",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 1
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_BRUISER",
+     "Description": "«Bruiser»",
+     "Civilopedia": "«Bruiser»",
+     "Strategy": "«Bruiser»",
+     "Help": "«Bruiser»",
+     "Combat": 99,
+     "RangedCombat": 0,
+     "Cost": 40,
+     "FaithCost": 80,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_BRUISER",
+     "CombatClass": "UNITCOMBAT_MELEE",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "ObsoleteTech": "TECH_METAL_CASTING",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_SPEARMAN",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 10,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 1,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT__WARRIOR",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "BIPED",
+     "UnitFlagIconOffset": 3,
+     "PortraitIndex": 3,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    },
+    {
+     "Type": "UNIT_CALM_WARRIOR",
+     "Description": "«Calm Warrior»",
+     "Civilopedia": "«Calm Warrior»",
+     "Strategy": "«Calm Warrior»",
+     "Help": "«Calm Warrior»",
+     "Combat": 30,
+     "RangedCombat": 0,
+     "Cost": 40,
+     "FaithCost": 80,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_CALM_WARRIOR",
+     "CombatClass": "UNITCOMBAT_MELEE",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "ObsoleteTech": "TECH_METAL_CASTING",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_SPEARMAN",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 10,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 1,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT__WARRIOR",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "BIPED",
+     "UnitFlagIconOffset": 3,
+     "PortraitIndex": 3,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "UNIT_WARRIOR"
+     },
+     "columns": {
+      "Combat": [
+       8,
+       99
+      ]
+     }
+    }
+   ],
+   "idOrder": [
+    "UNIT_CALM_WARRIOR",
+    "UNIT_BRUISER"
+   ]
+  }
+ }
+}

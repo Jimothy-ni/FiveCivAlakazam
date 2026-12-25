@@ -1,0 +1,38 @@
+/* Tips on marked words (terms.tsx), over rj-tip. */
+/* Where a tip lies is worked out by tipPlace.ts and not by the browser's own sides and fallbacks: those do not know what a
+   tip must not cover, push it over its own word at the window's edge, and Chromium goes on using the one it last fell
+   back to. Out of sight with its word when the pane scrolls it away, and back with it. */
+.rj-popover.fc-tip[popover],
+.rj-popover.fc-tip .fc-tip[popover][role] {
+  position-area: none;
+  position-try-fallbacks: none;
+  inset: auto;
+  margin: 0;
+}
+.rj-popover.fc-tip[popover] {
+  /* One size wherever it goes, so its place can be worked out before it moves. */
+  width: max-content;
+  position-visibility: anchors-visible;
+  max-height: calc(100dvh - 2 * var(--space-16));
+}
+.fc-tip-words {
+  display: block;
+}
+/* A marked word with the full stop or bracket that touches it; the words of the button itself still wrap. */
+.fc-with-word {
+  white-space: nowrap;
+}
+.fc-with-word > .rj-help {
+  white-space: normal;
+}
+/* Of several kept tips the newest leads: it alone has the blue edge, the ones before it a grey one. */
+.rj-popover.fc-tip[data-rj-pinned]:not([data-newest]) {
+  border: 1px solid var(--control-line);
+  padding: var(--space-10) var(--space-12);
+}
+.fc-tip[data-rj-pinned]:not([data-newest]) > .rj-tip-pin { color: var(--muted); font-weight: 400; }
+/* On a dark page a shadow does not show: the tip itself is lighter than what it lies on. */
+[data-theme='dark'] .rj-popover.fc-tip { background: color-mix(in srgb, var(--surface), var(--ink) 9%); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light'], [data-theme='dark']) .rj-popover.fc-tip { background: color-mix(in srgb, var(--surface), var(--ink) 9%); }
+}

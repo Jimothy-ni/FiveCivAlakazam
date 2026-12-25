@@ -1,0 +1,4507 @@
+{
+ "baseline": "example-north-pole",
+ "project": "The North Pole",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILDING_XMAS_TOY_WORKSHOP": [
+   "Buildings.Description@BUILDING_XMAS_TOY_WORKSHOP"
+  ],
+  "TXT_KEY_BUILDING_XMAS_TOY_WORKSHOP_HELP": [
+   "(under TXT_KEY_BUILDING_XMAS_TOY_WORKSHOP)",
+   "Buildings.Help@BUILDING_XMAS_TOY_WORKSHOP"
+  ],
+  "TXT_KEY_BUILDING_XMAS_TOY_WORKSHOP_PEDIA": [
+   "(under TXT_KEY_BUILDING_XMAS_TOY_WORKSHOP)",
+   "Buildings.Civilopedia@BUILDING_XMAS_TOY_WORKSHOP"
+  ],
+  "TXT_KEY_BUILDING_XMAS_TOY_WORKSHOP_STRATEGY": [
+   "(under TXT_KEY_BUILDING_XMAS_TOY_WORKSHOP)",
+   "Buildings.Strategy@BUILDING_XMAS_TOY_WORKSHOP"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_1": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_10": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_11": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_12": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_13": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_14": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_15": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_16": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_17": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_18": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_19": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_2": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_20": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_21": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_22": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_23": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_24": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_25": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_3": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_4": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_5": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_6": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_7": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_8": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CITY_NAME_XMAS_THE_NORTH_POLE_9": [
+   "Civilization_CityNames.CityName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CIV5_5CAM_XMAS_THE_NORTH_POLE": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CIV5_5CAM_XMAS_THE_NORTH_POLE_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_XMAS_THE_NORTH_POLE)"
+  ],
+  "TXT_KEY_CIV5_5CAM_XMAS_THE_NORTH_POLE_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_XMAS_THE_NORTH_POLE)"
+  ],
+  "TXT_KEY_CIVILIZATION_XMAS_THE_NORTH_POLE_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CIVILIZATION_XMAS_THE_NORTH_POLE_DESC": [
+   "Civilizations.Description@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CIVILIZATION_XMAS_THE_NORTH_POLE_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CIVILIZATION_XMAS_THE_NORTH_POLE_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS": [
+   "Leaders.CivilopediaTag@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_XMAS_SANTA_CLAUS)",
+   "Leaders.Civilopedia@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS": [
+   "Leaders.Description@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS_RESPONSE__1": [
+   "(under TXT_KEY_LEADER_XMAS_SANTA_CLAUS)",
+   "Diplomacy_Responses.Response@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS_RESPONSE__10": [
+   "(under TXT_KEY_LEADER_XMAS_SANTA_CLAUS)",
+   "Diplomacy_Responses.Response@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS_RESPONSE__2": [
+   "(under TXT_KEY_LEADER_XMAS_SANTA_CLAUS)",
+   "Diplomacy_Responses.Response@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS_RESPONSE__3": [
+   "(under TXT_KEY_LEADER_XMAS_SANTA_CLAUS)",
+   "Diplomacy_Responses.Response@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS_RESPONSE__4": [
+   "(under TXT_KEY_LEADER_XMAS_SANTA_CLAUS)",
+   "Diplomacy_Responses.Response@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS_RESPONSE__5": [
+   "(under TXT_KEY_LEADER_XMAS_SANTA_CLAUS)",
+   "Diplomacy_Responses.Response@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS_RESPONSE__6": [
+   "(under TXT_KEY_LEADER_XMAS_SANTA_CLAUS)",
+   "Diplomacy_Responses.Response@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS_RESPONSE__7": [
+   "(under TXT_KEY_LEADER_XMAS_SANTA_CLAUS)",
+   "Diplomacy_Responses.Response@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS_RESPONSE__8": [
+   "(under TXT_KEY_LEADER_XMAS_SANTA_CLAUS)",
+   "Diplomacy_Responses.Response@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_LEADER_XMAS_SANTA_CLAUS_RESPONSE__9": [
+   "(under TXT_KEY_LEADER_XMAS_SANTA_CLAUS)",
+   "Diplomacy_Responses.Response@LEADER_XMAS_SANTA_CLAUS"
+  ],
+  "TXT_KEY_PROMOTION_XMAS_REINDEER_FLIGHT": [
+   "UnitPromotions.Description@PROMOTION_XMAS_REINDEER_FLIGHT",
+   "UnitPromotions.PediaEntry@PROMOTION_XMAS_REINDEER_FLIGHT"
+  ],
+  "TXT_KEY_PROMOTION_XMAS_REINDEER_FLIGHT_HELP": [
+   "(under TXT_KEY_PROMOTION_XMAS_REINDEER_FLIGHT)",
+   "UnitPromotions.Help@PROMOTION_XMAS_REINDEER_FLIGHT"
+  ],
+  "TXT_KEY_SPY_NAME_XMAS_THE_NORTH_POLE_0": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_SPY_NAME_XMAS_THE_NORTH_POLE_1": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_SPY_NAME_XMAS_THE_NORTH_POLE_2": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_SPY_NAME_XMAS_THE_NORTH_POLE_3": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_SPY_NAME_XMAS_THE_NORTH_POLE_4": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_SPY_NAME_XMAS_THE_NORTH_POLE_5": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_SPY_NAME_XMAS_THE_NORTH_POLE_6": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_SPY_NAME_XMAS_THE_NORTH_POLE_7": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_SPY_NAME_XMAS_THE_NORTH_POLE_8": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_SPY_NAME_XMAS_THE_NORTH_POLE_9": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_XMAS_THE_NORTH_POLE"
+  ],
+  "TXT_KEY_TRAIT_XMAS_NAUGHTY_OR_NICE": [
+   "Traits.Description@TRAIT_XMAS_NAUGHTY_OR_NICE"
+  ],
+  "TXT_KEY_TRAIT_XMAS_NAUGHTY_OR_NICE_SHORT": [
+   "(under TXT_KEY_TRAIT_XMAS_NAUGHTY_OR_NICE)",
+   "Traits.ShortDescription@TRAIT_XMAS_NAUGHTY_OR_NICE"
+  ],
+  "TXT_KEY_UNIT_XMAS_REINDEER_SLEIGH": [
+   "Units.Description@UNIT_XMAS_REINDEER_SLEIGH"
+  ],
+  "TXT_KEY_UNIT_XMAS_REINDEER_SLEIGH_HELP": [
+   "(under TXT_KEY_UNIT_XMAS_REINDEER_SLEIGH)",
+   "Units.Help@UNIT_XMAS_REINDEER_SLEIGH"
+  ],
+  "TXT_KEY_UNIT_XMAS_REINDEER_SLEIGH_PEDIA": [
+   "(under TXT_KEY_UNIT_XMAS_REINDEER_SLEIGH)",
+   "Units.Civilopedia@UNIT_XMAS_REINDEER_SLEIGH"
+  ],
+  "TXT_KEY_UNIT_XMAS_REINDEER_SLEIGH_STRATEGY": [
+   "(under TXT_KEY_UNIT_XMAS_REINDEER_SLEIGH)",
+   "Units.Strategy@UNIT_XMAS_REINDEER_SLEIGH"
+  ]
+ },
+ "tables": {
+  "Audio_2DSounds": {
+   "added": [
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_XMAS_SANTA_CLAUS_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_CASIMIR_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 65,
+     "MinVolume": 65,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_XMAS_SANTA_CLAUS_WAR",
+     "SoundID": "SND_LEADER_MUSIC_CASIMIR_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 65,
+     "MinVolume": 65,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 2
+    },
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 10
+    },
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 50
+    },
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Building_TerrainYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "TerrainType": "TERRAIN_SNOW",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "TerrainType": "TERRAIN_TUNDRA",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_YieldModifiers": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 10
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_XMAS_TOY_WORKSHOP",
+     "Description": "«Toy Workshop»",
+     "Civilopedia": "«Before factories, the toys of Germany's toymaking regions were made by hand, at home or in small shops. In the villages of the Ore Mountains, whole families carved, turned and painted wooden animals, dolls and soldiers, above all in the long winters. The work added to a poor living, and more people took up the trade as the mines declined. Merchants, many of them from Nuremberg, sold their work at home and abroad.[NEWLINE][NEWLINE]Toys are still made in those villages. Seiffen, where miners once dug for tin, is known today for its wooden toys and nutcrackers.»",
+     "Strategy": "«The Toy Workshop is the North Polar replacement for the Workshop. In addition to the abilities of the Workshop, it provides 1 [ICON_HAPPINESS_1] Happiness, and each Tundra or Snow tile worked by the city yields 1 additional [ICON_PRODUCTION] Production. Build it early in cities founded in cold land, where few other tiles are worth working.»",
+     "Help": "«+1 [ICON_PRODUCTION] Production from each worked Tundra and Snow tile. Allows [ICON_PRODUCTION] Production to be moved from this city along trade routes inside your civilization.»",
+     "GoldMaintenance": 2,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 120,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": -1,
+     "ConquestProb": 66,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 1,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 1,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_WORKSHOP",
+     "ArtDefineTag": "ART_DEF_BUILDING_FORGE",
+     "FreeStartEra": "ERA_INDUSTRIAL",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_METAL_CASTING",
+     "SpecialistType": "SPECIALIST_ENGINEER",
+     "SpecialistCount": 1,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 0,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "ATLAS_BUILDING_XMAS_TOY_WORKSHOP",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ]
+  },
+  "Civilization_BuildingClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "BuildingClassType": "BUILDINGCLASS_WORKSHOP",
+     "BuildingType": "BUILDING_XMAS_TOY_WORKSHOP"
+    }
+   ]
+  },
+  "Civilization_CityNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Chestnut Hearth»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Christkindl»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Dimmuborgir»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Drøbak»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Frostfell»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Gingerbread Hollow»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Himmelpfort»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Holly Hill»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Kautokeino»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Korvatunturi»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Lauscha»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Longyearbyen»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Mistletoe»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«North Pole»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Nutcracker Bay»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Rovaniemi»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Santa Claussville»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Savukoski»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Seiffen»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Snowdrift»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Sugarplum»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Tinselton»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Toboggan»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Uummannaq»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Veliky Ustyug»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "CityName": "«Yulefjord»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_XMAS_THE_NORTH_POLE": [
+     "«North Pole»",
+     "«Santa Claussville»",
+     "«Rovaniemi»",
+     "«Korvatunturi»",
+     "«Drøbak»",
+     "«Tinselton»",
+     "«Christkindl»",
+     "«Mistletoe»",
+     "«Seiffen»",
+     "«Gingerbread Hollow»",
+     "«Himmelpfort»",
+     "«Frostfell»",
+     "«Savukoski»",
+     "«Nutcracker Bay»",
+     "«Kautokeino»",
+     "«Yulefjord»",
+     "«Veliky Ustyug»",
+     "«Snowdrift»",
+     "«Dimmuborgir»",
+     "«Sugarplum»",
+     "«Uummannaq»",
+     "«Holly Hill»",
+     "«Lauscha»",
+     "«Toboggan»",
+     "«Longyearbyen»",
+     "«Chestnut Hearth»"
+    ]
+   }
+  },
+  "Civilization_FreeBuildingClasses": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    }
+   ]
+  },
+  "Civilization_FreeTechs": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "TechType": "TECH_AGRICULTURE"
+    }
+   ]
+  },
+  "Civilization_FreeUnits": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    }
+   ]
+  },
+  "Civilization_Leaders": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "LeaderheadType": "LEADER_XMAS_SANTA_CLAUS"
+    }
+   ]
+  },
+  "Civilization_Religions": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "ReligionType": "RELIGION_CHRISTIANITY"
+    }
+   ]
+  },
+  "Civilization_SpyNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "SpyName": "«Bowl-Licker»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "SpyName": "«Candle-Stealer»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "SpyName": "«Door-Slammer»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "SpyName": "«Door-Sniffer»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "SpyName": "«Meat-Hook»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "SpyName": "«Pot-Scraper»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "SpyName": "«Sausage-Thief»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "SpyName": "«Spoon-Licker»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "SpyName": "«Stubby»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "SpyName": "«Window-Spy»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_XMAS_THE_NORTH_POLE": [
+     "«Window-Spy»",
+     "«Door-Sniffer»",
+     "«Candle-Stealer»",
+     "«Spoon-Licker»",
+     "«Door-Slammer»",
+     "«Sausage-Thief»",
+     "«Pot-Scraper»",
+     "«Bowl-Licker»",
+     "«Meat-Hook»",
+     "«Stubby»"
+    ]
+   }
+  },
+  "Civilization_Start_Region_Priority": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "RegionType": "REGION_TUNDRA"
+    }
+   ]
+  },
+  "Civilization_UnitClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "UnitClassType": "UNITCLASS_KNIGHT",
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH"
+    }
+   ]
+  },
+  "Civilizations": {
+   "added": [
+    {
+     "Type": "CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "Description": "«North Pole»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=The North Pole is the northernmost point on Earth, the place where the planet's axis of rotation meets its surface. There is no land there. The Pole lies in the Arctic Ocean, where drifting sea ice covers water more than four kilometers deep, and the sun rises and sets only once each year.[NEWLINE][NEWLINE]For centuries explorers tried to reach it by ship, by sled and by balloon. In 1893 Fridtjof Nansen let his ship Fram freeze into the ice and drift with it. When he saw that the drift would not carry her to the Pole, he left her and went on over the ice with one companion, and in 1895 he came closer than anyone before him. Frederick Cook and Robert Peary each claimed to have stood at the Pole, in 1908 and 1909, and both claims are still disputed. The first to see it beyond doubt were Roald Amundsen, Umberto Nobile and their crew, who flew over it in the airship Norge in May 1926. None of them reported a workshop.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«The North Pole»",
+     "Adjective": "«North Polar»",
+     "DefaultPlayerColor": "PLAYERCOLOR_XMAS_THE_NORTH_POLE",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_RUSSIA",
+     "ArtStyleType": "ARTSTYLE_EUROPEAN",
+     "ArtStyleSuffix": "_EURO",
+     "ArtStylePrefix": "EUROPEAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE__ALPHA",
+     "MapImage": "FC_27C83F55_Map_CivThe_North_Pole.dds",
+     "DawnOfManQuote": "«Season's greetings to you, Santa Claus, keeper of the list and friend of children everywhere. For as long as tales of winter have been told, your people have kept their forges and workbenches busy at the top of the world, where the sun sets in autumn and does not return until spring. On drifting ice they raised a workshop, they tamed the reindeer and taught them to fly, and in a single night each year they have carried gifts to every roof on Earth.[NEWLINE][NEWLINE]But the world grows wide, good Santa, and your list grows longer. New nations rise beyond the ice, some of them kind, and some of them not kind at all. Your people look to you now to harness the reindeer once more, and to see that no chimney in the world is forgotten. Will you reward the good and be patient with the wicked? Can you build a civilization whose workshop never goes dark, one that will stand the test of time?»",
+     "DawnOfManImage": "FC_27C83F55_DOM_CivThe_North_Pole.dds",
+     "SoundtrackTag": "ENGLAND"
+    }
+   ]
+  },
+  "Colors": {
+   "added": [
+    {
+     "Type": "COLOR_PLAYER_XMAS_THE_NORTH_POLE_BACKGROUND",
+     "Red": 0.647,
+     "Green": 0.051,
+     "Blue": 0.094,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_XMAS_THE_NORTH_POLE_ICON",
+     "Red": 0.667,
+     "Green": 0.839,
+     "Blue": 0.941,
+     "Alpha": 1
+    }
+   ],
+   "idOrder": [
+    "COLOR_PLAYER_XMAS_THE_NORTH_POLE_BACKGROUND",
+    "COLOR_PLAYER_XMAS_THE_NORTH_POLE_ICON"
+   ]
+  },
+  "Diplomacy_Responses": {
+   "added": [
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "ResponseType": "RESPONSE_DEFEATED",
+     "Response": "«So the workshop goes dark. You need not have broken down the door. It was never locked.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "ResponseType": "RESPONSE_EXPANSION_WARNING",
+     "Response": "«The North looks empty to strangers, but it is not. I would ask you to build your towns farther from mine.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "ResponseType": "RESPONSE_FIRST_GREETING",
+     "Response": "«Ho, ho, ho! Come in, come in, and stamp the snow from your boots. I am called Santa Claus, and this is the North Pole. No need to tell me your name. I have it written down.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "ResponseType": "RESPONSE_GREETING_HOSTILE_HELLO",
+     "Response": "«You again. Your page of my list is full, and I have had to start a second.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "ResponseType": "RESPONSE_GREETING_NEUTRAL_HELLO",
+     "Response": "«Good day to you. Mind the reindeer. They have only just been fed.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "ResponseType": "RESPONSE_GREETING_POLITE_HELLO",
+     "Response": "«Ah, there you are! The cocoa is still hot.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "ResponseType": "RESPONSE_HOSTILE_AGGRESSIVE_MILITARY_WARNING",
+     "Response": "«I see your soldiers at my border. I see everyone, you know. Send them home before somebody is hurt.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "ResponseType": "RESPONSE_LUXURY_TRADE",
+     "Response": "«The workshop has been busy, and the sleigh will only carry so much. Take something of ours, and let me have something of yours.»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "ResponseType": "RESPONSE_OPEN_BORDERS_EXCHANGE",
+     "Response": "«I cross most borders once a year as it is. Shall we make it official, for both of us?»",
+     "Bias": 1
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "ResponseType": "RESPONSE_REQUEST",
+     "Response": "«For once I am the one asking. Could you spare this, for Christmas?»",
+     "Bias": 1
+    }
+   ]
+  },
+  "IconTextureAtlases": {
+   "added": [
+    {
+     "Atlas": "ATLAS_BUILDING_XMAS_TOY_WORKSHOP",
+     "IconSize": 128,
+     "Filename": "FC_27C83F55_BuildingToy_Workshop_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_XMAS_TOY_WORKSHOP",
+     "IconSize": 256,
+     "Filename": "FC_27C83F55_BuildingToy_Workshop_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_XMAS_TOY_WORKSHOP",
+     "IconSize": 32,
+     "Filename": "FC_27C83F55_BuildingToy_Workshop_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_XMAS_TOY_WORKSHOP",
+     "IconSize": 45,
+     "Filename": "FC_27C83F55_BuildingToy_Workshop_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_XMAS_TOY_WORKSHOP",
+     "IconSize": 48,
+     "Filename": "FC_27C83F55_BuildingToy_Workshop_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_XMAS_TOY_WORKSHOP",
+     "IconSize": 64,
+     "Filename": "FC_27C83F55_BuildingToy_Workshop_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_XMAS_TOY_WORKSHOP",
+     "IconSize": 80,
+     "Filename": "FC_27C83F55_BuildingToy_Workshop_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "IconSize": 128,
+     "Filename": "FC_27C83F55_CivThe_North_Pole_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "IconSize": 256,
+     "Filename": "FC_27C83F55_CivThe_North_Pole_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "IconSize": 32,
+     "Filename": "FC_27C83F55_CivThe_North_Pole_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "IconSize": 45,
+     "Filename": "FC_27C83F55_CivThe_North_Pole_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "IconSize": 48,
+     "Filename": "FC_27C83F55_CivThe_North_Pole_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "IconSize": 64,
+     "Filename": "FC_27C83F55_CivThe_North_Pole_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE",
+     "IconSize": 80,
+     "Filename": "FC_27C83F55_CivThe_North_Pole_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_27C83F55_CivThe_North_Pole__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_27C83F55_CivThe_North_Pole__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_27C83F55_CivThe_North_Pole__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_27C83F55_CivThe_North_Pole__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_27C83F55_CivThe_North_Pole__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_27C83F55_CivThe_North_Pole__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_27C83F55_CivThe_North_Pole__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_XMAS_THE_NORTH_POLE__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_27C83F55_CivThe_North_Pole__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_XMAS_SANTA_CLAUS",
+     "IconSize": 128,
+     "Filename": "FC_27C83F55_LeaderSanta_Claus_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_XMAS_SANTA_CLAUS",
+     "IconSize": 256,
+     "Filename": "FC_27C83F55_LeaderSanta_Claus_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_XMAS_SANTA_CLAUS",
+     "IconSize": 32,
+     "Filename": "FC_27C83F55_LeaderSanta_Claus_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_XMAS_SANTA_CLAUS",
+     "IconSize": 45,
+     "Filename": "FC_27C83F55_LeaderSanta_Claus_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_XMAS_SANTA_CLAUS",
+     "IconSize": 48,
+     "Filename": "FC_27C83F55_LeaderSanta_Claus_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_XMAS_SANTA_CLAUS",
+     "IconSize": 64,
+     "Filename": "FC_27C83F55_LeaderSanta_Claus_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_XMAS_SANTA_CLAUS",
+     "IconSize": 80,
+     "Filename": "FC_27C83F55_LeaderSanta_Claus_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_XMAS_REINDEER_FLIGHT",
+     "IconSize": 128,
+     "Filename": "FC_27C83F55_PromotionReindeer_Flight_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_XMAS_REINDEER_FLIGHT",
+     "IconSize": 256,
+     "Filename": "FC_27C83F55_PromotionReindeer_Flight_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_XMAS_REINDEER_FLIGHT",
+     "IconSize": 32,
+     "Filename": "FC_27C83F55_PromotionReindeer_Flight_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_XMAS_REINDEER_FLIGHT",
+     "IconSize": 45,
+     "Filename": "FC_27C83F55_PromotionReindeer_Flight_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_XMAS_REINDEER_FLIGHT",
+     "IconSize": 48,
+     "Filename": "FC_27C83F55_PromotionReindeer_Flight_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_XMAS_REINDEER_FLIGHT",
+     "IconSize": 64,
+     "Filename": "FC_27C83F55_PromotionReindeer_Flight_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_XMAS_REINDEER_FLIGHT",
+     "IconSize": 80,
+     "Filename": "FC_27C83F55_PromotionReindeer_Flight_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_XMAS_REINDEER_SLEIGH",
+     "IconSize": 128,
+     "Filename": "FC_27C83F55_UnitReindeer_Sleigh_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_XMAS_REINDEER_SLEIGH",
+     "IconSize": 256,
+     "Filename": "FC_27C83F55_UnitReindeer_Sleigh_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_XMAS_REINDEER_SLEIGH",
+     "IconSize": 32,
+     "Filename": "FC_27C83F55_UnitReindeer_Sleigh_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_XMAS_REINDEER_SLEIGH",
+     "IconSize": 45,
+     "Filename": "FC_27C83F55_UnitReindeer_Sleigh_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_XMAS_REINDEER_SLEIGH",
+     "IconSize": 48,
+     "Filename": "FC_27C83F55_UnitReindeer_Sleigh_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_XMAS_REINDEER_SLEIGH",
+     "IconSize": 64,
+     "Filename": "FC_27C83F55_UnitReindeer_Sleigh_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_XMAS_REINDEER_SLEIGH",
+     "IconSize": 80,
+     "Filename": "FC_27C83F55_UnitReindeer_Sleigh_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_XMAS_REINDEER_SLEIGH__FLAG",
+     "IconSize": 32,
+     "Filename": "FC_27C83F55_UnitReindeer_Sleigh__Flag_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": "+1 [ICON_PRODUCTION] Produktion von jedem bearbeiteten Tundra- und Schnee-Geländefeld. Ermöglicht den Transport von [ICON_PRODUCTION] Produktion aus dieser Stadt über Handelswege innerhalb Eurer Zivilisation."
+    },
+    {
+     "Text": "Ah, da seid Ihr ja! Der Kakao ist noch heiß."
+    },
+    {
+     "Text": "Anführer des Nordpols"
+    },
+    {
+     "Text": "Artig oder unartig"
+    },
+    {
+     "Text": "Ausnahmsweise bin ich es, der bittet. Könntet Ihr dies entbehren, Weihnachten zuliebe?"
+    },
+    {
+     "Text": "Bevor es Fabriken gab, entstand das Spielzeug der deutschen Spielzeugregionen in Handarbeit, zu Hause oder in kleinen Werkstätten. In den Dörfern des Erzgebirges schnitzten, drechselten und bemalten ganze Familien hölzerne Tiere, Puppen und Soldaten, vor allem in den langen Wintern. Das besserte ihr karges Einkommen auf, und mit dem Niedergang des Bergbaus wandten sich immer mehr Menschen diesem Gewerbe zu. Händler, viele von ihnen aus Nürnberg, verkauften ihre Arbeiten im In- und Ausland.[NEWLINE][NEWLINE]In den Dörfern des Erzgebirges wird noch immer Spielzeug hergestellt. Seiffen, wo einst Bergleute nach Zinn gruben, ist heute für sein Holzspielzeug und seine Nussknacker bekannt."
+    },
+    {
+     "Text": "Christkindl"
+    },
+    {
+     "Text": "Der Norden wirkt auf Fremde leer, doch er ist es nicht. Ich möchte Euch bitten, Eure Städte weiter von den meinen entfernt zu bauen."
+    },
+    {
+     "Text": "Der Nordpol ist der nördlichste Punkt der Erde, die Stelle, an der die Drehachse des Planeten auf seine Oberfläche trifft. Land gibt es dort nicht. Der Pol liegt im Arktischen Ozean, wo Treibeis über mehr als vier Kilometer tiefem Wasser liegt, und die Sonne geht dort nur einmal im Jahr auf und einmal unter.[NEWLINE][NEWLINE]Jahrhundertelang versuchten Entdecker, ihn mit Schiffen, Schlitten und Ballons zu erreichen. Im Jahr 1893 ließ Fridtjof Nansen sein Schiff Fram im Eis festfrieren und mit ihm treiben. Als er sah, dass die Drift das Schiff nicht bis zum Pol tragen würde, verließ er es, zog mit nur einem Gefährten über das Eis weiter und kam dem Pol 1895 näher als jeder vor ihm. Frederick Cook und Robert Peary behaupteten beide, am Pol gestanden zu haben, 1908 und 1909, und beide Behauptungen sind bis heute umstritten. Die Ersten, die ihn zweifelsfrei sahen, waren Roald Amundsen, Umberto Nobile und ihre Mannschaft, die ihn im Mai 1926 mit dem Luftschiff Norge überflogen. Von einer Werkstatt hat keiner von ihnen berichtet."
+    },
+    {
+     "Text": "Der Rentierschlitten ist so stark wie der Ritter, den er ersetzt, aber Hügel, Wald, Dschungel und Sumpf bremsen ihn nicht. Er fliegt über Berge, erleidet jedoch Schaden, wenn er die Runde auf einem Berg beendet. Solange Ihr die Optik nicht erforscht habt, fliegt er auch über Küsten-Geländefelder; danach muss er wie andere Landeinheiten wassern. Bei der Modernisierung verliert er den Rentierflug; bringt ihn also vorher auf begehbares Land hinunter. Durchquert mit ihm Gelände, das andere berittene Einheiten aufhält, greift einen ungeschützten Bogenschützen oder ein Katapult an und zieht Euch in derselben Runde wieder zurück. Da er keine Pferde benötigt, kann der Nordpol so viele Rentierschlitten aufstellen, wie er bezahlen kann, doch jeder braucht Pferde, wenn er zur Kavallerie modernisiert werden soll. Wie der Ritter ist er beim Angriff auf Städte schwach und anfällig gegenüber Pikenieren."
+    },
+    {
+     "Text": "Der Weihnachtsmann ist in weiten Teilen der Welt als der Mann bekannt, der den Kindern zu Weihnachten Geschenke bringt. Seine Geschichte ist lang. Der heilige Nikolaus war im vierten Jahrhundert Bischof von Myra in der heutigen Türkei. Die Erzählungen von seinen heimlichen Gaben und von den Kindern, die er rettete, machten ihn zu ihrem Schutzpatron, und sein Fest im Dezember wurde zu einem Tag des Schenkens. Niederländische Familien feierten ihn als Sinterklaas, und in den Vereinigten Staaten wurde aus diesem Namen Santa Claus.[NEWLINE][NEWLINE]Das Gedicht \"A Visit from St. Nicholas\" (Ein Besuch vom heiligen Nikolaus), zuerst gedruckt am 23. Dezember 1823 in einer Zeitung in Troy im Staat New York, gab seinem Schlitten ein Gespann aus acht Rentieren. In den folgenden Jahrzehnten zeichnete ihn der Karikaturist Thomas Nast für Harper's Weekly, und ein Bild vom Dezember 1866 nannte seine Adresse: Santa Claussville, N.P., kurz für \"North Pole\", den Nordpol. Seither arbeitet er dort."
+    },
+    {
+     "Text": "Die Spielzeugwerkstatt kann nur vom Nordpol gebaut werden und ersetzt die Werkstatt. Zusätzlich zu den Vorteilen der Werkstatt bringt sie 1 [ICON_HAPPINESS_1] Zufriedenheit, und jedes Tundra- oder Schnee-Geländefeld, das die Stadt bearbeitet, liefert 1 [ICON_PRODUCTION] Produktion mehr. Baut sie früh in Städten, die in kaltem Land gegründet wurden, wo sich kaum andere Geländefelder lohnen."
+    },
+    {
+     "Text": "Die Sámi in Nordeuropa, die Nenzen in Sibirien und andere Völker des hohen Nordens halten seit vielen Jahrhunderten Rentiere und spannen sie seit Langem vor Schlitten. Die Tiere sind für diese Arbeit gut geeignet. Ihre breiten Hufe verteilen ihr Gewicht auf dem Schnee, sie fressen Flechten, die sie darunter hervorscharren, und anders als bei den meisten Hirschen tragen auch die Weibchen ein Geweih.[NEWLINE][NEWLINE]Im Norden Sibiriens wurden Gegenstände gefunden, die rund zweitausend Jahre alt sind und anscheinend zu Zuggeschirren gehörten. Nenzische Hirten erkannten darin Hilfsmittel, mit denen man jungen Rentieren beibringt, einen Schlitten zu ziehen. Nenzische Familien wandern noch heute mit ihren Herden, manche von ihnen bis zu tausend Kilometer im Jahr."
+    },
+    {
+     "Text": "Die Werkstatt war fleißig, und auf den Schlitten passt nicht alles. Nehmt etwas von uns und überlasst mir dafür etwas von dem Euren."
+    },
+    {
+     "Text": "Die meisten Grenzen überquere ich ohnehin einmal im Jahr. Wollen wir es amtlich machen, für uns beide?"
+    },
+    {
+     "Text": "Dimmuborgir"
+    },
+    {
+     "Text": "Drøbak"
+    },
+    {
+     "Text": "Fenstergucker"
+    },
+    {
+     "Text": "Fleischhaken"
+    },
+    {
+     "Text": "Fliegt über Berge, erleidet jedoch Schaden, wenn die Einheit die Runde auf einem Berg beendet. Fliegt bis zur Erforschung der Optik auch über Küsten-Geländefelder und muss danach wie andere Landeinheiten wassern. Ignoriert die Geländekosten bei der Fortbewegung. +1 Sichtweite."
+    },
+    {
+     "Text": "Frohe Festtage Euch, Weihnachtsmann, Hüter der Liste und Freund aller Kinder. Solange man sich vom Winter erzählt, ruhen die Schmieden und Werkbänke Eures Volkes nicht, hoch oben am Scheitel der Welt, wo die Sonne im Herbst untergeht und erst im Frühling wiederkehrt. Auf treibendem Eis errichtete es eine Werkstatt, zähmte die Rentiere und lehrte sie das Fliegen, und Jahr für Jahr trägt es in einer einzigen Nacht Geschenke auf jedes Dach der Erde.[NEWLINE][NEWLINE]Doch die Welt wird größer, guter Weihnachtsmann, und Eure Liste wird länger. Jenseits des Eises erheben sich neue Nationen, manche gütig, manche ganz und gar nicht. Euer Volk blickt nun auf Euch, damit Ihr die Rentiere noch einmal anspannt und keinen Schornstein der Welt vergesst. Werdet Ihr die Guten belohnen und mit den Bösen Geduld haben? Könnt Ihr eine Zivilisation errichten, in deren Werkstatt das Licht nie erlischt, eine Zivilisation, die die Zeit überdauern wird?"
+    },
+    {
+     "Text": "Frostberg"
+    },
+    {
+     "Text": "Geschichte"
+    },
+    {
+     "Text": "Geschichte"
+    },
+    {
+     "Text": "Guten Tag. Gebt auf die Rentiere acht. Sie wurden eben erst gefüttert."
+    },
+    {
+     "Text": "Himmelpfort"
+    },
+    {
+     "Text": "Ho, ho, ho! Herein, herein, und klopft Euch den Schnee von den Stiefeln. Man nennt mich den Weihnachtsmann, und dies ist der Nordpol. Euren Namen braucht Ihr mir nicht zu nennen. Ich habe ihn aufgeschrieben."
+    },
+    {
+     "Text": "Ich sehe Eure Soldaten an meiner Grenze. Ich sehe jeden, müsst Ihr wissen. Schickt sie nach Hause, bevor jemand zu Schaden kommt."
+    },
+    {
+     "Text": "Ihr schon wieder. Eure Seite auf meiner Liste ist voll, ich musste eine zweite anfangen."
+    },
+    {
+     "Text": "Julfjord"
+    },
+    {
+     "Text": "Kautokeino"
+    },
+    {
+     "Text": "Kerzendieb"
+    },
+    {
+     "Text": "Knirps"
+    },
+    {
+     "Text": "Korvatunturi"
+    },
+    {
+     "Text": "Lamettahausen"
+    },
+    {
+     "Text": "Lauscha"
+    },
+    {
+     "Text": "Lebkuchental"
+    },
+    {
+     "Text": "Longyearbyen"
+    },
+    {
+     "Text": "Löffellecker"
+    },
+    {
+     "Text": "Maronenherd"
+    },
+    {
+     "Text": "Mistelzweig"
+    },
+    {
+     "Text": "Napflecker"
+    },
+    {
+     "Text": "Naschwerk"
+    },
+    {
+     "Text": "Nordpolreich",
+     "Gender": "neuter:vowel",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Nordpolreich",
+     "Gender": "neuter:vowel"
+    },
+    {
+     "Text": "Nordpolreich",
+     "Gender": "neuter:vowel"
+    },
+    {
+     "Text": "Nussknackerbucht"
+    },
+    {
+     "Text": "Rentierflug",
+     "Gender": "masculine"
+    },
+    {
+     "Text": "Rentierschlitten",
+     "Gender": "masculine"
+    },
+    {
+     "Text": "Rodelhang"
+    },
+    {
+     "Text": "Rovaniemi"
+    },
+    {
+     "Text": "Santa Claussville"
+    },
+    {
+     "Text": "Savukoski"
+    },
+    {
+     "Text": "Schneewehe"
+    },
+    {
+     "Text": "Schnelle Einheit des Mittelalters zum Auskundschaften und für Überfälle auf den Feind. Nur der Nordpol kann sie bauen. Fliegt über Berge, erleidet jedoch Schaden, wenn die Einheit die Runde auf einem Berg beendet. Fliegt bis zur Erforschung der Optik auch über Küsten-Geländefelder und muss danach wie andere Landeinheiten wassern. Diese Einheit ignoriert die Geländekosten bei der Fortbewegung, hat +1 Sichtweite und benötigt keine [ICON_RES_HORSE] Pferde, im Gegensatz zum Ritter, den sie ersetzt."
+    },
+    {
+     "Text": "Seiffen"
+    },
+    {
+     "Text": "So erlischt das Licht in der Werkstatt. Ihr hättet die Tür nicht aufbrechen müssen. Sie war nie verschlossen."
+    },
+    {
+     "Text": "Spielzeugwerkstatt",
+     "Gender": "feminine"
+    },
+    {
+     "Text": "Stechpalmenberg"
+    },
+    {
+     "Text": "Topfschaber"
+    },
+    {
+     "Text": "Türknaller"
+    },
+    {
+     "Text": "Türschnüffler"
+    },
+    {
+     "Text": "Uummannaq"
+    },
+    {
+     "Text": "Weihnachtsmann",
+     "Gender": "masculine"
+    },
+    {
+     "Text": "Weihnachtsmann",
+     "Gender": "masculine"
+    },
+    {
+     "Text": "Weliki Ustjug"
+    },
+    {
+     "Text": "Wurststibitzer"
+    },
+    {
+     "Text": "[ICON_INFLUENCE] Einfluss auf Stadtstaaten sinkt 25% langsamer und erholt sich unter null 50% schneller. Einheiten dürfen deren Gebiet frei betreten. [ICON_RES_COAL] Kohle-Vorkommen liefern den doppelten Ertrag."
+    },
+    {
+     "Text": "ca. 270 n. Chr. - heute"
+    },
+    {
+     "Text": "nordpolar|nordpolaren|nordpolare|nordpolarer|nordpolares"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": "+1 a la Producción [ICON_PRODUCTION] por cada casilla de Tundra y Nieve explotada. Permite mover Producción [ICON_PRODUCTION] de esta ciudad por las rutas comerciales que haya dentro de tu civilización."
+    },
+    {
+     "Text": "Antes de que hubiera fábricas, los juguetes de las regiones jugueteras de Alemania se hacían a mano, en casa o en pequeños talleres. En los pueblos de los Montes Metálicos, familias enteras tallaban, torneaban y pintaban animales, muñecas y soldados de madera, sobre todo en los largos inviernos. Así completaban unos ingresos escasos, y más gente se dedicó al oficio a medida que decaían las minas. Los comerciantes, muchos de ellos de Núremberg, vendían su trabajo dentro y fuera del país.[NEWLINE][NEWLINE]En esos pueblos se siguen haciendo juguetes. El de Seiffen, donde en otro tiempo los mineros extraían estaño, es conocido hoy por sus juguetes de madera y sus cascanueces."
+    },
+    {
+     "Text": "Así que el taller se queda a oscuras. No hacía falta echar la puerta abajo. Nunca estuvo cerrada con llave."
+    },
+    {
+     "Text": "Bahía Cascanueces",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Buenos días. Cuidado con los renos. Acaban de comer."
+    },
+    {
+     "Text": "Buenos o traviesos"
+    },
+    {
+     "Text": "C. 270 d. C. - actualidad"
+    },
+    {
+     "Text": "Christkindl",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Dimmuborgir",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Drøbak",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "El Norte parece vacío a los forasteros, pero no lo está. Os pediría que levantarais vuestras ciudades más lejos de las mías."
+    },
+    {
+     "Text": "El Polo Norte es el punto más septentrional de la Tierra, el lugar donde el eje de rotación del planeta corta su superficie. Allí no hay tierra firme. El Polo está en el océano Ártico, donde el hielo a la deriva cubre un mar de más de cuatro kilómetros de profundidad, y el sol sale y se pone una sola vez al año.[NEWLINE][NEWLINE]Durante siglos, los exploradores intentaron alcanzarlo en barco, en trineo y en globo. En 1893, Fridtjof Nansen dejó que su barco, el Fram, quedara atrapado en el hielo y derivara con él. Al ver que la deriva no lo llevaría hasta el Polo, abandonó el barco, siguió por el hielo con un solo compañero y en 1895 se acercó al Polo más que nadie hasta entonces. Frederick Cook y Robert Peary afirmaron haber pisado el Polo, en 1908 y en 1909, y ambas afirmaciones siguen en disputa. Los primeros en verlo sin lugar a dudas fueron Roald Amundsen, Umberto Nobile y su tripulación, que lo sobrevolaron en el dirigible Norge en mayo de 1926. Ninguno de ellos mencionó ningún taller."
+    },
+    {
+     "Text": "El Taller de juguetes solo lo puede construir el Polo Norte y sustituye al Taller. Además de lo que ofrece el Taller, proporciona 1 de Felicidad [ICON_HAPPINESS_1], y cada casilla de Tundra o Nieve que explote la ciudad produce 1 más de Producción [ICON_PRODUCTION]. Constrúyelo pronto en las ciudades fundadas en tierras frías, donde pocas casillas más merecen la pena."
+    },
+    {
+     "Text": "El Trineo de renos es tan fuerte como el Caballero, al que sustituye, pero las Colinas, los Bosques, la Selva y las Ciénagas no lo frenan. Sobrevuela Montañas, pero recibe daño si termina el turno en una. Mientras no investigues la Óptica, también sobrevuela casillas de Costa; a partir de entonces se embarca como las demás unidades terrestres. Pierde el Vuelo de los renos cuando se moderniza, así que hazlo bajar antes a tierra firme. Úsalo para atravesar terrenos que frenan a otras unidades montadas, golpear a un Arquero o a una Catapulta sin protección y retirarte en el mismo turno. Como no necesita Caballos, el Polo Norte puede tener tantos como pueda pagar, pero cada uno necesitará Caballos para modernizarse a Caballería. Igual que el Caballero, es débil al atacar ciudades y vulnerable a los Piqueros."
+    },
+    {
+     "Text": "El taller no ha parado, y en el trineo no cabe todo. Llevaos algo nuestro y dejadme a cambio algo vuestro."
+    },
+    {
+     "Text": "En buena parte del mundo, Papá Noel es el hombre que trae regalos a los niños en Navidad. Su historia es larga. San Nicolás fue obispo de Myra, en la actual Turquía, en el siglo IV. Los relatos de sus regalos secretos y de los niños a los que salvó lo convirtieron en su patrón, y su fiesta, en diciembre, pasó a ser un día de regalos. Las familias holandesas la celebraban con el nombre de Sinterklaas, que en Estados Unidos se convirtió en Santa Claus.[NEWLINE][NEWLINE]El poema \"A Visit from St. Nicholas\" (Una visita de San Nicolás), publicado por primera vez en un periódico de Troy, en el estado de Nueva York, el 23 de diciembre de 1823, dio a su trineo un tiro de ocho renos. En las décadas siguientes, el caricaturista Thomas Nast lo dibujó para Harper's Weekly, y una lámina de diciembre de 1866 daba su dirección: Santa Claussville, N.P., es decir, \"North Pole\", el Polo Norte. Desde entonces trabaja allí."
+    },
+    {
+     "Text": "Enganchacarne",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Felices fiestas, Papá Noel, guardián de la lista y amigo de los niños del mundo entero. Desde que se cuentan historias de invierno, vuestro pueblo ha mantenido encendidas sus forjas y ocupados sus bancos de trabajo en la cima del mundo, donde el sol se pone en otoño y no regresa hasta la primavera. Sobre el hielo a la deriva levantó un taller, domó a los renos y les enseñó a volar, y cada año, en una sola noche, ha llevado regalos a todos los tejados de la Tierra.[NEWLINE][NEWLINE]Pero el mundo se ensancha, buen Papá Noel, y vuestra lista se alarga. Más allá del hielo surgen nuevas naciones, unas bondadosas y otras todo lo contrario. Vuestro pueblo confía en que enganchéis los renos una vez más y veléis por que no quede olvidada ninguna chimenea del mundo. ¿Recompensaréis a los buenos y tendréis paciencia con los malvados? ¿Levantaréis una civilización cuyo taller nunca quede a oscuras y que resista el paso del tiempo?"
+    },
+    {
+     "Text": "Fiordo Yule",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Fisgaventanas",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Himmelpfort",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Historia"
+    },
+    {
+     "Text": "Historia"
+    },
+    {
+     "Text": "Hogar del Castaño",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Huelepuertas",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Kautokeino",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Korvatunturi",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "La Influencia [ICON_INFLUENCE] con las ciudades-estado baja un 25% más lento y, por debajo de cero, sube un 50% más rápido. Las unidades entran libremente en su territorio. Los recursos de Carbón [ICON_RES_COAL] producen el doble."
+    },
+    {
+     "Text": "Lamecucharas",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Lamecuencos",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Lauscha",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Loma del Acebo",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Longyearbyen",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Los samis del norte de Europa, los nenets de Siberia y otros pueblos del extremo norte crían renos desde hace muchos siglos y llevan mucho tiempo enganchándolos a trineos. Son animales muy aptos para ese trabajo. Con sus anchas pezuñas reparten el peso sobre la nieve, se alimentan del liquen que desentierran debajo de ella y, algo poco común entre los cérvidos, las hembras tienen cornamenta igual que los machos.[NEWLINE][NEWLINE]En el norte de Siberia se han hallado objetos de unos dos mil años de antigüedad que parecen ser piezas de arneses. Unos pastores nenets reconocieron en ellos aparejos para enseñar a los renos jóvenes a tirar de un trineo. Todavía hoy hay familias nenets que viajan con sus rebaños, algunas hasta mil kilómetros en un año."
+    },
+    {
+     "Text": "Líder del Polo Norte"
+    },
+    {
+     "Text": "Monte Escarcha",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Muérdago",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Otra vez vos. Vuestra página de mi lista está llena y he tenido que empezar otra."
+    },
+    {
+     "Text": "Papá Noel",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Papá Noel",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Polo Norte",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Polo Norte",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Polo Norte",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Por una vez soy yo quien pide. ¿Podríais prescindir de esto, por Navidad?"
+    },
+    {
+     "Text": "Portazos",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Rascaollas",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Retaco",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Robasalchichas",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Robavelas",
+     "Gender": "masculine:sinartmasc",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Rovaniemi",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Santa Claussville",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Savukoski",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Seiffen",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Sobrevuela Montañas, pero recibe daño si termina el turno en una. Sobrevuela casillas de Costa hasta que se investiga la Óptica; después se embarca como las demás unidades terrestres. Ignora los costes por terreno al moverse. +1 al Alcance de la visibilidad."
+    },
+    {
+     "Text": "Taller de juguetes",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Tobogán",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Trineo de renos",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Unidad rápida de la Edad Media, útil para explorar y hostigar al enemigo. Solo puede construirla el Polo Norte. Sobrevuela Montañas, pero recibe daño si termina el turno en una. Sobrevuela casillas de Costa hasta que se investiga la Óptica; después se embarca como las demás unidades terrestres. Ignora los costes por terreno al moverse, tiene +1 al Alcance de la visibilidad y no necesita Caballos [ICON_RES_HORSE], a diferencia del Caballero, al que sustituye."
+    },
+    {
+     "Text": "Uummannaq",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Valle Jengibre",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Veliki Ústiug",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Ventisquero",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Veo a vuestros soldados en mi frontera. Yo veo a todo el mundo, ¿sabéis? Mandadlos a casa antes de que alguien salga herido."
+    },
+    {
+     "Text": "Villa Espumillón",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Villaconfite",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Vuelo de los renos",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Ya cruzo casi todas las fronteras una vez al año. ¿Lo hacemos oficial, por ambas partes?"
+    },
+    {
+     "Text": "polar|polar|polares|polares",
+     "Gender": "masculine|feminine|masculine|feminine",
+     "Plurality": "1|1|2|2"
+    },
+    {
+     "Text": "¡Ah, ya estáis aquí! El chocolate aún está caliente."
+    },
+    {
+     "Text": "¡Jo, jo, jo! Pasad, pasad, y sacudíos la nieve de las botas. Me llaman Papá Noel, y esto es el Polo Norte. No hace falta que me digáis vuestro nombre. Lo tengo apuntado."
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": "Ah, vous voilà ! Le cacao est encore chaud."
+    },
+    {
+     "Text": "Ainsi, l'atelier s'éteint. Ce n'était pas la peine d'enfoncer la porte. Elle n'a jamais été fermée à clé."
+    },
+    {
+     "Text": "Atelier de jouets",
+     "Gender": "masculine:vowel",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Avant l'arrivée des usines, les régions d'Allemagne spécialisées dans le jouet le fabriquaient à la main, à domicile ou dans de petits ateliers. Dans les villages des monts Métallifères, des familles entières sculptaient, tournaient et peignaient des animaux, des poupées et des soldats de bois, surtout durant les longs hivers. Ce travail complétait un maigre revenu, et d'autres se mirent au métier à mesure que les mines déclinaient. Des marchands, dont beaucoup étaient de Nuremberg, écoulaient leur production dans le pays et à l'étranger.[NEWLINE][NEWLINE]On fabrique toujours des jouets dans ces villages. Celui de Seiffen, où des mineurs extrayaient autrefois de l'étain, est aujourd'hui connu pour ses jouets en bois et ses casse-noisettes."
+    },
+    {
+     "Text": "Baie du Casse-Noisette",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Bonjour à vous. Prenez garde aux rennes. Ils viennent tout juste de manger."
+    },
+    {
+     "Text": "Boule-de-Gui",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Chipe-Bougie",
+     "Gender": "masculine:no_article",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Chipe-Saucisse",
+     "Gender": "masculine:no_article",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Christkindl",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Claque-Porte",
+     "Gender": "masculine:no_article",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Colline-aux-Houx",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Congère",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Courtaud",
+     "Gender": "masculine:no_article",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Croc-à-Viande",
+     "Gender": "masculine:no_article",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Dans une grande partie du monde, le Père Noël est l'homme qui apporte des cadeaux aux enfants à Noël. Son histoire est longue. Saint Nicolas était évêque de Myre, dans l'actuelle Turquie, au IVe siècle. Les récits de ses dons secrets et des enfants qu'il avait sauvés firent de lui leur saint patron, et sa fête, en décembre, devint un jour où l'on offre des cadeaux. Les familles néerlandaises la célébraient sous le nom de Sinterklaas, et ce nom, aux États-Unis, se changea en Santa Claus.[NEWLINE][NEWLINE]Le poème \"A Visit from St. Nicholas\" (Une visite de saint Nicolas), publié pour la première fois dans un journal de Troy, dans l'État de New York, le 23 décembre 1823, donna à son traîneau un attelage de huit rennes. Dans les décennies suivantes, le caricaturiste Thomas Nast le dessina pour le Harper's Weekly, et une planche de décembre 1866 donnait son adresse : Santa Claussville, N.P., pour \"North Pole\", le pôle Nord. Il y travaille depuis lors."
+    },
+    {
+     "Text": "Dimmuborgir",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Dirigeant du pôle Nord"
+    },
+    {
+     "Text": "Dragée",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Drøbak",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Encore vous. Sur ma liste, votre page est pleine, et j'ai dû en commencer une deuxième."
+    },
+    {
+     "Text": "Fjord-Noël",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Guette-Fenêtre",
+     "Gender": "masculine:no_article",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Guirlandeville",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Himmelpfort",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Histoire"
+    },
+    {
+     "Text": "Histoire"
+    },
+    {
+     "Text": "Ho, ho, ho ! Entrez, entrez, et secouez la neige de vos bottes. On m'appelle le Père Noël, et vous êtes ici au pôle Nord. Inutile de me dire votre nom. Je l'ai déjà noté."
+    },
+    {
+     "Text": "Je franchis déjà la plupart des frontières une fois l'an. Et si nous rendions la chose officielle, pour vous comme pour moi ?"
+    },
+    {
+     "Text": "Je vois vos soldats à ma frontière. Je vois tout le monde, vous savez. Renvoyez-les chez eux avant qu'il n'y ait des blessés."
+    },
+    {
+     "Text": "Joyeuses fêtes à vous, Père Noël, gardien de la liste et ami des enfants du monde entier. D'aussi loin que remontent les contes d'hiver, votre peuple n'a jamais laissé s'éteindre ses forges ni se vider ses établis au sommet du monde, là où le soleil se couche en automne pour ne revenir qu'au printemps. Sur la glace à la dérive, il a bâti un atelier ; il a apprivoisé les rennes et leur a appris à voler ; et chaque année, en une seule nuit, il a déposé des cadeaux sur tous les toits de la Terre.[NEWLINE][NEWLINE]Mais le monde s'étend, bon Père Noël, et votre liste s'allonge. De nouvelles nations s'élèvent par-delà les glaces, certaines bienveillantes, d'autres pas du tout. Votre peuple compte sur vous pour atteler les rennes une fois encore et veiller à ce qu'aucune cheminée du monde ne soit oubliée. Récompenserez-vous les bons et serez-vous patient avec les méchants ? Bâtirez-vous, autour d'un atelier qui ne s'éteint jamais, une civilisation capable de résister au passage du temps ?"
+    },
+    {
+     "Text": "Kautokeino",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Korvatunturi",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "L'[ICON_INFLUENCE] influence auprès des cités-états diminue 25% moins vite et, sous zéro, remonte 50% plus vite. Vos unités entrent librement sur leur territoire. Les ressources de [ICON_RES_COAL] charbon fournissent une quantité double."
+    },
+    {
+     "Text": "L'atelier de jouets remplace l'atelier et ne peut être construit que par le pôle Nord. En plus des effets de l'atelier, il fournit 1 [ICON_HAPPINESS_1] bonheur, et chaque case de toundra ou de neige exploitée par la ville produit 1 [ICON_PRODUCTION] production supplémentaire. Construisez-le tôt dans les villes fondées en terres froides, où peu d'autres cases valent la peine d'être exploitées."
+    },
+    {
+     "Text": "L'atelier n'a pas chômé, et le traîneau ne peut pas tout emporter. Prenez quelque chose de chez nous, et laissez-moi quelque chose de chez vous."
+    },
+    {
+     "Text": "La Luge",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Lauscha",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Le Nord paraît désert aux étrangers, mais il ne l'est pas. Je vous prierai de bâtir vos villes plus loin des miennes."
+    },
+    {
+     "Text": "Le pôle Nord est le point le plus septentrional de la Terre, l'endroit où l'axe de rotation de la planète rencontre sa surface. On n'y trouve pas de terre ferme. Le pôle se situe dans l'océan Arctique, où la banquise dérive au-dessus de plus de quatre kilomètres d'eau, et le soleil ne s'y lève et ne s'y couche qu'une fois par an.[NEWLINE][NEWLINE]Pendant des siècles, des explorateurs tentèrent de l'atteindre en bateau, en traîneau ou en ballon. En 1893, Fridtjof Nansen laissa la glace emprisonner son navire, le Fram, et dériva avec elle. Voyant que la dérive ne le porterait pas jusqu'au pôle, il quitta le navire et poursuivit sur la glace avec un seul compagnon ; en 1895, il s'approcha du pôle plus que quiconque avant lui. Frederick Cook et Robert Peary affirmèrent l'un et l'autre avoir atteint le pôle, en 1908 et en 1909, et leurs récits sont encore contestés aujourd'hui. Les premiers à l'avoir vu sans aucun doute possible furent Roald Amundsen, Umberto Nobile et leur équipage, qui le survolèrent à bord du dirigeable Norge en mai 1926. Aucun d'eux ne signala d'atelier."
+    },
+    {
+     "Text": "Le traîneau à rennes est aussi puissant que le chevalier, qu'il remplace, mais les collines, les forêts, la jungle et les marais ne le ralentissent pas. Il survole les montagnes, mais il reçoit des dégâts s'il termine son tour sur l'une d'elles. Tant que vous n'avez pas découvert l'optique, il survole aussi les cases côtières ; ensuite, il embarque comme les autres unités terrestres. Il perd le Vol des rennes lorsqu'il est amélioré : faites-le donc d'abord redescendre sur la terre ferme. Servez-vous-en pour franchir les terrains qui ralentissent les autres unités montées, frapper un archer ou une catapulte sans protection et vous replier au cours du même tour. Comme il ne nécessite pas de chevaux, le pôle Nord peut en former autant que ses moyens le lui permettent, mais il faudra des chevaux pour améliorer chacun d'eux en cavalerie. Comme le chevalier, il est peu efficace contre les villes et vulnérable aux piquiers."
+    },
+    {
+     "Text": "Les Samis du nord de l'Europe, les Nénètses de Sibérie et d'autres peuples du Grand Nord élèvent des rennes depuis de nombreux siècles et les attellent depuis longtemps à des traîneaux. L'animal est fait pour ce travail. Ses larges sabots répartissent son poids sur la neige, il se nourrit du lichen qu'il va chercher dessous et, chose rare chez les cervidés, les femelles portent des bois comme les mâles.[NEWLINE][NEWLINE]Des objets vieux de quelque deux mille ans, qui semblent être des pièces de harnais, ont été découverts dans le nord de la Sibérie. Des éleveurs nénètses y ont reconnu de quoi apprendre aux jeunes rennes à tirer un traîneau. Aujourd'hui encore, des familles nénètses se déplacent avec leurs troupeaux, et certaines parcourent jusqu'à mille kilomètres en une année."
+    },
+    {
+     "Text": "Longyearbyen",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Lèche-Bol",
+     "Gender": "masculine:no_article",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Lèche-Cuillère",
+     "Gender": "masculine:no_article",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Montgivre",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Pour une fois, c'est moi qui demande. Pourriez-vous vous séparer de ceci, pour Noël ?"
+    },
+    {
+     "Text": "Père Noël",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Père Noël",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Pôle Nord",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Pôle Nord",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Pôle Nord",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Racle-Marmite",
+     "Gender": "masculine:no_article",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Renifle-Porte",
+     "Gender": "masculine:no_article",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Rovaniemi",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Sage ou pas sage"
+    },
+    {
+     "Text": "Santa Claussville",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Savukoski",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Seiffen",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Survole les montagnes, mais reçoit des dégâts si l'unité termine son tour sur une case de ce type. Survole les cases côtières jusqu'à la découverte de l'optique, puis embarque comme les autres unités terrestres. Ignore le coût des terrains lors des déplacements. Champ de vision +1."
+    },
+    {
+     "Text": "Traîneau à rennes",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Unité rapide du Moyen Âge, utile pour partir en reconnaissance et harceler l'ennemi. Exclusive au pôle Nord. Survole les montagnes, mais reçoit des dégâts si l'unité termine son tour sur une case de ce type. Survole les cases côtières jusqu'à la découverte de l'optique, puis embarque comme les autres unités terrestres. Elle ignore le coût des terrains, bénéficie d'un champ de vision +1 et ne nécessite pas de [ICON_RES_HORSE] chevaux, contrairement au chevalier qu'elle remplace."
+    },
+    {
+     "Text": "Uummannaq",
+     "Gender": "masculine:vowel",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Val-Pain-d'Épices",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Veliki Oustioug",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Vers 270 - aujourd'hui"
+    },
+    {
+     "Text": "Vol des rennes",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "[ICON_PRODUCTION] Production +1 pour chaque case de toundra et de neige exploitée. Permet de déplacer la [ICON_PRODUCTION] production de cette ville vers vos autres villes en utilisant des routes commerciales."
+    },
+    {
+     "Text": "polaire|polaire|polaires|polaires",
+     "Gender": "masculine|feminine|masculine|feminine",
+     "Plurality": "1|1|2|2"
+    },
+    {
+     "Text": "Âtre-aux-Marrons",
+     "Gender": "masculine:vowel",
+     "Plurality": "1"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": "+1 [ICON_PRODUCTION] Produzione da ogni casella di Tundra e Neve sfruttata dalla città. Permette di usare le Rotte commerciali per distribuire [ICON_PRODUCTION] Produzione da questa città all'interno della tua civiltà."
+    },
+    {
+     "Text": "Agganciacarne",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Agli stranieri il Nord sembra deserto, ma non lo è. Ti chiederei di costruire le tue città più lontano dalle mie."
+    },
+    {
+     "Text": "Ah, eccoti! La cioccolata è ancora calda."
+    },
+    {
+     "Text": "Ancora tu. Sulla mia lista la tua pagina è piena, e ho dovuto cominciarne una seconda."
+    },
+    {
+     "Text": "Annusaporte",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Attraverso già quasi tutti i confini una volta all'anno. Vogliamo renderlo ufficiale, per entrambi?"
+    },
+    {
+     "Text": "Babbo Natale",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Babbo Natale",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Baia Schiaccianoci",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Borgo Castagna",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Borgo Orpello",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Bottega di giocattoli|la Bottega di giocattoli|una Bottega di giocattoli",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Buone feste a te, Babbo Natale, custode della lista e amico dei bambini di ogni luogo. Da quando si raccontano storie d'inverno, il tuo popolo non ha mai lasciato spegnere le fucine né riposare i banchi da lavoro in cima al mondo, dove il sole tramonta in autunno e non torna fino a primavera. Sul ghiaccio alla deriva ha eretto una bottega, ha addomesticato le renne e ha insegnato loro a volare, e ogni anno, in una sola notte, ha portato doni su ogni tetto della Terra.[NEWLINE][NEWLINE]Ma il mondo si fa più vasto, buon Babbo Natale, e la tua lista si allunga. Oltre i ghiacci sorgono nuove nazioni, alcune gentili, altre per nulla. Il tuo popolo ora guarda a te, perché tu attacchi ancora una volta le renne alla slitta e faccia sì che nessun camino del mondo venga dimenticato. Ricompenserai i buoni e sarai paziente con i malvagi? Riuscirai a plasmare una civiltà la cui bottega non resti mai al buio e che sia in grado di superare la prova del tempo?"
+    },
+    {
+     "Text": "Buongiorno a te. Fai attenzione alle renne. Hanno appena mangiato."
+    },
+    {
+     "Text": "Buoni o cattivi"
+    },
+    {
+     "Text": "Christkindl",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Colle Agrifoglio",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Confetto",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Dimmuborgir",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Drøbak",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "E così nella bottega si spengono le luci. Non c'era bisogno di sfondare la porta. Non è mai stata chiusa a chiave."
+    },
+    {
+     "Text": "Fiordo di Yule",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Himmelpfort",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "I sami dell'Europa settentrionale, i nenci della Siberia e altri popoli dell'estremo nord allevano renne da molti secoli, e da molto tempo le attaccano alle slitte. Sono animali adatti a questo lavoro. Con gli zoccoli larghi distribuiscono il peso sulla neve, scavano per raggiungere i licheni di cui si nutrono e, cosa insolita tra i cervidi, le femmine hanno i palchi come i maschi.[NEWLINE][NEWLINE]Nella Siberia settentrionale sono stati trovati oggetti di circa duemila anni fa che sembrano essere parti di finimenti. Alcuni pastori nenci vi hanno riconosciuto attrezzi per insegnare alle giovani renne a tirare la slitta. Ancora oggi alcune famiglie di nenci si spostano con le loro mandrie, percorrendo talvolta fino a mille chilometri in un anno."
+    },
+    {
+     "Text": "Il Polo Nord è il punto più settentrionale della Terra, quello in cui l'asse di rotazione del pianeta ne incontra la superficie. Lì non c'è terraferma. Il Polo si trova nel Mar Glaciale Artico, dove i ghiacci alla deriva coprono un mare profondo più di quattro chilometri, e il sole sorge e tramonta una sola volta all'anno.[NEWLINE][NEWLINE]Per secoli gli esploratori cercarono di raggiungerlo in nave, in slitta e in pallone. Nel 1893 Fridtjof Nansen lasciò che la sua nave, la Fram, restasse imprigionata nel ghiaccio e andasse alla deriva con esso. Quando capì che la deriva non l'avrebbe portata fino al Polo, abbandonò la nave, proseguì sul ghiaccio con un solo compagno e nel 1895 arrivò più vicino al Polo di chiunque altro prima di lui. Frederick Cook e Robert Peary dichiararono entrambi di essere giunti al Polo, nel 1908 e nel 1909, ed entrambe le affermazioni sono tuttora contestate. I primi a vederlo senza alcun dubbio furono Roald Amundsen, Umberto Nobile e il loro equipaggio, che lo sorvolarono con il dirigibile Norge nel maggio 1926. Nessuno di loro riferì di aver visto una bottega."
+    },
+    {
+     "Text": "In gran parte del mondo Babbo Natale è l'uomo che porta i doni ai bambini a Natale. La sua storia è lunga. San Nicola fu vescovo di Myra, nell'odierna Turchia, nel IV secolo. I racconti dei suoi doni segreti e dei bambini che aveva salvato ne fecero il loro patrono, e la sua festa, a dicembre, divenne un giorno in cui si fanno regali. Le famiglie olandesi lo festeggiavano come Sinterklaas, e negli Stati Uniti quel nome diventò Santa Claus.[NEWLINE][NEWLINE]La poesia \"A Visit from St. Nicholas\" (Una visita di San Nicola), stampata per la prima volta su un giornale di Troy, nello stato di New York, il 23 dicembre 1823, diede alla sua slitta un tiro di otto renne. Nei decenni seguenti il caricaturista Thomas Nast lo disegnò per Harper's Weekly, e una tavola del dicembre 1866 ne riportava l'indirizzo: Santa Claussville, N.P., cioè \"North Pole\", il Polo Nord. Da allora lavora lì."
+    },
+    {
+     "Text": "Kautokeino",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Korvatunturi",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "L'[ICON_INFLUENCE] Influenza sulle città-stato cala il 25% più lentamente e, sotto zero, risale il 50% più velocemente. Le unità possono entrare liberamente nel loro territorio. Le risorse di [ICON_RES_COAL] Carbone ne forniscono una quantità doppia."
+    },
+    {
+     "Text": "La Bottega di giocattoli sostituisce la Bottega e può essere costruita solo dal Polo Nord. Oltre a ciò che offre la Bottega, fornisce 1 [ICON_HAPPINESS_1] Felicità, e ogni casella di Tundra o Neve sfruttata dalla città produce 1 [ICON_PRODUCTION] Produzione in più. Costruiscila presto nelle città fondate in terre fredde, dove poche altre caselle meritano di essere sfruttate."
+    },
+    {
+     "Text": "La Slitta con renne è forte quanto il Cavaliere, che sostituisce, ma Colline, Foreste, Giungle e Paludi non la rallentano. Sorvola le montagne, ma subisce danno se termina il movimento su una di esse. Finché non scopri l'Ottica, sorvola anche le caselle di Costa; da quel momento si imbarca come le altre unità terrestri. Quando viene aggiornata perde il Volo delle renne, quindi prima falla scendere a terra. Usala per superare i terreni che rallentano le altre unità a cavallo, colpire un Arciere o una Catapulta senza protezione e ritirarti nello stesso turno. Poiché non richiede Cavalli, il Polo Nord può schierarne quante ne può pagare, ma ognuna richiederà Cavalli per essere aggiornata a Cavalleria. Come il Cavaliere, è debole quando attacca le città e vulnerabile ai Picchieri."
+    },
+    {
+     "Text": "La bottega non si è mai fermata, e sulla slitta non ci sta tutto. Prendi qualcosa di nostro, e lasciami in cambio qualcosa di tuo."
+    },
+    {
+     "Text": "Lauscha",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Leader del Polo Nord"
+    },
+    {
+     "Text": "Leccaciotole",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Leccacucchiai",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Longyearbyen",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Montegelo",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Nevaio",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Oh, oh, oh! Entra, entra, e scrollati la neve dagli stivali. Mi chiamano Babbo Natale, e questo è il Polo Nord. Non serve che tu mi dica il tuo nome. Ce l'ho già scritto."
+    },
+    {
+     "Text": "Per una volta sono io a chiedere. Potresti fare a meno di questo, per Natale?"
+    },
+    {
+     "Text": "Polo Nord",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Polo Nord",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Polo Nord|del Polo Nord|al Polo Nord|il Polo Nord|dal Polo Nord",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Prima delle fabbriche, nelle regioni tedesche specializzate in giocattoli, questi erano fatti a mano, in casa o in piccole botteghe. Nei villaggi dei Monti Metalliferi famiglie intere intagliavano, tornivano e dipingevano animali, bambole e soldatini di legno, soprattutto nei lunghi inverni. Quel lavoro integrava un magro guadagno, e altri si dedicarono al mestiere via via che le miniere declinavano. I mercanti, molti dei quali di Norimberga, vendevano il loro lavoro in patria e all'estero.[NEWLINE][NEWLINE]In quei villaggi si fabbricano giocattoli ancora oggi. Quello di Seiffen, dove un tempo i minatori estraevano lo stagno, è ora noto per i suoi giocattoli di legno e i suoi schiaccianoci."
+    },
+    {
+     "Text": "Raschiapentole",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Rovaniemi",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Rubacandele",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Rubasalsicce",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Santa Claussville",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Savukoski",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Sbattiporte",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Sbirciafinestre",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Seiffen",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Slitta con renne|una Slitta con renne|dalla tua Slitta con renne|alla tua Slitta con renne|la tua Slitta con renne|da una Slitta con renne",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Slittino",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Sorvola le montagne, ma subisce danno se termina il movimento su una di esse. Sorvola le caselle di Costa fino alla scoperta dell'Ottica, poi si imbarca come le altre unità terrestri. Ignora i costi del terreno durante il movimento. +1 al raggio visivo."
+    },
+    {
+     "Text": "Storia"
+    },
+    {
+     "Text": "Storia"
+    },
+    {
+     "Text": "Tozzo",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Uummannaq",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Val Panpepato",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Vedo i tuoi soldati al mio confine. Io vedo tutti, sai? Rimandali a casa prima che qualcuno si faccia male."
+    },
+    {
+     "Text": "Velikij Ustjug",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Veloce unità di epoca medievale, usata per esplorare e compiere incursioni contro il nemico. Solo il Polo Nord può costruirla. Sorvola le montagne, ma subisce danno se termina il movimento su una di esse. Sorvola le caselle di Costa fino alla scoperta dell'Ottica, poi si imbarca come le altre unità terrestri. Ignora i costi del terreno durante il movimento, ha +1 al raggio visivo e, a differenza del Cavaliere, che sostituisce, non richiede [ICON_RES_HORSE] Cavalli."
+    },
+    {
+     "Text": "Vischio",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Volo delle renne",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "circa 270 d.C. - oggi"
+    },
+    {
+     "Text": "polare|polare|polari|polari",
+     "Gender": "masculine|feminine|masculine|feminine",
+     "Plurality": "1|1|2|2"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": "おお、来たか！　ココアはまだ温かいぞ。"
+    },
+    {
+     "Text": "おちび"
+    },
+    {
+     "Text": "おもちゃ工房"
+    },
+    {
+     "Text": "おもちゃ工房は北極のみが建設でき、工房に取って代わる。工房の効果に加えて[ICON_HAPPINESS_1]幸福度1をもたらし、都市が活用しているツンドラと氷土の各タイルの[ICON_PRODUCTION]生産力が1増加する。他に活用する価値のあるタイルの少ない寒冷地に築いた都市では、早めに建設したい。"
+    },
+    {
+     "Text": "お椀なめ"
+    },
+    {
+     "Text": "くるみ割り湾"
+    },
+    {
+     "Text": "こんぺいとう村"
+    },
+    {
+     "Text": "ごきげんよう。トナカイに気をつけてくれ。つい今しがた餌をやったところだ。"
+    },
+    {
+     "Text": "どのみち年に一度は、ほとんどの国境を越えているのだ。互いのために、正式なものにせぬか？"
+    },
+    {
+     "Text": "また貴公か。名簿の貴公のページはもう埋まってしまい、2ページ目を始めねばならなかったぞ。"
+    },
+    {
+     "Text": "よそ者の目には北は無人に見えるだろうが、そうではない。街を築くなら、我が街からもっと離れた場所にしてもらいたい。"
+    },
+    {
+     "Text": "ウマナック"
+    },
+    {
+     "Text": "カウトケイノ"
+    },
+    {
+     "Text": "クリストキンドル"
+    },
+    {
+     "Text": "コルヴァトゥントゥリ"
+    },
+    {
+     "Text": "サンタクロース"
+    },
+    {
+     "Text": "サンタクロース"
+    },
+    {
+     "Text": "サンタクロースは、クリスマスに子供たちへ贈り物を届ける人物として世界の多くの地域で知られている。その歴史は長い。聖ニコラウスは4世紀、現在のトルコにあったミラの司教であった。密かに贈り物をし、子供たちを救ったという逸話から彼は子供の守護聖人となり、12月の彼の祝日は贈り物の日となった。オランダの家庭ではこの日をシンタクラースの名で祝い、その名がアメリカ合衆国でサンタクロースとなった。[NEWLINE][NEWLINE]1823年12月23日にニューヨーク州トロイの新聞に初めて掲載された詩『聖ニコラウスの訪問』は、彼のソリに8頭立てのトナカイを与えた。その後の数十年の間に、風刺画家トーマス・ナストが『ハーパーズ・ウィークリー』誌に彼の姿を描き、1866年12月の絵には彼の住所が記された。「Santa Claussville, N.P.」、N.P.とは「North Pole」、すなわち北極のことである。以来、彼はずっとそこで働いている。"
+    },
+    {
+     "Text": "サンタクロースヴィル"
+    },
+    {
+     "Text": "サヴコスキ"
+    },
+    {
+     "Text": "ザイフェン"
+    },
+    {
+     "Text": "ジンジャーブレッド谷"
+    },
+    {
+     "Text": "スプーンなめ"
+    },
+    {
+     "Text": "ソリ坂"
+    },
+    {
+     "Text": "ソーセージ泥棒"
+    },
+    {
+     "Text": "ディムボルギル"
+    },
+    {
+     "Text": "トナカイのソリ"
+    },
+    {
+     "Text": "トナカイのソリは代替元の騎士と同じ戦闘力を持つが、丘陵、森林、ジャングル、湿原でも移動が遅くならない。山岳の上を飛べるが、山岳でターンを終了するとダメージを受ける。「光学」を研究するまでは近海の上も飛べるが、研究後は他の陸上ユニットと同じく出航が必要になる。アップグレードすると「トナカイの飛行」を失うため、その前に陸地へ降ろしておくこと。他の騎乗ユニットの足が鈍る土地を通り抜け、無防備な弓兵やカタパルトを叩き、同じターンのうちに引き上げるとよい。馬を必要としないため、北極は資金の許す限り何体でもそろえることができるが、騎兵隊へのアップグレードには1体ごとに馬が必要となる。騎士と同じく都市攻撃は不得手で、長槍兵を苦手としている。"
+    },
+    {
+     "Text": "トナカイの飛行"
+    },
+    {
+     "Text": "ドレーバク"
+    },
+    {
+     "Text": "ヒイラギの丘"
+    },
+    {
+     "Text": "ヒンメルプフォルト"
+    },
+    {
+     "Text": "ホー、ホー、ホー！　さあ入られよ、靴の雪を払ってな。我が名はサンタクロース、ここは北極だ。名乗る必要はないぞ。貴公の名はもう書き留めてある。"
+    },
+    {
+     "Text": "ヤドリギの里"
+    },
+    {
+     "Text": "ヨーロッパ北部のサーミ人やシベリアのネネツ人をはじめとする極北の民は、何世紀も前からトナカイを飼い、古くからソリを引かせてきた。トナカイはこの仕事に打ってつけの動物である。幅の広い蹄は雪の上で体重を分散させ、雪の下から掘り出した地衣類を餌とし、鹿の仲間には珍しく、雄だけでなく雌にも角が生える。[NEWLINE][NEWLINE]シベリア北部では、引き具の一部と見られる約2千年前の品々が見つかっている。ネネツ人の牧夫たちはそれを見て、若いトナカイにソリの引き方を教える道具だと見て取った。ネネツ人の家族は今も群れとともに移動を続けており、1年に千キロメートルもの距離を旅する者もいる。"
+    },
+    {
+     "Text": "ラウシャ"
+    },
+    {
+     "Text": "ロウソク泥棒"
+    },
+    {
+     "Text": "ロングイェールビーン"
+    },
+    {
+     "Text": "ロヴァニエミ"
+    },
+    {
+     "Text": "ヴェリキー・ウスチュグ"
+    },
+    {
+     "Text": "今回ばかりは私が頼む番だ。クリスマスに免じて、これを分けてはもらえぬか？"
+    },
+    {
+     "Text": "偵察や敵への襲撃に向いた、機動力のある中世のユニット。北極のみ生産可能。山岳の上を飛べるが、山岳でターンを終了するとダメージを受ける。「光学」を研究するまでは近海の上も飛べるが、研究後は他の陸上ユニットと同じく出航が必要になる。移動時に地形コストを無視し、視界が+1される。代替元である騎士とは異なり、[ICON_RES_HORSE]馬を必要としない。"
+    },
+    {
+     "Text": "冬至フィヨルド"
+    },
+    {
+     "Text": "北極"
+    },
+    {
+     "Text": "北極"
+    },
+    {
+     "Text": "北極"
+    },
+    {
+     "Text": "北極の"
+    },
+    {
+     "Text": "北極の指導者"
+    },
+    {
+     "Text": "北極点は地球の最北端であり、地球の自転軸が地表と交わる場所である。そこに陸地はない。極点があるのは北極海の上で、漂う海氷の下には深さ4キロメートルを超える海が広がり、太陽は年に一度昇り、一度沈むだけである。[NEWLINE][NEWLINE]何世紀にもわたり、探検家たちは船で、ソリで、気球で極点を目指した。1893年、フリチョフ・ナンセンは自らの船フラム号をあえて氷に閉じ込めさせ、氷とともに漂流した。だが漂流だけでは船が極点に届かないと悟ると、彼は船を離れ、ただ1人の仲間とともに氷の上を進んだ。そして1895年、それまでの誰よりも極点に近づいた。フレデリック・クックは1908年に、ロバート・ピアリーは1909年に極点に立ったと主張したが、どちらの主張も今なお疑問視されている。疑いなく最初に極点を目にしたのは、1926年5月に飛行船ノルゲ号でその上空を飛んだロアール・アムンセン、ウンベルト・ノビレと乗組員たちである。工房を見たと報告した者は、1人もいない。"
+    },
+    {
+     "Text": "名簿の守り手にして世界中の子供たちの友、サンタクロースに、季節の祝福あれ。冬の物語が語り継がれるようになって以来、そなたの民は世界の頂で炉と作業台に向かい続けてきた。秋に日が沈めば、春まで昇ることのない地である。民は流氷の上に工房を建て、トナカイを手なずけて空を飛ぶことを教え、年に一度、たった一夜のうちに、地上のすべての屋根へ贈り物を届けてきたのだ。[NEWLINE][NEWLINE]だが善きサンタよ、世界は広がり、そなたの名簿は長くなるばかりだ。氷の彼方には新たな国々が興っている。心優しき国もあれば、およそ優しいとは言えぬ国もある。今、民はそなたを仰ぎ見ている。再びトナカイをソリにつなぎ、この世の煙突を一つ残らず巡るのだ。善き者に報い、悪しき者にも忍耐をもって接してはくれぬか？　そして工房の灯が決して消えることのない、時の試練を耐え抜く文明を築き上げるのだ。"
+    },
+    {
+     "Text": "国境に貴公の兵が見える。私には皆のことが見えているのだよ。怪我人が出る前に、彼らを家に帰すのだ。"
+    },
+    {
+     "Text": "山岳の上を飛べるが、山岳でターンを終了するとダメージを受ける。「光学」を研究するまでは近海の上も飛べるが、研究後は他の陸上ユニットと同じく出航が必要になる。移動時に地形コストを無視する。視界+1。"
+    },
+    {
+     "Text": "工場ができる前、ドイツのおもちゃの産地では、どの品も家庭や小さな工房で手作りされていた。エルツ山地の村々では、家族総出で木の動物や人形、兵隊を彫り、ろくろで挽き、色を塗った。とりわけ盛んだったのは長い冬の間である。この仕事は乏しい暮らしの足しとなり、鉱山が衰えるにつれて、携わる人々はさらに増えた。その品々を国の内外に売ったのは商人たちで、多くはニュルンベルクの者であった。[NEWLINE][NEWLINE]エルツ山地では今もおもちゃが作られている。かつて鉱夫たちがスズを掘ったザイフェン村は、今では木のおもちゃとくるみ割り人形で知られている。"
+    },
+    {
+     "Text": "工房が大忙しでな、作った品がもうソリに積みきれぬのだ。我らの品をいくつか持っていってくれ。代わりに貴公の品を何か譲ってもらいたい。"
+    },
+    {
+     "Text": "工房の灯も消えるか。扉を破らずともよかったものを。鍵など掛けたことは一度もない。"
+    },
+    {
+     "Text": "戸口嗅ぎ"
+    },
+    {
+     "Text": "戸鳴らし"
+    },
+    {
+     "Text": "歴史"
+    },
+    {
+     "Text": "歴史"
+    },
+    {
+     "Text": "活用中のツンドラタイルと氷土タイルごとに[ICON_PRODUCTION]生産力+1。この都市から[ICON_PRODUCTION]生産力を交易路に沿って自分の文明内で移動させることが可能。"
+    },
+    {
+     "Text": "焼き栗町"
+    },
+    {
+     "Text": "窓のぞき"
+    },
+    {
+     "Text": "紀元270年頃 - 現在"
+    },
+    {
+     "Text": "肉ひっかけ"
+    },
+    {
+     "Text": "良い子、悪い子"
+    },
+    {
+     "Text": "都市国家に対する[ICON_INFLUENCE]影響力の低下が25%緩やかになり、ゼロ未満からの回復が50%速くなる。ユニットは都市国家の領土に自由に入れる。[ICON_RES_COAL]石炭資源による石炭の産出量が2倍になる。"
+    },
+    {
+     "Text": "金モール町"
+    },
+    {
+     "Text": "鍋こそげ"
+    },
+    {
+     "Text": "雪だまり村"
+    },
+    {
+     "Text": "霜ヶ峰"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": "270년경 ~ 현재"
+    },
+    {
+     "Text": "겨우살이골"
+    },
+    {
+     "Text": "고기 갈고리"
+    },
+    {
+     "Text": "공장이 생기기 전, 독일의 장난감 산지에서는 집이나 작은 작업장에서 손으로 장난감을 만들었다. 에르츠산맥의 마을에서는 온 가족이 나무로 동물과 인형, 병정을 조각하고 선반으로 깎고 색칠했는데, 긴 겨울에는 더욱 그러했다. 이 일은 빠듯한 살림에 보탬이 되었고, 광산이 쇠퇴하면서 뛰어드는 사람은 더욱 늘어났다. 상인들은 그 물건을 나라 안팎에 팔았는데, 그중에는 뉘른베르크 출신이 많았다.[NEWLINE][NEWLINE]에르츠산맥에서는 지금도 장난감을 만든다. 한때 광부들이 주석을 캐던 마을 자이펜은 오늘날 나무 장난감과 호두까기 인형으로 유명하다."
+    },
+    {
+     "Text": "군밤골"
+    },
+    {
+     "Text": "그릇 핥개"
+    },
+    {
+     "Text": "내 국경에 당신의 병사들이 보이는군. 나는 모두를 보고 있다오. 누가 다치기 전에 집으로 돌려보내시오."
+    },
+    {
+     "Text": "냄비 긁개"
+    },
+    {
+     "Text": "눈더미 마을"
+    },
+    {
+     "Text": "눈썰매 고개"
+    },
+    {
+     "Text": "도시 국가에 대한 [ICON_INFLUENCE] 우호도가 25% 느리게 감소하고, 0보다 낮을 때는 50% 빠르게 회복됩니다. 유닛이 도시 국가의 영토에 자유롭게 들어갈 수 있습니다. [ICON_RES_COAL] 석탄 자원이 두 배로 제공됩니다."
+    },
+    {
+     "Text": "도시에서 이용하는 툰드라와 설원 타일의 [ICON_PRODUCTION] 생산력이 1만큼 증가합니다. 도시의 [ICON_PRODUCTION] 생산력을 교역로로 연결된 같은 문명의 다른 도시로 수송할 수 있습니다."
+    },
+    {
+     "Text": "드뢰바크"
+    },
+    {
+     "Text": "딤무보르기르"
+    },
+    {
+     "Text": "땅딸보"
+    },
+    {
+     "Text": "또 당신이군. 내 명단에서 당신의 이름이 적힌 장이 가득 차서 두 번째 장을 시작해야 했소."
+    },
+    {
+     "Text": "라우샤"
+    },
+    {
+     "Text": "로바니에미"
+    },
+    {
+     "Text": "롱이어비엔"
+    },
+    {
+     "Text": "명단의 수호자이자 온 세상 어린이의 벗이신 산타클로스여, 기쁜 계절이 함께하기를. 겨울 이야기가 전해지기 시작한 때부터 당신의 백성은 세상 꼭대기에서 대장간과 작업대를 지켜 왔습니다. 가을에 해가 지면 봄이 올 때까지 다시 뜨지 않는 곳입니다. 그들은 떠다니는 얼음 위에 작업장을 세우고, 순록을 길들여 하늘을 나는 법을 가르쳤으며, 해마다 단 하룻밤 만에 지상의 모든 지붕에 선물을 날랐습니다.[NEWLINE][NEWLINE]그러나 선량한 산타여, 세상은 넓어지고 당신의 명단은 길어지고 있습니다. 얼음 너머에서 새로운 나라들이 일어나고 있습니다. 착한 나라도 있고, 전혀 그렇지 않은 나라도 있습니다. 이제 백성은 당신이 다시 한번 썰매에 순록을 매고 온 세상의 굴뚝을 하나도 빠짐없이 찾아가 주기를 바라고 있습니다. 착한 이에게 상을 주고 악한 이는 인내로 대하시겠습니까? 작업장의 불이 결코 꺼지지 않고 세월의 시련을 이겨낼 문명을 건설할 수 있겠습니까?"
+    },
+    {
+     "Text": "문 쾅쾅이"
+    },
+    {
+     "Text": "문틈 킁킁이"
+    },
+    {
+     "Text": "반짝이 마을"
+    },
+    {
+     "Text": "벨리키우스튜크"
+    },
+    {
+     "Text": "별사탕 마을"
+    },
+    {
+     "Text": "북극"
+    },
+    {
+     "Text": "북극"
+    },
+    {
+     "Text": "북극"
+    },
+    {
+     "Text": "북극"
+    },
+    {
+     "Text": "북극의 지도자"
+    },
+    {
+     "Text": "북극점은 지구의 최북단으로, 지구의 자전축이 지표면과 만나는 곳이다. 그곳에는 육지가 없다. 북극점은 북극해에 있으며, 떠다니는 해빙 아래로 깊이 4킬로미터가 넘는 바다가 펼쳐지고 해는 일 년에 단 한 번 뜨고 진다.[NEWLINE][NEWLINE]수 세기 동안 탐험가들은 배와 썰매와 기구를 타고 그곳에 닿으려 했다. 1893년 프리드쇼프 난센은 자신의 배 프람호를 얼음에 갇히게 한 뒤 얼음과 함께 표류했다. 표류만으로는 배가 북극점에 닿지 못하리라는 것을 알게 되자 그는 배를 떠나 동료 한 명과 함께 얼음 위로 나아갔고, 1895년에 이전의 그 누구보다 북극점에 가까이 다가갔다. 프레더릭 쿡은 1908년에, 로버트 피어리는 1909년에 북극점에 섰다고 주장했으나 두 주장 모두 지금까지 논란이 되고 있다. 의심의 여지 없이 북극점을 처음 본 사람은 1926년 5월 비행선 노르게호를 타고 그 위를 지나간 로알 아문센과 움베르토 노빌레, 그리고 승무원들이었다. 작업장을 보았다고 보고한 사람은 아무도 없었다."
+    },
+    {
+     "Text": "북유럽의 사미인과 시베리아의 네네츠인을 비롯한 극북의 여러 민족은 수 세기 동안 순록을 길러 왔으며 오래전부터 썰매를 끌게 했다. 순록은 이 일에 잘 맞는 동물이다. 넓은 발굽은 눈 위에서 체중을 분산시키고, 눈 밑에서 파낸 지의류를 먹고 살며, 사슴 중에서는 드물게 수컷뿐 아니라 암컷도 뿔이 자란다.[NEWLINE][NEWLINE]시베리아 북부에서는 순록에게 채우던 장비의 일부로 보이는 약 2천 년 전의 유물이 발견되었다. 네네츠인 순록치기들은 그것이 어린 순록에게 썰매 끄는 법을 가르치는 도구임을 알아보았다. 네네츠인 가족들은 오늘날에도 순록 떼와 함께 이동하며, 일 년에 천 킬로미터나 이동하는 이들도 있다."
+    },
+    {
+     "Text": "북쪽이 이방인에게는 텅 비어 보이겠지만 그렇지 않소. 도시는 내 도시에서 더 먼 곳에 지어 주었으면 하오."
+    },
+    {
+     "Text": "사부코스키"
+    },
+    {
+     "Text": "산 위를 날아서 건널 수 있으나 산 위에서 턴을 끝내면 피해를 받습니다. 광학을 연구하기 전까지는 해안 타일 위도 날아서 건널 수 있으나, 그 후에는 다른 지상 유닛처럼 승선해야 합니다. 이동할 때 지형 페널티를 무시합니다. 시야 범위 1 증가."
+    },
+    {
+     "Text": "산타클로스"
+    },
+    {
+     "Text": "산타클로스"
+    },
+    {
+     "Text": "산타클로스는 크리스마스에 어린이들에게 선물을 가져다주는 인물로 세계 여러 곳에 알려져 있다. 그의 역사는 길다. 성 니콜라스는 4세기에 오늘날의 터키에 있던 미라의 주교였다. 남몰래 선물을 주고 아이들을 구했다는 이야기 덕분에 그는 어린이의 수호성인이 되었고, 12월에 있는 그의 축일은 선물을 주는 날이 되었다. 네덜란드 가정에서는 그날을 신터클라스라는 이름으로 기념했으며, 미국에서 이 이름이 산타클로스가 되었다.[NEWLINE][NEWLINE]1823년 12월 23일 뉴욕주 트로이의 한 신문에 처음 실린 시 \"성 니콜라스의 방문\"은 그의 썰매에 순록 여덟 마리를 매어 주었다. 그 후 수십 년에 걸쳐 만화가 토머스 내스트가 하퍼스 위클리에 그의 모습을 그렸고, 1866년 12월에 실린 그림에는 그의 주소가 적혀 있었다. \"Santa Claussville, N.P.\", 여기서 N.P.는 \"North Pole\", 곧 북극을 뜻한다. 그 후로 그는 줄곧 그곳에서 일하고 있다."
+    },
+    {
+     "Text": "산타클로스빌"
+    },
+    {
+     "Text": "생강빵 골짜기"
+    },
+    {
+     "Text": "서리봉"
+    },
+    {
+     "Text": "성탄 피오르"
+    },
+    {
+     "Text": "소시지 도둑"
+    },
+    {
+     "Text": "순록 썰매"
+    },
+    {
+     "Text": "순록 썰매는 대체하는 기사만큼 강하지만 언덕, 숲, 정글, 습지에서도 느려지지 않습니다. 산 위를 날아서 건널 수 있으나 산 위에서 턴을 끝내면 피해를 받습니다. 광학을 연구하기 전까지는 해안 타일 위도 날아서 건널 수 있으나, 그 후에는 다른 지상 유닛처럼 승선해야 합니다. 업그레이드하면 순록의 비행 진급을 잃으므로, 그 전에 육지로 내려오게 하십시오. 다른 기병 유닛이 느려지는 지형을 지나 무방비 상태의 궁수나 캐터펄트를 공격하고 같은 턴에 물러나십시오. 말이 필요하지 않으므로 북극은 자금이 허락하는 한 얼마든지 만들 수 있지만, 기병대로 업그레이드할 때는 유닛마다 말이 필요합니다. 기사와 마찬가지로 도시를 공격할 때는 약하며 파이크병에게도 약합니다."
+    },
+    {
+     "Text": "순록의 비행"
+    },
+    {
+     "Text": "숟가락 핥개"
+    },
+    {
+     "Text": "아, 오셨구려! 코코아가 아직 따뜻하다오."
+    },
+    {
+     "Text": "안녕하시오. 순록을 조심하시오. 이제 막 먹이를 먹었다오."
+    },
+    {
+     "Text": "양초 도둑"
+    },
+    {
+     "Text": "어차피 나는 일 년에 한 번 거의 모든 국경을 넘는다오. 서로를 위해 정식으로 정해 두는 것이 어떻겠소?"
+    },
+    {
+     "Text": "역사"
+    },
+    {
+     "Text": "역사"
+    },
+    {
+     "Text": "우마나크"
+    },
+    {
+     "Text": "이렇게 작업장의 불이 꺼지는군. 문을 부술 필요는 없었소. 한 번도 잠근 적이 없으니."
+    },
+    {
+     "Text": "이번만은 내가 부탁하는 쪽이오. 크리스마스를 생각해서 이것을 나누어 줄 수 있겠소?"
+    },
+    {
+     "Text": "자이펜"
+    },
+    {
+     "Text": "작업장을 대체하는 장난감 작업장은 북극만 건설할 수 있습니다. 작업장의 효과에 더하여 [ICON_HAPPINESS_1] 행복을 1만큼 제공하고, 도시에서 이용하는 툰드라와 설원 타일마다 [ICON_PRODUCTION] 생산력이 1만큼 증가합니다. 이용할 만한 다른 타일이 거의 없는 추운 땅에 세운 도시라면 일찍 건설하십시오."
+    },
+    {
+     "Text": "작업장이 쉴 새 없이 일하다 보니 썰매에 다 실을 수가 없구려. 우리 물건을 좀 가져가고, 대신 당신의 물건을 하나 내주시오."
+    },
+    {
+     "Text": "장난감 작업장"
+    },
+    {
+     "Text": "정찰과 습격에 알맞은 빠른 중세 시대 유닛입니다. 북극만 만들 수 있습니다. 산 위를 날아서 건널 수 있으나 산 위에서 턴을 끝내면 피해를 받습니다. 광학을 연구하기 전까지는 해안 타일 위도 날아서 건널 수 있으나, 그 후에는 다른 지상 유닛처럼 승선해야 합니다. 이동할 때 지형 페널티를 무시하고 시야가 1만큼 증가하며, 대체하는 기사와는 달리 [ICON_RES_HORSE] 말이 필요하지 않습니다."
+    },
+    {
+     "Text": "착한 아이, 나쁜 아이"
+    },
+    {
+     "Text": "창문 엿보기꾼"
+    },
+    {
+     "Text": "카우토케이노"
+    },
+    {
+     "Text": "코르바툰투리"
+    },
+    {
+     "Text": "크리스트킨들"
+    },
+    {
+     "Text": "호, 호, 호! 어서 들어오시오, 장화에 묻은 눈은 털고. 나는 산타클로스라고 하오. 이곳은 북극이오. 이름은 말하지 않아도 되오. 이미 적어 두었으니."
+    },
+    {
+     "Text": "호두까기만"
+    },
+    {
+     "Text": "호랑가시 언덕"
+    },
+    {
+     "Text": "힘멜프포르트"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": "+1 do [ICON_PRODUCTION] produkcji z każdego eksploatowanego pola tundry i śniegu. Pozwala na przenoszenie [ICON_PRODUCTION] produkcji z tego miasta wzdłuż szlaków handlowych wewnątrz twojej cywilizacji."
+    },
+    {
+     "Text": "A więc w warsztacie gasną światła. Nie trzeba było wyważać drzwi. Nigdy nie były zamknięte."
+    },
+    {
+     "Text": "Ach, jesteś! Kakao jest jeszcze gorące."
+    },
+    {
+     "Text": "Biegun Północny|Bieguna Północnego|Biegunowi Północnemu|Biegun Północny|Biegunem Północnym|Biegunie Północnym",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Biegun Północny|Bieguna Północnego|Biegunowi Północnemu|Biegun Północny|Biegunem Północnym|Biegunie Północnym",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Biegun Północny|Bieguna Północnego|Biegunowi Północnemu|Biegun Północny|Biegunem Północnym|Biegunie Północnym",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Biegun północny to najdalej na północ wysunięty punkt Ziemi, miejsce, w którym oś obrotu planety przecina jej powierzchnię. Nie ma tam lądu. Biegun leży na Oceanie Arktycznym, gdzie dryfujący lód pokrywa wodę o głębokości ponad czterech kilometrów, a słońce wschodzi i zachodzi tylko raz w roku.[NEWLINE][NEWLINE]Przez stulecia odkrywcy próbowali dotrzeć do niego statkami, saniami i balonami. W 1893 roku Fridtjof Nansen pozwolił, by jego statek „Fram” wmarzł w lód i dryfował razem z nim. Gdy zrozumiał, że dryf nie zaniesie go na biegun, opuścił statek, ruszył dalej po lodzie z jednym towarzyszem i w 1895 roku znalazł się bliżej bieguna niż ktokolwiek przed nim. Frederick Cook i Robert Peary twierdzili, że stanęli na biegunie, pierwszy w 1908, a drugi w 1909 roku, ale oba te twierdzenia do dziś budzą spory. Pierwszymi, którzy bez wątpienia go zobaczyli, byli Roald Amundsen, Umberto Nobile i ich załoga, gdy przelecieli nad nim sterowcem „Norge” w maju 1926 roku. Nikt z nich nie wspominał o warsztacie."
+    },
+    {
+     "Text": "Christkindl",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Cukierkowo|Cukierkowa|Cukierkowu|Cukierkowo|Cukierkowem|Cukierkowie",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Dimmuborgir",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Drzwiowąch",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Drøbak",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Dzień dobry. Uważaj na renifery. Dopiero co dostały jeść."
+    },
+    {
+     "Text": "Fiord Godów|Fiordu Godów|Fiordowi Godów|Fiord Godów|Fiordem Godów|Fiordzie Godów",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Garnkoskrob",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Grzeczni i niegrzeczni"
+    },
+    {
+     "Text": "Himmelpfort",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Historia"
+    },
+    {
+     "Text": "Historia"
+    },
+    {
+     "Text": "Ho, ho, ho! Wejdź, wejdź, i otrzep buty ze śniegu. Nazywają mnie Świętym Mikołajem, a to jest Biegun Północny. Nie musisz mi mówić, jak się nazywasz. Mam to zapisane."
+    },
+    {
+     "Text": "I tak raz w roku przekraczam większość granic. Może ustalimy to oficjalnie, w obie strony?"
+    },
+    {
+     "Text": "Jemiołowo|Jemiołowa|Jemiołowu|Jemiołowo|Jemiołowem|Jemiołowie",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Kasztanowo|Kasztanowa|Kasztanowu|Kasztanowo|Kasztanowem|Kasztanowie",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Kautokeino",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Kiełbasokrad",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Knypek",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Korvatunturi",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Lauscha",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Longyearbyen",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Lot reniferów",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Mikołajski|Mikołajska|Mikołajscy|Mikołajskie|mikołajski|mikołajska|mikołajscy|mikołajskie",
+     "Gender": "masculine|feminine|masculine|feminine|masculine|feminine|masculine|feminine",
+     "Plurality": "1|1|2|2|1|1|2|2"
+    },
+    {
+     "Text": "Miskoliz",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Mięsny Hak",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Mroźna Góra|Mroźnej Góry|Mroźnej Górze|Mroźną Górę|Mroźną Górą|Mroźnej Górze",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Obcym Północ wydaje się pusta, ale taka nie jest. Proszę, zakładaj swoje miasta dalej od moich."
+    },
+    {
+     "Text": "Oknogap",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Ostrokrzewowo|Ostrokrzewowa|Ostrokrzewowu|Ostrokrzewowo|Ostrokrzewowem|Ostrokrzewowie",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Piernikowa Dolina|Piernikowej Doliny|Piernikowej Dolinie|Piernikową Dolinę|Piernikową Doliną|Piernikowej Dolinie",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Przelatuje nad górami, ale odnosi obrażenia, jeśli zakończy turę na terenie górskim. Do czasu wynalezienia optyki przelatuje także nad polami wybrzeża, a potem musi się zaokrętować jak inne jednostki lądowe. Podczas ruchu ignoruje koszt terenu. +1 do zasięgu widzenia."
+    },
+    {
+     "Text": "Rovaniemi",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Saamowie z północnej Europy, Nieńcy z Syberii i inne ludy dalekiej Północy hodują renifery od wielu stuleci i od dawna zaprzęgają je do sań. Zwierzęta te dobrze nadają się do takiej pracy. Szerokie kopyta rozkładają ich ciężar na śniegu, żywią się porostami, które spod niego wygrzebują, a samice, co rzadkie wśród jeleniowatych, mają poroże tak samo jak samce.[NEWLINE][NEWLINE]Na północy Syberii znaleziono liczące około dwóch tysięcy lat przedmioty, które wyglądają na części uprzęży. Nienieccy pasterze rozpoznali w nich sprzęt do uczenia młodych reniferów ciągnięcia sań. Nienieckie rodziny do dziś wędrują ze swoimi stadami, a niektóre pokonują nawet tysiąc kilometrów w ciągu roku."
+    },
+    {
+     "Text": "Saneczkowo|Saneczkowa|Saneczkowu|Saneczkowo|Saneczkowem|Saneczkowie",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Sanie reniferowe są równie silne jak rycerze, których zastępują, ale wzgórza, lasy, dżungla i mokradła ich nie spowalniają. Przelatują nad górami, ale odnoszą obrażenia, jeśli zakończą turę na terenie górskim. Dopóki nie wynajdziesz optyki, przelatują także nad polami wybrzeża, a potem muszą się zaokrętować jak inne jednostki lądowe. Po ulepszeniu tracą Lot reniferów, więc najpierw sprowadź je z gór i znad wody na ląd. Przejeżdżaj nimi przez teren, który spowalnia inne jednostki konne, uderzaj w odsłoniętych łuczników lub katapulty i wycofuj się w tej samej turze. Ponieważ nie wymagają koni, Biegun Północny może wystawić ich tyle, na ile go stać, ale ulepszenie każdych sań do kawalerii wymaga koni. Podobnie jak rycerze, sanie są słabe w ataku na miasta i wrażliwe na ataki pikinierów."
+    },
+    {
+     "Text": "Sanie reniferowe|Sań reniferowych|Saniom reniferowym|Sanie reniferowe|Saniami reniferowymi|Saniach reniferowych",
+     "Gender": "neuter",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Santa Claussville",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Savukoski",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Seiffen",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Szybka jednostka z epoki średniowiecza, przydatna do zwiadu i nękania wroga. Może ją budować tylko Biegun Północny. Przelatuje nad górami, ale odnosi obrażenia, jeśli zakończy turę na terenie górskim. Do czasu wynalezienia optyki przelatuje także nad polami wybrzeża, a potem musi się zaokrętować jak inne jednostki lądowe. Podczas ruchu ignoruje koszt terenu, ma +1 do zasięgu widzenia i nie wymaga [ICON_RES_HORSE] koni, w przeciwieństwie do rycerzy, których zastępuje."
+    },
+    {
+     "Text": "Trzaskacz",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Tym razem to ja proszę. Czy możesz mi to odstąpić z okazji Bożego Narodzenia?"
+    },
+    {
+     "Text": "Uummannaq",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "W wielu częściach świata Święty Mikołaj jest znany jako ten, który przynosi dzieciom prezenty na Boże Narodzenie. Ma za sobą długą historię. Święty Mikołaj z Miry był w czwartym wieku biskupem tego miasta, leżącego w dzisiejszej Turcji. Opowieści o jego potajemnych darach i o dzieciach, które ocalił, uczyniły go ich patronem, a jego święto w grudniu stało się dniem obdarowywania. Holenderskie rodziny obchodziły je jako dzień Sinterklaasa, a w Stanach Zjednoczonych z tego imienia powstał Santa Claus.[NEWLINE][NEWLINE]Wiersz „A Visit from St. Nicholas” (Wizyta świętego Mikołaja), wydrukowany po raz pierwszy w gazecie w Troy w stanie Nowy Jork 23 grudnia 1823 roku, dał jego saniom zaprzęg ośmiu reniferów. W następnych dziesięcioleciach rysownik Thomas Nast przedstawiał go w „Harper's Weekly”, a rysunek z grudnia 1866 roku podawał jego adres: Santa Claussville, N.P., czyli „North Pole”, biegun północny. Od tamtej pory pracuje właśnie tam."
+    },
+    {
+     "Text": "Warsztat pracował bez wytchnienia, a wszystko na sanie się nie zmieści. Weź coś od nas, a w zamian daj mi coś swojego."
+    },
+    {
+     "Text": "Warsztat zabawek zastępuje warsztat i może go zbudować tylko Biegun Północny. Oprócz tego, co daje warsztat, zapewnia 1 pkt [ICON_HAPPINESS_1] zadowolenia, a każde pole tundry lub śniegu eksploatowane przez miasto daje o 1 pkt [ICON_PRODUCTION] produkcji więcej. Buduj go wcześnie w miastach założonych na zimnych ziemiach, gdzie niewiele innych pól warto eksploatować."
+    },
+    {
+     "Text": "Warsztat zabawek|Warsztatu zabawek|Warsztatowi zabawek|Warsztat zabawek",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Wesołych Świąt, Święty Mikołaju, strażniku listy i przyjacielu dzieci na całym świecie. Odkąd ludzie snują opowieści o zimie, twój lud nie wygasza palenisk w kuźniach i nie odkłada narzędzi, na samym szczycie świata, gdzie słońce zachodzi jesienią i nie wraca aż do wiosny. Na dryfującym lodzie wzniósł warsztat, oswoił renifery i nauczył je latać, a co roku w ciągu jednej nocy roznosi prezenty po wszystkich dachach Ziemi.[NEWLINE][NEWLINE]Lecz świat staje się coraz większy, dobry Mikołaju, a twoja lista coraz dłuższa. Za lodami powstają nowe narody, jedne życzliwe, inne zupełnie nie. Twój lud liczy na to, że raz jeszcze zaprzęgniesz renifery i nie pominiesz żadnego komina na świecie. Czy nagrodzisz dobrych i okażesz cierpliwość złym? Czy zbudujesz cywilizację, w której światła warsztatu nigdy nie zgasną i która przetrwa próbę czasu?"
+    },
+    {
+     "Text": "Widzę twoich żołnierzy przy mojej granicy. Wiesz, ja widzę wszystkich. Odeślij ich do domu, zanim komuś stanie się krzywda."
+    },
+    {
+     "Text": "Wielki Ustiug|Wielkiego Ustiugu|Wielkiemu Ustiugowi|Wielki Ustiug|Wielkim Ustiugiem|Wielkim Ustiugu",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Władca Bieguna Północnego"
+    },
+    {
+     "Text": "Zanim powstały fabryki, w niemieckich regionach słynących z zabawek wyrabiano je ręcznie, w domach lub małych warsztatach. W wioskach Rudaw całe rodziny rzeźbiły, toczyły i malowały drewniane zwierzęta, lalki i żołnierzyki, zwłaszcza podczas długich zim. Pozwalało to dorobić do skromnych dochodów, a w miarę upadku kopalń coraz więcej ludzi zajmowało się tym rzemiosłem. Kupcy, w dużej części z Norymbergi, sprzedawali ich wyroby w kraju i za granicą.[NEWLINE][NEWLINE]W wioskach Rudaw zabawki wytwarza się do dziś. Seiffen, gdzie górnicy wydobywali niegdyś cynę, słynie obecnie z drewnianych zabawek i dziadków do orzechów."
+    },
+    {
+     "Text": "Zaspa|Zaspy|Zaspie|Zaspę|Zaspą|Zaspie",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Zatoka Łupiorzecha|Zatoki Łupiorzecha|Zatoce Łupiorzecha|Zatokę Łupiorzecha|Zatoką Łupiorzecha|Zatoce Łupiorzecha",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Znowu ty. Twoja strona na mojej liście jest pełna i musiałem zacząć drugą."
+    },
+    {
+     "Text": "[ICON_INFLUENCE] Wpływy w państwach-miastach maleją o 25% wolniej, a poniżej zera rosną o 50% szybciej. Jednostki mogą swobodnie wkraczać na ich terytorium. [ICON_RES_COAL] Zasoby węgla zostają podwojone."
+    },
+    {
+     "Text": "ok. 270 n.e. – dziś"
+    },
+    {
+     "Text": "Łańcuchowo|Łańcuchowa|Łańcuchowu|Łańcuchowo|Łańcuchowem|Łańcuchowie",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Łyżkoliz",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Świecokrad",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Święty Mikołaj|Świętego Mikołaja|Świętemu Mikołajowi|Świętego Mikołaja|Świętym Mikołajem|Świętym Mikołaju",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Święty Mikołaj|Świętego Mikołaja|Świętemu Mikołajowi|Świętego Mikołaja|Świętym Mikołajem|Świętym Mikołaju",
+     "Gender": "masculine",
+     "Plurality": "1"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": "+1 [ICON_PRODUCTION] к производству от каждой обрабатываемой клетки тундры и снегов. Позволяет перевозить [ICON_PRODUCTION] продукцию из этого города по торговым путям в границах вашей державы."
+    },
+    {
+     "Text": "[ICON_INFLUENCE] Влияние на города-государства снижается на 25% медленнее, а ниже нуля растет на 50% быстрее. Юниты свободно входят на их территорию. Клетки с [ICON_RES_COAL] углем дают вдвое больше угля."
+    },
+    {
+     "Text": "А, вот и вы! Какао еще не остыло."
+    },
+    {
+     "Text": "Бухта Щелкунчика|Бухты Щелкунчика|Бухте Щелкунчика|Бухту Щелкунчика|Бухтой Щелкунчика|Бухте Щелкунчика",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Быстрый юнит Средневековья для разведки и набегов на врага. Создавать его может только Северный полюс. Перелетает через горы, но теряет ОЗ, если заканчивает ход на клетке с горами. До изучения оптики перелетает и через прибрежные воды, а затем приходится грузиться на борт, как и другим сухопутным юнитам. При передвижении по пересеченной местности не тратит дополнительные ОП, имеет +1 к радиусу обзора и не требует [ICON_RES_HORSE] лошадей, в отличие от рыцарей, которых замещает."
+    },
+    {
+     "Text": "Великий Устюг|Великого Устюга|Великому Устюгу|Великий Устюг|Великим Устюгом|Великом Устюге",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Во многих странах мира Санта-Клауса знают как того, кто приносит детям подарки на Рождество. У него долгая история. Святой Николай был в четвертом веке епископом города Миры на территории современной Турции. Рассказы о его тайных дарах и о спасенных им детях сделали его их покровителем, а его праздник в декабре стал днем подарков. Голландские семьи отмечали его под именем Синтерклааса, и в Соединенных Штатах это имя превратилось в Санта-Клауса.[NEWLINE][NEWLINE]Стихотворение \"Визит святого Николая\", впервые напечатанное в газете города Трой, штат Нью-Йорк, 23 декабря 1823 года, дало его саням упряжку из восьми оленей. В последующие десятилетия художник-карикатурист Томас Наст рисовал его для журнала \"Harper's Weekly\", и на рисунке, вышедшем в декабре 1866 года, был указан его адрес: Santa Claussville, N.P., то есть \"North Pole\", Северный полюс. С тех пор он там и работает."
+    },
+    {
+     "Text": "Горшкоскреб",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Да будет светел твой праздник, о Санта-Клаус, хранитель списка и друг детей всего мира! С тех пор как люди рассказывают истории о зиме, твой народ не гасит горнов и не отходит от верстаков на вершине мира, где солнце заходит осенью и не возвращается до весны. На дрейфующих льдах он построил мастерскую, приручил оленей и научил их летать, и каждый год за одну-единственную ночь он разносит подарки по всем крышам Земли.[NEWLINE][NEWLINE]Но мир становится шире, добрый Санта, а твой список - длиннее. За льдами поднимаются новые народы: одни добры, а другие вовсе нет. Народ взывает к тебе: запряги оленей еще раз и не забудь ни одной печной трубы на свете. Вознаградишь ли ты добрых и будешь ли терпелив к злым? Сумеешь ли ты построить цивилизацию, в мастерской которой никогда не гаснет свет и которая выдержит испытание временем?"
+    },
+    {
+     "Text": "Дверенюх",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Дверехлоп",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Диммуборгир|Диммуборгира|Диммуборгиру|Диммуборгир|Диммуборгиром|Диммуборгире",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Добрый день. Осторожнее с оленями. Их только что покормили."
+    },
+    {
+     "Text": "Дребак|Дребака|Дребаку|Дребак|Дребаком|Дребаке",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Зайффен|Зайффена|Зайффену|Зайффен|Зайффеном|Зайффене",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "История"
+    },
+    {
+     "Text": "История"
+    },
+    {
+     "Text": "Йоль-фьорд|Йоль-фьорда|Йоль-фьорду|Йоль-фьорд|Йоль-фьордом|Йоль-фьорде",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Каутокейно|Каутокейно|Каутокейно|Каутокейно|Каутокейно|Каутокейно",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Каштановый Очаг|Каштанового Очага|Каштановому Очагу|Каштановый Очаг|Каштановым Очагом|Каштановом Очаге",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Колбасохват",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Корватунтури|Корватунтури|Корватунтури|Корватунтури|Корватунтури|Корватунтури",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Коротыш",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Кристкиндль|Кристкиндля|Кристкиндлю|Кристкиндль|Кристкиндлем|Кристкиндле",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Лауша|Лауши|Лауше|Лаушу|Лаушей|Лауше",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Ложколиз",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Лонгйир|Лонгйира|Лонгйиру|Лонгйир|Лонгйиром|Лонгйире",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Мастерская игрушек|мастерской игрушек|мастерской игрушек|мастерскую игрушек|мастерской игрушек|мастерской игрушек",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Мастерская потрудилась на славу, но в сани все не поместится. Возьмите что-нибудь наше, а мне уступите что-нибудь свое."
+    },
+    {
+     "Text": "Мастерскую игрушек может построить только Северный полюс; она замещает обычную мастерскую. Помимо всего, что дает мастерская, она приносит +1 [ICON_HAPPINESS_1] к настроению, а каждая обрабатываемая городом клетка тундры или снегов дает еще +1 [ICON_PRODUCTION] к производству. Стройте ее пораньше в городах, основанных в холодных землях, где мало других клеток, которые стоит обрабатывать."
+    },
+    {
+     "Text": "Мисколиз",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Мишурск|Мишурска|Мишурску|Мишурск|Мишурском|Мишурске",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Морозногорск|Морозногорска|Морозногорску|Морозногорск|Морозногорском|Морозногорске",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Мясной Крюк",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "На этот раз прошу я. Не могли бы вы уступить мне это ради Рождества?"
+    },
+    {
+     "Text": "Окногляд",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Оленья упряжка не уступает в силе рыцарям, которых замещает, но холмы, леса, джунгли и болота ее не замедляют. Она перелетает через горы, но теряет ОЗ, если заканчивает ход на клетке с горами. Пока вы не изучили оптику, она перелетает и через прибрежные воды, а затем ей приходится грузиться на борт, как и другим сухопутным юнитам. При модернизации она теряет \"Полет оленей\", поэтому сначала спустите ее на землю. Проводите ее через местность, которая замедляет другие конные юниты, нападайте на незащищенных лучников или катапульты и отступайте в тот же ход. Лошади ей не нужны, поэтому Северный полюс может содержать столько упряжек, сколько позволяет казна, но для модернизации каждой в кавалеристов понадобятся лошади. Как и рыцари, упряжка слаба при атаке городов и уязвима для пикинеров."
+    },
+    {
+     "Text": "Оленья упряжка|оленьей упряжки|оленьей упряжке|оленью упряжку|оленьей упряжкой|оленьей упряжке",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Омелино|Омелина|Омелину|Омелино|Омелином|Омелине",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Остролистово|Остролистова|Остролистову|Остролистово|Остролистовом|Остролистове",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Перелетает через горы, но теряет ОЗ, если заканчивает ход на клетке с горами. До изучения оптики перелетает и через прибрежные воды, а затем приходится грузиться на борт, как и другим сухопутным юнитам. При передвижении по пересеченной местности не тратит дополнительные ОП. +1 к радиусу обзора."
+    },
+    {
+     "Text": "Пока не появились фабрики, игрушки в тех областях Германии, которые ими славились, делали вручную, дома или в небольших мастерских. В деревнях Рудных гор целые семьи вырезали, вытачивали и расписывали деревянных зверей, кукол и солдатиков, особенно долгими зимами. Это было подспорьем при скудных доходах, а по мере упадка рудников этим ремеслом занималось все больше людей. Торговцы, многие из них из Нюрнберга, продавали их изделия на родине и за границей.[NEWLINE][NEWLINE]В деревнях Рудных гор игрушки делают и сейчас. Зайффен, где когда-то горняки добывали олово, сегодня известен деревянными игрушками и щелкунчиками."
+    },
+    {
+     "Text": "Полет оленей",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Полярн."
+    },
+    {
+     "Text": "Послушные и непослушные"
+    },
+    {
+     "Text": "Правитель Северного полюса"
+    },
+    {
+     "Text": "Пряничный Лог|Пряничного Лога|Пряничному Логу|Пряничный Лог|Пряничным Логом|Пряничном Логу",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Рованиеми|Рованиеми|Рованиеми|Рованиеми|Рованиеми|Рованиеми",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Саамы на севере Европы, ненцы в Сибири и другие народы Крайнего Севера уже много веков разводят северных оленей и издавна запрягают их в сани. Эти животные хорошо приспособлены к такой работе. Широкие копыта распределяют их вес на снегу, питаются они лишайником, который выкапывают из-под снега, а самки, что редкость среди оленей, носят рога наравне с самцами.[NEWLINE][NEWLINE]На севере Сибири найдены предметы, которым около двух тысяч лет и которые, по-видимому, были частями упряжи. Ненецкие оленеводы узнали в них снаряжение, с помощью которого молодых оленей приучают тянуть сани. Ненецкие семьи и сегодня кочуют со своими стадами, и некоторые из них проходят до тысячи километров в год."
+    },
+    {
+     "Text": "Савукоски|Савукоски|Савукоски|Савукоски|Савукоски|Савукоски",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Салазки|Салазок|Салазкам|Салазки|Салазками|Салазках",
+     "Gender": "masculine",
+     "Plurality": "2"
+    },
+    {
+     "Text": "Санта-Клаус",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Санта-Клаус",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Санта-Клаусвилль|Санта-Клаусвилля|Санта-Клаусвиллю|Санта-Клаусвилль|Санта-Клаусвиллем|Санта-Клаусвилле",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Сахарная Слива|Сахарной Сливы|Сахарной Сливе|Сахарную Сливу|Сахарной Сливой|Сахарной Сливе",
+     "Gender": "feminine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Свечекрад",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Северный полюс - самая северная точка Земли, место, где ось вращения планеты пересекает ее поверхность. Суши там нет. Полюс находится в Северном Ледовитом океане, где дрейфующие льды покрывают воду глубиной более четырех километров, а солнце восходит и заходит лишь раз в год.[NEWLINE][NEWLINE]Веками исследователи пытались добраться до него на кораблях, на санях и на воздушных шарах. В 1893 году Фритьоф Нансен дал своему кораблю \"Фрам\" вмерзнуть в лед и дрейфовать вместе с ним. Увидев, что дрейф не донесет его до полюса, Нансен покинул корабль, двинулся дальше по льду с одним спутником и в 1895 году подошел к полюсу ближе, чем кто-либо до него. Фредерик Кук и Роберт Пири утверждали, что побывали на полюсе, один в 1908 году, другой в 1909-м, и оба утверждения оспариваются до сих пор. Первыми, кто вне всяких сомнений увидел полюс, были Руаль Амундсен, Умберто Нобиле и их экипаж: в мае 1926 года они пролетели над ним на дирижабле \"Норвегия\". Ни о какой мастерской никто из них не сообщал."
+    },
+    {
+     "Text": "Северный полюс|Северного полюса|Северному полюсу|Северный полюс|Северным полюсом|Северном полюсе",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Северный полюс|Северного полюса|Северному полюсу|Северный полюс|Северным полюсом|Северном полюсе",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Северный полюс|Северного полюса|Северному полюсу|Северный полюс|Северным полюсом|Северном полюсе",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Снова вы. Ваша страница в моем списке заполнена, и мне пришлось начать вторую."
+    },
+    {
+     "Text": "Сугробово|Сугробова|Сугробову|Сугробово|Сугробовом|Сугробове",
+     "Gender": "neuter",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Уумманнак|Уумманнака|Уумманнаку|Уумманнак|Уумманнаком|Уумманнаке",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Химмельпфорт|Химмельпфорта|Химмельпфорту|Химмельпфорт|Химмельпфортом|Химмельпфорте",
+     "Gender": "masculine",
+     "Plurality": "1"
+    },
+    {
+     "Text": "Хо-хо-хо! Входите, входите, да стряхните снег с сапог. Меня зовут Санта-Клаус, а это Северный полюс. Имени можете не называть. Оно у меня записано."
+    },
+    {
+     "Text": "Что ж, в мастерской гаснет свет. Дверь можно было и не ломать. Ее никогда не запирали."
+    },
+    {
+     "Text": "Чужакам Север кажется пустым, но это не так. Я просил бы вас строить свои города подальше от моих."
+    },
+    {
+     "Text": "Я вижу ваших солдат у моей границы. Я, знаете ли, вижу всех. Отправьте их домой, пока никто не пострадал."
+    },
+    {
+     "Text": "Я и так раз в год пересекаю почти все границы. Может, закрепим это официально, в обе стороны?"
+    },
+    {
+     "Text": "ок. 270 г. - наши дни"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": "中古時代的快速單位，適合偵察與突襲敵人，僅限北極生產。可以飛越山嶽，但在山嶽上結束回合會受到傷害。研究光學之前還可以飛越近海，之後則須與其他地面單位一樣進行海運。該單位移動時無視地形移動力消耗，視野+1，且與所替代的騎士不同，無需[ICON_RES_HORSE]馬匹。"
+    },
+    {
+     "Text": "乖孩子與壞孩子"
+    },
+    {
+     "Text": "佳節的祝福獻給您，聖誕老人，名單的守護者、天下孩子的朋友。自從人們開始講述冬天的故事以來，您的人民便在世界之巔守著熔爐與工作檯，那裡的太陽在秋天落下，直到春天才會回來。他們在浮冰上建起工作坊，馴服馴鹿並教牠們飛翔，每年都在一夜之間把禮物送上世間的每一座屋頂。[NEWLINE][NEWLINE]然而世界日漸遼闊，善良的聖誕老人，您的名單也越來越長。冰原之外有新的國家興起，有些心懷善意，有些則絕非善類。您的人民正仰望著您，盼您再次套上馴鹿，不遺漏世上任何一根煙囪。您會獎賞善良的人，並耐心對待邪惡的人嗎？您能建起一個工作坊燈火長明、經得住時間考驗的文明嗎？"
+    },
+    {
+     "Text": "偷燭賊"
+    },
+    {
+     "Text": "偷香腸賊"
+    },
+    {
+     "Text": "克里斯特金德爾"
+    },
+    {
+     "Text": "冬至峽灣"
+    },
+    {
+     "Text": "冬青山"
+    },
+    {
+     "Text": "凱於圖凱努"
+    },
+    {
+     "Text": "刮鍋者"
+    },
+    {
+     "Text": "勞沙"
+    },
+    {
+     "Text": "北極"
+    },
+    {
+     "Text": "北極"
+    },
+    {
+     "Text": "北極"
+    },
+    {
+     "Text": "北極"
+    },
+    {
+     "Text": "北極領袖"
+    },
+    {
+     "Text": "北極點是地球的最北端，也就是地球自轉軸與地表相交之處。那裡沒有陸地。北極點位於北冰洋，漂浮的海冰之下是深達四公里以上的海水，太陽每年只升起一次，也只落下一次。[NEWLINE][NEWLINE]數百年來，探險家試圖乘船、駕雪橇或搭氣球到達那裡。1893年，弗里喬夫·南森讓自己的船「前進號」凍結在冰中，隨冰漂流。眼見漂流無法把船帶到北極點，他便離開船隻，只與一名同伴在冰上繼續前進，並於1895年到達比前人都更接近北極點的地方。弗雷德里克·庫克和羅伯特·皮里分別聲稱自己在1908年和1909年站上了北極點，但兩人的說法至今仍有爭議。最早確實看見北極點的，是羅爾德·阿蒙森、翁貝托·諾比萊和他們的機組人員，他們在1926年5月乘坐飛艇「挪威號」飛越其上空。他們之中沒有人提到過工作坊。"
+    },
+    {
+     "Text": "北歐的薩米人、西伯利亞的涅涅茨人以及其他極北民族飼養馴鹿已有許多世紀，也早就用牠們來拉雪橇。這種動物很適合這項工作。寬大的蹄子能在雪地上分散體重，牠們以從雪下挖出的地衣為食，而且在鹿類中十分罕見的是，雌鹿和雄鹿一樣會長角。[NEWLINE][NEWLINE]在西伯利亞北部，人們發現了一些約兩千年前的器物，看來是挽具的部件。涅涅茨牧人認出那是用來教年幼馴鹿拉雪橇的器具。時至今日，涅涅茨人的家庭仍隨鹿群遷徙，有些人一年要走多達一千公里。"
+    },
+    {
+     "Text": "又是你。名單上你的那一頁已經寫滿，我只好另開一頁。"
+    },
+    {
+     "Text": "反正大多數國家的邊境，我每年都要越過一次。不如把這件事正式定下來，對我們雙方都好？"
+    },
+    {
+     "Text": "可以飛越山嶽，但在山嶽上結束回合會受到傷害。研究光學之前還可以飛越近海，之後則須與其他地面單位一樣進行海運。移動時無視地形移動力消耗。視野+1。"
+    },
+    {
+     "Text": "呵、呵、呵！快請進，把靴子上的雪抖一抖。人們叫我聖誕老人，這裡是北極。您不必報上姓名，我已經記下來了。"
+    },
+    {
+     "Text": "啊，您來了！熱可可還燙著呢。"
+    },
+    {
+     "Text": "嗅門者"
+    },
+    {
+     "Text": "在世界許多地方，聖誕老人是在聖誕節為孩子們送來禮物的人。他的歷史十分悠久。聖尼古拉斯是四世紀時米拉的主教，該城位於今日的土耳其。他暗中贈禮和拯救孩童的故事，使他成為孩子們的主保聖人，而他在十二月的節日也成了送禮的日子。荷蘭家庭以「辛特克拉斯」之名慶祝這個節日，這個名字到了美國就變成了「聖誕老人」（Santa Claus）。[NEWLINE][NEWLINE]《聖尼古拉斯來訪》一詩於1823年12月23日首次刊登在紐約州特洛伊的一份報紙上，為他的雪橇配上了八隻馴鹿。此後數十年間，漫畫家托馬斯·納斯特為《哈潑週刊》描繪他的形象，而1866年12月的一幅畫更寫出了他的地址：Santa Claussville, N.P.，「N.P.」即「North Pole」，也就是北極。從那時起，他就一直在那裡工作。"
+    },
+    {
+     "Text": "在外人眼中北方空無一人，其實不然。請您把城市建得離我的城市遠一些。"
+    },
+    {
+     "Text": "在工廠出現之前，德國玩具產區的玩具都是在家中或小作坊裡手工製作的。在厄爾士山脈的村莊裡，全家人一起雕刻、車製和彩繪木製的動物、娃娃和士兵，在漫長的冬天裡尤其如此。他們以此貼補微薄的生計；隨著礦業衰落，更多人投入了這一行。商人們把他們的作品賣到國內外，其中許多人來自紐倫堡。[NEWLINE][NEWLINE]厄爾士山區至今仍在製作玩具。塞芬村昔日有礦工開採錫礦，如今則以木製玩具和胡桃鉗木偶聞名。"
+    },
+    {
+     "Text": "塞芬"
+    },
+    {
+     "Text": "大烏斯秋格"
+    },
+    {
+     "Text": "對城邦的[ICON_INFLUENCE]影響力下降速度減慢25%，低於零時恢復速度加快50%。單位可自由進出城邦領土。[ICON_RES_COAL]煤炭資源產量加倍。"
+    },
+    {
+     "Text": "工作坊忙個不停，雪橇都裝不下了。請拿些我們的東西去，也留一些您的東西給我吧。"
+    },
+    {
+     "Text": "工作坊的燈就這樣熄了。您本不必破門而入。這扇門從來沒有上過鎖。"
+    },
+    {
+     "Text": "希默爾普福特"
+    },
+    {
+     "Text": "德勒巴克"
+    },
+    {
+     "Text": "您好。請小心馴鹿，牠們才剛吃飽。"
+    },
+    {
+     "Text": "我看見你的士兵就在我的邊境。你要知道，我看得見每一個人。趁還沒有人受傷，讓他們回家吧。"
+    },
+    {
+     "Text": "摔門者"
+    },
+    {
+     "Text": "暖栗鎮"
+    },
+    {
+     "Text": "朗伊爾城"
+    },
+    {
+     "Text": "槲寄生鎮"
+    },
+    {
+     "Text": "歷史"
+    },
+    {
+     "Text": "歷史"
+    },
+    {
+     "Text": "每個已工作的凍土與雪原單元格提供+1[ICON_PRODUCTION]生產力。允許[ICON_PRODUCTION]生產力由該城市通過商路運輸到您的文明內的其他城市。"
+    },
+    {
+     "Text": "烏馬納克"
+    },
+    {
+     "Text": "玩具工作坊"
+    },
+    {
+     "Text": "玩具工作坊僅限北極建造，替代工作坊。除了工作坊原有的效果外，還提供1點[ICON_HAPPINESS_1]幸福度，且該城市每個已工作的凍土或雪原單元格額外產出1點[ICON_PRODUCTION]生產力。在寒冷地帶建立的城市，周圍少有其他值得開發的單元格，應儘早建造。"
+    },
+    {
+     "Text": "矮冬瓜"
+    },
+    {
+     "Text": "科爾瓦通圖里"
+    },
+    {
+     "Text": "窺窗者"
+    },
+    {
+     "Text": "糖梅鎮"
+    },
+    {
+     "Text": "約270 AD-現今"
+    },
+    {
+     "Text": "羅瓦涅米"
+    },
+    {
+     "Text": "聖誕老人"
+    },
+    {
+     "Text": "聖誕老人"
+    },
+    {
+     "Text": "聖誕老人鎮"
+    },
+    {
+     "Text": "肉鉤子"
+    },
+    {
+     "Text": "胡桃鉗灣"
+    },
+    {
+     "Text": "舔勺者"
+    },
+    {
+     "Text": "舔碗者"
+    },
+    {
+     "Text": "薑餅谷"
+    },
+    {
+     "Text": "薩武科斯基"
+    },
+    {
+     "Text": "迪穆博爾吉爾"
+    },
+    {
+     "Text": "這一次換我來請求。看在聖誕節的份上，您能把這個分給我嗎？"
+    },
+    {
+     "Text": "金蔥鎮"
+    },
+    {
+     "Text": "雪堆鎮"
+    },
+    {
+     "Text": "雪橇鎮"
+    },
+    {
+     "Text": "霜嶺"
+    },
+    {
+     "Text": "馴鹿雪橇"
+    },
+    {
+     "Text": "馴鹿雪橇的戰鬥力與所替代的騎士相同，但不會因丘陵、森林、叢林和濕地而減慢速度。它可以飛越山嶽，但在山嶽上結束回合會受到傷害。研究光學之前，它還可以飛越近海；之後則須與其他地面單位一樣進行海運。晉升後會失去「馴鹿飛行」，因此請先讓它降落到陸地，再行晉升。用它穿過會拖慢其他騎乘單位的地形，襲擊缺乏保護的弓箭手或投石車，並在同一回合內撤退。由於無需馬匹，只要負擔得起，北極想生產多少都可以，但每一架晉升為騎兵時都需要馬匹。它與騎士一樣不擅長攻擊城市，且被長槍兵克制。"
+    },
+    {
+     "Text": "馴鹿飛行"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "+1 [ICON_PRODUCTION] Production from each worked Tundra and Snow tile. Allows [ICON_PRODUCTION] Production to be moved from this city along trade routes inside your civilization."
+    },
+    {
+     "Text": "Ah, there you are! The cocoa is still hot."
+    },
+    {
+     "Text": "Before factories, the toys of Germany's toymaking regions were made by hand, at home or in small shops. In the villages of the Ore Mountains, whole families carved, turned and painted wooden animals, dolls and soldiers, above all in the long winters. The work added to a poor living, and more people took up the trade as the mines declined. Merchants, many of them from Nuremberg, sold their work at home and abroad.[NEWLINE][NEWLINE]Toys are still made in those villages. Seiffen, where miners once dug for tin, is known today for its wooden toys and nutcrackers."
+    },
+    {
+     "Text": "Bowl-Licker"
+    },
+    {
+     "Text": "Candle-Stealer"
+    },
+    {
+     "Text": "Chestnut Hearth"
+    },
+    {
+     "Text": "Christkindl"
+    },
+    {
+     "Text": "Dimmuborgir"
+    },
+    {
+     "Text": "Door-Slammer"
+    },
+    {
+     "Text": "Door-Sniffer"
+    },
+    {
+     "Text": "Drøbak"
+    },
+    {
+     "Text": "Fast Medieval Era Unit used to scout ahead and raid the enemy. Only the North Pole may build it. It flies over Mountains, but takes damage if ending its turn on one. It flies over Coast until Optics is researched, then embarks like other land units. This Unit ignores terrain costs when moving, has +1 Sight, and does not require the [ICON_RES_HORSE] Horses resource of the Knight it replaces."
+    },
+    {
+     "Text": "Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving. +1 Sight."
+    },
+    {
+     "Text": "For once I am the one asking. Could you spare this, for Christmas?"
+    },
+    {
+     "Text": "Frostfell"
+    },
+    {
+     "Text": "Gingerbread Hollow"
+    },
+    {
+     "Text": "Good day to you. Mind the reindeer. They have only just been fed."
+    },
+    {
+     "Text": "Himmelpfort"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Ho, ho, ho! Come in, come in, and stamp the snow from your boots. I am called Santa Claus, and this is the North Pole. No need to tell me your name. I have it written down."
+    },
+    {
+     "Text": "Holly Hill"
+    },
+    {
+     "Text": "I cross most borders once a year as it is. Shall we make it official, for both of us?"
+    },
+    {
+     "Text": "I see your soldiers at my border. I see everyone, you know. Send them home before somebody is hurt."
+    },
+    {
+     "Text": "Kautokeino"
+    },
+    {
+     "Text": "Korvatunturi"
+    },
+    {
+     "Text": "Lauscha"
+    },
+    {
+     "Text": "Leader of The North Pole"
+    },
+    {
+     "Text": "Longyearbyen"
+    },
+    {
+     "Text": "Meat-Hook"
+    },
+    {
+     "Text": "Mistletoe"
+    },
+    {
+     "Text": "Naughty or Nice"
+    },
+    {
+     "Text": "North Polar"
+    },
+    {
+     "Text": "North Pole"
+    },
+    {
+     "Text": "North Pole"
+    },
+    {
+     "Text": "Nutcracker Bay"
+    },
+    {
+     "Text": "Pot-Scraper"
+    },
+    {
+     "Text": "Reindeer Flight"
+    },
+    {
+     "Text": "Reindeer Sleigh"
+    },
+    {
+     "Text": "Rovaniemi"
+    },
+    {
+     "Text": "Santa Claus is known in much of the world as the man who brings presents to children at Christmas. He has a long history. Saint Nicholas was a bishop of Myra, in what is now Turkey, in the fourth century. Stories of his secret gifts, and of the children he saved, made him their patron, and his feast in December became a day for giving. Dutch families kept it as Sinterklaas, and in the United States that name became Santa Claus.[NEWLINE][NEWLINE]The poem \"A Visit from St. Nicholas,\" first printed in a newspaper in Troy, New York, on December 23, 1823, gave his sleigh a team of eight reindeer. In the decades that followed, the cartoonist Thomas Nast drew him for Harper's Weekly, and a picture of December 1866 gave his address: Santa Claussville, N.P., for North Pole. He has worked from there ever since."
+    },
+    {
+     "Text": "Santa Claus"
+    },
+    {
+     "Text": "Santa Claus"
+    },
+    {
+     "Text": "Santa Claussville"
+    },
+    {
+     "Text": "Sausage-Thief"
+    },
+    {
+     "Text": "Savukoski"
+    },
+    {
+     "Text": "Season's greetings to you, Santa Claus, keeper of the list and friend of children everywhere. For as long as tales of winter have been told, your people have kept their forges and workbenches busy at the top of the world, where the sun sets in autumn and does not return until spring. On drifting ice they raised a workshop, they tamed the reindeer and taught them to fly, and in a single night each year they have carried gifts to every roof on Earth.[NEWLINE][NEWLINE]But the world grows wide, good Santa, and your list grows longer. New nations rise beyond the ice, some of them kind, and some of them not kind at all. Your people look to you now to harness the reindeer once more, and to see that no chimney in the world is forgotten. Will you reward the good and be patient with the wicked? Can you build a civilization whose workshop never goes dark, one that will stand the test of time?"
+    },
+    {
+     "Text": "Seiffen"
+    },
+    {
+     "Text": "Snowdrift"
+    },
+    {
+     "Text": "So the workshop goes dark. You need not have broken down the door. It was never locked."
+    },
+    {
+     "Text": "Spoon-Licker"
+    },
+    {
+     "Text": "Stubby"
+    },
+    {
+     "Text": "Sugarplum"
+    },
+    {
+     "Text": "The North Pole is the northernmost point on Earth, the place where the planet's axis of rotation meets its surface. There is no land there. The Pole lies in the Arctic Ocean, where drifting sea ice covers water more than four kilometers deep, and the sun rises and sets only once each year.[NEWLINE][NEWLINE]For centuries explorers tried to reach it by ship, by sled and by balloon. In 1893 Fridtjof Nansen let his ship Fram freeze into the ice and drift with it. When he saw that the drift would not carry her to the Pole, he left her and went on over the ice with one companion, and in 1895 he came closer than anyone before him. Frederick Cook and Robert Peary each claimed to have stood at the Pole, in 1908 and 1909, and both claims are still disputed. The first to see it beyond doubt were Roald Amundsen, Umberto Nobile and their crew, who flew over it in the airship Norge in May 1926. None of them reported a workshop."
+    },
+    {
+     "Text": "The North Pole"
+    },
+    {
+     "Text": "The North looks empty to strangers, but it is not. I would ask you to build your towns farther from mine."
+    },
+    {
+     "Text": "The Reindeer Sleigh is as strong as the Knight it replaces, but Hills, Forest, Jungle and Marsh do not slow it down. It flies over Mountains, but takes damage if it ends its turn on one. Until you research Optics it flies over Coast too; after that it embarks like other land units. It loses Reindeer Flight when it is upgraded, so bring it down to land first. Use it to pass through country that slows other mounted Units, strike an exposed Archer or Catapult, and withdraw in the same turn. Because it needs no Horses, the North Pole can field as many as it can pay for, but each one needs Horses to be upgraded to Cavalry. Like the Knight, it is weak when attacking cities and vulnerable to Pikemen."
+    },
+    {
+     "Text": "The Sámi of northern Europe, the Nenets of Siberia and other peoples of the far north have kept reindeer for many centuries, and have long harnessed them to sleds. The animals are well suited to the work. Their broad hooves spread their weight on snow, they feed on lichen that they dig from beneath it, and, unusually among deer, females grow antlers as well as males.[NEWLINE][NEWLINE]What appear to be pieces of harness, some two thousand years old, have been found in northern Siberia. Nenets herders recognized them as gear for teaching young reindeer to pull a sled. Nenets families still travel with their herds today, some of them for as much as a thousand kilometers in a year."
+    },
+    {
+     "Text": "The Toy Workshop is the North Polar replacement for the Workshop. In addition to the abilities of the Workshop, it provides 1 [ICON_HAPPINESS_1] Happiness, and each Tundra or Snow tile worked by the city yields 1 additional [ICON_PRODUCTION] Production. Build it early in cities founded in cold land, where few other tiles are worth working."
+    },
+    {
+     "Text": "The workshop has been busy, and the sleigh will only carry so much. Take something of ours, and let me have something of yours."
+    },
+    {
+     "Text": "Tinselton"
+    },
+    {
+     "Text": "Toboggan"
+    },
+    {
+     "Text": "Toy Workshop"
+    },
+    {
+     "Text": "Uummannaq"
+    },
+    {
+     "Text": "Veliky Ustyug"
+    },
+    {
+     "Text": "Window-Spy"
+    },
+    {
+     "Text": "You again. Your page of my list is full, and I have had to start a second."
+    },
+    {
+     "Text": "Yulefjord"
+    },
+    {
+     "Text": "[ICON_INFLUENCE] Influence with City-States degrades 25% slower, and recovers from below zero 50% faster. Units may enter City-State territory freely. [ICON_RES_COAL] Coal resources provide double quantity."
+    },
+    {
+     "Text": "c. 270 AD - present"
+    }
+   ]
+  },
+  "Leader_Flavors": {
+   "added": [
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 7
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 7
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 7
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 9
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 7
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 6
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 6
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 7
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 6
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 4
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 7
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 4
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 4
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 3
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 4
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 7
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 7
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 6
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 6
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 4
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 4
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 6
+    }
+   ]
+  },
+  "Leader_MajorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 4
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 3
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 8
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 4
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 4
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 2
+    }
+   ]
+  },
+  "Leader_MinorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 3
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 3
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 8
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 3
+    },
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 8
+    }
+   ]
+  },
+  "Leader_Traits": {
+   "added": [
+    {
+     "LeaderType": "LEADER_XMAS_SANTA_CLAUS",
+     "TraitType": "TRAIT_XMAS_NAUGHTY_OR_NICE"
+    }
+   ]
+  },
+  "Leaders": {
+   "added": [
+    {
+     "Type": "LEADER_XMAS_SANTA_CLAUS",
+     "Description": "«Santa Claus»",
+     "Civilopedia": "«Santa Claus is known in much of the world as the man who brings presents to children at Christmas. He has a long history. Saint Nicholas was a bishop of Myra, in what is now Turkey, in the fourth century. Stories of his secret gifts, and of the children he saved, made him their patron, and his feast in December became a day for giving. Dutch families kept it as Sinterklaas, and in the United States that name became Santa Claus.[NEWLINE][NEWLINE]The poem \"A Visit from St. Nicholas,\" first printed in a newspaper in Troy, New York, on December 23, 1823, gave his sleigh a team of eight reindeer. In the decades that followed, the cartoonist Thomas Nast drew him for Harper's Weekly, and a picture of December 1866 gave his address: Santa Claussville, N.P., for North Pole. He has worked from there ever since.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED=c. 270 AD - present | NAME=Santa Claus | SUBTITLE=Leader of The North Pole | TEXT_1=Santa Claus is known in much of the world as the man who brings presents to children at Christmas. He has a long history. Saint Nicholas was a bishop of Myra, in what is now Turkey, in the fourth century. Stories of his secret gifts, and of the children he saved, made him their patron, and his feast in December became a day for giving. Dutch families kept it as Sinterklaas, and in the United States that name became Santa Claus.[NEWLINE][NEWLINE]The poem \"A Visit from St. Nicholas,\" first printed in a newspaper in Troy, New York, on December 23, 1823, gave his sleigh a team of eight reindeer. In the decades that followed, the cartoonist Thomas Nast drew him for Harper's Weekly, and a picture of December 1866 gave his address: Santa Claussville, N.P., for North Pole. He has worked from there ever since.»",
+     "ArtDefineTag": "FC_27C83F55_LeaderScene_CivThe_North_Pole.xml",
+     "VictoryCompetitiveness": 4,
+     "WonderCompetitiveness": 5,
+     "MinorCivCompetitiveness": 8,
+     "Boldness": 3,
+     "DiploBalance": 6,
+     "WarmongerHate": 7,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 8,
+     "DoFWillingness": 8,
+     "Loyalty": 8,
+     "Neediness": 4,
+     "Forgiveness": 4,
+     "Chattiness": 7,
+     "Meanness": 4,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_XMAS_SANTA_CLAUS"
+    }
+   ]
+  },
+  "PlayerColors": {
+   "added": [
+    {
+     "Type": "PLAYERCOLOR_XMAS_THE_NORTH_POLE",
+     "PrimaryColor": "COLOR_PLAYER_XMAS_THE_NORTH_POLE_ICON",
+     "SecondaryColor": "COLOR_PLAYER_XMAS_THE_NORTH_POLE_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    }
+   ]
+  },
+  "Trait_ResourceQuantityModifiers": {
+   "added": [
+    {
+     "TraitType": "TRAIT_XMAS_NAUGHTY_OR_NICE",
+     "ResourceType": "RESOURCE_COAL",
+     "ResourceQuantityModifier": 100
+    }
+   ]
+  },
+  "Traits": {
+   "added": [
+    {
+     "Type": "TRAIT_XMAS_NAUGHTY_OR_NICE",
+     "Description": "«[ICON_INFLUENCE] Influence with City-States degrades 25% slower, and recovers from below zero 50% faster. Units may enter City-State territory freely. [ICON_RES_COAL] Coal resources provide double quantity.»",
+     "ShortDescription": "«Naughty or Nice»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 50,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 0,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0
+    }
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "SelectionSound": "AS2D_SELECT_KNIGHT",
+     "FirstSelectionSound": "AS2D_BIRTH_KNIGHT"
+    }
+   ]
+  },
+  "UnitPromotions": {
+   "added": [
+    {
+     "Type": "PROMOTION_XMAS_REINDEER_FLIGHT",
+     "Description": "«Reindeer Flight»",
+     "Help": "«Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving. +1 Sight.»",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_PROMOTION_XMAS_REINDEER_FLIGHT",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 0,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Sound": "AS2D_IF_LEVELUP",
+     "CannotBeChosen": 1,
+     "LostWithUpgrade": 1,
+     "NotWithUpgrade": 0,
+     "InstaHeal": 0,
+     "Leader": 0,
+     "Blitz": 0,
+     "Amphib": 0,
+     "River": 0,
+     "EnemyRoute": 0,
+     "RivalTerritory": 0,
+     "MustSetUpToRangedAttack": 0,
+     "RangedSupportFire": 0,
+     "CanMoveAfterAttacking": 0,
+     "AlwaysHeal": 0,
+     "HealOutsideFriendly": 0,
+     "HillsDoubleMove": 0,
+     "RoughTerrainEndsTurn": 0,
+     "IgnoreTerrainCost": 1,
+     "HoveringUnit": 1,
+     "FlatMovementCost": 0,
+     "CanMoveImpassable": 1,
+     "NoCapture": 0,
+     "OnlyDefensive": 0,
+     "NoDefensiveBonus": 0,
+     "NukeImmune": 0,
+     "HiddenNationality": 0,
+     "AlwaysHostile": 0,
+     "NoRevealMap": 0,
+     "Recon": 0,
+     "CanMoveAllTerrain": 0,
+     "FreePillageMoves": 0,
+     "AirSweepCapable": 0,
+     "AllowsEmbarkation": 0,
+     "EmbarkedAllWater": 0,
+     "HealIfDestroyExcludesBarbarians": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "CityAttackOnly": 0,
+     "CaptureDefeatedEnemy": 0,
+     "HealOnPillage": 0,
+     "IgnoreGreatGeneralBenefit": 0,
+     "IgnoreZOC": 0,
+     "HasPostCombatPromotions": 0,
+     "PostCombatPromotionsExclusive": 0,
+     "RangedAttackModifier": 0,
+     "InterceptionCombatModifier": 0,
+     "InterceptionDefenseDamageModifier": 0,
+     "AirSweepCombatModifier": 0,
+     "ExtraAttacks": 0,
+     "ExtraNavalMovement": 0,
+     "VisibilityChange": 1,
+     "MovesChange": 0,
+     "MoveDiscountChange": 0,
+     "RangeChange": 0,
+     "InterceptChanceChange": 0,
+     "NumInterceptionChange": 0,
+     "EvasionChange": 0,
+     "CargoChange": 0,
+     "EnemyHealChange": 0,
+     "NeutralHealChange": 0,
+     "FriendlyHealChange": 0,
+     "SameTileHealChange": 0,
+     "AdjacentTileHealChange": 0,
+     "EnemyDamageChance": 0,
+     "NeutralDamageChance": 0,
+     "EnemyDamage": 0,
+     "NeutralDamage": 0,
+     "CombatPercent": 0,
+     "CityAttack": 0,
+     "CityDefense": 0,
+     "RangedDefenseMod": 0,
+     "HillsAttack": 0,
+     "HillsDefense": 0,
+     "OpenAttack": 0,
+     "OpenRangedAttackMod": 0,
+     "OpenDefense": 0,
+     "RoughAttack": 0,
+     "RoughRangedAttackMod": 0,
+     "RoughDefense": 0,
+     "AttackFortifiedMod": 0,
+     "AttackWoundedMod": 0,
+     "FlankAttackModifier": 0,
+     "NearbyEnemyCombatMod": 0,
+     "NearbyEnemyCombatRange": 0,
+     "UpgradeDiscount": 0,
+     "ExperiencePercent": 0,
+     "AdjacentMod": 0,
+     "AttackMod": 0,
+     "DefenseMod": 0,
+     "DropRange": 0,
+     "GreatGeneral": 0,
+     "GreatAdmiral": 0,
+     "GreatGeneralModifier": 0,
+     "GreatGeneralReceivesMovement": 0,
+     "GreatGeneralCombatModifier": 0,
+     "FriendlyLandsModifier": 0,
+     "FriendlyLandsAttackModifier": 0,
+     "OutsideFriendlyLandsModifier": 0,
+     "HPHealedIfDestroyEnemy": 0,
+     "ExtraWithdrawal": 0,
+     "EmbarkExtraVisibility": 0,
+     "EmbarkDefenseModifier": 0,
+     "CapitalDefenseModifier": 0,
+     "CapitalDefenseFalloff": 0,
+     "CityAttackPlunderModifier": 0,
+     "ReligiousStrengthLossRivalTerritory": 0,
+     "TradeMissionInfluenceModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "GoldenAgeValueFromKills": 0,
+     "Sapper": 0,
+     "HeavyCharge": 0,
+     "PediaType": "PEDIA_ATTRIBUTES",
+     "PediaEntry": "«Reindeer Flight»"
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "UnitAIType": "UNITAI_DEFENSE"
+    },
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "UnitAIType": "UNITAI_FAST_ATTACK"
+    }
+   ]
+  },
+  "Unit_ClassUpgrades": {
+   "added": [
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "UnitClassType": "UNITCLASS_CAVALRY"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 3
+    },
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 9
+    }
+   ]
+  },
+  "Unit_FreePromotions": {
+   "added": [
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "PromotionType": "PROMOTION_CAN_MOVE_AFTER_ATTACKING"
+    },
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "PromotionType": "PROMOTION_CITY_PENALTY"
+    },
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "PromotionType": "PROMOTION_NO_DEFENSIVE_BONUSES"
+    },
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "PromotionType": "PROMOTION_XMAS_REINDEER_FLIGHT"
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_XMAS_REINDEER_SLEIGH",
+     "Description": "«Reindeer Sleigh»",
+     "Civilopedia": "«The Sámi of northern Europe, the Nenets of Siberia and other peoples of the far north have kept reindeer for many centuries, and have long harnessed them to sleds. The animals are well suited to the work. Their broad hooves spread their weight on snow, they feed on lichen that they dig from beneath it, and, unusually among deer, females grow antlers as well as males.[NEWLINE][NEWLINE]What appear to be pieces of harness, some two thousand years old, have been found in northern Siberia. Nenets herders recognized them as gear for teaching young reindeer to pull a sled. Nenets families still travel with their herds today, some of them for as much as a thousand kilometers in a year.»",
+     "Strategy": "«The Reindeer Sleigh is as strong as the Knight it replaces, but Hills, Forest, Jungle and Marsh do not slow it down. It flies over Mountains, but takes damage if it ends its turn on one. Until you research Optics it flies over Coast too; after that it embarks like other land units. It loses Reindeer Flight when it is upgraded, so bring it down to land first. Use it to pass through country that slows other mounted Units, strike an exposed Archer or Catapult, and withdraw in the same turn. Because it needs no Horses, the North Pole can field as many as it can pay for, but each one needs Horses to be upgraded to Cavalry. Like the Knight, it is weak when attacking cities and vulnerable to Pikemen.»",
+     "Help": "«Fast Medieval Era Unit used to scout ahead and raid the enemy. Only the North Pole may build it. It flies over Mountains, but takes damage if ending its turn on one. It flies over Coast until Optics is researched, then embarks like other land units. This Unit ignores terrain costs when moving, has +1 Sight, and does not require the [ICON_RES_HORSE] Horses resource of the Knight it replaces.»",
+     "Combat": 20,
+     "RangedCombat": 0,
+     "Cost": 120,
+     "FaithCost": 240,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 4,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_KNIGHT",
+     "CombatClass": "UNITCOMBAT_MOUNTED",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_FAST_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_CHIVALRY",
+     "ObsoleteTech": "TECH_MILITARY_SCIENCE",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_CAVALRY",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 25,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 0,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_KNIGHT",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "QUADRUPED",
+     "UnitFlagIconOffset": 0,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_UNIT_XMAS_REINDEER_SLEIGH",
+     "UnitFlagAtlas": "ATLAS_UNIT_XMAS_REINDEER_SLEIGH__FLAG"
+    }
+   ]
+  }
+ }
+}

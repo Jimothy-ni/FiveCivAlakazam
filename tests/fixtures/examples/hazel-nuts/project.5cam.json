@@ -1,0 +1,56 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "Hazel Nuts",
+    "teaser": "Hazel Nuts, an example mod made with 5CAM.",
+    "description": "Hazel Nuts, an example mod made with 5CAM.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "B1058CEA-037B-4943-9AFE-936B87908A67",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": ""
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "resource",
+      "row": {
+        "new": "RESOURCE_TRUFFLES"
+      },
+      "name": "Hazel Nuts",
+      "columns": {
+        "ResourceClassType": "RESOURCECLASS_LUXURY",
+        "Happiness": 4,
+        "OnlyMinorCivs": 1
+      },
+      "texts": {
+        "Help": "A prized forest delicacy."
+      },
+      "assets": {},
+      "ext": {},
+      "lists": {
+        "Resource_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_FOOD",
+              "Yield": 1
+            },
+            {
+              "YieldType": "YIELD_GOLD",
+              "Yield": 2
+            }
+          ]
+        }
+      },
+      "dbName": "HAZEL_NUTS"
+    }
+  ],
+  "assets": []
+}

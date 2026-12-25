@@ -1,0 +1,11 @@
+{
+  // The renderer alone, with no Node types: it runs in the browser sandbox, so
+  // any Node global or node: import reached from src/renderer (including
+  // through src/core) fails here. Vite's own types come from
+  // src/renderer/src/vite-env.d.ts.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": []
+  },
+  "include": ["src/renderer"]
+}

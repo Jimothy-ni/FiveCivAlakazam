@@ -1,0 +1,6861 @@
+{
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BUILDING_ADV_B_BA": [
+   "BuildingClasses.Description@BUILDINGCLASS_ADV_B_BA",
+   "Buildings.Description@BUILDING_ADV_B_BA"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BA_HELP": [
+   "(under TXT_KEY_BUILDING_ADV_B_BA)",
+   "Buildings.Help@BUILDING_ADV_B_BA"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BA_PEDIA": [
+   "(under TXT_KEY_BUILDING_ADV_B_BA)",
+   "Buildings.Civilopedia@BUILDING_ADV_B_BA"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BA_STRATEGY": [
+   "(under TXT_KEY_BUILDING_ADV_B_BA)",
+   "Buildings.Strategy@BUILDING_ADV_B_BA"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BB": [
+   "BuildingClasses.Description@BUILDINGCLASS_ADV_B_BB",
+   "Buildings.Description@BUILDING_ADV_B_BB"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BB_HELP": [
+   "(under TXT_KEY_BUILDING_ADV_B_BB)",
+   "Buildings.Help@BUILDING_ADV_B_BB"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BB_PEDIA": [
+   "(under TXT_KEY_BUILDING_ADV_B_BB)",
+   "Buildings.Civilopedia@BUILDING_ADV_B_BB"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BB_STRATEGY": [
+   "(under TXT_KEY_BUILDING_ADV_B_BB)",
+   "Buildings.Strategy@BUILDING_ADV_B_BB"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BC": [
+   "BuildingClasses.Description@BUILDINGCLASS_ADV_B_BC",
+   "Buildings.Description@BUILDING_ADV_B_BC"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BC_HELP": [
+   "(under TXT_KEY_BUILDING_ADV_B_BC)",
+   "Buildings.Help@BUILDING_ADV_B_BC"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BC_PEDIA": [
+   "(under TXT_KEY_BUILDING_ADV_B_BC)",
+   "Buildings.Civilopedia@BUILDING_ADV_B_BC"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BC_STRATEGY": [
+   "(under TXT_KEY_BUILDING_ADV_B_BC)",
+   "Buildings.Strategy@BUILDING_ADV_B_BC"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BD": [
+   "BuildingClasses.Description@BUILDINGCLASS_ADV_B_BD",
+   "Buildings.Description@BUILDING_ADV_B_BD"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BD_HELP": [
+   "(under TXT_KEY_BUILDING_ADV_B_BD)",
+   "Buildings.Help@BUILDING_ADV_B_BD"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BD_PEDIA": [
+   "(under TXT_KEY_BUILDING_ADV_B_BD)",
+   "Buildings.Civilopedia@BUILDING_ADV_B_BD"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BD_STRATEGY": [
+   "(under TXT_KEY_BUILDING_ADV_B_BD)",
+   "Buildings.Strategy@BUILDING_ADV_B_BD"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BE": [
+   "Buildings.Description@BUILDING_ADV_B_BE"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BE_HELP": [
+   "(under TXT_KEY_BUILDING_ADV_B_BE)",
+   "Buildings.Help@BUILDING_ADV_B_BE"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BE_PEDIA": [
+   "(under TXT_KEY_BUILDING_ADV_B_BE)",
+   "Buildings.Civilopedia@BUILDING_ADV_B_BE"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BE_STRATEGY": [
+   "(under TXT_KEY_BUILDING_ADV_B_BE)",
+   "Buildings.Strategy@BUILDING_ADV_B_BE"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BF": [
+   "BuildingClasses.Description@BUILDINGCLASS_ADV_B_BF",
+   "Buildings.Description@BUILDING_ADV_B_BF"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BF_HELP": [
+   "(under TXT_KEY_BUILDING_ADV_B_BF)",
+   "Buildings.Help@BUILDING_ADV_B_BF"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BF_PEDIA": [
+   "(under TXT_KEY_BUILDING_ADV_B_BF)",
+   "Buildings.Civilopedia@BUILDING_ADV_B_BF"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BF_STRATEGY": [
+   "(under TXT_KEY_BUILDING_ADV_B_BF)",
+   "Buildings.Strategy@BUILDING_ADV_B_BF"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BG": [
+   "BuildingClasses.Description@BUILDINGCLASS_ADV_B_BG",
+   "Buildings.Description@BUILDING_ADV_B_BG"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BG_HELP": [
+   "(under TXT_KEY_BUILDING_ADV_B_BG)",
+   "Buildings.Help@BUILDING_ADV_B_BG"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BG_PEDIA": [
+   "(under TXT_KEY_BUILDING_ADV_B_BG)",
+   "Buildings.Civilopedia@BUILDING_ADV_B_BG"
+  ],
+  "TXT_KEY_BUILDING_ADV_B_BG_STRATEGY": [
+   "(under TXT_KEY_BUILDING_ADV_B_BG)",
+   "Buildings.Strategy@BUILDING_ADV_B_BG"
+  ],
+  "TXT_KEY_BUILD_ADV_I_IA": [
+   "Builds.Description@BUILD_ADV_I_IA"
+  ],
+  "TXT_KEY_BUILD_ADV_I_IA_HELP": [
+   "(under TXT_KEY_BUILD_ADV_I_IA)",
+   "Builds.Help@BUILD_ADV_I_IA"
+  ],
+  "TXT_KEY_BUILD_ADV_I_IB": [
+   "Builds.Description@BUILD_ADV_I_IB"
+  ],
+  "TXT_KEY_BUILD_ADV_I_IB_HELP": [
+   "(under TXT_KEY_BUILD_ADV_I_IB)",
+   "Builds.Help@BUILD_ADV_I_IB"
+  ],
+  "TXT_KEY_BUILD_ADV_I_IC": [
+   "Builds.Description@BUILD_ADV_I_IC"
+  ],
+  "TXT_KEY_BUILD_ADV_I_IC_HELP": [
+   "(under TXT_KEY_BUILD_ADV_I_IC)",
+   "Builds.Help@BUILD_ADV_I_IC"
+  ],
+  "TXT_KEY_BUILD_ADV_I_ID": [
+   "Builds.Description@BUILD_ADV_I_ID"
+  ],
+  "TXT_KEY_BUILD_ADV_I_ID_HELP": [
+   "(under TXT_KEY_BUILD_ADV_I_ID)",
+   "Builds.Help@BUILD_ADV_I_ID"
+  ],
+  "TXT_KEY_CITY_NAME_ADV_HYPERBOREA_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_ADV_HYPERBOREA"
+  ],
+  "TXT_KEY_CITY_NAME_ADV_HYPERBOREA_1": [
+   "Civilization_CityNames.CityName@CIVILIZATION_ADV_HYPERBOREA"
+  ],
+  "TXT_KEY_CIV5_5CAM_ADV_HYPERBOREA": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_ADV_HYPERBOREA"
+  ],
+  "TXT_KEY_CIV5_5CAM_ADV_HYPERBOREA_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_ADV_HYPERBOREA)"
+  ],
+  "TXT_KEY_CIV5_5CAM_ADV_HYPERBOREA_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_ADV_HYPERBOREA)"
+  ],
+  "TXT_KEY_CIVILIZATION_ADV_HYPERBOREA_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_ADV_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILIZATION_ADV_HYPERBOREA_DESC": [
+   "Civilizations.Description@CIVILIZATION_ADV_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILIZATION_ADV_HYPERBOREA_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_ADV_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILIZATION_ADV_HYPERBOREA_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_ADV_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS": [
+   "Leaders.CivilopediaTag@LEADER_ADV_BOREAS"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_ADV_BOREAS)",
+   "Leaders.Civilopedia@LEADER_ADV_BOREAS"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_IA": [
+   "Improvements.Description@IMPROVEMENT_ADV_I_IA"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_IA_HELP": [
+   "(under TXT_KEY_IMPROVEMENT_ADV_I_IA)",
+   "Improvements.Help@IMPROVEMENT_ADV_I_IA"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_IA_PEDIA": [
+   "(under TXT_KEY_IMPROVEMENT_ADV_I_IA)",
+   "Improvements.Civilopedia@IMPROVEMENT_ADV_I_IA"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_IB": [
+   "Improvements.Description@IMPROVEMENT_ADV_I_IB"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_IB_HELP": [
+   "(under TXT_KEY_IMPROVEMENT_ADV_I_IB)",
+   "Improvements.Help@IMPROVEMENT_ADV_I_IB"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_IB_PEDIA": [
+   "(under TXT_KEY_IMPROVEMENT_ADV_I_IB)",
+   "Improvements.Civilopedia@IMPROVEMENT_ADV_I_IB"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_IC": [
+   "Improvements.Description@IMPROVEMENT_ADV_I_IC"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_IC_HELP": [
+   "(under TXT_KEY_IMPROVEMENT_ADV_I_IC)",
+   "Improvements.Help@IMPROVEMENT_ADV_I_IC"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_IC_PEDIA": [
+   "(under TXT_KEY_IMPROVEMENT_ADV_I_IC)",
+   "Improvements.Civilopedia@IMPROVEMENT_ADV_I_IC"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_ID": [
+   "Improvements.Description@IMPROVEMENT_ADV_I_ID"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_ID_HELP": [
+   "(under TXT_KEY_IMPROVEMENT_ADV_I_ID)",
+   "Improvements.Help@IMPROVEMENT_ADV_I_ID"
+  ],
+  "TXT_KEY_IMPROVEMENT_ADV_I_ID_PEDIA": [
+   "(under TXT_KEY_IMPROVEMENT_ADV_I_ID)",
+   "Improvements.Civilopedia@IMPROVEMENT_ADV_I_ID"
+  ],
+  "TXT_KEY_LEADER_ADV_BOREAS": [
+   "Leaders.Description@LEADER_ADV_BOREAS"
+  ],
+  "TXT_KEY_PROMOTION_ADV_P_P": [
+   "UnitPromotions.Description@PROMOTION_ADV_P_P",
+   "UnitPromotions.PediaEntry@PROMOTION_ADV_P_P"
+  ],
+  "TXT_KEY_PROMOTION_ADV_P_P_HELP": [
+   "(under TXT_KEY_PROMOTION_ADV_P_P)",
+   "UnitPromotions.Help@PROMOTION_ADV_P_P"
+  ],
+  "TXT_KEY_RESOURCE_ADV_R_RA": [
+   "Resources.Description@RESOURCE_ADV_R_RA"
+  ],
+  "TXT_KEY_RESOURCE_ADV_R_RA_HELP": [
+   "(under TXT_KEY_RESOURCE_ADV_R_RA)",
+   "Resources.Help@RESOURCE_ADV_R_RA"
+  ],
+  "TXT_KEY_RESOURCE_ADV_R_RA_PEDIA": [
+   "(under TXT_KEY_RESOURCE_ADV_R_RA)",
+   "Resources.Civilopedia@RESOURCE_ADV_R_RA"
+  ],
+  "TXT_KEY_RESOURCE_ADV_R_RB": [
+   "Resources.Description@RESOURCE_ADV_R_RB"
+  ],
+  "TXT_KEY_RESOURCE_ADV_R_RB_HELP": [
+   "(under TXT_KEY_RESOURCE_ADV_R_RB)",
+   "Resources.Help@RESOURCE_ADV_R_RB"
+  ],
+  "TXT_KEY_RESOURCE_ADV_R_RB_PEDIA": [
+   "(under TXT_KEY_RESOURCE_ADV_R_RB)",
+   "Resources.Civilopedia@RESOURCE_ADV_R_RB"
+  ],
+  "TXT_KEY_SPY_NAME_ADV_HYPERBOREA_0": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_ADV_HYPERBOREA"
+  ],
+  "TXT_KEY_TECH_ADV_T_TA_DESC": [
+   "Technologies.Civilopedia@TECH_ADV_T_TA"
+  ],
+  "TXT_KEY_TECH_ADV_T_TA_HELP": [
+   "Technologies.Help@TECH_ADV_T_TA"
+  ],
+  "TXT_KEY_TECH_ADV_T_TA_QUOTE": [
+   "Technologies.Quote@TECH_ADV_T_TA"
+  ],
+  "TXT_KEY_TECH_ADV_T_TA_TITLE": [
+   "Technologies.Description@TECH_ADV_T_TA"
+  ],
+  "TXT_KEY_TECH_ADV_T_TB_DESC": [
+   "Technologies.Civilopedia@TECH_ADV_T_TB"
+  ],
+  "TXT_KEY_TECH_ADV_T_TB_HELP": [
+   "Technologies.Help@TECH_ADV_T_TB"
+  ],
+  "TXT_KEY_TECH_ADV_T_TB_QUOTE": [
+   "Technologies.Quote@TECH_ADV_T_TB"
+  ],
+  "TXT_KEY_TECH_ADV_T_TB_TITLE": [
+   "Technologies.Description@TECH_ADV_T_TB"
+  ],
+  "TXT_KEY_TECH_ADV_T_TC_DESC": [
+   "Technologies.Civilopedia@TECH_ADV_T_TC"
+  ],
+  "TXT_KEY_TECH_ADV_T_TC_HELP": [
+   "Technologies.Help@TECH_ADV_T_TC"
+  ],
+  "TXT_KEY_TECH_ADV_T_TC_QUOTE": [
+   "Technologies.Quote@TECH_ADV_T_TC"
+  ],
+  "TXT_KEY_TECH_ADV_T_TC_TITLE": [
+   "Technologies.Description@TECH_ADV_T_TC"
+  ],
+  "TXT_KEY_TRAIT_ADV_NORTH_WIND": [
+   "Traits.Description@TRAIT_ADV_NORTH_WIND"
+  ],
+  "TXT_KEY_TRAIT_ADV_NORTH_WIND_SHORT": [
+   "(under TXT_KEY_TRAIT_ADV_NORTH_WIND)",
+   "Traits.ShortDescription@TRAIT_ADV_NORTH_WIND"
+  ],
+  "TXT_KEY_UNIT_ADV_U_UA": [
+   "UnitClasses.Description@UNITCLASS_ADV_U_UA",
+   "Units.Description@UNIT_ADV_U_UA"
+  ],
+  "TXT_KEY_UNIT_ADV_U_UA_HELP": [
+   "(under TXT_KEY_UNIT_ADV_U_UA)",
+   "Units.Help@UNIT_ADV_U_UA"
+  ],
+  "TXT_KEY_UNIT_ADV_U_UA_PEDIA": [
+   "(under TXT_KEY_UNIT_ADV_U_UA)",
+   "Units.Civilopedia@UNIT_ADV_U_UA"
+  ],
+  "TXT_KEY_UNIT_ADV_U_UA_STRATEGY": [
+   "(under TXT_KEY_UNIT_ADV_U_UA)",
+   "Units.Strategy@UNIT_ADV_U_UA"
+  ],
+  "TXT_KEY_UNIT_ADV_U_UB": [
+   "UnitClasses.Description@UNITCLASS_ADV_U_UB",
+   "Units.Description@UNIT_ADV_U_UB"
+  ],
+  "TXT_KEY_UNIT_ADV_U_UB_HELP": [
+   "(under TXT_KEY_UNIT_ADV_U_UB)",
+   "Units.Help@UNIT_ADV_U_UB"
+  ],
+  "TXT_KEY_UNIT_ADV_U_UB_PEDIA": [
+   "(under TXT_KEY_UNIT_ADV_U_UB)",
+   "Units.Civilopedia@UNIT_ADV_U_UB"
+  ],
+  "TXT_KEY_UNIT_ADV_U_UB_STRATEGY": [
+   "(under TXT_KEY_UNIT_ADV_U_UB)",
+   "Units.Strategy@UNIT_ADV_U_UB"
+  ]
+ },
+ "tables": {
+  "Audio_2DSounds": {
+   "added": [
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_ADV_BOREAS_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_BOUDICCA_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 55,
+     "MinVolume": 55,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_ADV_BOREAS_WAR",
+     "SoundID": "SND_LEADER_MUSIC_BOUDICCA_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 55,
+     "MinVolume": 55,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    }
+   ]
+  },
+  "BuildFeatures": {
+   "added": [
+    {
+     "BuildType": "BUILD_ADV_I_IA",
+     "FeatureType": "FEATURE_JUNGLE",
+     "PrereqTech": "TECH_BRONZE_WORKING",
+     "Time": 700,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_ADV_I_IA",
+     "FeatureType": "FEATURE_MARSH",
+     "PrereqTech": "TECH_MASONRY",
+     "Time": 600,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_ADV_I_IB",
+     "FeatureType": "FEATURE_FOREST",
+     "PrereqTech": "TECH_MINING",
+     "Time": 400,
+     "Production": 20,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_ADV_I_IB",
+     "FeatureType": "FEATURE_JUNGLE",
+     "PrereqTech": "TECH_BRONZE_WORKING",
+     "Time": 700,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_ADV_I_IB",
+     "FeatureType": "FEATURE_MARSH",
+     "PrereqTech": "TECH_MASONRY",
+     "Time": 600,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    }
+   ]
+  },
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_ADV_B_BA",
+     "Description": "«B ba»",
+     "DefaultBuilding": "BUILDING_ADV_B_BA",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    },
+    {
+     "Type": "BUILDINGCLASS_ADV_B_BB",
+     "Description": "«B bb»",
+     "DefaultBuilding": "BUILDING_ADV_B_BB",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    },
+    {
+     "Type": "BUILDINGCLASS_ADV_B_BC",
+     "Description": "«B bc»",
+     "DefaultBuilding": "BUILDING_ADV_B_BC",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    },
+    {
+     "Type": "BUILDINGCLASS_ADV_B_BD",
+     "Description": "«B bd»",
+     "DefaultBuilding": "BUILDING_ADV_B_BD",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    },
+    {
+     "Type": "BUILDINGCLASS_ADV_B_BF",
+     "Description": "«B bf»",
+     "DefaultBuilding": "BUILDING_ADV_B_BF",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    },
+    {
+     "Type": "BUILDINGCLASS_ADV_B_BG",
+     "Description": "«B bg»",
+     "DefaultBuilding": "BUILDING_ADV_B_BG",
+     "MaxGlobalInstances": 1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    }
+   ],
+   "idOrder": [
+    "BUILDINGCLASS_ADV_B_BA",
+    "BUILDINGCLASS_ADV_B_BB",
+    "BUILDINGCLASS_ADV_B_BC",
+    "BUILDINGCLASS_ADV_B_BD",
+    "BUILDINGCLASS_ADV_B_BF",
+    "BUILDINGCLASS_ADV_B_BG"
+   ]
+  },
+  "Building_ClassesNeededInCity": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BD",
+     "BuildingClassType": "BUILDINGCLASS_ADV_B_BC"
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BD",
+     "BuildingClassType": "BUILDINGCLASS_BARRACKS"
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BD",
+     "BuildingClassType": "BUILDINGCLASS_MARKET"
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BD",
+     "BuildingClassType": "BUILDINGCLASS_TEMPLE"
+    }
+   ]
+  },
+  "Building_DomainFreeExperiences": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BD",
+     "DomainType": "DOMAIN_AIR",
+     "Experience": 15
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BD",
+     "DomainType": "DOMAIN_LAND",
+     "Experience": 15
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BD",
+     "DomainType": "DOMAIN_SEA",
+     "Experience": 15
+    }
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BA",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 0
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BA",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 15
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BA",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 20
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BA",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 20
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BA",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 30
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BB",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 100
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BC",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 6
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BC",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 6
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BC",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 25
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BD",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 20
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BE",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 25
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BE",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 2
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BE",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 25
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BE",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 25
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BF",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 10
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BF",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BF",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 45
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BF",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 20
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BG",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 10
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BG",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 75
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BG",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 25
+    }
+   ]
+  },
+  "Building_FreeUnits": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BF",
+     "UnitType": "UNIT_ADV_U_UB",
+     "NumUnits": 1
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BF",
+     "UnitType": "UNIT_WORKER",
+     "NumUnits": 1
+    }
+   ]
+  },
+  "Building_LocalResourceOrs": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BB",
+     "ResourceType": "RESOURCE_GOLD"
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BB",
+     "ResourceType": "RESOURCE_SILVER"
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BC",
+     "ResourceType": "RESOURCE_COW"
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BC",
+     "ResourceType": "RESOURCE_HORSE"
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BC",
+     "ResourceType": "RESOURCE_IRON"
+    }
+   ]
+  },
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BA",
+     "ResourceType": "RESOURCE_FISH",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BB",
+     "ResourceType": "RESOURCE_GEMS",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BB",
+     "ResourceType": "RESOURCE_GOLD",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 6
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BC",
+     "ResourceType": "RESOURCE_COW",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BC",
+     "ResourceType": "RESOURCE_HORSE",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BC",
+     "ResourceType": "RESOURCE_SHEEP",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_SeaPlotYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BA",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_SeaResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BA",
+     "YieldType": "YIELD_PRODUCTION",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_SpecialistYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BB",
+     "SpecialistType": "SPECIALIST_MERCHANT",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_TechEnhancedYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BA",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_TerrainYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BB",
+     "TerrainType": "TERRAIN_DESERT",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_UnitCombatProductionModifiers": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BC",
+     "UnitCombatType": "UNITCOMBAT_MOUNTED",
+     "Modifier": 15
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BA",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 3
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BE",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BF",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_ADV_B_BG",
+     "YieldType": "YIELD_CULTURE",
+     "Yield": 2
+    }
+   ]
+  },
+  "Building_YieldModifiers": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_ADV_B_BE",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 25
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_ADV_B_BA",
+     "Description": "«B ba»",
+     "Civilopedia": "«B ba»",
+     "Strategy": "«B ba»",
+     "Help": "«B ba»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 1,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 75,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": 10,
+     "ConquestProb": 66,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_ADV_B_BA",
+     "ArtDefineTag": "LIGHTHOUSE",
+     "FreeStartEra": "ERA_RENAISSANCE",
+     "EnhancedYieldTech": "TECH_BIOLOGY",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_OPTICS",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 8,
+     "PortraitIndex": 36,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 1,
+     "ArtInfoRandomVariation": 0
+    },
+    {
+     "Type": "BUILDING_ADV_B_BB",
+     "Description": "«B bb»",
+     "Civilopedia": "«B bb»",
+     "Strategy": "«B bb»",
+     "Help": "«B bb»",
+     "GoldMaintenance": 0,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 100,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": -1,
+     "ConquestProb": 66,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_ADV_B_BB",
+     "ArtDefineTag": "ART_DEF_BUILDING_BANK",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_CURRENCY",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 34,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    },
+    {
+     "Type": "BUILDING_ADV_B_BC",
+     "Description": "«B bc»",
+     "Civilopedia": "«B bc»",
+     "Strategy": "«B bc»",
+     "Help": "«B bc»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 100,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": -1,
+     "ConquestProb": 0,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_ADV_B_BC",
+     "ArtDefineTag": "ART_DEF_BUILDING_STABLE",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_HORSEBACK_RIDING",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 7,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    },
+    {
+     "Type": "BUILDING_ADV_B_BD",
+     "Description": "«B bd»",
+     "Civilopedia": "«B bd»",
+     "Strategy": "«B bd»",
+     "Help": "«B bd»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 1,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 160,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": -1,
+     "ConquestProb": 0,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_ADV_B_BD",
+     "ArtDefineTag": "ART_DEF_BUILDING_BARRACKS",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_STEEL",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 6,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    },
+    {
+     "Type": "BUILDING_ADV_B_BE",
+     "Description": "«B be»",
+     "Civilopedia": "«B be»",
+     "Strategy": "«B be»",
+     "Help": "«B be»",
+     "GoldMaintenance": 0,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 100,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": -1,
+     "ConquestProb": 66,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 1,
+     "TradeRouteTargetBonus": 1,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_MARKET",
+     "ArtDefineTag": "ART_DEF_BUILDING_MARKET",
+     "FreeStartEra": "ERA_INDUSTRIAL",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_CURRENCY",
+     "SpecialistType": "SPECIALIST_MERCHANT",
+     "SpecialistCount": 1,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 16,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    },
+    {
+     "Type": "BUILDING_ADV_B_BF",
+     "Description": "«B bf»",
+     "Civilopedia": "«B bf»",
+     "Strategy": "«B bf»",
+     "Help": "«B bf»",
+     "Quote": "TXT_KEY_WONDER_PYRAMIDS_QUOTE",
+     "GoldMaintenance": 0,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 1,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 185,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 100,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 25,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_ADV_B_BF",
+     "ArtDefineTag": "THE PYRAMIDS",
+     "MaxStartEra": "ERA_CLASSICAL",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_MASONRY",
+     "PolicyBranchType": "POLICY_BRANCH_LIBERTY",
+     "SpecialistType": "SPECIALIST_ENGINEER",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 1,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 4,
+     "PortraitIndex": 0,
+     "WonderSplashImage": "WonderConceptPyramids.dds",
+     "WonderSplashAnchor": "R,T",
+     "WonderSplashAudio": "AS2D_WONDER_SPEECH_THE_PYRAMIDS_01",
+     "IconAtlas": "BW_ATLAS_2",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    },
+    {
+     "Type": "BUILDING_ADV_B_BG",
+     "Description": "«B bg»",
+     "Civilopedia": "«B bg»",
+     "Strategy": "«B bg»",
+     "Help": "«B bg»",
+     "Quote": "TXT_KEY_WONDER_STONEHENGE_QUOTE",
+     "GoldMaintenance": 0,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 1,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 185,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 100,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_ADV_B_BG",
+     "ArtDefineTag": "STONEHENGE",
+     "MaxStartEra": "ERA_CLASSICAL",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_CALENDAR",
+     "SpecialistType": "SPECIALIST_ENGINEER",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 4,
+     "PortraitIndex": 2,
+     "WonderSplashImage": "WonderConceptStonehedge.dds",
+     "WonderSplashAnchor": "R,T",
+     "WonderSplashAudio": "AS2D_WONDER_SPEECH_STONEHENGE_01",
+     "IconAtlas": "BW_ATLAS_2",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ],
+   "idOrder": [
+    "BUILDING_ADV_B_BA",
+    "BUILDING_ADV_B_BB",
+    "BUILDING_ADV_B_BC",
+    "BUILDING_ADV_B_BD",
+    "BUILDING_ADV_B_BE",
+    "BUILDING_ADV_B_BF",
+    "BUILDING_ADV_B_BG"
+   ]
+  },
+  "Builds": {
+   "added": [
+    {
+     "Type": "BUILD_ADV_I_IA",
+     "Description": "«Build I ia»",
+     "Help": "«Build an I ia.»",
+     "DisabledHelp": "",
+     "Recommendation": "",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 97,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Time": 700,
+     "Cost": 0,
+     "CostIncreasePerImprovement": 0,
+     "Kill": 0,
+     "Repair": 0,
+     "RemoveRoute": 0,
+     "Water": 0,
+     "CanBeEmbarked": 0,
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "EntityEvent": "ENTITY_EVENT_BUILD",
+     "IconIndex": 21,
+     "IconAtlas": "UNIT_ACTION_ATLAS",
+     "ShowInPedia": 1,
+     "ShowInTechTree": 1
+    },
+    {
+     "Type": "BUILD_ADV_I_IB",
+     "Description": "«Build I ib»",
+     "Help": "«Build an I ib.»",
+     "DisabledHelp": "",
+     "Recommendation": "",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 97,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Time": 700,
+     "Cost": 0,
+     "CostIncreasePerImprovement": 0,
+     "Kill": 0,
+     "Repair": 0,
+     "RemoveRoute": 0,
+     "Water": 0,
+     "CanBeEmbarked": 0,
+     "ImprovementType": "IMPROVEMENT_ADV_I_IB",
+     "EntityEvent": "ENTITY_EVENT_BUILD",
+     "IconIndex": 21,
+     "IconAtlas": "UNIT_ACTION_ATLAS",
+     "ShowInPedia": 1,
+     "ShowInTechTree": 1
+    },
+    {
+     "Type": "BUILD_ADV_I_IC",
+     "Description": "«Build I ic»",
+     "Help": "«Build an I ic.»",
+     "DisabledHelp": "",
+     "Recommendation": "",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 98,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Time": 700,
+     "Cost": 0,
+     "CostIncreasePerImprovement": 0,
+     "Kill": 0,
+     "Repair": 0,
+     "RemoveRoute": 0,
+     "Water": 0,
+     "CanBeEmbarked": 0,
+     "ImprovementType": "IMPROVEMENT_ADV_I_IC",
+     "EntityEvent": "ENTITY_EVENT_BUILD",
+     "IconIndex": 28,
+     "IconAtlas": "UNIT_ACTION_ATLAS",
+     "ShowInPedia": 1,
+     "ShowInTechTree": 1
+    },
+    {
+     "Type": "BUILD_ADV_I_ID",
+     "Description": "«Build I id»",
+     "Help": "«Build an I id.»",
+     "DisabledHelp": "",
+     "Recommendation": "",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 98,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Cost": 0,
+     "CostIncreasePerImprovement": 0,
+     "Kill": 1,
+     "Repair": 0,
+     "RemoveRoute": 0,
+     "Water": 1,
+     "CanBeEmbarked": 0,
+     "ImprovementType": "IMPROVEMENT_ADV_I_ID",
+     "EntityEvent": "ENTITY_EVENT_BUILD",
+     "IconIndex": 35,
+     "IconAtlas": "UNIT_ACTION_ATLAS",
+     "ShowInPedia": 1,
+     "ShowInTechTree": 1
+    }
+   ],
+   "idOrder": [
+    "BUILD_ADV_I_IA",
+    "BUILD_ADV_I_IB",
+    "BUILD_ADV_I_IC",
+    "BUILD_ADV_I_ID"
+   ]
+  },
+  "Civilization_BuildingClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ADV_HYPERBOREA",
+     "BuildingClassType": "BUILDINGCLASS_MARKET",
+     "BuildingType": "BUILDING_ADV_B_BE"
+    }
+   ]
+  },
+  "Civilization_CityNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ADV_HYPERBOREA",
+     "CityName": "«Thule»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_ADV_HYPERBOREA",
+     "CityName": "«Ultima»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_ADV_HYPERBOREA": [
+     "«Thule»",
+     "«Ultima»"
+    ]
+   }
+  },
+  "Civilization_FreeBuildingClasses": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ADV_HYPERBOREA",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    }
+   ]
+  },
+  "Civilization_FreeTechs": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ADV_HYPERBOREA",
+     "TechType": "TECH_AGRICULTURE"
+    }
+   ]
+  },
+  "Civilization_FreeUnits": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ADV_HYPERBOREA",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    }
+   ]
+  },
+  "Civilization_Leaders": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ADV_HYPERBOREA",
+     "LeaderheadType": "LEADER_ADV_BOREAS"
+    }
+   ]
+  },
+  "Civilization_SpyNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ADV_HYPERBOREA",
+     "SpyName": "«Aurora»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_ADV_HYPERBOREA": [
+     "«Aurora»"
+    ]
+   }
+  },
+  "Civilization_Start_Along_Ocean": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_ADV_HYPERBOREA",
+     "StartAlongOcean": 1
+    }
+   ]
+  },
+  "Civilizations": {
+   "added": [
+    {
+     "Type": "CIVILIZATION_ADV_HYPERBOREA",
+     "Description": "«Hyperborea Empire»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=Hyperborea awaits its history.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«Hyperborea»",
+     "Adjective": "«Hyperborean»",
+     "DefaultPlayerColor": "PLAYERCOLOR_ADV_HYPERBOREA",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_ROME",
+     "ArtStyleType": "ARTSTYLE_EUROPEAN",
+     "ArtStyleSuffix": "_EURO",
+     "ArtStylePrefix": "EUROPEAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA__ALPHA",
+     "MapImage": "MapCelts512.dds",
+     "DawnOfManQuote": "«Boreas, the people of Hyperborea look to you to guide them to glory.»",
+     "DawnOfManImage": "DOM_Boudicca.dds",
+     "SoundtrackTag": "ENGLAND"
+    }
+   ]
+  },
+  "Colors": {
+   "added": [
+    {
+     "Type": "COLOR_PLAYER_ADV_HYPERBOREA_BACKGROUND",
+     "Red": 0.118,
+     "Green": 0.235,
+     "Blue": 0.51,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_ADV_HYPERBOREA_ICON",
+     "Red": 0.922,
+     "Green": 0.922,
+     "Blue": 0.922,
+     "Alpha": 1
+    }
+   ],
+   "idOrder": [
+    "COLOR_PLAYER_ADV_HYPERBOREA_BACKGROUND",
+    "COLOR_PLAYER_ADV_HYPERBOREA_ICON"
+   ]
+  },
+  "IconTextureAtlases": {
+   "added": [
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA",
+     "IconSize": 128,
+     "Filename": "FC_5CA00007_CivHyperborea_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA",
+     "IconSize": 256,
+     "Filename": "FC_5CA00007_CivHyperborea_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA",
+     "IconSize": 32,
+     "Filename": "FC_5CA00007_CivHyperborea_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA",
+     "IconSize": 45,
+     "Filename": "FC_5CA00007_CivHyperborea_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA",
+     "IconSize": 48,
+     "Filename": "FC_5CA00007_CivHyperborea_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA",
+     "IconSize": 64,
+     "Filename": "FC_5CA00007_CivHyperborea_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA",
+     "IconSize": 80,
+     "Filename": "FC_5CA00007_CivHyperborea_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_5CA00007_CivHyperborea__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_5CA00007_CivHyperborea__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_5CA00007_CivHyperborea__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_5CA00007_CivHyperborea__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_5CA00007_CivHyperborea__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_5CA00007_CivHyperborea__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_5CA00007_CivHyperborea__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_ADV_HYPERBOREA__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_5CA00007_CivHyperborea__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_ADV_BOREAS",
+     "IconSize": 128,
+     "Filename": "FC_5CA00007_LeaderBoreas_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_ADV_BOREAS",
+     "IconSize": 256,
+     "Filename": "FC_5CA00007_LeaderBoreas_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_ADV_BOREAS",
+     "IconSize": 32,
+     "Filename": "FC_5CA00007_LeaderBoreas_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_ADV_BOREAS",
+     "IconSize": 45,
+     "Filename": "FC_5CA00007_LeaderBoreas_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_ADV_BOREAS",
+     "IconSize": 48,
+     "Filename": "FC_5CA00007_LeaderBoreas_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_ADV_BOREAS",
+     "IconSize": 64,
+     "Filename": "FC_5CA00007_LeaderBoreas_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_ADV_BOREAS",
+     "IconSize": 80,
+     "Filename": "FC_5CA00007_LeaderBoreas_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TA",
+     "IconSize": 128,
+     "Filename": "FC_5CA00007_TechT_Ta_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TA",
+     "IconSize": 214,
+     "Filename": "FC_5CA00007_TechT_Ta_214.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TA",
+     "IconSize": 256,
+     "Filename": "FC_5CA00007_TechT_Ta_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TA",
+     "IconSize": 45,
+     "Filename": "FC_5CA00007_TechT_Ta_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TA",
+     "IconSize": 64,
+     "Filename": "FC_5CA00007_TechT_Ta_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TA",
+     "IconSize": 80,
+     "Filename": "FC_5CA00007_TechT_Ta_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TB",
+     "IconSize": 128,
+     "Filename": "FC_5CA00007_TechT_Tb_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TB",
+     "IconSize": 214,
+     "Filename": "FC_5CA00007_TechT_Tb_214.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TB",
+     "IconSize": 256,
+     "Filename": "FC_5CA00007_TechT_Tb_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TB",
+     "IconSize": 45,
+     "Filename": "FC_5CA00007_TechT_Tb_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TB",
+     "IconSize": 64,
+     "Filename": "FC_5CA00007_TechT_Tb_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TB",
+     "IconSize": 80,
+     "Filename": "FC_5CA00007_TechT_Tb_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TC",
+     "IconSize": 128,
+     "Filename": "FC_5CA00007_TechT_Tc_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TC",
+     "IconSize": 214,
+     "Filename": "FC_5CA00007_TechT_Tc_214.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TC",
+     "IconSize": 256,
+     "Filename": "FC_5CA00007_TechT_Tc_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TC",
+     "IconSize": 45,
+     "Filename": "FC_5CA00007_TechT_Tc_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TC",
+     "IconSize": 64,
+     "Filename": "FC_5CA00007_TechT_Tc_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_ADV_T_TC",
+     "IconSize": 80,
+     "Filename": "FC_5CA00007_TechT_Tc_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    }
+   ]
+  },
+  "Improvement_ResourceType_Yields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "ResourceType": "RESOURCE_ADV_R_RA",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "ResourceType": "RESOURCE_WHEAT",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvement_ResourceTypes": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "ResourceType": "RESOURCE_ADV_R_RA",
+     "ResourceMakesValid": 1,
+     "ResourceTrade": 1,
+     "DiscoveryRand": 0,
+     "QuantityRequirement": 0
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "ResourceType": "RESOURCE_WHEAT",
+     "ResourceMakesValid": 1,
+     "ResourceTrade": 1,
+     "DiscoveryRand": 0,
+     "QuantityRequirement": 0
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_FARM",
+     "ResourceType": "RESOURCE_ADV_R_RA",
+     "ResourceMakesValid": 1,
+     "ResourceTrade": 1,
+     "DiscoveryRand": 0,
+     "QuantityRequirement": 0
+    }
+   ]
+  },
+  "Improvement_RiverSideYields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvement_TechYieldChanges": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "TechType": "TECH_POTTERY",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvement_ValidFeatures": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "FeatureType": "FEATURE_FOREST"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IC",
+     "FeatureType": "FEATURE_FOREST"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IC",
+     "FeatureType": "FEATURE_JUNGLE"
+    }
+   ]
+  },
+  "Improvement_ValidTerrains": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "TerrainType": "TERRAIN_GRASS"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "TerrainType": "TERRAIN_HILL"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "TerrainType": "TERRAIN_PLAINS"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IB",
+     "TerrainType": "TERRAIN_DESERT"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IB",
+     "TerrainType": "TERRAIN_GRASS"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IB",
+     "TerrainType": "TERRAIN_HILL"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IB",
+     "TerrainType": "TERRAIN_PLAINS"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_ID",
+     "TerrainType": "TERRAIN_COAST"
+    }
+   ]
+  },
+  "Improvement_Yields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_IA",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_ADV_I_ID",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 2
+    }
+   ]
+  },
+  "Improvements": {
+   "added": [
+    {
+     "Type": "IMPROVEMENT_ADV_I_IA",
+     "Description": "«I ia»",
+     "Civilopedia": "«I ia»",
+     "Help": "«I ia»",
+     "ArtDefineTag": "ART_DEF_IMPROVEMENT_FARM",
+     "SpecificCivRequired": 0,
+     "HillsMakesValid": 1,
+     "FreshWaterMakesValid": 1,
+     "RiverSideMakesValid": 0,
+     "NoFreshWater": 0,
+     "RequiresFlatlands": 0,
+     "RequiresFlatlandsOrFreshWater": 1,
+     "RequiresFeature": 0,
+     "RequiresImprovement": 0,
+     "RemovesResource": 0,
+     "PromptWhenComplete": 0,
+     "Coastal": 0,
+     "Water": 0,
+     "DestroyedWhenPillaged": 0,
+     "DisplacePillager": 0,
+     "BuildableOnResources": 0,
+     "BarbarianCamp": 0,
+     "Goody": 0,
+     "Permanent": 0,
+     "OutsideBorders": 0,
+     "InAdjacentFriendly": 0,
+     "IgnoreOwnership": 0,
+     "OnlyCityStateTerritory": 0,
+     "GraphicalOnly": 0,
+     "CreatedByGreatPerson": 0,
+     "NoTwoAdjacent": 0,
+     "AdjacentLuxury": 0,
+     "AllowsWalkWater": 0,
+     "CultureAdjacentSameType": 0,
+     "TilesPerGoody": 0,
+     "GoodyRange": 0,
+     "FeatureGrowth": 0,
+     "UpgradeTime": 0,
+     "RiverSideUpgradeMod": 0,
+     "CoastalLandUpgradeMod": 0,
+     "HillsUpgradeMod": 0,
+     "FreshWaterUpgradeMod": 0,
+     "DefenseModifier": 0,
+     "NearbyEnemyDamage": 0,
+     "PillageGold": 18,
+     "ResourceExtractionMod": 0,
+     "LuxuryCopiesSiphonedFromMinor": 0,
+     "GoldMaintenance": 0,
+     "CultureBombRadius": 0,
+     "RequiresXAdjacentLand": -1,
+     "PortraitIndex": 22,
+     "IconAtlas": "TERRAIN_ATLAS"
+    },
+    {
+     "Type": "IMPROVEMENT_ADV_I_IB",
+     "Description": "«I ib»",
+     "Civilopedia": "«I ib»",
+     "Help": "«I ib»",
+     "ArtDefineTag": "ART_DEF_IMPROVEMENT_FARM",
+     "SpecificCivRequired": 0,
+     "HillsMakesValid": 1,
+     "FreshWaterMakesValid": 1,
+     "RiverSideMakesValid": 0,
+     "NoFreshWater": 0,
+     "RequiresFlatlands": 0,
+     "RequiresFlatlandsOrFreshWater": 1,
+     "RequiresFeature": 0,
+     "RequiresImprovement": 0,
+     "RemovesResource": 0,
+     "PromptWhenComplete": 0,
+     "Coastal": 0,
+     "Water": 0,
+     "DestroyedWhenPillaged": 0,
+     "DisplacePillager": 0,
+     "BuildableOnResources": 0,
+     "BarbarianCamp": 0,
+     "Goody": 0,
+     "Permanent": 0,
+     "OutsideBorders": 0,
+     "InAdjacentFriendly": 0,
+     "IgnoreOwnership": 0,
+     "OnlyCityStateTerritory": 0,
+     "GraphicalOnly": 0,
+     "CreatedByGreatPerson": 0,
+     "NoTwoAdjacent": 0,
+     "AdjacentLuxury": 0,
+     "AllowsWalkWater": 0,
+     "CultureAdjacentSameType": 0,
+     "TilesPerGoody": 0,
+     "GoodyRange": 0,
+     "FeatureGrowth": 0,
+     "UpgradeTime": 0,
+     "RiverSideUpgradeMod": 0,
+     "CoastalLandUpgradeMod": 0,
+     "HillsUpgradeMod": 0,
+     "FreshWaterUpgradeMod": 0,
+     "DefenseModifier": 0,
+     "NearbyEnemyDamage": 0,
+     "PillageGold": 18,
+     "ResourceExtractionMod": 0,
+     "LuxuryCopiesSiphonedFromMinor": 0,
+     "GoldMaintenance": 0,
+     "CultureBombRadius": 0,
+     "RequiresXAdjacentLand": -1,
+     "PortraitIndex": 22,
+     "IconAtlas": "TERRAIN_ATLAS"
+    },
+    {
+     "Type": "IMPROVEMENT_ADV_I_IC",
+     "Description": "«I ic»",
+     "Civilopedia": "«I ic»",
+     "Help": "«I ic»",
+     "ArtDefineTag": "ART_DEF_IMPROVEMENT_LUMBERMILL",
+     "SpecificCivRequired": 0,
+     "HillsMakesValid": 0,
+     "FreshWaterMakesValid": 0,
+     "RiverSideMakesValid": 0,
+     "NoFreshWater": 0,
+     "RequiresFlatlands": 0,
+     "RequiresFlatlandsOrFreshWater": 0,
+     "RequiresFeature": 1,
+     "RequiresImprovement": 0,
+     "RemovesResource": 0,
+     "PromptWhenComplete": 0,
+     "Coastal": 0,
+     "Water": 0,
+     "DestroyedWhenPillaged": 0,
+     "DisplacePillager": 0,
+     "BuildableOnResources": 0,
+     "BarbarianCamp": 0,
+     "Goody": 0,
+     "Permanent": 0,
+     "OutsideBorders": 0,
+     "InAdjacentFriendly": 0,
+     "IgnoreOwnership": 0,
+     "OnlyCityStateTerritory": 0,
+     "GraphicalOnly": 0,
+     "CreatedByGreatPerson": 0,
+     "NoTwoAdjacent": 0,
+     "AdjacentLuxury": 0,
+     "AllowsWalkWater": 0,
+     "CultureAdjacentSameType": 0,
+     "TilesPerGoody": 0,
+     "GoodyRange": 0,
+     "FeatureGrowth": 0,
+     "UpgradeTime": 0,
+     "RiverSideUpgradeMod": 0,
+     "CoastalLandUpgradeMod": 0,
+     "HillsUpgradeMod": 0,
+     "FreshWaterUpgradeMod": 0,
+     "DefenseModifier": 0,
+     "NearbyEnemyDamage": 0,
+     "PillageGold": 10,
+     "ResourceExtractionMod": 0,
+     "LuxuryCopiesSiphonedFromMinor": 0,
+     "GoldMaintenance": 0,
+     "CultureBombRadius": 0,
+     "RequiresXAdjacentLand": -1,
+     "PortraitIndex": 25,
+     "IconAtlas": "TERRAIN_ATLAS"
+    },
+    {
+     "Type": "IMPROVEMENT_ADV_I_ID",
+     "Description": "«I id»",
+     "Civilopedia": "«I id»",
+     "Help": "«I id»",
+     "ArtDefineTag": "ART_DEF_IMPROVEMENT_FISHING_BOATS",
+     "SpecificCivRequired": 0,
+     "HillsMakesValid": 0,
+     "FreshWaterMakesValid": 0,
+     "RiverSideMakesValid": 0,
+     "NoFreshWater": 0,
+     "RequiresFlatlands": 0,
+     "RequiresFlatlandsOrFreshWater": 0,
+     "RequiresFeature": 0,
+     "RequiresImprovement": 0,
+     "RemovesResource": 0,
+     "PromptWhenComplete": 0,
+     "Coastal": 0,
+     "Water": 1,
+     "DestroyedWhenPillaged": 1,
+     "DisplacePillager": 0,
+     "BuildableOnResources": 0,
+     "BarbarianCamp": 0,
+     "Goody": 0,
+     "Permanent": 0,
+     "OutsideBorders": 0,
+     "InAdjacentFriendly": 0,
+     "IgnoreOwnership": 0,
+     "OnlyCityStateTerritory": 0,
+     "GraphicalOnly": 0,
+     "CreatedByGreatPerson": 0,
+     "NoTwoAdjacent": 0,
+     "AdjacentLuxury": 0,
+     "AllowsWalkWater": 0,
+     "CultureAdjacentSameType": 0,
+     "TilesPerGoody": 0,
+     "GoodyRange": 0,
+     "FeatureGrowth": 0,
+     "UpgradeTime": 0,
+     "RiverSideUpgradeMod": 0,
+     "CoastalLandUpgradeMod": 0,
+     "HillsUpgradeMod": 0,
+     "FreshWaterUpgradeMod": 0,
+     "DefenseModifier": 0,
+     "NearbyEnemyDamage": 0,
+     "PillageGold": 10,
+     "ResourceExtractionMod": 0,
+     "LuxuryCopiesSiphonedFromMinor": 0,
+     "GoldMaintenance": 0,
+     "CultureBombRadius": 0,
+     "RequiresXAdjacentLand": -1,
+     "PortraitIndex": 23,
+     "IconAtlas": "TERRAIN_ATLAS"
+    }
+   ],
+   "idOrder": [
+    "IMPROVEMENT_ADV_I_IA",
+    "IMPROVEMENT_ADV_I_IB",
+    "IMPROVEMENT_ADV_I_IC",
+    "IMPROVEMENT_ADV_I_ID"
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Aurora"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas, leader of Hyperborea."
+    },
+    {
+     "Text": "Boreas, the people of Hyperborea look to you to guide them to glory."
+    },
+    {
+     "Text": "Build I ia"
+    },
+    {
+     "Text": "Build I ib"
+    },
+    {
+     "Text": "Build I ic"
+    },
+    {
+     "Text": "Build I id"
+    },
+    {
+     "Text": "Build an I ia."
+    },
+    {
+     "Text": "Build an I ib."
+    },
+    {
+     "Text": "Build an I ic."
+    },
+    {
+     "Text": "Build an I id."
+    },
+    {
+     "Text": "Hardy."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea Empire"
+    },
+    {
+     "Text": "Hyperborea awaits its history."
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "Ultima"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Aurora"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas, leader of Hyperborea."
+    },
+    {
+     "Text": "Boreas, the people of Hyperborea look to you to guide them to glory."
+    },
+    {
+     "Text": "Build I ia"
+    },
+    {
+     "Text": "Build I ib"
+    },
+    {
+     "Text": "Build I ic"
+    },
+    {
+     "Text": "Build I id"
+    },
+    {
+     "Text": "Build an I ia."
+    },
+    {
+     "Text": "Build an I ib."
+    },
+    {
+     "Text": "Build an I ic."
+    },
+    {
+     "Text": "Build an I id."
+    },
+    {
+     "Text": "Hardy."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea Empire"
+    },
+    {
+     "Text": "Hyperborea awaits its history."
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "Ultima"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Aurora"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas, leader of Hyperborea."
+    },
+    {
+     "Text": "Boreas, the people of Hyperborea look to you to guide them to glory."
+    },
+    {
+     "Text": "Build I ia"
+    },
+    {
+     "Text": "Build I ib"
+    },
+    {
+     "Text": "Build I ic"
+    },
+    {
+     "Text": "Build I id"
+    },
+    {
+     "Text": "Build an I ia."
+    },
+    {
+     "Text": "Build an I ib."
+    },
+    {
+     "Text": "Build an I ic."
+    },
+    {
+     "Text": "Build an I id."
+    },
+    {
+     "Text": "Hardy."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea Empire"
+    },
+    {
+     "Text": "Hyperborea awaits its history."
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "Ultima"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Aurora"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas, leader of Hyperborea."
+    },
+    {
+     "Text": "Boreas, the people of Hyperborea look to you to guide them to glory."
+    },
+    {
+     "Text": "Build I ia"
+    },
+    {
+     "Text": "Build I ib"
+    },
+    {
+     "Text": "Build I ic"
+    },
+    {
+     "Text": "Build I id"
+    },
+    {
+     "Text": "Build an I ia."
+    },
+    {
+     "Text": "Build an I ib."
+    },
+    {
+     "Text": "Build an I ic."
+    },
+    {
+     "Text": "Build an I id."
+    },
+    {
+     "Text": "Hardy."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea Empire"
+    },
+    {
+     "Text": "Hyperborea awaits its history."
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "Ultima"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Aurora"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas, leader of Hyperborea."
+    },
+    {
+     "Text": "Boreas, the people of Hyperborea look to you to guide them to glory."
+    },
+    {
+     "Text": "Build I ia"
+    },
+    {
+     "Text": "Build I ib"
+    },
+    {
+     "Text": "Build I ic"
+    },
+    {
+     "Text": "Build I id"
+    },
+    {
+     "Text": "Build an I ia."
+    },
+    {
+     "Text": "Build an I ib."
+    },
+    {
+     "Text": "Build an I ic."
+    },
+    {
+     "Text": "Build an I id."
+    },
+    {
+     "Text": "Hardy."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea Empire"
+    },
+    {
+     "Text": "Hyperborea awaits its history."
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "Ultima"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Aurora"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas, leader of Hyperborea."
+    },
+    {
+     "Text": "Boreas, the people of Hyperborea look to you to guide them to glory."
+    },
+    {
+     "Text": "Build I ia"
+    },
+    {
+     "Text": "Build I ib"
+    },
+    {
+     "Text": "Build I ic"
+    },
+    {
+     "Text": "Build I id"
+    },
+    {
+     "Text": "Build an I ia."
+    },
+    {
+     "Text": "Build an I ib."
+    },
+    {
+     "Text": "Build an I ic."
+    },
+    {
+     "Text": "Build an I id."
+    },
+    {
+     "Text": "Hardy."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea Empire"
+    },
+    {
+     "Text": "Hyperborea awaits its history."
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "Ultima"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Aurora"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas, leader of Hyperborea."
+    },
+    {
+     "Text": "Boreas, the people of Hyperborea look to you to guide them to glory."
+    },
+    {
+     "Text": "Build I ia"
+    },
+    {
+     "Text": "Build I ib"
+    },
+    {
+     "Text": "Build I ic"
+    },
+    {
+     "Text": "Build I id"
+    },
+    {
+     "Text": "Build an I ia."
+    },
+    {
+     "Text": "Build an I ib."
+    },
+    {
+     "Text": "Build an I ic."
+    },
+    {
+     "Text": "Build an I id."
+    },
+    {
+     "Text": "Hardy."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea Empire"
+    },
+    {
+     "Text": "Hyperborea awaits its history."
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "Ultima"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Aurora"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas, leader of Hyperborea."
+    },
+    {
+     "Text": "Boreas, the people of Hyperborea look to you to guide them to glory."
+    },
+    {
+     "Text": "Build I ia"
+    },
+    {
+     "Text": "Build I ib"
+    },
+    {
+     "Text": "Build I ic"
+    },
+    {
+     "Text": "Build I id"
+    },
+    {
+     "Text": "Build an I ia."
+    },
+    {
+     "Text": "Build an I ib."
+    },
+    {
+     "Text": "Build an I ic."
+    },
+    {
+     "Text": "Build an I id."
+    },
+    {
+     "Text": "Hardy."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea Empire"
+    },
+    {
+     "Text": "Hyperborea awaits its history."
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "Ultima"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Aurora"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas, leader of Hyperborea."
+    },
+    {
+     "Text": "Boreas, the people of Hyperborea look to you to guide them to glory."
+    },
+    {
+     "Text": "Build I ia"
+    },
+    {
+     "Text": "Build I ib"
+    },
+    {
+     "Text": "Build I ic"
+    },
+    {
+     "Text": "Build I id"
+    },
+    {
+     "Text": "Build an I ia."
+    },
+    {
+     "Text": "Build an I ib."
+    },
+    {
+     "Text": "Build an I ic."
+    },
+    {
+     "Text": "Build an I id."
+    },
+    {
+     "Text": "Hardy."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea Empire"
+    },
+    {
+     "Text": "Hyperborea awaits its history."
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "Ultima"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": ""
+    },
+    {
+     "Text": "Aurora"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B ba"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bb"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bc"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B bd"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B be"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bf"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "B bg"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Boreas, leader of Hyperborea."
+    },
+    {
+     "Text": "Boreas, the people of Hyperborea look to you to guide them to glory."
+    },
+    {
+     "Text": "Build I ia"
+    },
+    {
+     "Text": "Build I ib"
+    },
+    {
+     "Text": "Build I ic"
+    },
+    {
+     "Text": "Build I id"
+    },
+    {
+     "Text": "Build an I ia."
+    },
+    {
+     "Text": "Build an I ib."
+    },
+    {
+     "Text": "Build an I ic."
+    },
+    {
+     "Text": "Build an I id."
+    },
+    {
+     "Text": "Hardy."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea Empire"
+    },
+    {
+     "Text": "Hyperborea awaits its history."
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ia"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ib"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I ic"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "I id"
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "North Wind"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "P p"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R ra"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "R rb"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T ta"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tb"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "T tc"
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ua"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "U ub"
+    },
+    {
+     "Text": "Ultima"
+    }
+   ]
+  },
+  "Leader_Flavors": {
+   "added": [
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 8
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Leader_MajorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 7
+    }
+   ]
+  },
+  "Leader_MinorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_Traits": {
+   "added": [
+    {
+     "LeaderType": "LEADER_ADV_BOREAS",
+     "TraitType": "TRAIT_ADV_NORTH_WIND"
+    }
+   ]
+  },
+  "Leaders": {
+   "added": [
+    {
+     "Type": "LEADER_ADV_BOREAS",
+     "Description": "«Boreas»",
+     "Civilopedia": "«Boreas, leader of Hyperborea.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED= | NAME=Boreas | SUBTITLE=Leader of Hyperborea | TEXT_1=Boreas, leader of Hyperborea.»",
+     "ArtDefineTag": "Celts_Boudicca_Scene.xml",
+     "VictoryCompetitiveness": 6,
+     "WonderCompetitiveness": 6,
+     "MinorCivCompetitiveness": 5,
+     "Boldness": 6,
+     "DiploBalance": 6,
+     "WarmongerHate": 6,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 5,
+     "DoFWillingness": 6,
+     "Loyalty": 6,
+     "Neediness": 5,
+     "Forgiveness": 5,
+     "Chattiness": 5,
+     "Meanness": 5,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_ADV_BOREAS"
+    }
+   ]
+  },
+  "PlayerColors": {
+   "added": [
+    {
+     "Type": "PLAYERCOLOR_ADV_HYPERBOREA",
+     "PrimaryColor": "COLOR_PLAYER_ADV_HYPERBOREA_ICON",
+     "SecondaryColor": "COLOR_PLAYER_ADV_HYPERBOREA_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    }
+   ]
+  },
+  "Resource_FeatureBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_ADV_R_RA",
+     "FeatureType": "FEATURE_FLOOD_PLAINS"
+    }
+   ]
+  },
+  "Resource_FeatureTerrainBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_ADV_R_RA",
+     "TerrainType": "TERRAIN_DESERT"
+    }
+   ]
+  },
+  "Resource_Flavors": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_ADV_R_RA",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 10
+    },
+    {
+     "ResourceType": "RESOURCE_ADV_R_RB",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Resource_TerrainBooleans": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_ADV_R_RA",
+     "TerrainType": "TERRAIN_PLAINS"
+    }
+   ]
+  },
+  "Resource_YieldChanges": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_ADV_R_RA",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 2
+    },
+    {
+     "ResourceType": "RESOURCE_ADV_R_RA",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 1
+    },
+    {
+     "ResourceType": "RESOURCE_ADV_R_RB",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 3
+    }
+   ]
+  },
+  "Resources": {
+   "added": [
+    {
+     "Type": "RESOURCE_ADV_R_RA",
+     "Description": "«R ra»",
+     "Civilopedia": "«R ra»",
+     "Help": "«R ra»",
+     "ResourceClassType": "RESOURCECLASS_BONUS",
+     "ArtDefineTag": "ART_DEF_RESOURCE_WHEAT",
+     "Happiness": 0,
+     "WonderProductionMod": 0,
+     "StartingResourceQuantity": 0,
+     "AITradeModifier": 0,
+     "AIObjective": 0,
+     "PlacementOrder": 4,
+     "ConstAppearance": 50,
+     "MinAreaSize": 3,
+     "MinLatitude": 0,
+     "MaxLatitude": 90,
+     "RandApp1": 25,
+     "RandApp2": 25,
+     "RandApp3": 0,
+     "RandApp4": 0,
+     "Player": 0,
+     "TilesPer": 5,
+     "MinLandPercent": 0,
+     "Unique": 1,
+     "GroupRange": 0,
+     "GroupRand": 0,
+     "ResourceUsage": 0,
+     "PresentOnAllValidPlots": 0,
+     "Area": 0,
+     "Hills": 0,
+     "Flatlands": 1,
+     "NoRiverSide": 0,
+     "Normalize": 1,
+     "OnlyMinorCivs": 0,
+     "IconString": "[ICON_RES_WHEAT]",
+     "PortraitIndex": 6,
+     "IconAtlas": "RESOURCE_ATLAS"
+    },
+    {
+     "Type": "RESOURCE_ADV_R_RB",
+     "Description": "«R rb»",
+     "Civilopedia": "«R rb»",
+     "Help": "«R rb»",
+     "ResourceClassType": "RESOURCECLASS_BONUS",
+     "ArtDefineTag": "ART_DEF_RESOURCE_WHEAT",
+     "Happiness": 0,
+     "WonderProductionMod": 0,
+     "StartingResourceQuantity": 0,
+     "AITradeModifier": 0,
+     "AIObjective": 0,
+     "PlacementOrder": 4,
+     "ConstAppearance": 50,
+     "MinAreaSize": 3,
+     "MinLatitude": 0,
+     "MaxLatitude": 90,
+     "RandApp1": 25,
+     "RandApp2": 25,
+     "RandApp3": 0,
+     "RandApp4": 0,
+     "Player": 0,
+     "TilesPer": 5,
+     "MinLandPercent": 0,
+     "Unique": 1,
+     "GroupRange": 0,
+     "GroupRand": 0,
+     "ResourceUsage": 0,
+     "PresentOnAllValidPlots": 0,
+     "Area": 0,
+     "Hills": 0,
+     "Flatlands": 1,
+     "NoRiverSide": 0,
+     "Normalize": 1,
+     "OnlyMinorCivs": 0,
+     "IconString": "[ICON_RES_WHEAT]",
+     "PortraitIndex": 6,
+     "IconAtlas": "RESOURCE_ATLAS"
+    }
+   ],
+   "idOrder": [
+    "RESOURCE_ADV_R_RA",
+    "RESOURCE_ADV_R_RB"
+   ]
+  },
+  "Technologies": {
+   "added": [
+    {
+     "Type": "TECH_ADV_T_TA",
+     "Description": "«T ta»",
+     "Civilopedia": "«T ta»",
+     "Help": "«T ta»",
+     "AIWeight": 0,
+     "AITradeModifier": 0,
+     "Cost": 40,
+     "AdvancedStartCost": -1,
+     "Era": "ERA_ANCIENT",
+     "FeatureProductionModifier": 0,
+     "UnitFortificationModifier": 0,
+     "UnitBaseHealModifier": 0,
+     "WorkerSpeedModifier": 0,
+     "FirstFreeTechs": 0,
+     "EmbarkedMoveChange": 0,
+     "InternationalTradeRoutesChange": 0,
+     "InfluenceSpreadModifier": 0,
+     "ExtraVotesPerDiplomat": 0,
+     "EndsGame": 0,
+     "AllowsEmbarking": 0,
+     "AllowsDefensiveEmbarking": 0,
+     "EmbarkedAllWaterPassage": 0,
+     "AllowsBarbarianBoats": 0,
+     "Repeat": 0,
+     "Trade": 0,
+     "Disable": 0,
+     "GoodyTech": 0,
+     "ExtraWaterSeeFrom": 0,
+     "MapCentering": 0,
+     "MapVisible": 0,
+     "MapTrading": 0,
+     "TechTrading": 0,
+     "GoldTrading": 0,
+     "AllowEmbassyTradingAllowed": 0,
+     "OpenBordersTradingAllowed": 0,
+     "DefensivePactTradingAllowed": 0,
+     "ResearchAgreementTradingAllowed": 0,
+     "TradeAgreementTradingAllowed": 0,
+     "PermanentAllianceTradingAllowed": 0,
+     "BridgeBuilding": 0,
+     "WaterWork": 0,
+     "TriggersArchaeologicalSites": 0,
+     "AllowsWorldCongress": 0,
+     "GridX": 3,
+     "GridY": 7,
+     "Quote": "«T ta»",
+     "PortraitIndex": 0,
+     "ScenarioTechButton": -1,
+     "IconAtlas": "ATLAS_TECH_ADV_T_TA"
+    },
+    {
+     "Type": "TECH_ADV_T_TB",
+     "Description": "«T tb»",
+     "Civilopedia": "«T tb»",
+     "Help": "«T tb»",
+     "AIWeight": 0,
+     "AITradeModifier": 0,
+     "Cost": 40,
+     "AdvancedStartCost": -1,
+     "Era": "ERA_ANCIENT",
+     "FeatureProductionModifier": 0,
+     "UnitFortificationModifier": 0,
+     "UnitBaseHealModifier": 0,
+     "WorkerSpeedModifier": 0,
+     "FirstFreeTechs": 0,
+     "EmbarkedMoveChange": 0,
+     "InternationalTradeRoutesChange": 0,
+     "InfluenceSpreadModifier": 0,
+     "ExtraVotesPerDiplomat": 0,
+     "EndsGame": 0,
+     "AllowsEmbarking": 0,
+     "AllowsDefensiveEmbarking": 0,
+     "EmbarkedAllWaterPassage": 0,
+     "AllowsBarbarianBoats": 0,
+     "Repeat": 0,
+     "Trade": 0,
+     "Disable": 0,
+     "GoodyTech": 0,
+     "ExtraWaterSeeFrom": 0,
+     "MapCentering": 0,
+     "MapVisible": 0,
+     "MapTrading": 0,
+     "TechTrading": 0,
+     "GoldTrading": 0,
+     "AllowEmbassyTradingAllowed": 0,
+     "OpenBordersTradingAllowed": 0,
+     "DefensivePactTradingAllowed": 0,
+     "ResearchAgreementTradingAllowed": 0,
+     "TradeAgreementTradingAllowed": 0,
+     "PermanentAllianceTradingAllowed": 0,
+     "BridgeBuilding": 0,
+     "WaterWork": 0,
+     "TriggersArchaeologicalSites": 0,
+     "AllowsWorldCongress": 0,
+     "GridX": 2,
+     "GridY": 8,
+     "Quote": "«T tb»",
+     "PortraitIndex": 0,
+     "ScenarioTechButton": -1,
+     "IconAtlas": "ATLAS_TECH_ADV_T_TB"
+    },
+    {
+     "Type": "TECH_ADV_T_TC",
+     "Description": "«T tc»",
+     "Civilopedia": "«T tc»",
+     "Help": "«T tc»",
+     "AIWeight": 0,
+     "AITradeModifier": 0,
+     "Cost": 40,
+     "AdvancedStartCost": -1,
+     "Era": "ERA_ANCIENT",
+     "FeatureProductionModifier": 0,
+     "UnitFortificationModifier": 0,
+     "UnitBaseHealModifier": 0,
+     "WorkerSpeedModifier": 0,
+     "FirstFreeTechs": 0,
+     "EmbarkedMoveChange": 0,
+     "InternationalTradeRoutesChange": 0,
+     "InfluenceSpreadModifier": 0,
+     "ExtraVotesPerDiplomat": 0,
+     "EndsGame": 0,
+     "AllowsEmbarking": 0,
+     "AllowsDefensiveEmbarking": 0,
+     "EmbarkedAllWaterPassage": 0,
+     "AllowsBarbarianBoats": 0,
+     "Repeat": 0,
+     "Trade": 0,
+     "Disable": 0,
+     "GoodyTech": 0,
+     "ExtraWaterSeeFrom": 0,
+     "MapCentering": 0,
+     "MapVisible": 0,
+     "MapTrading": 0,
+     "TechTrading": 0,
+     "GoldTrading": 0,
+     "AllowEmbassyTradingAllowed": 0,
+     "OpenBordersTradingAllowed": 0,
+     "DefensivePactTradingAllowed": 0,
+     "ResearchAgreementTradingAllowed": 0,
+     "TradeAgreementTradingAllowed": 0,
+     "PermanentAllianceTradingAllowed": 0,
+     "BridgeBuilding": 0,
+     "WaterWork": 0,
+     "TriggersArchaeologicalSites": 0,
+     "AllowsWorldCongress": 0,
+     "GridX": 1,
+     "GridY": 9,
+     "Quote": "«T tc»",
+     "PortraitIndex": 0,
+     "ScenarioTechButton": -1,
+     "IconAtlas": "ATLAS_TECH_ADV_T_TC"
+    }
+   ],
+   "idOrder": [
+    "TECH_ADV_T_TA",
+    "TECH_ADV_T_TB",
+    "TECH_ADV_T_TC"
+   ]
+  },
+  "Technology_FreePromotions": {
+   "added": [
+    {
+     "TechType": "TECH_ADV_T_TA",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    }
+   ]
+  },
+  "Technology_PrereqTechs": {
+   "added": [
+    {
+     "TechType": "TECH_ADV_T_TA",
+     "PrereqTech": "TECH_ADV_T_TB"
+    },
+    {
+     "TechType": "TECH_ADV_T_TA",
+     "PrereqTech": "TECH_POTTERY"
+    },
+    {
+     "TechType": "TECH_ADV_T_TB",
+     "PrereqTech": "TECH_AGRICULTURE"
+    },
+    {
+     "TechType": "TECH_ADV_T_TC",
+     "PrereqTech": "TECH_ANIMAL_HUSBANDRY"
+    },
+    {
+     "TechType": "TECH_PHILOSOPHY",
+     "PrereqTech": "TECH_ADV_T_TB"
+    }
+   ]
+  },
+  "Trait_FreePromotionUnitCombats": {
+   "added": [
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_ARCHER",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_ARMOR",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_BOMBER",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_CARRIER",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_FIGHTER",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_GUN",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_HELICOPTER",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_MELEE",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_MOUNTED",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_NAVALMELEE",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_NAVALRANGED",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_RECON",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_SIEGE",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "TraitType": "TRAIT_ADV_NORTH_WIND",
+     "UnitCombatType": "UNITCOMBAT_SUBMARINE",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    }
+   ]
+  },
+  "Traits": {
+   "added": [
+    {
+     "Type": "TRAIT_ADV_NORTH_WIND",
+     "Description": "«Hardy.»",
+     "ShortDescription": "«North Wind»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 0,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 0,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0
+    }
+   ]
+  },
+  "UnitClasses": {
+   "added": [
+    {
+     "Type": "UNITCLASS_ADV_U_UA",
+     "Description": "«U ua»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "InstanceCostModifier": 0,
+     "DefaultUnit": "UNIT_ADV_U_UA"
+    },
+    {
+     "Type": "UNITCLASS_ADV_U_UB",
+     "Description": "«U ub»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "InstanceCostModifier": 0,
+     "DefaultUnit": "UNIT_ADV_U_UB"
+    }
+   ],
+   "idOrder": [
+    "UNITCLASS_ADV_U_UA",
+    "UNITCLASS_ADV_U_UB"
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "SelectionSound": "AS2D_SELECT_AZTEC_JAGUAR",
+     "FirstSelectionSound": "AS2D_BIRTH_AZTEC_JAGUAR"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "SelectionSound": "AS2D_SELECT_SWORDSMAN",
+     "FirstSelectionSound": "AS2D_BIRTH_SWORDSMAN"
+    }
+   ]
+  },
+  "UnitPromotions": {
+   "added": [
+    {
+     "Type": "PROMOTION_ADV_P_P",
+     "Description": "«P p»",
+     "Help": "«P p»",
+     "PortraitIndex": 19,
+     "IconAtlas": "PROMOTION_ATLAS",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 2,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Sound": "AS2D_IF_LEVELUP",
+     "CannotBeChosen": 0,
+     "LostWithUpgrade": 0,
+     "NotWithUpgrade": 0,
+     "InstaHeal": 0,
+     "Leader": 0,
+     "Blitz": 0,
+     "Amphib": 0,
+     "River": 0,
+     "EnemyRoute": 0,
+     "RivalTerritory": 0,
+     "MustSetUpToRangedAttack": 0,
+     "RangedSupportFire": 0,
+     "CanMoveAfterAttacking": 0,
+     "AlwaysHeal": 0,
+     "HealOutsideFriendly": 0,
+     "HillsDoubleMove": 0,
+     "RoughTerrainEndsTurn": 0,
+     "IgnoreTerrainCost": 0,
+     "HoveringUnit": 0,
+     "FlatMovementCost": 0,
+     "CanMoveImpassable": 0,
+     "NoCapture": 0,
+     "OnlyDefensive": 0,
+     "NoDefensiveBonus": 0,
+     "NukeImmune": 0,
+     "HiddenNationality": 0,
+     "AlwaysHostile": 0,
+     "NoRevealMap": 0,
+     "Recon": 0,
+     "CanMoveAllTerrain": 0,
+     "FreePillageMoves": 0,
+     "AirSweepCapable": 0,
+     "AllowsEmbarkation": 0,
+     "EmbarkedAllWater": 0,
+     "HealIfDestroyExcludesBarbarians": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "CityAttackOnly": 0,
+     "CaptureDefeatedEnemy": 0,
+     "HealOnPillage": 0,
+     "IgnoreGreatGeneralBenefit": 0,
+     "IgnoreZOC": 0,
+     "HasPostCombatPromotions": 0,
+     "PostCombatPromotionsExclusive": 0,
+     "RangedAttackModifier": 0,
+     "InterceptionCombatModifier": 0,
+     "InterceptionDefenseDamageModifier": 0,
+     "AirSweepCombatModifier": 0,
+     "ExtraAttacks": 0,
+     "ExtraNavalMovement": 0,
+     "VisibilityChange": 0,
+     "MovesChange": 0,
+     "MoveDiscountChange": 0,
+     "RangeChange": 0,
+     "InterceptChanceChange": 0,
+     "NumInterceptionChange": 0,
+     "EvasionChange": 0,
+     "CargoChange": 0,
+     "EnemyHealChange": 0,
+     "NeutralHealChange": 0,
+     "FriendlyHealChange": 0,
+     "SameTileHealChange": 0,
+     "AdjacentTileHealChange": 0,
+     "EnemyDamageChance": 0,
+     "NeutralDamageChance": 0,
+     "EnemyDamage": 0,
+     "NeutralDamage": 0,
+     "CombatPercent": 0,
+     "CityAttack": 0,
+     "CityDefense": 0,
+     "RangedDefenseMod": 0,
+     "HillsAttack": 0,
+     "HillsDefense": 0,
+     "OpenAttack": 0,
+     "OpenRangedAttackMod": 0,
+     "OpenDefense": 0,
+     "RoughAttack": 15,
+     "RoughRangedAttackMod": 0,
+     "RoughDefense": 15,
+     "AttackFortifiedMod": 0,
+     "AttackWoundedMod": 0,
+     "FlankAttackModifier": 0,
+     "NearbyEnemyCombatMod": 0,
+     "NearbyEnemyCombatRange": 0,
+     "UpgradeDiscount": 0,
+     "ExperiencePercent": 0,
+     "AdjacentMod": 0,
+     "AttackMod": 0,
+     "DefenseMod": 0,
+     "DropRange": 0,
+     "GreatGeneral": 0,
+     "GreatAdmiral": 0,
+     "GreatGeneralModifier": 0,
+     "GreatGeneralReceivesMovement": 0,
+     "GreatGeneralCombatModifier": 0,
+     "FriendlyLandsModifier": 0,
+     "FriendlyLandsAttackModifier": 0,
+     "OutsideFriendlyLandsModifier": 0,
+     "HPHealedIfDestroyEnemy": 0,
+     "ExtraWithdrawal": 0,
+     "EmbarkExtraVisibility": 0,
+     "EmbarkDefenseModifier": 0,
+     "CapitalDefenseModifier": 0,
+     "CapitalDefenseFalloff": 0,
+     "CityAttackPlunderModifier": 0,
+     "ReligiousStrengthLossRivalTerritory": 0,
+     "TradeMissionInfluenceModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "GoldenAgeValueFromKills": 0,
+     "Sapper": 0,
+     "HeavyCharge": 0,
+     "PediaType": "PEDIA_MELEE",
+     "PediaEntry": "«P p»"
+    }
+   ]
+  },
+  "UnitPromotions_UnitCombats": {
+   "added": [
+    {
+     "PromotionType": "PROMOTION_ADV_P_P",
+     "UnitCombatType": "UNITCOMBAT_ARMOR"
+    },
+    {
+     "PromotionType": "PROMOTION_ADV_P_P",
+     "UnitCombatType": "UNITCOMBAT_GUN"
+    },
+    {
+     "PromotionType": "PROMOTION_ADV_P_P",
+     "UnitCombatType": "UNITCOMBAT_MELEE"
+    },
+    {
+     "PromotionType": "PROMOTION_ADV_P_P",
+     "UnitCombatType": "UNITCOMBAT_MOUNTED"
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "UnitAIType": "UNITAI_ATTACK"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "UnitAIType": "UNITAI_DEFENSE"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "UnitAIType": "UNITAI_EXPLORE"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "UnitAIType": "UNITAI_ATTACK"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "UnitAIType": "UNITAI_DEFENSE"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "UnitAIType": "UNITAI_EXPLORE"
+    }
+   ]
+  },
+  "Unit_Builds": {
+   "added": [
+    {
+     "UnitType": "UNIT_WORKBOAT",
+     "BuildType": "BUILD_ADV_I_ID"
+    },
+    {
+     "UnitType": "UNIT_WORKER",
+     "BuildType": "BUILD_ADV_I_IA"
+    },
+    {
+     "UnitType": "UNIT_WORKER",
+     "BuildType": "BUILD_ADV_I_IB"
+    },
+    {
+     "UnitType": "UNIT_WORKER",
+     "BuildType": "BUILD_ADV_I_IC"
+    }
+   ]
+  },
+  "Unit_ClassUpgrades": {
+   "added": [
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "UnitClassType": "UNITCLASS_SWORDSMAN"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "UnitClassType": "UNITCLASS_PIKEMAN"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 4
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 4
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 2
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 4
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 0
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 9
+    }
+   ]
+  },
+  "Unit_FreePromotions": {
+   "added": [
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "PromotionType": "PROMOTION_ADV_P_P"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "PromotionType": "PROMOTION_DRILL_1"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "PromotionType": "PROMOTION_JAGUAR"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "PromotionType": "PROMOTION_PARTIAL_HEAL_IF_DESTROY_ENEMY"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UA",
+     "PromotionType": "PROMOTION_WOODSMAN"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "PromotionType": "PROMOTION_FOREIGN_LANDS"
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "PromotionType": "PROMOTION_FREE_PILLAGE_MOVES"
+    }
+   ]
+  },
+  "Unit_YieldFromKills": {
+   "added": [
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "YieldType": "YIELD_GOLD",
+     "Yield": 5
+    },
+    {
+     "UnitType": "UNIT_ADV_U_UB",
+     "YieldType": "YIELD_SCIENCE",
+     "Yield": 10
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_ADV_U_UA",
+     "Description": "«U ua»",
+     "Civilopedia": "«U ua»",
+     "Strategy": "«U ua»",
+     "Help": "«U ua»",
+     "Combat": 8,
+     "RangedCombat": 0,
+     "Cost": 40,
+     "FaithCost": 80,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_ADV_U_UA",
+     "CombatClass": "UNITCOMBAT_MELEE",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "ObsoleteTech": "TECH_METAL_CASTING",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_SPEARMAN",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 10,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 1,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_U_AZTEC_JAGUAR",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "BIPED",
+     "UnitFlagIconOffset": 4,
+     "PortraitIndex": 4,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    },
+    {
+     "Type": "UNIT_ADV_U_UB",
+     "Description": "«U ub»",
+     "Civilopedia": "«U ub»",
+     "Strategy": "«U ub»",
+     "Help": "«U ub»",
+     "Combat": 11,
+     "RangedCombat": 0,
+     "Cost": 56,
+     "FaithCost": 112,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_ADV_U_UB",
+     "CombatClass": "UNITCOMBAT_MELEE",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_BRONZE_WORKING",
+     "ObsoleteTech": "TECH_CIVIL_SERVICE",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_PIKEMAN",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 15,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 2,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_U_CELT_PICTISH_WARRIOR",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "BIPED",
+     "UnitFlagIconOffset": 10,
+     "PortraitIndex": 10,
+     "IconAtlas": "EXPANSION_UNIT_ATLAS_1",
+     "UnitFlagAtlas": "EXPANSION_UNIT_FLAG_ATLAS"
+    }
+   ],
+   "idOrder": [
+    "UNIT_ADV_U_UA",
+    "UNIT_ADV_U_UB"
+   ]
+  }
+ }
+}

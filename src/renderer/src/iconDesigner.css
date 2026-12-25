@@ -1,0 +1,39 @@
+.fc-design { display: grid; justify-items: start; gap: var(--space-6); margin-top: var(--space-8); }
+dialog.fc-studio { width: min(740px, calc(100vw - 36px)); max-height: 92vh; overflow: auto; }
+.fc-studio-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  align-items: center;
+  gap: var(--space-16);
+  margin: var(--space-16) 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.fc-studio-view, .fc-studio-tools { display: grid; gap: var(--space-12); min-width: 0; }
+.fc-studio-view { justify-items: center; text-align: center; }
+.fc-studio-view > canvas { width: 100%; border-radius: var(--radius-md); cursor: move; touch-action: none; }
+.fc-studio-view canvas[width="512"]:not(.rj-checker) { width: 40px; border-radius: var(--radius-md); }
+.fc-studio .fc-buttons { display: flex; align-items: center; gap: var(--space-8); flex-wrap: wrap; }
+/* The names in one column, their boxes in the next. */
+.fc-studio-form { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-8) var(--space-12); align-items: center; }
+.fc-studio-form > * { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; }
+.fc-studio-form .rj-name { font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; }
+.fc-studio-size { display: flex; align-items: center; gap: var(--space-8); }
+.fc-studio-size > input { flex: 1; min-width: 60px; }
+.fc-studio-tools > .rj-btn { justify-self: start; }
+.fc-motifs { display: grid; grid-template-columns: repeat(auto-fit, minmax(44px, 1fr)); gap: var(--space-4); }
+.fc-motifs button.rj-btn { padding: var(--space-8); }
+.fc-motifs svg { width: 100%; display: block; }
+.fc-motifs button[aria-pressed="true"] { background: var(--selected); }
+@media (max-width: 720px) {
+  .fc-studio-grid { grid-template-columns: minmax(0, 1fr); }
+  .fc-studio-view > canvas { max-width: 200px; }
+}
+/* The map symbol an icon goes with, and the button that takes it away. */
+.fc-note.fc-symbol-note {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}

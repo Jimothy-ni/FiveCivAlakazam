@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+
+# Read-only: CI checks code and publishes nothing.
+permissions:
+  contents: read
+
+# A newer push to the same branch cancels the run it replaces.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        # Windows and Linux: the app keeps files on both.
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          # The Node version comes from .nvmrc (one exact major), not from here.
+          node-version-file: .nvmrc
+          cache: npm
+      # The game's Lua, so the tests run the scripts 5CAM writes.
+      - name: Install Lua 5.1
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y lua5.1
+      - run: npm ci
+      - run: npm run check:civ5db
+        env:
+          # CI has neither the released game code nor the game, so the rule readers' check is skipped on purpose.
+          DEFINE_READERS_SKIP: '1'
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build

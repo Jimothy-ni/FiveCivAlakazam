@@ -1,0 +1,48 @@
+{
+  "formatVersion": 16,
+  "properties": {
+    "name": "Veterans' Rebalance",
+    "teaser": "Veterans' Rebalance, an example mod made with 5CAM.",
+    "description": "Veterans' Rebalance, an example mod made with 5CAM.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "A6E17F58-2CDF-40C9-AB9A-51F95DF98EF2",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": ""
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "unit",
+      "row": {
+        "existing": "UNIT_WARRIOR"
+      },
+      "name": "Stronger Warriors",
+      "columns": {
+        "Combat": 9,
+        "Cost": 30
+      },
+      "texts": {},
+      "assets": {},
+      "ext": {},
+      "lists": {
+        "Unit_FreePromotions": {
+          "added": [
+            {
+              "PromotionType": "PROMOTION_DRILL_1"
+            }
+          ]
+        }
+      },
+      "dbName": "STRONGER_WARRIORS"
+    }
+  ],
+  "assets": []
+}

@@ -1,0 +1,510 @@
+{
+  "formatVersion": 15,
+  "properties": {
+    "name": "Frontier Folk",
+    "teaser": "Frontier Folk — a worked FiveCivAlakazam example.",
+    "description": "Frontier Folk. A small, self-contained example mod built with FiveCivAlakazam.",
+    "authors": "FiveCivAlakazam examples",
+    "version": 1,
+    "guid": "6A56F772-385B-431D-9D14-EB76D14A65E0",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "packages": {
+      "braveNewWorld": "require"
+    },
+    "typePrefix": "",
+    "frozenTypePrefix": "",
+    "modRelationships": [
+      {
+        "relation": "dependency",
+        "target": "mod",
+        "id": "f1f1f1f1-2222-4333-8444-555555555555",
+        "title": "Fixture Speeds",
+        "minVersion": 3,
+        "learned": {
+          "version": 3,
+          "columns": [
+            {
+              "table": "GameSpeeds",
+              "column": "FixtureTradeDuration",
+              "kind": "whole",
+              "default": 30
+            },
+            {
+              "table": "GameSpeeds",
+              "column": "FixtureScale",
+              "kind": "number",
+              "default": 1.5
+            },
+            {
+              "table": "GameSpeeds",
+              "column": "FixtureSeasonal",
+              "kind": "flag",
+              "default": 0
+            },
+            {
+              "table": "Traits",
+              "column": "FixtureBonusName",
+              "kind": "text"
+            },
+            {
+              "table": "Building_YieldChanges",
+              "column": "FixtureExtra",
+              "kind": "whole",
+              "default": 0
+            },
+            {
+              "table": "BuildingClasses",
+              "column": "FixtureReward",
+              "kind": "flag",
+              "default": 0
+            }
+          ],
+          "tables": [
+            {
+              "table": "GameSpeed_FixtureEvents",
+              "columns": [
+                {
+                  "column": "GameSpeedType",
+                  "kind": "text",
+                  "reference": "GameSpeeds"
+                },
+                {
+                  "column": "EventName",
+                  "kind": "text",
+                  "required": true
+                },
+                {
+                  "column": "Turns",
+                  "kind": "whole",
+                  "default": 10
+                }
+              ]
+            },
+            {
+              "table": "Fixture_Options",
+              "columns": [
+                {
+                  "column": "Type",
+                  "kind": "text"
+                },
+                {
+                  "column": "Value",
+                  "kind": "whole",
+                  "default": 0
+                }
+              ],
+              "ifNotExists": true
+            },
+            {
+              "table": "Fixture_Standalone",
+              "columns": [
+                {
+                  "column": "Type",
+                  "kind": "text"
+                },
+                {
+                  "column": "Weight",
+                  "kind": "whole",
+                  "default": 5
+                }
+              ]
+            }
+          ],
+          "unread": [
+            "SQL/Missing.sql"
+          ]
+        }
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "c0",
+      "area": "civilization",
+      "row": {
+        "new": null
+      },
+      "name": "Frontier Folk",
+      "columns": {},
+      "texts": {
+        "Adjective": "Frontier"
+      },
+      "assets": {},
+      "ext": {
+        "leader": {
+          "name": "Calamity Jane",
+          "columns": {},
+          "texts": {},
+          "assets": {},
+          "dbName": "CALAMITY_JANE"
+        },
+        "ability": {
+          "name": "Pioneers",
+          "columns": {
+            "FreeBuilding": "BUILDING_GRANARY"
+          },
+          "texts": {
+            "Description": "Every city begins with a free Granary."
+          },
+          "assets": {},
+          "dbName": "PIONEERS"
+        },
+        "primaryColor": {
+          "r": 30,
+          "g": 60,
+          "b": 130
+        },
+        "secondaryColor": {
+          "r": 235,
+          "g": 235,
+          "b": 235
+        },
+        "borrowArtFromCiv": "CIVILIZATION_AMERICA",
+        "borrowSceneFromLeader": "LEADER_WASHINGTON"
+      },
+      "lists": {
+        "Civilization_CityNames": {
+          "added": [
+            {
+              "CityName": "Homestead"
+            },
+            {
+              "CityName": "Prairie"
+            },
+            {
+              "CityName": "Gulch"
+            }
+          ]
+        },
+        "Diplomacy_Responses": {
+          "added": [
+            {
+              "ResponseType": "RESPONSE_FIRST_GREETING",
+              "Response": "Howdy, stranger. You have wandered a long way from home. I am Calamity Jane, and this is Frontier country."
+            },
+            {
+              "ResponseType": "RESPONSE_GREETING_NEUTRAL_HELLO",
+              "Response": "Speak your piece, partner."
+            },
+            {
+              "ResponseType": "RESPONSE_DOW_GENERIC",
+              "Response": "This land is not big enough for the both of us. Saddle up."
+            },
+            {
+              "ResponseType": "RESPONSE_DEFEATED",
+              "Response": "Well, that is the end of the trail for us. Ride on."
+            }
+          ]
+        }
+      },
+      "translations": [
+        {
+          "key": "TXT_KEY_TRAIT_{ABILITY}_SHORT",
+          "of": "Pioneers",
+          "words": {
+            "fr_FR": "Pionniers",
+            "de_DE": "Pioniere"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "masculine"
+          },
+          "plural": {
+            "fr_FR": true,
+            "de_DE": true
+          }
+        },
+        {
+          "key": "TXT_KEY_TRAIT_{ABILITY}",
+          "of": "Every city begins with a free Granary.",
+          "words": {
+            "fr_FR": "Chaque ville commence avec un grenier gratuit.",
+            "de_DE": "Jede Stadt beginnt mit einem kostenlosen Kornspeicher."
+          }
+        },
+        {
+          "key": "TXT_KEY_LEADER_{LEADER}_RESPONSE__2",
+          "of": "Speak your piece, partner.",
+          "words": {
+            "fr_FR": "Dites ce que vous avez à dire, partenaire."
+          }
+        },
+        {
+          "key": "TXT_KEY_CIVILIZATION_{ITEM}_DOM",
+          "of": "Calamity Jane, the people of Frontier Folk look to you to guide them to glory.",
+          "words": {
+            "fr_FR": "Le peuple de la Frontière se tourne vers vous, grande Calamity Jane, pour le guider vers la gloire."
+          }
+        }
+      ],
+      "dbName": "FRONTIER_FOLK"
+    },
+    {
+      "id": "c1",
+      "area": "unit",
+      "row": {
+        "new": "UNIT_MUSKETMAN"
+      },
+      "name": "Ranger",
+      "columns": {
+        "Combat": 26
+      },
+      "texts": {
+        "Help": "A frontier marksman."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "unique",
+          "civilizationComponentId": "c0"
+        }
+      },
+      "translations": [
+        {
+          "key": "TXT_KEY_UNIT_{ITEM}",
+          "of": "Ranger",
+          "words": {
+            "fr_FR": "Ranger",
+            "de_DE": "Waldläufer"
+          },
+          "gender": {
+            "fr_FR": "masculine",
+            "de_DE": "masculine"
+          }
+        }
+      ],
+      "dbName": "RANGER"
+    },
+    {
+      "id": "c2",
+      "area": "building",
+      "row": {
+        "new": "BUILDING_MARKET"
+      },
+      "name": "Trading Post",
+      "columns": {},
+      "texts": {
+        "Help": "A bustling frontier market."
+      },
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "unique",
+          "civilizationComponentId": "c0"
+        }
+      },
+      "lists": {
+        "Building_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_GOLD",
+              "Yield": 3
+            }
+          ]
+        }
+      },
+      "dbName": "TRADING_POST"
+    },
+    {
+      "id": "otherspeed1",
+      "area": "gameSpeed",
+      "row": {
+        "existing": "GAMESPEED_STANDARD"
+      },
+      "name": "Frontier pace",
+      "columns": {
+        "GoldPercent": 110,
+        "FixtureTradeDuration": 40,
+        "FixtureSeasonal": 1
+      },
+      "texts": {},
+      "assets": {},
+      "ext": {},
+      "lists": {
+        "GameSpeed_FixtureEvents": {
+          "added": [
+            {
+              "EventName": "Cattle drive",
+              "Turns": 15
+            }
+          ],
+          "removed": [
+            {
+              "EventName": "Harvest; feast"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "otherspeed2",
+      "area": "gameSpeed",
+      "row": {
+        "existing": "GAMESPEED_QUICK"
+      },
+      "name": "Quick frontier",
+      "columns": {},
+      "texts": {},
+      "assets": {},
+      "ext": {},
+      "lists": {
+        "GameSpeed_FixtureEvents": {
+          "removedAll": true
+        }
+      }
+    },
+    {
+      "id": "speed1",
+      "area": "gameSpeed",
+      "row": {
+        "new": "GAMESPEED_STANDARD"
+      },
+      "name": "Frontier Years",
+      "columns": {},
+      "texts": {},
+      "assets": {},
+      "ext": {},
+      "lists": {
+        "GameSpeed_Turns": {
+          "removed": [
+            {
+              "Place": 1
+            },
+            {
+              "Place": 2
+            },
+            {
+              "Place": 3
+            },
+            {
+              "Place": 4
+            },
+            {
+              "Place": 5
+            },
+            {
+              "Place": 6
+            },
+            {
+              "Place": 7
+            },
+            {
+              "Place": 8
+            }
+          ],
+          "added": [
+            {
+              "Place": 1,
+              "MonthIncrement": 300,
+              "TurnsPerIncrement": 60
+            },
+            {
+              "Place": 2,
+              "MonthIncrement": 240,
+              "TurnsPerIncrement": 25
+            },
+            {
+              "Place": 3,
+              "MonthIncrement": 120,
+              "TurnsPerIncrement": 50
+            },
+            {
+              "Place": 4,
+              "MonthIncrement": 60,
+              "TurnsPerIncrement": 60
+            },
+            {
+              "Place": 5,
+              "MonthIncrement": 24,
+              "TurnsPerIncrement": 50
+            },
+            {
+              "Place": 6,
+              "MonthIncrement": 12,
+              "TurnsPerIncrement": 120
+            },
+            {
+              "Place": 7,
+              "MonthIncrement": 6,
+              "TurnsPerIncrement": 60
+            },
+            {
+              "Place": 8,
+              "MonthIncrement": 600,
+              "TurnsPerIncrement": 60
+            },
+            {
+              "Place": 9,
+              "MonthIncrement": 600,
+              "TurnsPerIncrement": 20
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "hall1",
+      "area": "building",
+      "row": {
+        "new": "BUILDING_GRANARY"
+      },
+      "name": "Saloon",
+      "columns": {},
+      "texts": {},
+      "assets": {},
+      "ext": {
+        "availability": {
+          "mode": "national"
+        },
+        "classColumns": {
+          "FixtureReward": 1
+        }
+      },
+      "lists": {
+        "Building_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_GOLD",
+              "Yield": 2,
+              "FixtureExtra": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rows1",
+      "area": "otherModList",
+      "row": {
+        "new": null
+      },
+      "name": "Frontier weights",
+      "columns": {},
+      "texts": {},
+      "assets": {},
+      "ext": {
+        "mod": "f1f1f1f1-2222-4333-8444-555555555555",
+        "table": "Fixture_Standalone"
+      },
+      "lists": {
+        "Fixture_Standalone": {
+          "added": [
+            {
+              "Type": "FIXTURE_FRONTIER",
+              "Weight": 3
+            }
+          ],
+          "removed": [
+            {
+              "Type": "FIXTURE_OLD"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "assets": []
+}

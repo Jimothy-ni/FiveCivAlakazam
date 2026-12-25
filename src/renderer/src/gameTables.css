@@ -1,0 +1,88 @@
+/* Look up the game: three columns, as tall as the pane and each part scrolling on its own. */
+.gt-browser {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  /* The window under the bar, less the pane's own room above and below. */
+  height: calc(100dvh - var(--topbar-h, 0px) - var(--space-20) - var(--space-24) - 2px);
+  min-height: 27rem;
+  overflow-wrap: anywhere;
+}
+.gt-browser :is(h1, h2, h3, p, dl, dd) { margin: 0; }
+.gt-browse p { font-family: var(--font-sans); }
+.gt-browse p:not(.fc-note, .rj-note, .rj-empty) { font-size: calc(0.8125rem * var(--text-scale, 1)); }
+.gt-tools, .gt-where, .gt-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-8); }
+.gt-tools > input { flex: 1 1 16rem; width: auto; min-width: 0; }
+.gt-where > p { margin-inline: var(--space-4); font-family: var(--font-sans); }
+.gt-browse { flex: 1; min-height: 0; overflow: clip; grid-template-columns: minmax(min-content, 200px) minmax(0, 1.3fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
+.gt-browse > * { position: relative; overflow-y: auto; overscroll-behavior: contain; }
+.gt-browse > .gt-rows { max-height: none; }
+
+/* A topic, and under the open one its lists. Their column is never narrower than their longest word, which larger text broke before its last letter. */
+.gt-browse .rj-browse-topics button { display: grid; grid-template-columns: minmax(min-content, 1fr) auto; overflow-wrap: break-word; }
+.gt-browse .rj-browse-topics [aria-expanded="true"] { font-weight: 600; }
+.gt-lists { max-height: none; overflow: visible; container-type: normal; margin: 0 0 var(--space-8) var(--space-8); padding-left: var(--space-4); border-left: 1px solid var(--line); }
+.gt-browse .gt-lists .rj-browse-row { padding-block: var(--space-4); }
+.gt-lists .rj-browse-row { --browse-cols: minmax(min-content, 1fr) auto; }
+.gt-lists .rj-browse-row > * { min-width: auto; overflow-wrap: break-word; }
+.gt-lists .rj-browse-row > :last-child { color: var(--muted); font-weight: 400; }
+
+/* The rules are 1,703 rows: only those in sight are laid out and painted. */
+/* A screen reader is given nothing of what is inside a row out of sight: each row with this has an aria-label. */
+/* (A row out of sight remembers the width it had in a wider window: it may not keep the list to that.) */
+.gt-rows > .rj-browse-row { min-width: 0; content-visibility: auto; contain-intrinsic-height: auto calc(2.75rem * var(--text-scale, 1)); }
+.gt-rows[data-density="compact"] > .rj-browse-row { contain-intrinsic-height: auto calc(1.625rem * var(--text-scale, 1)); }
+.gt-rows[data-density="dense"] > .rj-browse-row { contain-intrinsic-height: auto calc(1.25rem * var(--text-scale, 1)); }
+
+/* What a row holds in each size: a line under the name, the figures alone, or that line as a column of its own. */
+.gt-rows { --browse-cols: var(--gt-cols); --browse-cols-mid: var(--gt-cols); }
+.gt-rows[data-density="dense"] { --browse-cols: var(--gt-dense); }
+.gt-rows:not([data-density="comfortable"]) .rj-browse-row small { display: none; }
+.gt-rows:not([data-density="dense"]) .gt-dense { display: none; }
+.gt-rows .gt-kind { color: var(--muted); font-size: var(--text-xs, .8em); }
+.gt-rows .gt-dense { color: var(--muted); }
+.gt-more { margin: var(--space-8) 0 var(--space-16); }
+.gt-empty { padding: var(--space-12) var(--space-8); }
+
+.gt-browse > .rj-browse-details { display: flex; flex-direction: column; gap: var(--space-8); }
+.gt-browse > .rj-browse-details > * { flex: none; }
+.gt-browse > .rj-browse-details > .rj-btn { align-self: flex-start; }
+.gt-browse h2:focus-visible { outline-offset: -2px; }
+.gt-browser small { font-size: calc(0.75rem * var(--text-scale, 1)); font-weight: 400; color: var(--muted); }
+.gt-browser :is(h2, dt, dd) > small { display: block; }
+.gt-browse h3 { margin: var(--space-8) 0 0; }
+/* The parts of a section, each a gap apart. */
+.gt-browse > .rj-browse-details > section { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-8); }
+.gt-browse > .rj-browse-details > section > .rj-text-btn { justify-self: start; }
+.gt-links > div { padding: var(--space-8) 0; border-top: 1px solid var(--line); }
+.gt-links > div:first-child { border-top: 0; }
+.gt-links :is(dt, dd) { padding: 0; border: 0; }
+/* What the link is, then what it leads to: the heading small and bold, never in the colour of a link; the way to the whole list at its end. */
+.gt-links dt { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--space-12); font-size: calc(0.75rem * var(--text-scale, 1)); font-weight: 600; color: var(--muted); }
+.gt-links dt > .rj-text-btn { font-size: inherit; font-weight: 400; }
+.gt-links dd { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2) var(--space-12); }
+.gt-plain { margin: 0; padding-left: var(--space-20); font-family: var(--font-sans); font-size: calc(0.875rem * var(--text-scale, 1)); }
+
+/* (In em, so that larger text in the browser counts as a smaller window: 1000px at the usual size.) */
+@media (max-width: 62.5em) {
+  .gt-browser { height: auto; }
+  .gt-browse { grid-template-columns: minmax(min-content, clamp(200px, 30%, 14rem)) minmax(0, 1fr); grid-template-rows: none; }
+  .gt-browse > .rj-browse-details { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--line); }
+  .gt-browse .rj-browse-back { display: inline-flex; align-items: center; }
+  .gt-browse > * { overflow: visible; }
+  .gt-browse > .gt-rows { overflow: auto; max-height: var(--browse-h, 27rem); }
+}
+@media (max-width: 720px), (max-width: 40em) {
+  .gt-browse { grid-template-columns: minmax(0, 1fr); }
+  .gt-browse > .gt-rows { scroll-margin-top: calc(var(--topbar-h, 0px) + 8px); }
+}
+
+/* Change a game item: its lists end above the button, whatever the window's height. */
+.fc-change-item { --browse-h: max(12rem, calc(100dvh - var(--topbar-h, 0px) - 26.5rem)); }
+.fc-change-item .rj-browse-row { --browse-cols: minmax(0, 1fr) auto; padding-block: var(--space-2); }
+.fc-change-item .rj-browse-row { content-visibility: auto; contain-intrinsic-height: auto calc(1.625rem * var(--text-scale, 1)); }
+.fc-change-item [data-field="row"] .rj-browse-row { --browse-cols: minmax(min-content, 2fr) minmax(0, 3fr); }
+/* A name is never narrower than its longest word, which larger text broke before its last letters. */
+.fc-change-item .rj-browse-row > :first-child { min-width: auto; overflow-wrap: break-word; }
+.fc-change-item [data-field="row"] small { text-align: right; }
+.fc-change-item .rj-browse-row > :last-child:not(:first-child) { color: var(--muted); }

@@ -1,0 +1,1451 @@
+/*
+ * FiveCivAlakazam's own layout, on top of the app's style (public/house:
+ * tokens.css, bundle.css, theme.js). Colours, type, spacing and every control
+ * come from there. This file only places 5CAM's panes and its few
+ * app-specific blocks, using the tokens; a colour of its own says why where it is.
+ * Never copy a rule of bundle.css here to change it.
+ */
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  background: var(--bg);
+}
+
+/* The window is a column: the top bar, then the split taking what is left, so
+   the panes fit under the bar whatever its height (text size, wrapping). */
+.fc-app {
+  min-height: 100%;
+  overflow-wrap: anywhere;
+  font-variant-emoji: text;
+  /* The least size of a control bundle.css does not draw: 24px is the least a pointer can hit surely, 44px a finger. */
+  --fc-target: 24px;
+  /* How wide a paragraph is read. */
+  --fc-read: 46rem;
+}
+@media (pointer: coarse) {
+  .fc-app { --fc-target: 44px; }
+}
+.fc-app :is(button, summary) {
+  overflow-wrap: anywhere;
+}
+.fc-app :is(.checkbox-grid, .fc-toast-fold .rj-body):focus-visible,
+.fc-app .checkbox-grid :focus-visible {
+  outline: var(--focus-width) solid var(--accent);
+  outline-offset: calc(-1 * var(--focus-width));
+}
+/* What is given the focus by the app (the sound editor, a notice) wears the app's ring, not the browser's; a heading wears none. */
+:where(.fc-app [tabindex="-1"]:not(h1, h2, h3, h4):focus-visible) {
+  outline: var(--focus-width) solid var(--accent);
+  outline-offset: 2px;
+}
+/* Above the stacking breakpoint the window itself never scrolls: only its panes do. `clip`, unlike
+   `hidden`, also refuses a scroll by focus or scrollIntoView, which moved the
+   whole window and left a band under it. */
+.fc-app:has(> .fc-split) {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: clip;
+}
+
+.fc-muted {
+  font-family: var(--font-sans);
+  color: var(--muted);
+  font-size: calc(0.8125rem * var(--text-scale, 1));
+}
+/* Compact notes in stacks where the parent supplies the gap. Small, so in the sans: nothing under 14px is in the serif. */
+.fc-note {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--muted);
+  font-size: calc(0.75rem * var(--text-scale, 1));
+}
+.fc-plain-list {
+  margin: 0;
+  padding-left: var(--space-20);
+}
+/* Health, "Try in a game": one test per item, its technical fold under it. */
+.fc-game-tests { margin: var(--space-8) 0 0; }
+/* The numbers of a list stand in its padding, which grows with them: a pane cuts off what hangs out at its left. */
+.fc-app ol:not([class*="rj-"]) { padding-left: 1.35em; }
+.fc-app ol:not([class*="rj-"]):has(> :nth-child(10)) { padding-left: 1.9em; }
+.fc-game-tests > li + li {
+  margin-top: var(--space-8);
+}
+
+/* ---- Top bar: full window width (a working tool, not a page) ---- */
+.fc-topbar {
+  --page-max: none;
+}
+/* Let a project name use two lines, keeping the editor reachable even
+   when an imported name is exceptionally long. */
+.fc-project {
+  color: var(--muted);
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: min(100%, 35ch);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+/* Undo and Redo, and what the last of them did: on one line, cut off where it is too long. */
+.fc-history {
+  display: flex;
+  flex: none;
+  gap: var(--space-6);
+}
+.fc-history-said {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--muted);
+  font-size: calc(0.8125rem * var(--text-scale, 1));
+}
+/* With no room beside the buttons it lies for a while on the page's top edge: a line of its own in the bar would move the page. */
+@media (max-width: 900px) {
+  .fc-history-said { flex: 0 0 0; }
+  .fc-history-said > span {
+    position: absolute;
+    inset: 100% 0 auto;
+    padding: var(--space-6) var(--space-16);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    pointer-events: none;
+    animation: fc-said 5s forwards;
+  }
+}
+/* There the bar scrolls away with the page. */
+@media (max-width: 560px) {
+  .fc-history-said > span { position: fixed; inset: 0 0 auto; z-index: var(--z-bar); }
+}
+@keyframes fc-said {
+  95% { visibility: visible; }
+  100% { visibility: hidden; }
+}
+/* The box an Undo or Redo changed. */
+.fc-shown {
+  outline: 2px solid var(--accent);
+  outline-offset: var(--space-4);
+  border-radius: var(--radius-sm);
+}
+.fc-status {
+  min-width: 0;
+  max-width: 100%;
+}
+.fc-status .rj-save {
+  flex-wrap: wrap;
+}
+/* A failed save keeps to one line beside its buttons: the words wrap, not the row; the technical text takes a row when opened. */
+.fc-status .rj-save.rj-bad > .rj-words:not(:empty) {
+  flex: 1 1 24ch;
+}
+.fc-topbar .rj-inner:has(.rj-save.rj-bad) {
+  flex-wrap: nowrap;
+}
+.fc-topbar .rj-inner:has(.rj-save.rj-bad) > :not(.fc-status, .fc-project) {
+  flex: none;
+}
+.fc-topbar .fc-status:has(.rj-save.rj-bad) {
+  flex: 1 1 0;
+}
+.fc-status .rj-disclosure {
+  border-top: 0;
+}
+.fc-status .rj-disclosure[open] {
+  flex-basis: 100%;
+}
+
+/* The words of the save keep one width, or at large text the bar grew and shrank with each save. */
+.fc-topbar .rj-save:not(.rj-bad) > [role="status"] { display: inline-block; min-width: 8em; text-align: end; }
+
+/* A file's name in a row of them: its comma stands right after its last letter, inside the width however the name wraps
+   (beside the button it was over the edge). Said to nobody: the button's name is the file's. */
+.fc-with-comma::after { content: ',' / ''; color: var(--muted); }
+
+/* The preview's own fold: only where it lies under the editor (below). */
+.fc-preview-fold {
+  display: none;
+}
+
+/* The wide rail (rj-wide-rail) shares the space left after the list with
+   the editor. The flex parent measures the available height under the bar. */
+.fc-split {
+  --split-h: auto;
+  flex: 1;
+}
+/* The form leads and the preview follows: the rail of bundle.css takes a third of the whole window, 5CAM's a third of what the
+   side list leaves. */
+@media (min-width: 1001px) {
+  .fc-split.rj-two { grid-template-columns: 236px minmax(0, 1fr); }
+  .fc-split.rj-wide-rail { grid-template-columns: 236px minmax(0, 1.7fr) minmax(0, 1fr); }
+}
+/* The panes keep the padding of bundle.css. Each pane is the containing block of what is positioned inside it: a
+   visually hidden note (position: absolute) far down a pane otherwise sat
+   below the window and made the page itself scrollable. */
+.fc-split > * {
+  position: relative;
+}
+/* Side by side, the list and the preview have the size of their place in the grid and never of what they hold. Said so, the
+   browser does not go through all they hold each time something changes in the form: with 1,000 parts a layout of the window
+   takes 3 ms in place of 18. Folded under the editor, the preview is as high as its button. */
+@media (min-width: 721px) {
+  .fc-split > :is(.fc-side, .fc-preview) { contain: size; }
+}
+@media (max-width: 1000px) {
+  .fc-split.fc-preview-folded > .fc-preview { contain: none; }
+}
+.fc-editor {
+  padding: var(--space-16) var(--space-24) var(--space-24);
+  background: var(--surface);
+}
+/* In a small window the form has the room. */
+@media (max-width: 1200px) {
+  .fc-editor { padding-inline: var(--space-16); }
+}
+/* A pane reached by F6 or a skip link shows the ring, drawn inside because
+   the pane scrolls on its own. */
+.fc-split > :focus-visible {
+  outline: var(--focus-width) solid var(--accent);
+  outline-offset: calc(-1 * var(--focus-width));
+}
+@media (max-width: 1000px) and (width > 720px) {
+  .fc-split.rj-wide-rail {
+    grid-template-rows: minmax(0, 2fr) minmax(0, 1fr);
+  }
+  /* The preview takes a third of a low window: folded, the form has it all. */
+  .fc-split.fc-preview-folded {
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+  .fc-preview .fc-preview-fold {
+    display: inline-flex;
+    margin-bottom: var(--space-8);
+  }
+  .fc-preview-folded .fc-preview .fc-preview-fold {
+    margin-bottom: 0;
+  }
+  .fc-preview-folded .fc-preview > :not(.fc-preview-fold) {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  /* In the stacked layout the document, not the panes, scrolls. */
+  .fc-app:has(> .fc-split) {
+    height: auto;
+    display: block;
+    overflow: visible;
+  }
+  .fc-editor { padding: var(--space-16); }
+  .fc-file { max-height: 60dvh; }
+  /* The editor may be out of sight below the list whose button was pressed: its messages stay in the window. */
+  .fc-editor > .rj-dock {
+    position: fixed;
+    inset: auto 0 0;
+  }
+  .fc-app :is(.fc-split > *, .fc-split :focus, #editor-heading, .fc-nav) {
+    scroll-margin-top: calc(var(--topbar-h) + var(--space-8));
+  }
+}
+
+/* ---- Side column ---- */
+.fc-side-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+/* The whole side column scrolls as one (not a part of it), so "Your mod" is
+   never a keyhole between fixed sections: every section takes the height of
+   what it holds (rj-fit-content) and none scrolls on its own. */
+.fc-side-inner > .rj-panel { height: auto; }
+.fc-side-inner .rj-panel-body { overflow-y: visible; }
+/* A section heading that does not fold (Export): the panel head's look without its marker. */
+.rj-panel-section > .fc-side-head {
+  padding: var(--space-10) 0;
+  font-size: calc(0.875rem * var(--text-scale, 1));
+  font-weight: 600;
+}
+.fc-side-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+.fc-side-section > * { flex: none; }
+.fc-side-section > .rj-add { align-self: flex-start; }
+/* A side-list row (rj-row): the name on its own line at full width, then its badges
+   (kind, problems) on a line under it. Beside the name they squeezed it into
+   breaking mid-word in the narrow column. */
+.fc-side .fc-nav {
+  row-gap: var(--space-2);
+  padding-block: var(--space-6);
+}
+/* A place of the side list: what it holds goes under its name, as a row's badges do. */
+.fc-place { width: 100%; }
+.fc-place-words {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.fc-place-words > .fc-muted { font-weight: 400; }
+/* A name breaks inside a word only when the word alone is wider than the column. */
+.fc-nav-name {
+  overflow-wrap: break-word;
+}
+/* The column scrolls, not the lists in it. */
+.fc-side .rj-browse-list {
+  display: grid;
+  gap: var(--space-2);
+  overflow: visible;
+  max-height: none;
+}
+/* With hundreds of parts, only the rows in sight are laid out: opening a part lays the window out several times.
+   A screen reader is given nothing of what is inside one out of sight, so each has its words as its aria-label. */
+#component-rows > .fc-nav {
+  content-visibility: auto;
+  contain-intrinsic-height: auto calc(3.25rem * var(--text-scale, 1));
+}
+.fc-nav-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+.fc-nav-badges:empty {
+  display: none;
+}
+.fc-export .rj-btn:not(.rj-small) {
+  align-self: flex-start;
+}
+/* Where a MODS-folder export goes: the folder can be long, so it wraps. */
+.fc-export-folder {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.fc-export-folder code {
+  overflow-wrap: anywhere;
+}
+
+.fc-export-folder > .rj-btn { align-self: flex-start; }
+
+/* A notice at the top of the editor (a backup copy was opened), apart from the editor below it. */
+.fc-open-notice {
+  margin: 0 0 var(--space-16);
+}
+
+/* ---- Short rows of a name and what to do with it: the projects of the start page, what was deleted ---- */
+.fc-recent-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.fc-recent-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  padding: var(--space-8) 0;
+  border-bottom: 1px solid var(--line);
+}
+.fc-recent-item:last-child {
+  border-bottom: 0;
+}
+/* ---- Editor: a form (rj-form), which sets the gaps between its blocks and under its headings ---- */
+.editor,
+.editor .rj-form {
+  grid-template-columns: minmax(0, 1fr);
+}
+/* A part with nothing to show now keeps its place in the page for "Go to", and takes no gap. */
+.editor .rj-form > div:empty {
+  position: absolute;
+}
+/* The gaps are the form's: a paragraph adds none, and a button is as wide as its words. */
+:is(.editor, .editor .rj-form, .fc-recent, .fc-welcome) > p {
+  margin: 0;
+}
+:is(.editor, .editor .rj-form) > .rj-btn {
+  justify-self: start;
+}
+/* A section of its own in a page (To start with, the results): the same room as under a heading of the form. */
+.editor > section {
+  margin-top: var(--space-12);
+}
+.editor > section > h2 {
+  margin-bottom: var(--space-8);
+}
+/* The line or two under a page's title, the same on every page: small, so in the sans, and quieter than the form it
+   leads to. */
+:where(.rj-root) p.fc-intro {
+  margin: 0;
+  max-width: var(--fc-read);
+  font-family: var(--font-sans);
+  font-size: calc(0.8125rem * var(--text-scale, 1));
+  line-height: 1.45;
+  color: var(--muted);
+}
+.fc-intro .rj-more-btn { min-height: 0; padding: 0; vertical-align: baseline; }
+.rj-form > h1 + :is(.fc-intro, .fc-rule-browser), .rj-form > .fc-intro + .fc-intro { margin-top: calc(-1 * var(--space-6)); }
+
+/* ---- The head of an editor: title, folds, intro ----
+   The folds stand closed on the title's line (`display: contents` puts a fold's title and its body in the head's own
+   rows), and an open one takes the row under it, so its title stays where it was pressed. */
+.fc-head {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-4) var(--space-16);
+}
+.fc-head > * { flex: 1 1 100%; min-width: 0; }
+.fc-head > h1 { flex: 0 1 auto; margin-inline-end: auto; }
+.fc-head > :is(.fc-intro, .fc-tips-line) { order: 2; }
+/* A row of its own at any width: its lines are kept short by room at the end, not by a narrower box. */
+.fc-head > .fc-intro { max-width: none; padding-inline-end: max(0px, 100% - var(--fc-read)); }
+.fc-head > .fc-in-head { display: contents; }
+.fc-head .fc-undo:not(:has(button)) { display: none; }
+.fc-head details.fc-head-fold { display: contents; }
+.fc-head details.fc-head-fold > summary {
+  flex: none;
+  max-width: 100%;
+  padding: var(--space-2) 0;
+  font-size: calc(0.8125rem * var(--text-scale, 1));
+}
+.fc-head details.fc-head-fold::details-content { order: 1; flex: 1 1 100%; min-width: 0; }
+.fc-head details.fc-head-fold:not([open])::details-content { display: none; }
+.fc-head details.fc-head-fold > .rj-body { padding: var(--space-4) 0 var(--space-12); }
+/* In a fold a paragraph is help: no larger than the words under a box. */
+.rj-disclosure .fc-intro { font-size: calc(0.75rem * var(--text-scale, 1)); line-height: 1.5; }
+/* What kind of thing it is, after its name. */
+.fc-title-kind {
+  font-family: var(--font-sans);
+  font-size: calc(0.875rem * var(--text-scale, 1));
+  font-weight: 400;
+  color: var(--muted);
+}
+.editor-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+/* An editor's tabs are up to six with long names: a size smaller than other tabs, so they take two lines at most. */
+.editor-tabs > .rj-tabs > .rj-tab {
+  padding: var(--space-4) var(--space-10);
+  font-size: calc(0.8125rem * var(--text-scale, 1));
+}
+.editor-tabs > .rj-tabs .rj-badge { padding-inline: var(--space-6); }
+@media (pointer: coarse) {
+  .editor-tabs > .rj-tabs > .rj-tab { min-height: 44px; }
+}
+.editor .fc-only-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+  margin: 0;
+}
+/* rj-field supplies the five subgrid slots. Short values (such
+   as personality scores) need less width than the default 260px. */
+/* (More than a quarter of the page each: more room makes the boxes wider before it makes more of them.) */
+.field-row { --col-min: clamp(180px, 28%, 300px); }
+.personality-grid,
+.trait-grid,
+.column-grid { --col-min: clamp(200px, 28%, 300px); }
+/* Compound editors have an app-specific wrapper around the controls. All begin on one line, also beside a picker whose
+   chosen words take two lines or one with more under it. */
+.rj-form-grid > .rj-field > :not(.rj-name, .rj-hint, .rj-note, .rj-error, .rj-input, .rj-box, .rj-colour, .rj-value) {
+  grid-row: 3;
+}
+.rj-form-grid > .rj-field > :not(.rj-name, .rj-hint, .rj-note, .rj-error, .rj-value) {
+  align-self: start;
+}
+/* A name of one line stands over its box, not a line above it, where a neighbour's name takes two. */
+.rj-form-grid > .rj-field > .rj-name { align-self: end; }
+/* A group of boxes is a level above the names of its boxes: it looks like a sub-heading. */
+.rj-field[role='group']:not(.fc-new-folder):has(.rj-field, [data-child-table]) > .rj-name {
+  font-family: var(--font-read);
+  font-size: calc(0.9375rem * var(--text-scale, 1));
+  font-weight: 700;
+}
+/* The name of a choice is read first, chosen or not; only its line of help is quiet (a field sets all in it quiet). */
+.rj-choice-card:not(:has(input:disabled)) strong { color: var(--ink); }
+/* A list that keeps the game's value says so in the grey of a number box that does: nothing is set there yet. */
+.fc-app .fc-unset { color: var(--muted); }
+.fc-app select.fc-unset :is(option, optgroup) { color: var(--ink); }
+/* What is wrong with a box is said right under it, not below its neighbours' long hints. */
+.rj-form-grid > .rj-field > .rj-error {
+  grid-row: 4;
+}
+.rj-form-grid > .rj-field:has(> .rj-error) > .rj-note {
+  grid-row: 5;
+}
+/* One at a time: what was just refused, before what is wrong with the number kept. */
+.rj-field > .rj-error ~ .rj-error {
+  display: none;
+}
+.rj-field > :is(.rj-name, .rj-hint) + :not(.rj-hint, .rj-note, .rj-error, .rj-input, .rj-box, .rj-colour, .rj-value) {
+  margin-top: var(--space-6);
+}
+/* Fields stacked inside a field, or in a part of a tab: the form's gap. */
+.editor :is(.rj-field, div:not([class], [style])) > * + .rj-field {
+  margin-top: var(--space-12);
+}
+/* One gap for what stands under another thing of the same part (a list under the note that leads it, a button under a list):
+   8px; a grid of fields 12px, like a field. Under its own name a thing stands closer (above); a note that explains what is
+   over it 4px (the style's); a grid of fields has its room at its own end. What only a screen reader has between the two (a number box's rule)
+   takes no room and leaves the gap. */
+.editor :where(.rj-field, .rj-field > .fc-through) > :where(:not(.rj-name, .rj-hint, .rj-form-grid, .rj-visually-hidden)) + :where(:not(.rj-note, .rj-error, .rj-visually-hidden)),
+.editor :where(.rj-field, .rj-field > .fc-through) > :where(:not(.rj-name, .rj-hint, .rj-form-grid, .rj-visually-hidden)) + :where(.rj-visually-hidden) + :where(:not(.rj-note, .rj-error, .rj-visually-hidden)),
+.editor .rj-field > :where(:not(.rj-name)) + .fc-through > :first-child {
+  margin-top: var(--space-8);
+}
+.editor :where(.rj-field, .rj-field > .fc-through, div:not([class], [style])) > :where(:not(.rj-name, .rj-hint, .rj-form-grid)) + .rj-form-grid {
+  margin-top: var(--space-12);
+}
+/* An element that is there for a focus or a “Go to” alone: what it holds stands as if it were not. */
+.fc-through { display: contents; }
+.editor .rj-field > .rj-name + .fc-through > :first-child { margin-top: var(--space-6); }
+/* With nothing to put back it takes no room; its words are said when they come. */
+.fc-undo:not(:has(button)), .fc-undo:not(:has(button)) > p { margin: 0; }
+/* A tick box in a row of fields sits level with the boxes. */
+/* (A margin, not padding: a bare picker or button here would lose the room for its words.) */
+.rj-form-grid > :not(.rj-field, .rj-span-all, [data-rule]) {
+  grid-row: span 5;
+  align-self: center;
+  margin-bottom: var(--space-20);
+}
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 0 var(--space-12);
+  /* As high as its names: in a grid whose own height is limited, rows with a least height keep to that. */
+  grid-auto-rows: max-content;
+  max-height: 240px;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: var(--space-8) var(--space-12);
+}
+/* One alone has the whole width for its words. */
+.checkbox-grid:not(:has(> :nth-child(2))) { grid-template-columns: minmax(0, 1fr); }
+/* Words among the ticks are read across the whole width. */
+.checkbox-grid > .rj-note { grid-column: 1 / -1; }
+.change-list,
+.relationship-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  align-items: flex-start;
+}
+.change-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+  align-items: center;
+  width: 100%;
+}
+/* A list of what was picked: a boxed row each, as the rows a list keeps from the game, its Remove at the same place in all. */
+.change-list > .change-row {
+  box-sizing: border-box;
+  padding: var(--space-4) var(--space-10);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  font-size: calc(0.875rem * var(--text-scale, 1));
+  color: var(--ink);
+}
+.change-list {
+  gap: var(--space-4);
+}
+.change-list > .change-row + :not(.change-row) {
+  margin-top: var(--space-4);
+}
+.change-row > :first-child {
+  flex: 1 1 100px;
+  min-width: 0;
+}
+/* It is as tall as it has rows, so it takes a line of its own: beside it, a box of one line would stand level with nothing. */
+.rj-form-grid > :has(.change-list) {
+  grid-column: 1 / -1;
+}
+.change-row input[type='number'] {
+  max-width: 120px;
+}
+/* One entry with several boxes, as a small form. Nothing to undo or to say: no line of its own. */
+.relationship-list { align-items: stretch; gap: var(--space-12); }
+.relationship-list > .rj-add { align-self: flex-start; }
+.fc-entry-form > :is(.fc-undo:not(:has(button)), .rj-error:empty) { display: none; }
+.fc-entry-form > .rj-form-grid { --col-min: 180px; margin-bottom: calc(-1 * var(--space-12)); }
+/* A named box and the button that uses it, under it. */
+.fc-field-and-button {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-8);
+}
+.fc-field-and-button > .rj-field { justify-self: stretch; }
+/* A box and the button that uses it. */
+.fc-box-and-button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+}
+.fc-box-and-button > input { flex: 0 1 15rem; min-width: 0; }
+.fc-delete {
+  margin-top: var(--space-24);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+
+/* What players need: a part under another, each with its choice and what needs it. */
+.fc-packages, .fc-packages ul { list-style: none; margin: 0; padding: 0; }
+.fc-packages { display: grid; gap: var(--space-12); margin-top: var(--space-6); }
+.fc-packages > li { display: grid; gap: var(--space-8); }
+.fc-packages + .rj-disclosure { margin-top: var(--space-12); }
+.fc-packages > li > .rj-btn { justify-self: start; }
+.fc-packages p { margin: 0; font-family: var(--font-sans); font-size: calc(0.8125rem * var(--text-scale, 1)); line-height: 1.5; }
+.fc-packages strong { color: var(--ink); }
+.fc-packages .rj-field { max-width: 20rem; }
+
+/* Its hex box goes under the colour where larger text leaves no room beside it. */
+.fc-app .rj-colour { flex-wrap: wrap; }
+
+/* A slider is the app's blue, not the browser's. */
+.fc-app input[type='range'] { accent-color: var(--accent); }
+
+/* Behind a picture: two middle greys, so white art and black art both show (the checkerboard of rj-checker is nearly white in
+   the light theme). The same in both themes, as the picture is. An empty box keeps that one, which its words are read on. */
+.fc-icon-thumb.rj-checker:has(img),
+.fc-picture-preview.rj-checker,
+.fc-picture-full.rj-checker,
+canvas.rj-checker {
+  background: repeating-conic-gradient(#8c8c8c 0 25%, #707070 0 50%) 0 0 / 16px 16px;
+}
+/* The codes a long text may hold, as buttons (TextCodes.tsx). */
+.fc-text-codes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}
+/* A picker with more under it (a box for a name of one's own, “Make a new promotion”): a row to itself, so the boxes beside it keep their line. */
+.fc-picker-typed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+.rj-form-grid > .rj-field:has(> .fc-picker-typed) {
+  grid-column: 1 / -1;
+}
+.rj-form-grid > .rj-field > .fc-picker-typed {
+  grid-row: 3;
+}
+/* Remove beside another button of a row: away from it, so it is not pressed by mistake. */
+.fc-apart {
+  margin-inline-start: var(--space-24);
+}
+
+/* Image picker: thumbnail on the checkerboard, controls beside it. */
+.fc-icon-picker {
+  display: flex;
+  gap: var(--space-12);
+  align-items: flex-start;
+}
+.fc-icon-thumb {
+  width: max(64px, 4rem);
+  height: max(64px, 4rem);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  font-size: calc(0.75rem * var(--text-scale, 1));
+  text-align: center;
+}
+.fc-icon-thumb img {
+  max-width: 100%;
+  max-height: 100%;
+}
+/* Where the buttons have no room beside the picture (large text in a small window), they stand under it. */
+.fc-icon-picker { flex-wrap: wrap; }
+.fc-icon-controls {
+  flex: 1 1 min(9rem, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  min-width: 0;
+}
+/* A full picture's fit and its preview as exported (PicturePicker.tsx): the preview at the picture's own shape,
+   on the checkerboard so a map picture's frame shows; a button that opens it full size. */
+.fc-picture {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+.fc-picture-fit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+.fc-picture-preview {
+  width: 240px;
+  max-width: 100%;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.fc-picture-preview img,
+.fc-picture-full img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+/* As wide as its picture, in place of rj-dialog's 440px. */
+dialog.fc-picture-dialog {
+  width: fit-content;
+  max-width: calc(100vw - 32px);
+}
+/* The picture at its own size and shape; smaller, in the same shape, where the window is. */
+.fc-picture-full {
+  box-sizing: content-box;
+  width: min(var(--picture-width) * 1px, 100vw - 80px, (100vh - 190px) * var(--picture-width) / var(--picture-height));
+  aspect-ratio: var(--picture-width) / var(--picture-height);
+  border: 1px solid var(--line);
+}
+/* "Make a new promotion" at a list that gives one, then what was made and what can be done with it. */
+.fc-make {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-6);
+}
+/* What a press replaced, and its Undo. */
+.fc-undo {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+}
+.fc-theme > .rj-segmented {
+  margin-top: var(--space-6);
+}
+.fc-theme-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-6) var(--space-8);
+}
+.fc-theme-line.rj-field > .rj-name + .rj-segmented {
+  margin-top: 0;
+}
+.fc-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+/* A list open over the page is what is being read: it lies over a message that stands at the foot. */
+.fc-app .rj-anchor > .rj-popover.fc-picker-list:not([popover]) { z-index: calc(var(--z-dock) + 1); }
+
+/* A drop-down shows the whole of what is chosen, on more than one line where its box is narrow: the browser cuts it
+   otherwise. Its box is drawn as an ordinary one for that; the list it opens stays the system's own. */
+.fc-app select:not([multiple], [size]) {
+  appearance: base-select;
+  height: auto;
+  min-height: calc(2.25rem * var(--text-scale, 1));
+  padding-block: var(--space-6);
+  align-items: center;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.fc-app select::picker-icon { display: none; }
+/* A card of a choice is at least as wide as its longest word. */
+.fc-app .rj-choice-card > span { min-width: min-content; overflow-wrap: break-word; }
+/* An entry's number stays whole, from 10 on too. */
+.fc-app .rj-repeat-item > .rj-n { white-space: nowrap; }
+/* A row of short boxes: a drop-down is at least as wide as its longest word, a number takes what is left. */
+@media (min-width: 561px) {
+  .fc-app .rj-repeat.rj-compact { grid-template-columns: minmax(1.5em, max-content) repeat(var(--cols, 2), minmax(min-content, 1fr)) auto; }
+  .fc-app .rj-repeat.rj-compact .rj-repeat-item > select { width: auto; min-width: auto; justify-self: stretch; }
+}
+/* A number beside a heading stays whole. */
+.fc-app .rj-count { white-space: nowrap; }
+/* Large text in a small window (in em, which larger text makes fewer of): a box, a tick or a row is no narrower than a long
+   word of the game's, so fewer stand side by side. */
+@media (max-width: 50em) {
+  .fc-app .rj-form-grid.rj-auto { grid-template-columns: repeat(auto-fill, minmax(min(100%, max(11.5rem, var(--col-min, 260px))), 1fr)); }
+  .fc-app .checkbox-grid:has(> :nth-child(2)) { grid-template-columns: repeat(auto-fill, minmax(min(100%, max(11.5rem, 220px)), 1fr)); }
+  /* Its buttons go under its words only where there is no room beside them. */
+  .fc-app .rj-rows > .rj-row { display: flex; flex-wrap: wrap; }
+  .fc-app .rj-rows > .rj-row > :first-child { flex: 1 1 auto; min-width: 0; }
+  .fc-app .rj-rows > .rj-row > .rj-row-actions { margin-inline-start: auto; justify-content: flex-end; }
+  .fc-preview .rj-disclosure > .rj-body { padding-left: 0; }
+  .fc-app .fc-issue > * { grid-column: 1 / -1; }
+}
+/* Where they have no room beside each other (large text in a small window), they stand as they do in a narrow window. */
+.fc-app :has(> .rj-repeat.rj-compact) { container-type: inline-size; }
+@container (max-width: 24rem) {
+  .fc-app .rj-repeat.rj-compact { grid-template-columns: minmax(0, 1fr); }
+  .fc-app .rj-repeat.rj-compact .rj-cols { display: none; }
+  .fc-app .rj-repeat.rj-compact .rj-repeat-item { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); padding: var(--space-8) 0; border-top: 1px solid var(--line); }
+  .fc-app .rj-repeat.rj-compact .rj-repeat-item > .rj-n { grid-column: 1 / -1; }
+  .fc-app .rj-repeat.rj-compact .rj-repeat-item > .rj-btn { grid-column: 1 / -1; justify-self: end; }
+}
+
+/* Words in a table stay whole: the pane's own rule breaks them anywhere, and a table then squeezes its columns to a letter. */
+.fc-app :is(.rj-table, .rj-table button) { overflow-wrap: break-word; }
+/* Every cell of a step begins on the line of its boxes. */
+.fc-steps :is(tbody th, td:not(:has(input))) { padding-top: var(--space-16); vertical-align: top; }
+.fc-steps td:has(> button) { padding-top: var(--space-12); }
+.fc-steps-add { margin: var(--space-8) 0 var(--space-16); }
+.rj-table-wrap:has(> .fc-steps) { margin-top: var(--space-8); }
+/* What only a screen reader reads in a wide table scrolls with it, and does not make the page wider. */
+.fc-app .rj-table-wrap { position: relative; }
+.fc-steps-total { display: grid; gap: var(--space-8); }
+.fc-steps-total > .rj-field { max-width: 15rem; }
+/* A calendar's steps: each number box as wide as its number needs, so the years have the room. */
+.fc-steps td > :is(input, .rj-input) { width: 5rem; }
+.fc-steps td > .rj-note { max-width: 7rem; }
+.fc-steps-year { white-space: nowrap; }
+
+/* Searchable picker: a closed type-ahead field and the list it opens, as wide as its slot. */
+.fc-combobox {
+  width: 100%;
+  min-width: 0;
+}
+.fc-picker-list {
+  min-width: 0;
+  max-width: min(100%, 320px);
+}
+.fc-picker-list .rj-item {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+/* A failure's technical text, folded under a plain sentence. */
+.fc-tech {
+  margin-top: var(--space-6);
+}
+.fc-tech code {
+  overflow-wrap: anywhere;
+}
+
+/* ---- Preview rail ---- */
+.fc-preview {
+  background: var(--bg);
+  padding-inline: var(--space-8);
+}
+/* “(this item)” goes to the next line whole. */
+.fc-explain-group > h3 > .fc-muted { white-space: nowrap; }
+/* It is read beside the form and never leads: all of it is in the sans and no larger than the form's own words. */
+.fc-preview :is(p, li, h3, h4) { font-family: var(--font-sans); }
+.fc-preview :is(p, li, dl):not(.fc-note, .rj-note) {
+  font-size: calc(0.8125rem * var(--text-scale, 1));
+  line-height: 1.5;
+}
+/* The four counts two by two: one below the other they fill the window. */
+.fc-preview .rj-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.fc-preview .rj-stat { padding: var(--space-8) var(--space-12); }
+.fc-preview h3 { font-size: calc(0.875rem * var(--text-scale, 1)); font-weight: 600; }
+/* Its four tabs fit one line in the window's usual size, with up to 99 files. */
+.fc-preview .rj-tabs {
+  gap: var(--space-4);
+}
+.fc-preview .rj-tab {
+  padding: var(--space-4) var(--space-8);
+  font-size: calc(0.8125rem * var(--text-scale, 1));
+}
+.fc-preview-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+.fc-issues {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  gap: var(--space-6) var(--space-8);
+  font-size: calc(0.875rem * var(--text-scale, 1));
+}
+.fc-issue > .rj-badge { justify-self: start; }
+/* Its counts go under its title, not under its arrow, where they do not fit beside it. */
+.fc-fold-words {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-6);
+  min-width: 0;
+}
+.fc-app details.fc-problems-fold > summary { align-items: flex-start; }
+.fc-app details.fc-problems-fold > summary::before { margin-top: 0.25em; }
+.fc-problems-fold > .rj-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-8);
+}
+.fc-problems-fold > .rj-body > .rj-text-btn { justify-self: start; }
+/* What it says of hundreds of parts is most of the window: only what is in sight is laid out. The headings always are:
+   out of sight they would be missing for a screen reader. The room at the sides is for the ring of the focus. */
+#preview .fc-explain-body {
+  margin: calc(-1 * var(--space-4));
+  padding: var(--space-4);
+  content-visibility: auto;
+  contain-intrinsic-height: auto 8rem;
+}
+.fc-explain-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+.fc-explain-group {
+  scroll-margin-top: var(--space-8);
+}
+/* Each problem spans both columns of the list, so the badges line up in one
+   column as wide as its longest word, whatever the text size. */
+.fc-issue {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: baseline;
+}
+.fc-preview-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+.fc-entry {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+.fc-entry > p { margin: 0; }
+.fc-entry ul {
+  margin: 0;
+  padding-left: var(--space-20);
+}
+.fc-entry li + li {
+  margin-top: var(--space-4);
+}
+/* The Files view fills the rail under its tabs, so the code box is as tall as
+   the window allows, at any window or text size. */
+.fc-preview:has(.fc-files-body) {
+  display: flex;
+  flex-direction: column;
+}
+.fc-preview:has(.fc-files-body) > .fc-preview-inner {
+  flex: 1;
+  min-height: 0;
+}
+.fc-files-body,
+.fc-files {
+  flex: 1;
+  min-height: 0;
+}
+.fc-files {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+.fc-file-find {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+}
+.fc-file-find input {
+  flex: 1 1 160px;
+  min-width: 0;
+}
+.fc-file {
+  flex: 1;
+  min-height: 12rem;
+  overflow: auto;
+  white-space: pre;
+  overflow-wrap: normal;
+}
+/* The code box scrolls on its own and takes focus, so it gets the ring, inside. */
+.fc-file:focus-visible {
+  outline: var(--focus-width) solid var(--accent);
+  outline-offset: calc(-1 * var(--focus-width));
+}
+.fc-file .fc-hit {
+  background: var(--line);
+  color: var(--ink);
+  font-weight: 600;
+}
+.fc-plain-list + .fc-methods { margin-top: var(--space-4); }
+.fc-methods {
+  font-size: calc(0.875rem * var(--text-scale, 1));
+}
+
+/* ---- Welcome ---- */
+.fc-welcome {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+.fc-welcome > :where(h1, h2),
+.fc-welcome :is(.rj-card, .fc-inspect) > h2 {
+  margin-bottom: 0;
+}
+.fc-welcome .rj-card,
+.fc-inspect {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+.fc-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+.fc-notes {
+  margin: 0;
+  padding-left: var(--space-20);
+}
+
+/* A list of settings: its column of names is never narrower than their longest word, which broke before its last letters. */
+.fc-app .rj-kv[class="rj-kv"] { grid-template-columns: minmax(min-content, min(var(--kv-name, 11rem), 40%)) minmax(0, 1fr); }
+/* A pixel over the column: the browser rounds its width down, and the longest word then broke for a hair. */
+.fc-app .rj-kv[class="rj-kv"] > dt { box-sizing: border-box; width: calc(100% + 1px); }
+.fc-app .rj-kv dt > small { overflow-wrap: anywhere; }
+/* Where there is no room for both (large text in a small window), each value stands under its name: beside it, it was one letter wide. */
+.fc-app :has(> .rj-kv[class="rj-kv"]) { container-type: inline-size; }
+@container (max-width: 13rem) {
+  .fc-app .rj-kv[class="rj-kv"] { grid-template-columns: minmax(0, 1fr); }
+  .fc-app .rj-kv[class="rj-kv"] > dt { padding-block-end: 0; }
+  .fc-app .rj-kv[class="rj-kv"] > dd { padding-block-start: 0; border-top: 0; }
+}
+
+/* A code name in a sentence goes to the next line whole; one wider than a line has no such box (ui.tsx), or what follows it began a line of its own. */
+.fc-code-name { display: inline-block; max-width: 100%; }
+
+/* Long identifiers and file names in sentences wrap rather than push a pane
+   sideways (only tables, logs and photos scroll on their own). */
+.fc-editor :not(pre) > code,
+.fc-preview :not(pre) > code,
+.fc-side :not(pre) > code {
+  overflow-wrap: anywhere;
+}
+
+/* The open component's problems, listed in its notice. */
+.fc-problems {
+  list-style: none;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  row-gap: var(--space-4);
+}
+/* Words in a fold are help, and so is a list wherever it stands: in the sans, a size under the form's names. */
+:is(.fc-editor .rj-disclosure > .rj-body, .fc-inspect .rj-body) :is(p, ul, ol):not([class]),
+.fc-editor .rj-form > p:not([class]),
+:is(.fc-editor, .fc-inspect) :is(ul, ol):is(:not([class]), .fc-notes, .fc-plain-list, .rj-body) {
+  font-family: var(--font-sans);
+  font-size: calc(0.8125rem * var(--text-scale, 1));
+  line-height: 1.5;
+}
+:is(.fc-editor, .fc-inspect) :is(ul, ol):is(:not([class]), .fc-notes, .fc-plain-list, .rj-body) li { font: inherit; }
+:is(.fc-editor, .fc-inspect) :is(ul, ol):is(:not([class]), .fc-notes, .fc-plain-list, .rj-body) li > .rj-btn { margin-block: var(--space-2); }
+/* A notice is in the sans whatever its tag, and what stands in it, or in a part set as a note, reads as one text with it:
+   its paragraphs and plain lists take its size too. A notice has its own room: a paragraph in it adds none. */
+.fc-app .rj-notice { font-family: var(--font-sans); }
+.fc-app :is(.rj-notice, .fc-note) :is(p, :is(ul, ol, li):not([class])) { font: inherit; }
+.fc-app .rj-notice p { margin: 0; }
+/* A Disclosure body that stacks its fields and notes. */
+.fc-fold {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+/* ---- Export toast ----
+   rj-toast is one row; an export's stacks what happened and the next
+   step, one fold with the rest, and its buttons, which stay in sight while the
+   fold scrolls. */
+.rj-toast.fc-toast {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  max-height: calc(100dvh - var(--topbar-h) - 2 * var(--space-16));
+  overflow-y: auto;
+  align-items: stretch;
+  gap: var(--space-8);
+}
+.fc-toast p {
+  margin: 0;
+}
+.fc-toast > .rj-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+/* A path breaks after a slash (Path in ui.tsx); a name in it wider than the message breaks anywhere, so its edge never clips it. */
+.fc-toast code {
+  overflow-wrap: anywhere;
+}
+.rj-toast.fc-toast > .rj-words {
+  flex: none;
+}
+.fc-toast > .rj-words,
+.fc-toast > .rj-words > span {
+  min-width: 0;
+  max-width: 100%;
+}
+.fc-toast-fold .rj-body {
+  max-height: 34dvh;
+  overflow-y: auto;
+}
+.fc-toast-fold section + section { margin-top: var(--space-12); }
+.fc-toast-fold :is(h3, p + p) { margin-top: var(--space-4); }
+.fc-toast > .rj-error:empty { display: none; }
+
+/* ---- What an item keeps from its base, and the game's rows a tweak changes ----
+   A section of short lines in words, grouped under small headings, each line
+   with its text buttons after it (spaced as a group; lists without bullets). */
+.fc-keeps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+.fc-keeps p { margin: 0; }
+.fc-keeps-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+.fc-keeps-list:not(.rj-rows),
+.fc-game-rows:not(.rj-rows) {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.fc-keeps-list,
+.fc-game-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+/* No room kept for badges on a list where no row has one: the words get it. */
+.fc-keeps-list.rj-rows:not(:has(.rj-badge)),
+.fc-game-rows.rj-rows:not(:has(.rj-badge)) {
+  grid-template-columns: minmax(0, 1fr) 0 max-content;
+  column-gap: var(--space-4);
+}
+/* A leader has some fifty of these: lower rows than rj-row's, and room before what follows them. */
+.fc-game-rows.rj-rows {
+  row-gap: var(--space-4);
+  color: var(--ink);
+}
+.fc-game-rows.rj-rows > .rj-row {
+  padding-block: var(--space-4);
+}
+.fc-game-rows.rj-rows > .rj-row > .fc-kept-words {
+  grid-column: 1 / -1;
+}
+.rj-field > .fc-game-rows {
+  margin-top: var(--space-6);
+}
+.fc-game-rows + *,
+.fc-row-order > .rj-note + .fc-game-rows,
+.rj-field > p + .rj-repeat {
+  margin-top: var(--space-8);
+}
+/* Add buttons side by side, or below one another where they do not fit. */
+.fc-add-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+/* A removed line stays readable, only struck through. */
+.fc-keeps-list s,
+.fc-game-rows s {
+  color: var(--muted);
+}
+
+/* The parts of a list one below the other: ticks, a search, a button, a fold, each a gap apart. */
+[data-child-table]:not(.fc-lines) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-8);
+}
+[data-child-table]:not(.fc-lines) > :is(.rj-note, .fc-checklist-search, .rj-disclosure) { margin-block: 0; }
+[data-child-table] > .rj-form-grid + * { margin-top: calc(-1 * var(--space-12)); }
+/* A line drawn over a fold keeps clear of what stands above it. */
+.fc-start :is(.fc-goals, .rj-body > .rj-place) + details { margin-top: var(--space-16); }
+/* A column of goal folds (the unique ability's goals, a policy's effects). */
+.fc-groups {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+/* The search box over a long list of tick boxes: as wide as a field, above the list. */
+.fc-checklist-search {
+  max-width: 320px;
+  margin-bottom: var(--space-6);
+}
+
+.fc-contents {
+  margin-bottom: var(--space-12);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-16);
+  font-size: calc(0.875rem * var(--text-scale, 1));
+}
+.fc-contents a {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--fc-target);
+  overflow-wrap: anywhere;
+}
+.fc-contents a:hover { text-decoration: underline; }
+.fc-start > .rj-text-btn { align-self: flex-start; }
+.fc-tasks,
+.fc-goals {
+  display: grid;
+  gap: var(--space-20) var(--space-24);
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr);
+}
+.fc-tasks + .rj-places { margin-top: var(--space-20); }
+@container (min-width: 36rem) {
+  .fc-goals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fc-tasks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@container (min-width: 62rem) {
+  .fc-goals { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.fc-goals > section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-12);
+}
+.fc-goals > section > h3 {
+  margin: 0;
+  grid-column: 1 / -1;
+  scroll-margin-top: var(--space-8);
+}
+/* What a list of the chooser is for, clear of the list. */
+.fc-start .rj-body > .fc-note { margin-bottom: var(--space-12); }
+/* What a closed fold of the chooser holds, in words under its title. */
+.fc-start > details > summary { flex-wrap: wrap; }
+.fc-fold-holds {
+  flex-basis: 100%;
+  padding-inline-start: calc(1em + var(--space-8));
+  font-weight: 400;
+}
+.fc-start > details[open] > summary > .fc-fold-holds { display: none; }
+.fc-goal {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  overflow-wrap: anywhere;
+}
+.fc-goal :is(.rj-btn, .rj-add) {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+/* The chooser's one search box: a full-width field with its label above. */
+.fc-add-search {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 40rem;
+}
+.fc-add-search > label { font-weight: 600; }
+.fc-add-results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+.fc-add-results > li {
+  max-width: 40rem;
+  align-items: stretch;
+}
+.fc-add-results > li > .fc-muted { padding-inline-start: var(--space-10); }
+.fc-result-example {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+.fc-add-results + .rj-btn {
+  margin-top: var(--space-12);
+}
+.fc-lead {
+  margin: 0;
+}
+.fc-back-tasks {
+  margin-inline-end: var(--space-12);
+  margin-bottom: var(--space-12);
+}
+
+
+/* A leader's lines by situation (the list field's `lines`): a framed group per situation, a row of boxes per line. */
+.fc-lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+.fc-lines-group {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: var(--space-6) var(--space-12) var(--space-12);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+.fc-lines-group > legend {
+  font-weight: 600;
+  padding: 0 var(--space-4);
+}
+.fc-lines-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 6.5rem auto;
+  gap: var(--space-12);
+  align-items: start;
+}
+.fc-lines-line:not(:has(> .rj-field + .rj-field)) { grid-template-columns: minmax(0, 1fr) auto; }
+/* Level with the boxes, under the line of their names. */
+.fc-lines-line > button { margin-top: calc(var(--space-24) + var(--space-6)); }
+.fc-lines-group > .rj-add {
+  align-self: flex-start;
+}
+.fc-lines-add {
+  max-width: 420px;
+}
+/* A game row's own words, quoted under it (a game leader's lines), each with "Keep as my line" once the row is removed. */
+.fc-kept-words {
+  list-style: none;
+  margin: var(--space-4) 0 0;
+  padding-left: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.fc-kept-words s {
+  color: var(--muted);
+}
+
+/* A file of the mod: one frame, its title line a button as wide as it with the arrow at the end. */
+.fc-pack-item {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  overflow-wrap: anywhere;
+}
+.fc-pack-item + .fc-pack-item { margin-top: calc(-1 * var(--space-4)); }
+.fc-pack-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-8) var(--space-12);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-family: var(--font-sans);
+  font-size: calc(0.875rem * var(--text-scale, 1));
+  text-align: start;
+  cursor: pointer;
+}
+.fc-pack-head strong { font-weight: 600; }
+.fc-pack-head > .rj-icon { flex: none; transition: transform 0.15s; }
+.fc-pack-head[aria-expanded='true'] > .rj-icon { transform: rotate(180deg); }
+.fc-pack-head:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: calc(-1 * var(--focus-width)); }
+@media (hover: hover) { .fc-pack-head:hover { background: var(--accent-soft); } }
+.fc-pack-body { grid-template-columns: minmax(0, 1fr); padding: var(--space-4) var(--space-12) var(--space-12); }
+.fc-pack-body > .rj-btn { justify-self: start; }
+.fc-file-drop > span {
+  max-width: 60ch;
+}
+
+/* A component name can wrap to any height. Keep it in the flow so it
+   cannot cover a field when moving through the editor by keyboard. */
+.fc-return-item {
+  text-align: start;
+  white-space: normal;
+  margin-inline-end: var(--space-12);
+  padding-block: var(--space-8);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  margin-bottom: var(--space-8);
+}
+
+/* A fold that belongs to the box above it (its icons and colours): no line, and close to it. */
+details.rj-disclosure.fc-of-box {
+  border-top: 0;
+  margin-top: calc(-1 * var(--space-8));
+}
+
+/* A tick among named boxes is level with the box (in row 3, 6px under its name), not in the middle of box, name and note. */
+.rj-form-grid:has(> .rj-field) > .rj-check {
+  display: grid;
+  grid-template: subgrid / auto minmax(0, 1fr);
+  row-gap: 0;
+  align-self: stretch;
+  margin-block: 0 var(--space-12);
+}
+.rj-form-grid:has(> .rj-field) > .rj-check > * { grid-row: 3; align-self: center; margin: 0; position: relative; top: calc(var(--space-6) / 2); }
+/* The boxes of one language, its tick included, stand closer to each other than to the next language's, also where the tick has a row of its own. */
+.fc-language-row + .fc-language-row { margin-top: var(--space-12); }
+/* The keys and what each does: two columns, as small as the notes around them. */
+.fc-key-help {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: var(--space-2) var(--space-12);
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: calc(0.75rem * var(--text-scale, 1));
+  color: var(--muted);
+}
+.fc-key-help dd { margin: 0; }
+/* A button in a field is as wide as its words. */
+.editor .rj-field > .rj-btn, .editor .rj-field > .fc-through > .rj-btn { justify-self: start; }
+.fc-picture-dialog > .rj-actions { margin-top: var(--space-12); }
+/* Other languages: a tick a language, close as in every list of ticks; its texts apart from one another. */
+.fc-ticks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
+  gap: 0 var(--space-12);
+}
+.fc-one-text + .fc-one-text { margin-top: var(--space-12); }
+.fc-one-text > h3 { margin-top: var(--space-8); }
+.fc-one-text > .rj-words { margin: 0; }
+/* As high as the words in it. */
+.fc-app textarea.fc-grows {
+  field-sizing: content;
+  min-height: calc(2.25rem * var(--text-scale, 1));
+  resize: none;
+}
+/* Keys and who has them: a reference list, as small as the notes around it. */
+.fc-keys { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-4); }
+.fc-keys, .fc-keys li { font-family: var(--font-sans); font-size: calc(0.8125rem * var(--text-scale, 1)); line-height: 1.5; }

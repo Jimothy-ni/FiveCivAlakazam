@@ -1,0 +1,7736 @@
+{
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_BELIEF_HN_COLD_BELIEF": [
+   "Beliefs.ShortDescription@BELIEF_HN_COLD_BELIEF"
+  ],
+  "TXT_KEY_BELIEF_HN_COLD_BELIEF_HELP": [
+   "(under TXT_KEY_BELIEF_HN_COLD_BELIEF)",
+   "Beliefs.Description@BELIEF_HN_COLD_BELIEF"
+  ],
+  "TXT_KEY_BUILDING_HN_ICE_HOUSE": [
+   "BuildingClasses.Description@BUILDINGCLASS_HN_ICE_HOUSE",
+   "Buildings.Description@BUILDING_HN_ICE_HOUSE"
+  ],
+  "TXT_KEY_BUILDING_HN_ICE_HOUSE_HELP": [
+   "(under TXT_KEY_BUILDING_HN_ICE_HOUSE)",
+   "Buildings.Help@BUILDING_HN_ICE_HOUSE"
+  ],
+  "TXT_KEY_BUILDING_HN_ICE_HOUSE_PEDIA": [
+   "(under TXT_KEY_BUILDING_HN_ICE_HOUSE)",
+   "Buildings.Civilopedia@BUILDING_HN_ICE_HOUSE"
+  ],
+  "TXT_KEY_BUILDING_HN_ICE_HOUSE_STRATEGY": [
+   "(under TXT_KEY_BUILDING_HN_ICE_HOUSE)",
+   "Buildings.Strategy@BUILDING_HN_ICE_HOUSE"
+  ],
+  "TXT_KEY_BUILDING_HN_SUN_SPIRE": [
+   "BuildingClasses.Description@BUILDINGCLASS_HN_SUN_SPIRE",
+   "Buildings.Description@BUILDING_HN_SUN_SPIRE"
+  ],
+  "TXT_KEY_BUILDING_HN_SUN_SPIRE_HELP": [
+   "(under TXT_KEY_BUILDING_HN_SUN_SPIRE)",
+   "Buildings.Help@BUILDING_HN_SUN_SPIRE"
+  ],
+  "TXT_KEY_BUILDING_HN_SUN_SPIRE_PEDIA": [
+   "(under TXT_KEY_BUILDING_HN_SUN_SPIRE)",
+   "Buildings.Civilopedia@BUILDING_HN_SUN_SPIRE"
+  ],
+  "TXT_KEY_BUILDING_HN_SUN_SPIRE_QUOTE": [
+   "(under TXT_KEY_BUILDING_HN_SUN_SPIRE)",
+   "Buildings.Quote@BUILDING_HN_SUN_SPIRE"
+  ],
+  "TXT_KEY_BUILDING_HN_SUN_SPIRE_STRATEGY": [
+   "(under TXT_KEY_BUILDING_HN_SUN_SPIRE)",
+   "Buildings.Strategy@BUILDING_HN_SUN_SPIRE"
+  ],
+  "TXT_KEY_BUILD_HN_ICE_FIELD": [
+   "Builds.Description@BUILD_HN_ICE_FIELD"
+  ],
+  "TXT_KEY_BUILD_HN_ICE_FIELD_HELP": [
+   "(under TXT_KEY_BUILD_HN_ICE_FIELD)",
+   "Builds.Help@BUILD_HN_ICE_FIELD"
+  ],
+  "TXT_KEY_CITY_NAME_HN_HYPERBOREA_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_HN_HYPERBOREA"
+  ],
+  "TXT_KEY_CITY_NAME_HN_HYPERBOREA_1": [
+   "Civilization_CityNames.CityName@CIVILIZATION_HN_HYPERBOREA"
+  ],
+  "TXT_KEY_CITY_NAME_HN_PLAIN_FOLK_0": [
+   "Civilization_CityNames.CityName@CIVILIZATION_HN_PLAIN_FOLK"
+  ],
+  "TXT_KEY_CIV5_5CAM_HN_HYPERBOREA": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_HN_HYPERBOREA"
+  ],
+  "TXT_KEY_CIV5_5CAM_HN_HYPERBOREA_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_HN_HYPERBOREA)"
+  ],
+  "TXT_KEY_CIV5_5CAM_HN_HYPERBOREA_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_HN_HYPERBOREA)"
+  ],
+  "TXT_KEY_CIV5_5CAM_HN_PLAIN_FOLK": [
+   "Civilizations.CivilopediaTag@CIVILIZATION_HN_PLAIN_FOLK"
+  ],
+  "TXT_KEY_CIV5_5CAM_HN_PLAIN_FOLK_HEADING_1": [
+   "(under TXT_KEY_CIV5_5CAM_HN_PLAIN_FOLK)"
+  ],
+  "TXT_KEY_CIV5_5CAM_HN_PLAIN_FOLK_TEXT_1": [
+   "(under TXT_KEY_CIV5_5CAM_HN_PLAIN_FOLK)"
+  ],
+  "TXT_KEY_CIVILIZATION_HN_HYPERBOREA_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_HN_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILIZATION_HN_HYPERBOREA_DESC": [
+   "Civilizations.Description@CIVILIZATION_HN_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILIZATION_HN_HYPERBOREA_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_HN_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILIZATION_HN_HYPERBOREA_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_HN_HYPERBOREA"
+  ],
+  "TXT_KEY_CIVILIZATION_HN_PLAIN_FOLK_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_HN_PLAIN_FOLK"
+  ],
+  "TXT_KEY_CIVILIZATION_HN_PLAIN_FOLK_DESC": [
+   "Civilizations.Description@CIVILIZATION_HN_PLAIN_FOLK"
+  ],
+  "TXT_KEY_CIVILIZATION_HN_PLAIN_FOLK_DOM": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_HN_PLAIN_FOLK"
+  ],
+  "TXT_KEY_CIVILIZATION_HN_PLAIN_FOLK_SHORT_DESC": [
+   "Civilizations.ShortDescription@CIVILIZATION_HN_PLAIN_FOLK"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS": [
+   "Leaders.CivilopediaTag@LEADER_HN_ABARIS"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_ABARIS)",
+   "Leaders.Civilopedia@LEADER_HN_ABARIS"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY": [
+   "Leaders.CivilopediaTag@LEADER_HN_NOBODY"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY_HEADING_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY_LIVED": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY_NAME": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY_SUBTITLE": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY)"
+  ],
+  "TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY_TEXT_1": [
+   "(under TXT_KEY_CIVILOPEDIA_LEADERS_5CAM_HN_NOBODY)",
+   "Leaders.Civilopedia@LEADER_HN_NOBODY"
+  ],
+  "TXT_KEY_ERA_HN_ICE_AGE": [
+   "Eras.Description@ERA_HN_ICE_AGE"
+  ],
+  "TXT_KEY_ERA_HN_ICE_AGE_ABBREV": [
+   "(under TXT_KEY_ERA_HN_ICE_AGE)",
+   "Eras.Abbreviation@ERA_HN_ICE_AGE"
+  ],
+  "TXT_KEY_ERA_HN_ICE_AGE_SHORT": [
+   "(under TXT_KEY_ERA_HN_ICE_AGE)",
+   "Eras.ShortDescription@ERA_HN_ICE_AGE"
+  ],
+  "TXT_KEY_ERA_HN_ICE_AGE_STRATEGY": [
+   "(under TXT_KEY_ERA_HN_ICE_AGE)",
+   "Eras.Strategy@ERA_HN_ICE_AGE"
+  ],
+  "TXT_KEY_GAMESPEED_HN_COLD_GAMESPEED": [
+   "GameSpeeds.Description@GAMESPEED_HN_COLD_GAMESPEED"
+  ],
+  "TXT_KEY_GAMESPEED_HN_COLD_GAMESPEED_HELP": [
+   "(under TXT_KEY_GAMESPEED_HN_COLD_GAMESPEED)",
+   "GameSpeeds.Help@GAMESPEED_HN_COLD_GAMESPEED"
+  ],
+  "TXT_KEY_HANDICAP_HN_COLD_HANDICAP": [
+   "HandicapInfos.Description@HANDICAP_HN_COLD_HANDICAP"
+  ],
+  "TXT_KEY_HANDICAP_HN_COLD_HANDICAP_HELP": [
+   "(under TXT_KEY_HANDICAP_HN_COLD_HANDICAP)",
+   "HandicapInfos.Help@HANDICAP_HN_COLD_HANDICAP"
+  ],
+  "TXT_KEY_HN_BELIEF_GOD_SEA_BELIEF_WORDS_5CAM_HELP": [
+   "Beliefs.Description@BELIEF_GOD_SEA"
+  ],
+  "TXT_KEY_HN_BELIEF_GOD_SEA_BELIEF_WORDS_5CAM_NAME": [
+   "Beliefs.ShortDescription@BELIEF_GOD_SEA"
+  ],
+  "TXT_KEY_HN_CIVILIZATION_AMERICA_AMERICA_WORDS_5CAM_ADJECTIVE": [
+   "Civilizations.Adjective@CIVILIZATION_AMERICA"
+  ],
+  "TXT_KEY_HN_CIVILIZATION_AMERICA_AMERICA_WORDS_5CAM_DAWNOFMANQUOTE": [
+   "Civilizations.DawnOfManQuote@CIVILIZATION_AMERICA"
+  ],
+  "TXT_KEY_HN_CIVILIZATION_AMERICA_AMERICA_WORDS_5CAM_DESCRIPTION": [
+   "Civilizations.Description@CIVILIZATION_AMERICA"
+  ],
+  "TXT_KEY_HN_CIVILIZATION_AMERICA_AMERICA_WORDS_5CAM_NAME": [
+   "Civilizations.ShortDescription@CIVILIZATION_AMERICA"
+  ],
+  "TXT_KEY_HN_IMPROVEMENT_FARM_FARM_WORDS_5CAM_CIVILOPEDIA": [
+   "Improvements.Civilopedia@IMPROVEMENT_FARM"
+  ],
+  "TXT_KEY_HN_IMPROVEMENT_FARM_FARM_WORDS_5CAM_HELP": [
+   "Improvements.Help@IMPROVEMENT_FARM"
+  ],
+  "TXT_KEY_HN_IMPROVEMENT_FARM_FARM_WORDS_5CAM_NAME": [
+   "Improvements.Description@IMPROVEMENT_FARM"
+  ],
+  "TXT_KEY_HN_LEADER_WASHINGTON_LEADER_WORDS_5CAM_NAME": [
+   "Leaders.Description@LEADER_WASHINGTON"
+  ],
+  "TXT_KEY_HN_MINOR_CIV_GENEVA_GENEVA_WORDS_5CAM_ADJECTIVE": [
+   "MinorCivilizations.Adjective@MINOR_CIV_GENEVA"
+  ],
+  "TXT_KEY_HN_MINOR_CIV_GENEVA_GENEVA_WORDS_5CAM_CIVILOPEDIA": [
+   "MinorCivilizations.Civilopedia@MINOR_CIV_GENEVA"
+  ],
+  "TXT_KEY_HN_MINOR_CIV_GENEVA_GENEVA_WORDS_5CAM_NAME": [
+   "MinorCivilizations.Description@MINOR_CIV_GENEVA"
+  ],
+  "TXT_KEY_HN_POLICY_BRANCH_HONOR_HONOR_WORDS_5CAM_HELP": [
+   "PolicyBranchTypes.Help@POLICY_BRANCH_HONOR"
+  ],
+  "TXT_KEY_HN_POLICY_BRANCH_HONOR_HONOR_WORDS_5CAM_NAME": [
+   "PolicyBranchTypes.Description@POLICY_BRANCH_HONOR"
+  ],
+  "TXT_KEY_HN_PROMOTION_SIEGE_SIEGE_WORDS_5CAM_NAME": [
+   "UnitPromotions.Description@PROMOTION_SIEGE"
+  ],
+  "TXT_KEY_HN_TRAIT_GREAT_EXPANSE_TRAIT_WORDS_5CAM_HELP": [
+   "Traits.Description@TRAIT_GREAT_EXPANSE"
+  ],
+  "TXT_KEY_HN_TRAIT_GREAT_EXPANSE_TRAIT_WORDS_5CAM_NAME": [
+   "Traits.ShortDescription@TRAIT_GREAT_EXPANSE"
+  ],
+  "TXT_KEY_HN_UNIT_WARRIOR_WARRIOR_WORDS_5CAM_CIVILOPEDIA": [
+   "Units.Civilopedia@UNIT_WARRIOR"
+  ],
+  "TXT_KEY_HN_UNIT_WARRIOR_WARRIOR_WORDS_5CAM_HELP": [
+   "Units.Help@UNIT_WARRIOR"
+  ],
+  "TXT_KEY_HN_UNIT_WARRIOR_WARRIOR_WORDS_5CAM_NAME": [
+   "Units.Description@UNIT_WARRIOR"
+  ],
+  "TXT_KEY_HN_UNIT_WARRIOR_WARRIOR_WORDS_5CAM_STRATEGY": [
+   "Units.Strategy@UNIT_WARRIOR"
+  ],
+  "TXT_KEY_IMPROVEMENT_HN_ICE_FIELD": [
+   "Improvements.Description@IMPROVEMENT_HN_ICE_FIELD"
+  ],
+  "TXT_KEY_IMPROVEMENT_HN_ICE_FIELD_HELP": [
+   "(under TXT_KEY_IMPROVEMENT_HN_ICE_FIELD)",
+   "Improvements.Help@IMPROVEMENT_HN_ICE_FIELD"
+  ],
+  "TXT_KEY_IMPROVEMENT_HN_ICE_FIELD_PEDIA": [
+   "(under TXT_KEY_IMPROVEMENT_HN_ICE_FIELD)",
+   "Improvements.Civilopedia@IMPROVEMENT_HN_ICE_FIELD"
+  ],
+  "TXT_KEY_LEADER_HN_ABARIS": [
+   "Leaders.Description@LEADER_HN_ABARIS"
+  ],
+  "TXT_KEY_LEADER_HN_NOBODY": [
+   "Leaders.Description@LEADER_HN_NOBODY"
+  ],
+  "TXT_KEY_MINOR_CIV_HN_COLD_CITYSTATE": [
+   "MinorCivilizations.Description@MINOR_CIV_HN_COLD_CITYSTATE",
+   "MinorCivilizations.ShortDescription@MINOR_CIV_HN_COLD_CITYSTATE"
+  ],
+  "TXT_KEY_MINOR_CIV_HN_COLD_CITYSTATE_ADJ": [
+   "(under TXT_KEY_MINOR_CIV_HN_COLD_CITYSTATE)",
+   "MinorCivilizations.Adjective@MINOR_CIV_HN_COLD_CITYSTATE"
+  ],
+  "TXT_KEY_MINOR_CIV_HN_COLD_CITYSTATE_CITYNAME__1": [
+   "(under TXT_KEY_MINOR_CIV_HN_COLD_CITYSTATE)",
+   "MinorCivilization_CityNames.CityName@MINOR_CIV_HN_COLD_CITYSTATE"
+  ],
+  "TXT_KEY_MINOR_CIV_HN_COLD_CITYSTATE_PEDIA": [
+   "(under TXT_KEY_MINOR_CIV_HN_COLD_CITYSTATE)",
+   "MinorCivilizations.Civilopedia@MINOR_CIV_HN_COLD_CITYSTATE"
+  ],
+  "TXT_KEY_POLICY_HN_COLD_POLICY": [
+   "Policies.Description@POLICY_HN_COLD_POLICY"
+  ],
+  "TXT_KEY_POLICY_HN_COLD_POLICY_HELP": [
+   "(under TXT_KEY_POLICY_HN_COLD_POLICY)",
+   "Policies.Help@POLICY_HN_COLD_POLICY"
+  ],
+  "TXT_KEY_POLICY_HN_COLD_POLICY_PEDIA": [
+   "(under TXT_KEY_POLICY_HN_COLD_POLICY)",
+   "Policies.Civilopedia@POLICY_HN_COLD_POLICY"
+  ],
+  "TXT_KEY_POLICY_HN_COLD_POLICY_STRATEGY": [
+   "(under TXT_KEY_POLICY_HN_COLD_POLICY)",
+   "Policies.Strategy@POLICY_HN_COLD_POLICY"
+  ],
+  "TXT_KEY_PROJECT_HN_COLD_GAMEPROJECT": [
+   "Projects.Description@PROJECT_HN_COLD_GAMEPROJECT"
+  ],
+  "TXT_KEY_PROJECT_HN_COLD_GAMEPROJECT_HELP": [
+   "(under TXT_KEY_PROJECT_HN_COLD_GAMEPROJECT)",
+   "Projects.Help@PROJECT_HN_COLD_GAMEPROJECT"
+  ],
+  "TXT_KEY_PROJECT_HN_COLD_GAMEPROJECT_PEDIA": [
+   "(under TXT_KEY_PROJECT_HN_COLD_GAMEPROJECT)",
+   "Projects.Civilopedia@PROJECT_HN_COLD_GAMEPROJECT"
+  ],
+  "TXT_KEY_PROJECT_HN_COLD_GAMEPROJECT_STRATEGY": [
+   "(under TXT_KEY_PROJECT_HN_COLD_GAMEPROJECT)",
+   "Projects.Strategy@PROJECT_HN_COLD_GAMEPROJECT"
+  ],
+  "TXT_KEY_PROMOTION_HN_COLD_PROMOTION": [
+   "UnitPromotions.Description@PROMOTION_HN_COLD_PROMOTION",
+   "UnitPromotions.PediaEntry@PROMOTION_HN_COLD_PROMOTION"
+  ],
+  "TXT_KEY_PROMOTION_HN_COLD_PROMOTION_HELP": [
+   "(under TXT_KEY_PROMOTION_HN_COLD_PROMOTION)",
+   "UnitPromotions.Help@PROMOTION_HN_COLD_PROMOTION"
+  ],
+  "TXT_KEY_RESOURCE_HN_ICE_GEM": [
+   "Resources.Description@RESOURCE_HN_ICE_GEM"
+  ],
+  "TXT_KEY_RESOURCE_HN_ICE_GEM_HELP": [
+   "(under TXT_KEY_RESOURCE_HN_ICE_GEM)",
+   "Resources.Help@RESOURCE_HN_ICE_GEM"
+  ],
+  "TXT_KEY_RESOURCE_HN_ICE_GEM_PEDIA": [
+   "(under TXT_KEY_RESOURCE_HN_ICE_GEM)",
+   "Resources.Civilopedia@RESOURCE_HN_ICE_GEM"
+  ],
+  "TXT_KEY_SPY_NAME_HN_HYPERBOREA_0": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_HN_HYPERBOREA"
+  ],
+  "TXT_KEY_SPY_NAME_HN_PLAIN_FOLK_DEFAULT": [
+   "Civilization_SpyNames.SpyName@CIVILIZATION_HN_PLAIN_FOLK"
+  ],
+  "TXT_KEY_TECH_HN_ICE_LORE_DESC": [
+   "Technologies.Civilopedia@TECH_HN_ICE_LORE"
+  ],
+  "TXT_KEY_TECH_HN_ICE_LORE_HELP": [
+   "Technologies.Help@TECH_HN_ICE_LORE"
+  ],
+  "TXT_KEY_TECH_HN_ICE_LORE_QUOTE": [
+   "Technologies.Quote@TECH_HN_ICE_LORE"
+  ],
+  "TXT_KEY_TECH_HN_ICE_LORE_TITLE": [
+   "Technologies.Description@TECH_HN_ICE_LORE"
+  ],
+  "TXT_KEY_TRAIT_HN_ENDLESS_DAY": [
+   "Traits.Description@TRAIT_HN_ENDLESS_DAY"
+  ],
+  "TXT_KEY_TRAIT_HN_ENDLESS_DAY_SHORT": [
+   "(under TXT_KEY_TRAIT_HN_ENDLESS_DAY)",
+   "Traits.ShortDescription@TRAIT_HN_ENDLESS_DAY"
+  ],
+  "TXT_KEY_TRAIT_HN_PLAIN_FOLK_TRAIT": [
+   "Traits.Description@TRAIT_HN_PLAIN_FOLK_TRAIT"
+  ],
+  "TXT_KEY_TRAIT_HN_PLAIN_FOLK_TRAIT_SHORT": [
+   "(under TXT_KEY_TRAIT_HN_PLAIN_FOLK_TRAIT)",
+   "Traits.ShortDescription@TRAIT_HN_PLAIN_FOLK_TRAIT"
+  ],
+  "TXT_KEY_UNIT_HN_QUIET_SCOUT": [
+   "UnitClasses.Description@UNITCLASS_HN_QUIET_SCOUT",
+   "Units.Description@UNIT_HN_QUIET_SCOUT"
+  ],
+  "TXT_KEY_UNIT_HN_QUIET_SCOUT_HELP": [
+   "(under TXT_KEY_UNIT_HN_QUIET_SCOUT)",
+   "Units.Help@UNIT_HN_QUIET_SCOUT"
+  ],
+  "TXT_KEY_UNIT_HN_QUIET_SCOUT_PEDIA": [
+   "(under TXT_KEY_UNIT_HN_QUIET_SCOUT)",
+   "Units.Civilopedia@UNIT_HN_QUIET_SCOUT"
+  ],
+  "TXT_KEY_UNIT_HN_QUIET_SCOUT_STRATEGY": [
+   "(under TXT_KEY_UNIT_HN_QUIET_SCOUT)",
+   "Units.Strategy@UNIT_HN_QUIET_SCOUT"
+  ],
+  "TXT_KEY_UNIT_HN_SNOW_LANCER": [
+   "Units.Description@UNIT_HN_SNOW_LANCER"
+  ],
+  "TXT_KEY_UNIT_HN_SNOW_LANCER_HELP": [
+   "(under TXT_KEY_UNIT_HN_SNOW_LANCER)",
+   "Units.Help@UNIT_HN_SNOW_LANCER"
+  ],
+  "TXT_KEY_UNIT_HN_SNOW_LANCER_PEDIA": [
+   "(under TXT_KEY_UNIT_HN_SNOW_LANCER)",
+   "Units.Civilopedia@UNIT_HN_SNOW_LANCER"
+  ],
+  "TXT_KEY_UNIT_HN_SNOW_LANCER_STRATEGY": [
+   "(under TXT_KEY_UNIT_HN_SNOW_LANCER)",
+   "Units.Strategy@UNIT_HN_SNOW_LANCER"
+  ]
+ },
+ "tables": {
+  "Audio_2DSounds": {
+   "added": [
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_HN_ABARIS_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_CATHERINE_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_HN_ABARIS_WAR",
+     "SoundID": "SND_LEADER_MUSIC_CATHERINE_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_HN_NOBODY_PEACE",
+     "SoundID": "SND_LEADER_MUSIC_ELIZABETH_PEACE",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    },
+    {
+     "ScriptID": "AS2D_LEADER_MUSIC_HN_NOBODY_WAR",
+     "SoundID": "SND_LEADER_MUSIC_ELIZABETH_WAR",
+     "SoundType": "GAME_MUSIC",
+     "MaxVolume": 40,
+     "MinVolume": 40,
+     "Looping": 0,
+     "DryLevel": 1,
+     "WetLevel": 0,
+     "StartFromRandomPosition": 0,
+     "DontPlayMoreThan": -1,
+     "OnlyTriggerOnUnitRuns": 0,
+     "PercentChanceOfPlaying": 100,
+     "DontPlay": 0,
+     "DontTriggerDuplicates": 0,
+     "DontTriggerDuplicatesOnUnits": 0,
+     "MinTimeMustNotPlayAgain": 0,
+     "MaxTimeMustNotPlayAgain": 0,
+     "IsMusic": 1,
+     "MinTimeDelay": 0,
+     "MaxTimeDelay": 0,
+     "TaperSoundtrackVolume": -1,
+     "PitchChangeDown": 0,
+     "PitchChangeUp": 0,
+     "Priority": 1,
+     "MinRightPan": 0,
+     "MaxRightPan": 0,
+     "MinLeftPan": 0,
+     "MaxLeftPan": 0
+    }
+   ]
+  },
+  "Beliefs": {
+   "added": [
+    {
+     "Type": "BELIEF_HN_COLD_BELIEF",
+     "Description": "«Help of Cold Belief.»",
+     "ShortDescription": "«Cold Belief»",
+     "Pantheon": 1,
+     "Founder": 0,
+     "Follower": 0,
+     "Enhancer": 0,
+     "Reformation": 0,
+     "RequiresPeace": 0,
+     "ConvertsBarbarians": 0,
+     "FaithPurchaseAllGreatPeople": 0,
+     "MinPopulation": 0,
+     "MinFollowers": 0,
+     "MaxDistance": 0,
+     "CityGrowthModifier": 0,
+     "FaithFromKills": 0,
+     "FaithFromDyingUnits": 0,
+     "RiverHappiness": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerFollowingCity": 0,
+     "HappinessPerXPeacefulForeignFollowers": 0,
+     "PlotCultureCostModifier": 0,
+     "CityRangeStrikeModifier": 0,
+     "CombatModifierEnemyCities": 0,
+     "CombatModifierFriendlyCities": 0,
+     "FriendlyHealChange": 0,
+     "CityStateFriendshipModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "WonderProductionModifier": 0,
+     "PlayerHappiness": 0,
+     "PlayerCultureModifier": 0,
+     "GoldPerFollowingCity": 0,
+     "GoldPerXFollowers": 0,
+     "GoldPerFirstCityConversion": 0,
+     "SciencePerOtherReligionFollower": 0,
+     "SpreadDistanceModifier": 0,
+     "SpreadStrengthModifier": 0,
+     "ProphetStrengthModifier": 0,
+     "ProphetCostModifier": 0,
+     "MissionaryStrengthModifier": 0,
+     "MissionaryCostModifier": 0,
+     "FriendlyCityStateSpreadModifier": 0,
+     "GreatPersonExpendedFaith": 0,
+     "CityStateMinimumInfluence": 0,
+     "CityStateInfluenceModifier": 0,
+     "OtherReligionPressureErosion": 0,
+     "SpyPressure": 0,
+     "InquisitorPressureRetention": 0,
+     "FaithBuildingTourism": 0
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "BELIEF_GOD_SEA"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_BELIEF_GOD_SEA",
+       "«More from the sea.»"
+      ],
+      "ShortDescription": [
+       "TXT_KEY_BELIEF_GOD_SEA_SHORT",
+       "«Sea Lord»"
+      ]
+     }
+    }
+   ]
+  },
+  "BuildFeatures": {
+   "added": [
+    {
+     "BuildType": "BUILD_HN_ICE_FIELD",
+     "FeatureType": "FEATURE_FOREST",
+     "PrereqTech": "TECH_MINING",
+     "Time": 400,
+     "Production": 20,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_HN_ICE_FIELD",
+     "FeatureType": "FEATURE_JUNGLE",
+     "PrereqTech": "TECH_BRONZE_WORKING",
+     "Time": 700,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    },
+    {
+     "BuildType": "BUILD_HN_ICE_FIELD",
+     "FeatureType": "FEATURE_MARSH",
+     "PrereqTech": "TECH_MASONRY",
+     "Time": 600,
+     "Production": 0,
+     "Cost": 0,
+     "Remove": 1
+    }
+   ]
+  },
+  "BuildingClasses": {
+   "added": [
+    {
+     "Type": "BUILDINGCLASS_HN_ICE_HOUSE",
+     "Description": "«Ice House»",
+     "DefaultBuilding": "BUILDING_HN_ICE_HOUSE",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    },
+    {
+     "Type": "BUILDINGCLASS_HN_SUN_SPIRE",
+     "Description": "«Sun Spire»",
+     "DefaultBuilding": "BUILDING_HN_SUN_SPIRE",
+     "MaxGlobalInstances": 1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "ExtraPlayerInstances": 0,
+     "NoLimit": 0,
+     "Monument": 0
+    }
+   ],
+   "idOrder": [
+    "BUILDINGCLASS_HN_SUN_SPIRE",
+    "BUILDINGCLASS_HN_ICE_HOUSE"
+   ]
+  },
+  "Building_Flavors": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_HN_ICE_HOUSE",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_HN_ICE_HOUSE",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 18
+    },
+    {
+     "BuildingType": "BUILDING_HN_ICE_HOUSE",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_HN_ICE_HOUSE",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_HN_ICE_HOUSE",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_HN_ICE_HOUSE",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "BuildingType": "BUILDING_HN_SUN_SPIRE",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 10
+    },
+    {
+     "BuildingType": "BUILDING_HN_SUN_SPIRE",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 75
+    },
+    {
+     "BuildingType": "BUILDING_HN_SUN_SPIRE",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 25
+    }
+   ]
+  },
+  "Building_ResourceYieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_HN_ICE_HOUSE",
+     "ResourceType": "RESOURCE_BANANA",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_HN_ICE_HOUSE",
+     "ResourceType": "RESOURCE_DEER",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    },
+    {
+     "BuildingType": "BUILDING_HN_ICE_HOUSE",
+     "ResourceType": "RESOURCE_WHEAT",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Building_YieldChanges": {
+   "added": [
+    {
+     "BuildingType": "BUILDING_HN_ICE_HOUSE",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Buildings": {
+   "added": [
+    {
+     "Type": "BUILDING_HN_ICE_HOUSE",
+     "Description": "«Ice House»",
+     "Civilopedia": "«Ice House»",
+     "Strategy": "«Ice House»",
+     "Help": "«Ice House»",
+     "GoldMaintenance": 1,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 0,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 60,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": 25,
+     "MinAreaSize": -1,
+     "ConquestProb": 66,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 1,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_HN_ICE_HOUSE",
+     "ArtDefineTag": "ART_DEF_BUILDING_GRANARY",
+     "FreeStartEra": "ERA_RENAISSANCE",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_POTTERY",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 0,
+     "PortraitIndex": 0,
+     "WonderSplashAnchor": "R,T",
+     "IconAtlas": "BW_ATLAS_1",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    },
+    {
+     "Type": "BUILDING_HN_SUN_SPIRE",
+     "Description": "«Sun Spire»",
+     "Civilopedia": "«A tower of glass.»",
+     "Strategy": "«Build early.»",
+     "Help": "«Light for all.»",
+     "Quote": "«\"Let there be light.\" - Someone»",
+     "GoldMaintenance": 0,
+     "MutuallyExclusiveGroup": -1,
+     "TeamShare": 0,
+     "Water": 0,
+     "River": 0,
+     "FreshWater": 0,
+     "Mountain": 0,
+     "NearbyMountainRequired": 0,
+     "Hill": 0,
+     "Flat": 0,
+     "FoundsReligion": 0,
+     "IsReligious": 0,
+     "BorderObstacle": 0,
+     "PlayerBorderObstacle": 0,
+     "Capital": 0,
+     "GoldenAge": 0,
+     "MapCentering": 0,
+     "NeverCapture": 0,
+     "NukeImmune": 1,
+     "AllowsWaterRoutes": 0,
+     "ExtraLuxuries": 0,
+     "DiplomaticVoting": 0,
+     "AffectSpiesNow": 0,
+     "NullifyInfluenceModifier": 0,
+     "Cost": 185,
+     "FaithCost": 0,
+     "LeagueCost": 0,
+     "UnlockedByBelief": 0,
+     "UnlockedByLeague": 0,
+     "HolyCity": 0,
+     "NumCityCostMod": 0,
+     "HurryCostModifier": -1,
+     "MinAreaSize": -1,
+     "ConquestProb": 100,
+     "CitiesPrereq": 0,
+     "LevelPrereq": 0,
+     "CultureRateModifier": 0,
+     "GlobalCultureRateModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GlobalGreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatPersonExpendGold": 0,
+     "GoldenAgeModifier": 0,
+     "UnitUpgradeCostMod": 0,
+     "Experience": 0,
+     "GlobalExperience": 0,
+     "FoodKept": 0,
+     "Airlift": 0,
+     "AirModifier": 0,
+     "NukeModifier": 0,
+     "NukeExplosionRand": 0,
+     "HealRateChange": 0,
+     "Happiness": 0,
+     "UnmoddedHappiness": 0,
+     "UnhappinessModifier": 0,
+     "HappinessPerCity": 0,
+     "HappinessPerXPolicies": 0,
+     "CityCountUnhappinessMod": 0,
+     "NoOccupiedUnhappiness": 0,
+     "WorkerSpeedModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "SpaceProductionModifier": 0,
+     "GlobalSpaceProductionModifier": 0,
+     "BuildingProductionModifier": 0,
+     "WonderProductionModifier": 0,
+     "CityConnectionTradeRouteModifier": 0,
+     "CapturePlunderModifier": 0,
+     "PolicyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "GlobalPlotCultureCostModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "GlobalPlotBuyCostModifier": 0,
+     "GlobalPopulationChange": 0,
+     "TechShare": 0,
+     "FreeTechs": 0,
+     "FreePolicies": 0,
+     "FreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "Gold": 0,
+     "AllowsRangeStrike": 0,
+     "Espionage": 0,
+     "AllowsFoodTradeRoutes": 0,
+     "AllowsProductionTradeRoutes": 0,
+     "Defense": 0,
+     "ExtraCityHitPoints": 0,
+     "GlobalDefenseMod": 0,
+     "MinorFriendshipChange": 0,
+     "VictoryPoints": 0,
+     "ExtraMissionarySpreads": 0,
+     "ReligiousPressureModifier": 0,
+     "EspionageModifier": 0,
+     "GlobalEspionageModifier": 0,
+     "ExtraSpies": 0,
+     "SpyRankChange": 0,
+     "InstantSpyRankChange": 0,
+     "TradeRouteRecipientBonus": 0,
+     "TradeRouteTargetBonus": 0,
+     "NumTradeRouteBonus": 0,
+     "LandmarksTourismPercent": 0,
+     "InstantMilitaryIncrease": 0,
+     "GreatWorksTourismModifier": 0,
+     "XBuiltTriggersIdeologyChoice": 0,
+     "TradeRouteSeaDistanceModifier": 0,
+     "TradeRouteSeaGoldBonus": 0,
+     "TradeRouteLandDistanceModifier": 0,
+     "TradeRouteLandGoldBonus": 0,
+     "CityStateTradeRouteProductionModifier": 0,
+     "GreatScientistBeakerModifier": 0,
+     "BuildingClass": "BUILDINGCLASS_HN_SUN_SPIRE",
+     "ArtDefineTag": "STONEHENGE",
+     "MaxStartEra": "ERA_CLASSICAL",
+     "TechEnhancedTourism": 0,
+     "PrereqTech": "TECH_CALENDAR",
+     "SpecialistType": "SPECIALIST_ENGINEER",
+     "SpecialistCount": 0,
+     "GreatWorkCount": 0,
+     "SpecialistExtraCulture": 0,
+     "GreatPeopleRateChange": 0,
+     "ExtraLeagueVotes": 0,
+     "CityWall": 0,
+     "DisplayPosition": 4,
+     "PortraitIndex": 0,
+     "WonderSplashImage": "WonderConceptStonehedge.dds",
+     "WonderSplashAnchor": "R,T",
+     "WonderSplashAudio": "AS2D_WONDER_SPEECH_STONEHENGE_01",
+     "IconAtlas": "ATLAS_BUILDING_HN_SUN_SPIRE",
+     "ArtInfoCulturalVariation": 0,
+     "ArtInfoEraVariation": 0,
+     "ArtInfoRandomVariation": 0
+    }
+   ],
+   "idOrder": [
+    "BUILDING_HN_SUN_SPIRE",
+    "BUILDING_HN_ICE_HOUSE"
+   ]
+  },
+  "Builds": {
+   "added": [
+    {
+     "Type": "BUILD_HN_ICE_FIELD",
+     "Description": "«Build Ice Field»",
+     "Help": "«Cold crops.»",
+     "DisabledHelp": "",
+     "Recommendation": "",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 97,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Time": 600,
+     "Cost": 10,
+     "CostIncreasePerImprovement": 2,
+     "Kill": 0,
+     "Repair": 0,
+     "RemoveRoute": 0,
+     "Water": 0,
+     "CanBeEmbarked": 0,
+     "PrereqTech": "TECH_POTTERY",
+     "ImprovementType": "IMPROVEMENT_HN_ICE_FIELD",
+     "EntityEvent": "ENTITY_EVENT_BUILD",
+     "IconIndex": 0,
+     "IconAtlas": "ATLAS_IMPROVEMENT_HN_ICE_FIELD",
+     "ShowInPedia": 1,
+     "ShowInTechTree": 1
+    }
+   ]
+  },
+  "Civilization_CityNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HN_HYPERBOREA",
+     "CityName": "«Thule»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HN_HYPERBOREA",
+     "CityName": "«Ultima»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HN_PLAIN_FOLK",
+     "CityName": "«Plainsville»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_HN_HYPERBOREA": [
+     "«Thule»",
+     "«Ultima»"
+    ],
+    "CIVILIZATION_HN_PLAIN_FOLK": [
+     "«Plainsville»"
+    ]
+   }
+  },
+  "Civilization_FreeBuildingClasses": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HN_HYPERBOREA",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HN_PLAIN_FOLK",
+     "BuildingClassType": "BUILDINGCLASS_PALACE"
+    }
+   ]
+  },
+  "Civilization_FreeTechs": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HN_HYPERBOREA",
+     "TechType": "TECH_AGRICULTURE"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HN_PLAIN_FOLK",
+     "TechType": "TECH_AGRICULTURE"
+    }
+   ]
+  },
+  "Civilization_FreeUnits": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HN_HYPERBOREA",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HN_PLAIN_FOLK",
+     "UnitClassType": "UNITCLASS_SETTLER",
+     "UnitAIType": "UNITAI_SETTLE",
+     "Count": 1
+    }
+   ]
+  },
+  "Civilization_Leaders": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HN_HYPERBOREA",
+     "LeaderheadType": "LEADER_HN_ABARIS"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HN_PLAIN_FOLK",
+     "LeaderheadType": "LEADER_HN_NOBODY"
+    }
+   ]
+  },
+  "Civilization_SpyNames": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HN_HYPERBOREA",
+     "SpyName": "«Boreas»"
+    },
+    {
+     "CivilizationType": "CIVILIZATION_HN_PLAIN_FOLK",
+     "SpyName": "«Agent»"
+    }
+   ],
+   "order": {
+    "CIVILIZATION_HN_HYPERBOREA": [
+     "«Boreas»"
+    ],
+    "CIVILIZATION_HN_PLAIN_FOLK": [
+     "«Agent»"
+    ]
+   }
+  },
+  "Civilization_UnitClassOverrides": {
+   "added": [
+    {
+     "CivilizationType": "CIVILIZATION_HN_HYPERBOREA",
+     "UnitClassType": "UNITCLASS_KNIGHT",
+     "UnitType": "UNIT_HN_SNOW_LANCER"
+    }
+   ]
+  },
+  "Civilizations": {
+   "added": [
+    {
+     "Type": "CIVILIZATION_HN_HYPERBOREA",
+     "Description": "«The Hyperborean Realm»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=A land of endless light.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«Hyperborea»",
+     "Adjective": "«Hyperborean»",
+     "DefaultPlayerColor": "PLAYERCOLOR_HN_HYPERBOREA",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_RUSSIA",
+     "ArtStyleType": "ARTSTYLE_ASIAN",
+     "ArtStyleSuffix": "_ASIA",
+     "ArtStylePrefix": "ASIAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA__ALPHA",
+     "MapImage": "MapRussia512.dds",
+     "DawnOfManQuote": "«Beyond the north wind.»",
+     "DawnOfManImage": "FC_5CA00009_DOM_CivHyperborea.dds",
+     "SoundtrackTag": "Russia"
+    },
+    {
+     "Type": "CIVILIZATION_HN_PLAIN_FOLK",
+     "Description": "«Plain Folk Empire»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | TEXT_1=Plain Folk awaits its history.»",
+     "Playable": 1,
+     "AIPlayable": 1,
+     "ShortDescription": "«Plain Folk»",
+     "Adjective": "«Plain Folk»",
+     "DefaultPlayerColor": "PLAYERCOLOR_HN_PLAIN_FOLK",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_ENGLAND",
+     "ArtStyleType": "ARTSTYLE_EUROPEAN",
+     "ArtStyleSuffix": "_EURO",
+     "ArtStylePrefix": "EUROPEAN",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK",
+     "AlphaIconAtlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK__ALPHA",
+     "MapImage": "MapEngland512.dds",
+     "DawnOfManQuote": "«Nobody, the people of Plain Folk look to you to guide them to glory.»",
+     "DawnOfManImage": "DOM_Elizabeth.dds",
+     "SoundtrackTag": "ENGLAND"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "CIVILIZATION_AMERICA"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_CIV_AMERICA_DESC",
+       "«Columbian Union»"
+      ],
+      "ShortDescription": [
+       "TXT_KEY_CIV_AMERICA_SHORT_DESC",
+       "«Columbia»"
+      ],
+      "Adjective": [
+       "TXT_KEY_CIV_AMERICA_ADJECTIVE",
+       "«Columbian»"
+      ],
+      "ArtStyleType": [
+       "ARTSTYLE_EUROPEAN",
+       "ARTSTYLE_ASIAN"
+      ],
+      "ArtStyleSuffix": [
+       "_EURO",
+       "_ASIA"
+      ],
+      "ArtStylePrefix": [
+       "EUROPEAN",
+       "ASIAN"
+      ],
+      "DawnOfManQuote": [
+       "TXT_KEY_CIV5_DAWN_UNITEDSTATES_TEXT",
+       "«Hail.»"
+      ]
+     }
+    }
+   ],
+   "idOrder": [
+    "CIVILIZATION_HN_HYPERBOREA",
+    "CIVILIZATION_HN_PLAIN_FOLK"
+   ]
+  },
+  "Colors": {
+   "added": [
+    {
+     "Type": "COLOR_PLAYER_HN_HYPERBOREA_BACKGROUND",
+     "Red": 0.784,
+     "Green": 0.863,
+     "Blue": 1,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_HN_HYPERBOREA_ICON",
+     "Red": 0.078,
+     "Green": 0.118,
+     "Blue": 0.235,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_HN_PLAIN_FOLK_BACKGROUND",
+     "Red": 0.118,
+     "Green": 0.235,
+     "Blue": 0.51,
+     "Alpha": 1
+    },
+    {
+     "Type": "COLOR_PLAYER_HN_PLAIN_FOLK_ICON",
+     "Red": 0.922,
+     "Green": 0.922,
+     "Blue": 0.922,
+     "Alpha": 1
+    }
+   ],
+   "idOrder": [
+    "COLOR_PLAYER_HN_HYPERBOREA_BACKGROUND",
+    "COLOR_PLAYER_HN_HYPERBOREA_ICON",
+    "COLOR_PLAYER_HN_PLAIN_FOLK_BACKGROUND",
+    "COLOR_PLAYER_HN_PLAIN_FOLK_ICON"
+   ]
+  },
+  "Defines": {
+   "changed": [
+    {
+     "key": {
+      "Name": "CITY_STRENGTH_DEFAULT"
+     },
+     "columns": {
+      "Value": [
+       800,
+       900
+      ]
+     }
+    }
+   ]
+  },
+  "Era_CitySoundscapes": {
+   "added": [
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "CitySizeType": "CITYSIZE_LARGE",
+     "SoundscapeScript": "ASSS_CITY_LATE_LARGE_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "CitySizeType": "CITYSIZE_MEDIUM",
+     "SoundscapeScript": "ASSS_CITY_LATE_SMALL_SELECT_AMB"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "CitySizeType": "CITYSIZE_SMALL",
+     "SoundscapeScript": "ASSS_CITY_LATE_SMALL_SELECT_AMB"
+    }
+   ]
+  },
+  "Era_NewEraVOs": {
+   "added": [
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA01"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA02"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA03"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "VOScript": "AS2D_ERA_SPEECH_FUTURE_ERA04"
+    }
+   ]
+  },
+  "Era_Soundtracks": {
+   "added": [
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_ANFORTAS_WOUND"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_CHAIRMAN_DANCES"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_CHCONNE"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_CHRISTIAN_ZEAL"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_COMMON_TONES"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_GRAND_PIANOLA_1"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_GRAND_PIANOLA_2"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_HARMONIELEHRE"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_HYMING_SLEWS"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_LOOPS_AND_VERSES"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_MEISTER_ECKHARDT"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_SHAKING_AND_TREMBLING"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_THE_PEOPLE_ARE_HEROES"
+    },
+    {
+     "EraType": "ERA_HN_ICE_AGE",
+     "SoundTrack": "AS2D_TROMBA_LONTANA"
+    }
+   ]
+  },
+  "Eras": {
+   "added": [
+    {
+     "Type": "ERA_HN_ICE_AGE",
+     "Description": "«Ice Age»",
+     "ShortDescription": "«Ice Age»",
+     "Abbreviation": "«Ice Age»",
+     "ArtPrefix": "FUTURE",
+     "Strategy": "«Ice Age»",
+     "NoGoodies": 1,
+     "NoBarbUnits": 1,
+     "NoReligion": 1,
+     "FirstSoundtrackFirst": 0,
+     "ResearchAgreementCost": 450,
+     "EmbarkedUnitDefense": 20,
+     "StartingUnitMultiplier": 3,
+     "StartingDefenseUnits": 3,
+     "StartingWorkerUnits": 3,
+     "StartingExploreUnits": 2,
+     "StartingGold": 400,
+     "StartingCulture": 600,
+     "FreePopulation": 4,
+     "LaterEraBuildingConstructMod": 0,
+     "StartPercent": 80,
+     "BuildingMaintenancePercent": 40,
+     "GrowthPercent": 50,
+     "TrainPercent": 18,
+     "ConstructPercent": 21,
+     "CreatePercent": 21,
+     "ResearchPercent": 5,
+     "BuildPercent": 60,
+     "ImprovementPercent": 60,
+     "GreatPeoplePercent": 60,
+     "CulturePercent": 60,
+     "TradeRouteFoodBonusTimes100": 350,
+     "TradeRouteProductionBonusTimes100": 350,
+     "EventChancePerTurn": 10,
+     "SpiesGrantedForPlayer": 1,
+     "SpiesGrantedForEveryone": 0,
+     "FaithCostMultiplier": 500,
+     "DiploEmphasisReligion": 0,
+     "DiploEmphasisLatePolicies": 7,
+     "LeaguePercent": 100,
+     "WarmongerPercent": 100,
+     "SoundtrackSpace": 40,
+     "CityBombardEffectTag": "CITY_BOMBARD_LATE",
+     "AudioUnitVictoryScript": "AS2D_VICTORY_LATE",
+     "AudioUnitDefeatScript": "AS2D_LOSS_LATE"
+    }
+   ]
+  },
+  "GameSpeed_Turns": {
+   "added": [
+    {
+     "GameSpeedType": "GAMESPEED_HN_COLD_GAMESPEED",
+     "MonthIncrement": 1,
+     "TurnsPerIncrement": 156
+    },
+    {
+     "GameSpeedType": "GAMESPEED_HN_COLD_GAMESPEED",
+     "MonthIncrement": 12,
+     "TurnsPerIncrement": 129
+    },
+    {
+     "GameSpeedType": "GAMESPEED_HN_COLD_GAMESPEED",
+     "MonthIncrement": 120,
+     "TurnsPerIncrement": 300
+    },
+    {
+     "GameSpeedType": "GAMESPEED_HN_COLD_GAMESPEED",
+     "MonthIncrement": 180,
+     "TurnsPerIncrement": 100
+    },
+    {
+     "GameSpeedType": "GAMESPEED_HN_COLD_GAMESPEED",
+     "MonthIncrement": 24,
+     "TurnsPerIncrement": 201
+    },
+    {
+     "GameSpeedType": "GAMESPEED_HN_COLD_GAMESPEED",
+     "MonthIncrement": 3,
+     "TurnsPerIncrement": 264
+    },
+    {
+     "GameSpeedType": "GAMESPEED_HN_COLD_GAMESPEED",
+     "MonthIncrement": 6,
+     "TurnsPerIncrement": 180
+    },
+    {
+     "GameSpeedType": "GAMESPEED_HN_COLD_GAMESPEED",
+     "MonthIncrement": 60,
+     "TurnsPerIncrement": 170
+    }
+   ],
+   "order": {
+    "GAMESPEED_HN_COLD_GAMESPEED": [
+     {
+      "MonthIncrement": 180,
+      "TurnsPerIncrement": 100
+     },
+     {
+      "MonthIncrement": 120,
+      "TurnsPerIncrement": 300
+     },
+     {
+      "MonthIncrement": 60,
+      "TurnsPerIncrement": 170
+     },
+     {
+      "MonthIncrement": 24,
+      "TurnsPerIncrement": 201
+     },
+     {
+      "MonthIncrement": 12,
+      "TurnsPerIncrement": 129
+     },
+     {
+      "MonthIncrement": 6,
+      "TurnsPerIncrement": 180
+     },
+     {
+      "MonthIncrement": 3,
+      "TurnsPerIncrement": 264
+     },
+     {
+      "MonthIncrement": 1,
+      "TurnsPerIncrement": 156
+     }
+    ]
+   }
+  },
+  "GameSpeeds": {
+   "added": [
+    {
+     "Type": "GAMESPEED_HN_COLD_GAMESPEED",
+     "Description": "«Cold GameSpeed»",
+     "Help": "«Help of Cold GameSpeed.»",
+     "DealDuration": 90,
+     "GrowthPercent": 300,
+     "TrainPercent": 300,
+     "ConstructPercent": 300,
+     "CreatePercent": 300,
+     "ResearchPercent": 300,
+     "GoldPercent": 300,
+     "GoldGiftMod": 67,
+     "BuildPercent": 300,
+     "ImprovementPercent": 300,
+     "GreatPeoplePercent": 300,
+     "CulturePercent": 300,
+     "FaithPercent": 300,
+     "BarbPercent": 400,
+     "FeatureProductionPercent": 300,
+     "UnitDiscoverPercent": 300,
+     "UnitHurryPercent": 300,
+     "UnitTradePercent": 300,
+     "GoldenAgePercent": 200,
+     "HurryPercent": 100,
+     "InflationPercent": 10,
+     "InflationOffset": -270,
+     "ReligiousPressureAdjacentCity": 20,
+     "VictoryDelayPercent": 300,
+     "MinorCivElectionFreqMod": 300,
+     "OpinionDurationPercent": 300,
+     "SpyRatePercent": 100,
+     "PeaceDealDuration": 30,
+     "RelationshipDuration": 150,
+     "LeaguePercent": 300,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_GAMESPEED_HN_COLD_GAMESPEED"
+    }
+   ]
+  },
+  "HandicapInfo_Goodies": {
+   "added": [
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_CULTURE"
+    },
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_GOLD"
+    },
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_MAP"
+    },
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_PANTHEON_FAITH"
+    },
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_POPULATION"
+    },
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_PROPHET_FAITH"
+    },
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_REVEAL_NEARBY_BARBS"
+    },
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_SETTLER"
+    },
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_TECH"
+    },
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_UPGRADE_UNIT"
+    },
+    {
+     "HandicapType": "HANDICAP_HN_COLD_HANDICAP",
+     "GoodyType": "GOODY_WORKER"
+    }
+   ]
+  },
+  "HandicapInfos": {
+   "added": [
+    {
+     "Type": "HANDICAP_HN_COLD_HANDICAP",
+     "Description": "«Cold Handicap»",
+     "Help": "«Help of Cold Handicap.»",
+     "StartingLocPercent": 50,
+     "AdvancedStartPointsMod": 150,
+     "StartingPolicyPoints": 0,
+     "HappinessDefault": 15,
+     "ExtraHappinessPerLuxury": 1,
+     "NumCitiesUnhappinessMod": 40,
+     "PopulationUnhappinessMod": 40,
+     "Gold": 0,
+     "GoldFreeUnits": 0,
+     "ProductionFreeUnits": 10,
+     "ProductionFreeUnitsPerCity": 3,
+     "ProductionFreeUnitsPopulationPercent": 50,
+     "RouteCostPercent": 34,
+     "UnitCostPercent": 50,
+     "BuildingCostPercent": 50,
+     "ResearchPercent": 90,
+     "PolicyPercent": 50,
+     "ImprovementCostPercent": 100,
+     "CityProductionNumOptionsConsidered": 10,
+     "TechNumOptionsConsidered": 10,
+     "PolicyNumOptionsConsidered": 10,
+     "InflationPercent": 100,
+     "FreeCulturePerTurn": 0,
+     "AttitudeChange": 2,
+     "NoTechTradeModifier": 100,
+     "TechTradeKnownModifier": -100,
+     "BarbCampGold": 50,
+     "BarbSpawnMod": 8,
+     "BarbarianBonus": 70,
+     "AIBarbarianBonus": 75,
+     "EarliestBarbarianReleaseTurn": 10000,
+     "BarbarianLandTargetRange": 2,
+     "BarbarianSeaTargetRange": 4,
+     "StartingDefenseUnits": 0,
+     "StartingWorkerUnits": 0,
+     "StartingExploreUnits": 0,
+     "AIStartingUnitMultiplier": 0,
+     "AIStartingDefenseUnits": 0,
+     "AIStartingWorkerUnits": 0,
+     "AIStartingExploreUnits": 0,
+     "AIDeclareWarProb": 0,
+     "AIWorkRateModifier": 0,
+     "AIUnhappinessPercent": 100,
+     "AIGrowthPercent": 160,
+     "AITrainPercent": 175,
+     "AIWorldTrainPercent": 160,
+     "AIConstructPercent": 160,
+     "AIWorldConstructPercent": 160,
+     "AICreatePercent": 160,
+     "AIWorldCreatePercent": 160,
+     "AIBuildingCostPercent": 100,
+     "AIUnitCostPercent": 100,
+     "AIUnitSupplyPercent": 0,
+     "AIUnitUpgradePercent": 50,
+     "AIInflationPercent": 100,
+     "AIPerEraModifier": 0,
+     "AIAdvancedStartPercent": 100,
+     "AIFreeXP": 0,
+     "AIFreeXPPercent": 0,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_HANDICAP_HN_COLD_HANDICAP"
+    }
+   ]
+  },
+  "IconTextureAtlases": {
+   "added": [
+    {
+     "Atlas": "ATLAS_BUILDING_HN_SUN_SPIRE",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_BuildingSun_Spire_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_HN_SUN_SPIRE",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_BuildingSun_Spire_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_HN_SUN_SPIRE",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_BuildingSun_Spire_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_HN_SUN_SPIRE",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_BuildingSun_Spire_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_HN_SUN_SPIRE",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_BuildingSun_Spire_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_HN_SUN_SPIRE",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_BuildingSun_Spire_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_BUILDING_HN_SUN_SPIRE",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_BuildingSun_Spire_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_CivHyperborea_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_CivHyperborea_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_CivHyperborea_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_CivHyperborea_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_CivHyperborea_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_CivHyperborea_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_CivHyperborea_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_CivHyperborea__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_5CA00009_CivHyperborea__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_5CA00009_CivHyperborea__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_CivHyperborea__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_CivHyperborea__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_CivHyperborea__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_CivHyperborea__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_HYPERBOREA__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_CivHyperborea__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_CivPlain_Folk_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_CivPlain_Folk_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_CivPlain_Folk_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_CivPlain_Folk_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_CivPlain_Folk_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_CivPlain_Folk_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_CivPlain_Folk_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK__ALPHA",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_CivPlain_Folk__Alpha_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK__ALPHA",
+     "IconSize": 16,
+     "Filename": "FC_5CA00009_CivPlain_Folk__Alpha_16.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK__ALPHA",
+     "IconSize": 24,
+     "Filename": "FC_5CA00009_CivPlain_Folk__Alpha_24.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK__ALPHA",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_CivPlain_Folk__Alpha_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK__ALPHA",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_CivPlain_Folk__Alpha_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK__ALPHA",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_CivPlain_Folk__Alpha_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK__ALPHA",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_CivPlain_Folk__Alpha_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_CIVILIZATION_HN_PLAIN_FOLK__ALPHA",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_CivPlain_Folk__Alpha_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_HN_COLD_GAMESPEED",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_GameSpeedCold_Gamespeed_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_HN_COLD_GAMESPEED",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_GameSpeedCold_Gamespeed_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_HN_COLD_GAMESPEED",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_GameSpeedCold_Gamespeed_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_HN_COLD_GAMESPEED",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_GameSpeedCold_Gamespeed_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_HN_COLD_GAMESPEED",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_GameSpeedCold_Gamespeed_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_HN_COLD_GAMESPEED",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_GameSpeedCold_Gamespeed_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_GAMESPEED_HN_COLD_GAMESPEED",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_GameSpeedCold_Gamespeed_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_HN_COLD_HANDICAP",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_HandicapCold_Handicap_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_HN_COLD_HANDICAP",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_HandicapCold_Handicap_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_HN_COLD_HANDICAP",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_HandicapCold_Handicap_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_HN_COLD_HANDICAP",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_HandicapCold_Handicap_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_HN_COLD_HANDICAP",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_HandicapCold_Handicap_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_HN_COLD_HANDICAP",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_HandicapCold_Handicap_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_HANDICAP_HN_COLD_HANDICAP",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_HandicapCold_Handicap_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_HN_ICE_FIELD",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_ImprovementIce_Field_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_HN_ICE_FIELD",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_ImprovementIce_Field_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_HN_ICE_FIELD",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_ImprovementIce_Field_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_HN_ICE_FIELD",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_ImprovementIce_Field_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_HN_ICE_FIELD",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_ImprovementIce_Field_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_HN_ICE_FIELD",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_ImprovementIce_Field_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_IMPROVEMENT_HN_ICE_FIELD",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_ImprovementIce_Field_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_ABARIS",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_LeaderAbaris_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_ABARIS",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_LeaderAbaris_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_ABARIS",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_LeaderAbaris_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_ABARIS",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_LeaderAbaris_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_ABARIS",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_LeaderAbaris_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_ABARIS",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_LeaderAbaris_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_ABARIS",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_LeaderAbaris_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_NOBODY",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_LeaderNobody_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_NOBODY",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_LeaderNobody_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_NOBODY",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_LeaderNobody_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_NOBODY",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_LeaderNobody_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_NOBODY",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_LeaderNobody_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_NOBODY",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_LeaderNobody_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_LEADER_HN_NOBODY",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_LeaderNobody_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_HN_COLD_POLICY",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_PolicyCold_Policy_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_HN_COLD_POLICY",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_PolicyCold_Policy_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_HN_COLD_POLICY",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_PolicyCold_Policy_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_HN_COLD_POLICY",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_PolicyCold_Policy_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_HN_COLD_POLICY",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_PolicyCold_Policy_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_HN_COLD_POLICY",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_PolicyCold_Policy_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_POLICY_HN_COLD_POLICY",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_PolicyCold_Policy_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_HN_COLD_GAMEPROJECT",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_ProjectCold_Gameproject_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_HN_COLD_GAMEPROJECT",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_ProjectCold_Gameproject_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_HN_COLD_GAMEPROJECT",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_ProjectCold_Gameproject_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_HN_COLD_GAMEPROJECT",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_ProjectCold_Gameproject_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_HN_COLD_GAMEPROJECT",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_ProjectCold_Gameproject_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_HN_COLD_GAMEPROJECT",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_ProjectCold_Gameproject_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROJECT_HN_COLD_GAMEPROJECT",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_ProjectCold_Gameproject_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_HN_COLD_PROMOTION",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_PromotionCold_Promotion_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_HN_COLD_PROMOTION",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_PromotionCold_Promotion_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_HN_COLD_PROMOTION",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_PromotionCold_Promotion_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_HN_COLD_PROMOTION",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_PromotionCold_Promotion_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_HN_COLD_PROMOTION",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_PromotionCold_Promotion_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_HN_COLD_PROMOTION",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_PromotionCold_Promotion_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_PROMOTION_HN_COLD_PROMOTION",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_PromotionCold_Promotion_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_HN_ICE_GEM",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_ResourceIce_Gem_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_HN_ICE_GEM",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_ResourceIce_Gem_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_HN_ICE_GEM",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_ResourceIce_Gem_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_HN_ICE_GEM",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_ResourceIce_Gem_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_HN_ICE_GEM",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_ResourceIce_Gem_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_HN_ICE_GEM",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_ResourceIce_Gem_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_RESOURCE_HN_ICE_GEM",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_ResourceIce_Gem_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HN_ICE_LORE",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_TechIce_Lore_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HN_ICE_LORE",
+     "IconSize": 214,
+     "Filename": "FC_5CA00009_TechIce_Lore_214.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HN_ICE_LORE",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_TechIce_Lore_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HN_ICE_LORE",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_TechIce_Lore_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HN_ICE_LORE",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_TechIce_Lore_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_TECH_HN_ICE_LORE",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_TechIce_Lore_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_HN_SNOW_LANCER",
+     "IconSize": 128,
+     "Filename": "FC_5CA00009_UnitSnow_Lancer_128.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_HN_SNOW_LANCER",
+     "IconSize": 256,
+     "Filename": "FC_5CA00009_UnitSnow_Lancer_256.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_HN_SNOW_LANCER",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_UnitSnow_Lancer_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_HN_SNOW_LANCER",
+     "IconSize": 45,
+     "Filename": "FC_5CA00009_UnitSnow_Lancer_45.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_HN_SNOW_LANCER",
+     "IconSize": 48,
+     "Filename": "FC_5CA00009_UnitSnow_Lancer_48.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_HN_SNOW_LANCER",
+     "IconSize": 64,
+     "Filename": "FC_5CA00009_UnitSnow_Lancer_64.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_HN_SNOW_LANCER",
+     "IconSize": 80,
+     "Filename": "FC_5CA00009_UnitSnow_Lancer_80.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    },
+    {
+     "Atlas": "ATLAS_UNIT_HN_SNOW_LANCER__FLAG",
+     "IconSize": 32,
+     "Filename": "FC_5CA00009_UnitSnow_Lancer__Flag_32.dds",
+     "IconsPerRow": "1",
+     "IconsPerColumn": "1"
+    }
+   ]
+  },
+  "Improvement_ResourceType_Yields": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_HN_ICE_FIELD",
+     "ResourceType": "RESOURCE_WHEAT",
+     "YieldType": "YIELD_FOOD",
+     "Yield": 1
+    }
+   ]
+  },
+  "Improvement_ResourceTypes": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_HN_ICE_FIELD",
+     "ResourceType": "RESOURCE_WHEAT",
+     "ResourceMakesValid": 1,
+     "ResourceTrade": 1,
+     "DiscoveryRand": 0,
+     "QuantityRequirement": 0
+    }
+   ]
+  },
+  "Improvement_ValidTerrains": {
+   "added": [
+    {
+     "ImprovementType": "IMPROVEMENT_HN_ICE_FIELD",
+     "TerrainType": "TERRAIN_DESERT"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_HN_ICE_FIELD",
+     "TerrainType": "TERRAIN_GRASS"
+    },
+    {
+     "ImprovementType": "IMPROVEMENT_HN_ICE_FIELD",
+     "TerrainType": "TERRAIN_PLAINS"
+    }
+   ]
+  },
+  "Improvements": {
+   "added": [
+    {
+     "Type": "IMPROVEMENT_HN_ICE_FIELD",
+     "Description": "«Ice Field»",
+     "Civilopedia": "«Fields under ice.»",
+     "Help": "«Cold crops.»",
+     "ArtDefineTag": "ART_DEF_IMPROVEMENT_FARM",
+     "SpecificCivRequired": 0,
+     "HillsMakesValid": 0,
+     "FreshWaterMakesValid": 1,
+     "RiverSideMakesValid": 0,
+     "NoFreshWater": 0,
+     "RequiresFlatlands": 0,
+     "RequiresFlatlandsOrFreshWater": 1,
+     "RequiresFeature": 0,
+     "RequiresImprovement": 0,
+     "RemovesResource": 0,
+     "PromptWhenComplete": 0,
+     "Coastal": 0,
+     "Water": 0,
+     "DestroyedWhenPillaged": 0,
+     "DisplacePillager": 0,
+     "BuildableOnResources": 0,
+     "BarbarianCamp": 0,
+     "Goody": 0,
+     "Permanent": 0,
+     "OutsideBorders": 1,
+     "InAdjacentFriendly": 0,
+     "IgnoreOwnership": 0,
+     "OnlyCityStateTerritory": 0,
+     "GraphicalOnly": 0,
+     "CreatedByGreatPerson": 0,
+     "NoTwoAdjacent": 0,
+     "AdjacentLuxury": 0,
+     "AllowsWalkWater": 0,
+     "CultureAdjacentSameType": 0,
+     "TilesPerGoody": 0,
+     "GoodyRange": 0,
+     "FeatureGrowth": 0,
+     "UpgradeTime": 0,
+     "RiverSideUpgradeMod": 0,
+     "CoastalLandUpgradeMod": 0,
+     "HillsUpgradeMod": 0,
+     "FreshWaterUpgradeMod": 0,
+     "DefenseModifier": 0,
+     "NearbyEnemyDamage": 0,
+     "PillageGold": 18,
+     "ResourceExtractionMod": 0,
+     "LuxuryCopiesSiphonedFromMinor": 0,
+     "GoldMaintenance": 0,
+     "CultureBombRadius": 0,
+     "RequiresXAdjacentLand": -1,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_IMPROVEMENT_HN_ICE_FIELD"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "IMPROVEMENT_FARM"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_IMPROVEMENT_FARM",
+       "«Field»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_CIV5_IMPROVEMENTS_FARM_TEXT",
+       "«Furrows.»"
+      ],
+      "Help": [
+       null,
+       "«Grows food.»"
+      ],
+      "OutsideBorders": [
+       0,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_CAP",
+     "Text": "GLORY"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_HELP",
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A tower of glass."
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Breacher"
+    },
+    {
+     "Text": "Build Ice Field"
+    },
+    {
+     "Text": "Build early."
+    },
+    {
+     "Text": "Charge across tundra."
+    },
+    {
+     "Text": "Cities claim more."
+    },
+    {
+     "Text": "Cities grow in the light."
+    },
+    {
+     "Text": "Cold Belief"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold GameProject"
+    },
+    {
+     "Text": "Cold GameSpeed"
+    },
+    {
+     "Text": "Cold Handicap"
+    },
+    {
+     "Text": "Cold Policy"
+    },
+    {
+     "Text": "Cold Promotion"
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Coldish"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Union"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Early."
+    },
+    {
+     "Text": "Endless Day"
+    },
+    {
+     "Text": "Fast on snow."
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fields under ice."
+    },
+    {
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "First soldier."
+    },
+    {
+     "Text": "Furrows."
+    },
+    {
+     "Text": "Gems of ice."
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Glory"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Hail."
+    },
+    {
+     "Text": "Help of Cold Belief."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameSpeed."
+    },
+    {
+     "Text": "Help of Cold Handicap."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Promotion."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Field"
+    },
+    {
+     "Text": "Ice Gem"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Knowledge of ice."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Leader of Plain Folk"
+    },
+    {
+     "Text": "Light for all."
+    },
+    {
+     "Text": "More from the sea."
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody, leader of Plain Folk."
+    },
+    {
+     "Text": "Nobody, the people of Plain Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Old soldiers."
+    },
+    {
+     "Text": "Page of Cold CityState."
+    },
+    {
+     "Text": "Page of Cold GameProject."
+    },
+    {
+     "Text": "Page of Cold Policy."
+    },
+    {
+     "Text": "Plain Folk Empire"
+    },
+    {
+     "Text": "Plain Folk awaits its history."
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk's Ability"
+    },
+    {
+     "Text": "Plainsville"
+    },
+    {
+     "Text": "Quiet Scout"
+    },
+    {
+     "Text": "Riders of the north."
+    },
+    {
+     "Text": "Sea Lord"
+    },
+    {
+     "Text": "Shiny."
+    },
+    {
+     "Text": "Snow Lancer"
+    },
+    {
+     "Text": "Sun Spire"
+    },
+    {
+     "Text": "The Hyperborean Realm"
+    },
+    {
+     "Text": "The study of ice."
+    },
+    {
+     "Text": "The unique ability of Plain Folk."
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Wide Lands"
+    },
+    {
+     "Text": "\"Cold is a teacher.\""
+    },
+    {
+     "Text": "\"Let there be light.\" - Someone"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_CAP",
+     "Text": "GLORY"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_HELP",
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A tower of glass."
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Breacher"
+    },
+    {
+     "Text": "Build Ice Field"
+    },
+    {
+     "Text": "Build early."
+    },
+    {
+     "Text": "Charge across tundra."
+    },
+    {
+     "Text": "Cities claim more."
+    },
+    {
+     "Text": "Cities grow in the light."
+    },
+    {
+     "Text": "Cold Belief"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold GameProject"
+    },
+    {
+     "Text": "Cold GameSpeed"
+    },
+    {
+     "Text": "Cold Handicap"
+    },
+    {
+     "Text": "Cold Policy"
+    },
+    {
+     "Text": "Cold Promotion"
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Coldish"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Union"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Early."
+    },
+    {
+     "Text": "Endless Day"
+    },
+    {
+     "Text": "Fast on snow."
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fields under ice."
+    },
+    {
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "First soldier."
+    },
+    {
+     "Text": "Furrows."
+    },
+    {
+     "Text": "Gems of ice."
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Glory"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Hail."
+    },
+    {
+     "Text": "Help of Cold Belief."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameSpeed."
+    },
+    {
+     "Text": "Help of Cold Handicap."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Promotion."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Field"
+    },
+    {
+     "Text": "Ice Gem"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Knowledge of ice."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Leader of Plain Folk"
+    },
+    {
+     "Text": "Light for all."
+    },
+    {
+     "Text": "More from the sea."
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody, leader of Plain Folk."
+    },
+    {
+     "Text": "Nobody, the people of Plain Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Old soldiers."
+    },
+    {
+     "Text": "Page of Cold CityState."
+    },
+    {
+     "Text": "Page of Cold GameProject."
+    },
+    {
+     "Text": "Page of Cold Policy."
+    },
+    {
+     "Text": "Plain Folk Empire"
+    },
+    {
+     "Text": "Plain Folk awaits its history."
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk's Ability"
+    },
+    {
+     "Text": "Plainsville"
+    },
+    {
+     "Text": "Quiet Scout"
+    },
+    {
+     "Text": "Riders of the north."
+    },
+    {
+     "Text": "Sea Lord"
+    },
+    {
+     "Text": "Shiny."
+    },
+    {
+     "Text": "Snow Lancer"
+    },
+    {
+     "Text": "Sun Spire"
+    },
+    {
+     "Text": "The Hyperborean Realm"
+    },
+    {
+     "Text": "The study of ice."
+    },
+    {
+     "Text": "The unique ability of Plain Folk."
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Wide Lands"
+    },
+    {
+     "Text": "\"Cold is a teacher.\""
+    },
+    {
+     "Text": "\"Let there be light.\" - Someone"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_CAP",
+     "Text": "GLORY"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_HELP",
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A tower of glass."
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Breacher"
+    },
+    {
+     "Text": "Build Ice Field"
+    },
+    {
+     "Text": "Build early."
+    },
+    {
+     "Text": "Charge across tundra."
+    },
+    {
+     "Text": "Cities claim more."
+    },
+    {
+     "Text": "Cities grow in the light."
+    },
+    {
+     "Text": "Cold Belief"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold GameProject"
+    },
+    {
+     "Text": "Cold GameSpeed"
+    },
+    {
+     "Text": "Cold Handicap"
+    },
+    {
+     "Text": "Cold Policy"
+    },
+    {
+     "Text": "Cold Promotion"
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Coldish"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Union"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Early."
+    },
+    {
+     "Text": "Endless Day"
+    },
+    {
+     "Text": "Fast on snow."
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fields under ice."
+    },
+    {
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "First soldier."
+    },
+    {
+     "Text": "Furrows."
+    },
+    {
+     "Text": "Gems of ice."
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Glory"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Hail."
+    },
+    {
+     "Text": "Help of Cold Belief."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameSpeed."
+    },
+    {
+     "Text": "Help of Cold Handicap."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Promotion."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Field"
+    },
+    {
+     "Text": "Ice Gem"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Knowledge of ice."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Leader of Plain Folk"
+    },
+    {
+     "Text": "Light for all."
+    },
+    {
+     "Text": "More from the sea."
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody, leader of Plain Folk."
+    },
+    {
+     "Text": "Nobody, the people of Plain Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Old soldiers."
+    },
+    {
+     "Text": "Page of Cold CityState."
+    },
+    {
+     "Text": "Page of Cold GameProject."
+    },
+    {
+     "Text": "Page of Cold Policy."
+    },
+    {
+     "Text": "Plain Folk Empire"
+    },
+    {
+     "Text": "Plain Folk awaits its history."
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk's Ability"
+    },
+    {
+     "Text": "Plainsville"
+    },
+    {
+     "Text": "Quiet Scout"
+    },
+    {
+     "Text": "Riders of the north."
+    },
+    {
+     "Text": "Sea Lord"
+    },
+    {
+     "Text": "Shiny."
+    },
+    {
+     "Text": "Snow Lancer"
+    },
+    {
+     "Text": "Sun Spire"
+    },
+    {
+     "Text": "The Hyperborean Realm"
+    },
+    {
+     "Text": "The study of ice."
+    },
+    {
+     "Text": "The unique ability of Plain Folk."
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Wide Lands"
+    },
+    {
+     "Text": "\"Cold is a teacher.\""
+    },
+    {
+     "Text": "\"Let there be light.\" - Someone"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_CAP",
+     "Text": "GLORY"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_HELP",
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A tower of glass."
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Breacher"
+    },
+    {
+     "Text": "Build Ice Field"
+    },
+    {
+     "Text": "Build early."
+    },
+    {
+     "Text": "Charge across tundra."
+    },
+    {
+     "Text": "Cities claim more."
+    },
+    {
+     "Text": "Cities grow in the light."
+    },
+    {
+     "Text": "Cold Belief"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold GameProject"
+    },
+    {
+     "Text": "Cold GameSpeed"
+    },
+    {
+     "Text": "Cold Handicap"
+    },
+    {
+     "Text": "Cold Policy"
+    },
+    {
+     "Text": "Cold Promotion"
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Coldish"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Union"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Early."
+    },
+    {
+     "Text": "Endless Day"
+    },
+    {
+     "Text": "Fast on snow."
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fields under ice."
+    },
+    {
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "First soldier."
+    },
+    {
+     "Text": "Furrows."
+    },
+    {
+     "Text": "Gems of ice."
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Glory"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Hail."
+    },
+    {
+     "Text": "Help of Cold Belief."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameSpeed."
+    },
+    {
+     "Text": "Help of Cold Handicap."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Promotion."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Field"
+    },
+    {
+     "Text": "Ice Gem"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Knowledge of ice."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Leader of Plain Folk"
+    },
+    {
+     "Text": "Light for all."
+    },
+    {
+     "Text": "More from the sea."
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody, leader of Plain Folk."
+    },
+    {
+     "Text": "Nobody, the people of Plain Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Old soldiers."
+    },
+    {
+     "Text": "Page of Cold CityState."
+    },
+    {
+     "Text": "Page of Cold GameProject."
+    },
+    {
+     "Text": "Page of Cold Policy."
+    },
+    {
+     "Text": "Plain Folk Empire"
+    },
+    {
+     "Text": "Plain Folk awaits its history."
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk's Ability"
+    },
+    {
+     "Text": "Plainsville"
+    },
+    {
+     "Text": "Quiet Scout"
+    },
+    {
+     "Text": "Riders of the north."
+    },
+    {
+     "Text": "Sea Lord"
+    },
+    {
+     "Text": "Shiny."
+    },
+    {
+     "Text": "Snow Lancer"
+    },
+    {
+     "Text": "Sun Spire"
+    },
+    {
+     "Text": "The Hyperborean Realm"
+    },
+    {
+     "Text": "The study of ice."
+    },
+    {
+     "Text": "The unique ability of Plain Folk."
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Wide Lands"
+    },
+    {
+     "Text": "\"Cold is a teacher.\""
+    },
+    {
+     "Text": "\"Let there be light.\" - Someone"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_CAP",
+     "Text": "GLORY"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_HELP",
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A tower of glass."
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Breacher"
+    },
+    {
+     "Text": "Build Ice Field"
+    },
+    {
+     "Text": "Build early."
+    },
+    {
+     "Text": "Charge across tundra."
+    },
+    {
+     "Text": "Cities claim more."
+    },
+    {
+     "Text": "Cities grow in the light."
+    },
+    {
+     "Text": "Cold Belief"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold GameProject"
+    },
+    {
+     "Text": "Cold GameSpeed"
+    },
+    {
+     "Text": "Cold Handicap"
+    },
+    {
+     "Text": "Cold Policy"
+    },
+    {
+     "Text": "Cold Promotion"
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Coldish"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Union"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Early."
+    },
+    {
+     "Text": "Endless Day"
+    },
+    {
+     "Text": "Fast on snow."
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fields under ice."
+    },
+    {
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "First soldier."
+    },
+    {
+     "Text": "Furrows."
+    },
+    {
+     "Text": "Gems of ice."
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Glory"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Hail."
+    },
+    {
+     "Text": "Help of Cold Belief."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameSpeed."
+    },
+    {
+     "Text": "Help of Cold Handicap."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Promotion."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Field"
+    },
+    {
+     "Text": "Ice Gem"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Knowledge of ice."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Leader of Plain Folk"
+    },
+    {
+     "Text": "Light for all."
+    },
+    {
+     "Text": "More from the sea."
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody, leader of Plain Folk."
+    },
+    {
+     "Text": "Nobody, the people of Plain Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Old soldiers."
+    },
+    {
+     "Text": "Page of Cold CityState."
+    },
+    {
+     "Text": "Page of Cold GameProject."
+    },
+    {
+     "Text": "Page of Cold Policy."
+    },
+    {
+     "Text": "Plain Folk Empire"
+    },
+    {
+     "Text": "Plain Folk awaits its history."
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk's Ability"
+    },
+    {
+     "Text": "Plainsville"
+    },
+    {
+     "Text": "Quiet Scout"
+    },
+    {
+     "Text": "Riders of the north."
+    },
+    {
+     "Text": "Sea Lord"
+    },
+    {
+     "Text": "Shiny."
+    },
+    {
+     "Text": "Snow Lancer"
+    },
+    {
+     "Text": "Sun Spire"
+    },
+    {
+     "Text": "The Hyperborean Realm"
+    },
+    {
+     "Text": "The study of ice."
+    },
+    {
+     "Text": "The unique ability of Plain Folk."
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Wide Lands"
+    },
+    {
+     "Text": "\"Cold is a teacher.\""
+    },
+    {
+     "Text": "\"Let there be light.\" - Someone"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_CAP",
+     "Text": "GLORY"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_HELP",
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A tower of glass."
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Breacher"
+    },
+    {
+     "Text": "Build Ice Field"
+    },
+    {
+     "Text": "Build early."
+    },
+    {
+     "Text": "Charge across tundra."
+    },
+    {
+     "Text": "Cities claim more."
+    },
+    {
+     "Text": "Cities grow in the light."
+    },
+    {
+     "Text": "Cold Belief"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold GameProject"
+    },
+    {
+     "Text": "Cold GameSpeed"
+    },
+    {
+     "Text": "Cold Handicap"
+    },
+    {
+     "Text": "Cold Policy"
+    },
+    {
+     "Text": "Cold Promotion"
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Coldish"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Union"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Early."
+    },
+    {
+     "Text": "Endless Day"
+    },
+    {
+     "Text": "Fast on snow."
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fields under ice."
+    },
+    {
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "First soldier."
+    },
+    {
+     "Text": "Furrows."
+    },
+    {
+     "Text": "Gems of ice."
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Glory"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Hail."
+    },
+    {
+     "Text": "Help of Cold Belief."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameSpeed."
+    },
+    {
+     "Text": "Help of Cold Handicap."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Promotion."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Field"
+    },
+    {
+     "Text": "Ice Gem"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Knowledge of ice."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Leader of Plain Folk"
+    },
+    {
+     "Text": "Light for all."
+    },
+    {
+     "Text": "More from the sea."
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody, leader of Plain Folk."
+    },
+    {
+     "Text": "Nobody, the people of Plain Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Old soldiers."
+    },
+    {
+     "Text": "Page of Cold CityState."
+    },
+    {
+     "Text": "Page of Cold GameProject."
+    },
+    {
+     "Text": "Page of Cold Policy."
+    },
+    {
+     "Text": "Plain Folk Empire"
+    },
+    {
+     "Text": "Plain Folk awaits its history."
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk's Ability"
+    },
+    {
+     "Text": "Plainsville"
+    },
+    {
+     "Text": "Quiet Scout"
+    },
+    {
+     "Text": "Riders of the north."
+    },
+    {
+     "Text": "Sea Lord"
+    },
+    {
+     "Text": "Shiny."
+    },
+    {
+     "Text": "Snow Lancer"
+    },
+    {
+     "Text": "Sun Spire"
+    },
+    {
+     "Text": "The Hyperborean Realm"
+    },
+    {
+     "Text": "The study of ice."
+    },
+    {
+     "Text": "The unique ability of Plain Folk."
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Wide Lands"
+    },
+    {
+     "Text": "\"Cold is a teacher.\""
+    },
+    {
+     "Text": "\"Let there be light.\" - Someone"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_CAP",
+     "Text": "GLORY"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_HELP",
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A tower of glass."
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Breacher"
+    },
+    {
+     "Text": "Build Ice Field"
+    },
+    {
+     "Text": "Build early."
+    },
+    {
+     "Text": "Charge across tundra."
+    },
+    {
+     "Text": "Cities claim more."
+    },
+    {
+     "Text": "Cities grow in the light."
+    },
+    {
+     "Text": "Cold Belief"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold GameProject"
+    },
+    {
+     "Text": "Cold GameSpeed"
+    },
+    {
+     "Text": "Cold Handicap"
+    },
+    {
+     "Text": "Cold Policy"
+    },
+    {
+     "Text": "Cold Promotion"
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Coldish"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Union"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Early."
+    },
+    {
+     "Text": "Endless Day"
+    },
+    {
+     "Text": "Fast on snow."
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fields under ice."
+    },
+    {
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "First soldier."
+    },
+    {
+     "Text": "Furrows."
+    },
+    {
+     "Text": "Gems of ice."
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Glory"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Hail."
+    },
+    {
+     "Text": "Help of Cold Belief."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameSpeed."
+    },
+    {
+     "Text": "Help of Cold Handicap."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Promotion."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Field"
+    },
+    {
+     "Text": "Ice Gem"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Knowledge of ice."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Leader of Plain Folk"
+    },
+    {
+     "Text": "Light for all."
+    },
+    {
+     "Text": "More from the sea."
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody, leader of Plain Folk."
+    },
+    {
+     "Text": "Nobody, the people of Plain Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Old soldiers."
+    },
+    {
+     "Text": "Page of Cold CityState."
+    },
+    {
+     "Text": "Page of Cold GameProject."
+    },
+    {
+     "Text": "Page of Cold Policy."
+    },
+    {
+     "Text": "Plain Folk Empire"
+    },
+    {
+     "Text": "Plain Folk awaits its history."
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk's Ability"
+    },
+    {
+     "Text": "Plainsville"
+    },
+    {
+     "Text": "Quiet Scout"
+    },
+    {
+     "Text": "Riders of the north."
+    },
+    {
+     "Text": "Sea Lord"
+    },
+    {
+     "Text": "Shiny."
+    },
+    {
+     "Text": "Snow Lancer"
+    },
+    {
+     "Text": "Sun Spire"
+    },
+    {
+     "Text": "The Hyperborean Realm"
+    },
+    {
+     "Text": "The study of ice."
+    },
+    {
+     "Text": "The unique ability of Plain Folk."
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Wide Lands"
+    },
+    {
+     "Text": "\"Cold is a teacher.\""
+    },
+    {
+     "Text": "\"Let there be light.\" - Someone"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_CAP",
+     "Text": "GLORY"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_HELP",
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A tower of glass."
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Breacher"
+    },
+    {
+     "Text": "Build Ice Field"
+    },
+    {
+     "Text": "Build early."
+    },
+    {
+     "Text": "Charge across tundra."
+    },
+    {
+     "Text": "Cities claim more."
+    },
+    {
+     "Text": "Cities grow in the light."
+    },
+    {
+     "Text": "Cold Belief"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold GameProject"
+    },
+    {
+     "Text": "Cold GameSpeed"
+    },
+    {
+     "Text": "Cold Handicap"
+    },
+    {
+     "Text": "Cold Policy"
+    },
+    {
+     "Text": "Cold Promotion"
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Coldish"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Union"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Early."
+    },
+    {
+     "Text": "Endless Day"
+    },
+    {
+     "Text": "Fast on snow."
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fields under ice."
+    },
+    {
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "First soldier."
+    },
+    {
+     "Text": "Furrows."
+    },
+    {
+     "Text": "Gems of ice."
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Glory"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Hail."
+    },
+    {
+     "Text": "Help of Cold Belief."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameSpeed."
+    },
+    {
+     "Text": "Help of Cold Handicap."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Promotion."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Field"
+    },
+    {
+     "Text": "Ice Gem"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Knowledge of ice."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Leader of Plain Folk"
+    },
+    {
+     "Text": "Light for all."
+    },
+    {
+     "Text": "More from the sea."
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody, leader of Plain Folk."
+    },
+    {
+     "Text": "Nobody, the people of Plain Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Old soldiers."
+    },
+    {
+     "Text": "Page of Cold CityState."
+    },
+    {
+     "Text": "Page of Cold GameProject."
+    },
+    {
+     "Text": "Page of Cold Policy."
+    },
+    {
+     "Text": "Plain Folk Empire"
+    },
+    {
+     "Text": "Plain Folk awaits its history."
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk's Ability"
+    },
+    {
+     "Text": "Plainsville"
+    },
+    {
+     "Text": "Quiet Scout"
+    },
+    {
+     "Text": "Riders of the north."
+    },
+    {
+     "Text": "Sea Lord"
+    },
+    {
+     "Text": "Shiny."
+    },
+    {
+     "Text": "Snow Lancer"
+    },
+    {
+     "Text": "Sun Spire"
+    },
+    {
+     "Text": "The Hyperborean Realm"
+    },
+    {
+     "Text": "The study of ice."
+    },
+    {
+     "Text": "The unique ability of Plain Folk."
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Wide Lands"
+    },
+    {
+     "Text": "\"Cold is a teacher.\""
+    },
+    {
+     "Text": "\"Let there be light.\" - Someone"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Tag": "TXT_KEY_CITYSTATE_GENEVA",
+     "Text": "Genf"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_CAP",
+     "Text": "GLORY"
+    },
+    {
+     "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_HELP",
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A tower of glass."
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Breacher"
+    },
+    {
+     "Text": "Build Ice Field"
+    },
+    {
+     "Text": "Build early."
+    },
+    {
+     "Text": "Charge across tundra."
+    },
+    {
+     "Text": "Cities claim more."
+    },
+    {
+     "Text": "Cities grow in the light."
+    },
+    {
+     "Text": "Cold Belief"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold GameProject"
+    },
+    {
+     "Text": "Cold GameSpeed"
+    },
+    {
+     "Text": "Cold Handicap"
+    },
+    {
+     "Text": "Cold Policy"
+    },
+    {
+     "Text": "Cold Promotion"
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Coldish"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Union"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Early."
+    },
+    {
+     "Text": "Endless Day"
+    },
+    {
+     "Text": "Fast on snow."
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fields under ice."
+    },
+    {
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "First soldier."
+    },
+    {
+     "Text": "Furrows."
+    },
+    {
+     "Text": "Gems of ice."
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Glory"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Hail."
+    },
+    {
+     "Text": "Help of Cold Belief."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameSpeed."
+    },
+    {
+     "Text": "Help of Cold Handicap."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Promotion."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Field"
+    },
+    {
+     "Text": "Ice Gem"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Knowledge of ice."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Leader of Plain Folk"
+    },
+    {
+     "Text": "Light for all."
+    },
+    {
+     "Text": "More from the sea."
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody, leader of Plain Folk."
+    },
+    {
+     "Text": "Nobody, the people of Plain Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Old soldiers."
+    },
+    {
+     "Text": "Page of Cold CityState."
+    },
+    {
+     "Text": "Page of Cold GameProject."
+    },
+    {
+     "Text": "Page of Cold Policy."
+    },
+    {
+     "Text": "Plain Folk Empire"
+    },
+    {
+     "Text": "Plain Folk awaits its history."
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk's Ability"
+    },
+    {
+     "Text": "Plainsville"
+    },
+    {
+     "Text": "Quiet Scout"
+    },
+    {
+     "Text": "Riders of the north."
+    },
+    {
+     "Text": "Sea Lord"
+    },
+    {
+     "Text": "Shiny."
+    },
+    {
+     "Text": "Snow Lancer"
+    },
+    {
+     "Text": "Sun Spire"
+    },
+    {
+     "Text": "The Hyperborean Realm"
+    },
+    {
+     "Text": "The study of ice."
+    },
+    {
+     "Text": "The unique ability of Plain Folk."
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Wide Lands"
+    },
+    {
+     "Text": "\"Cold is a teacher.\""
+    },
+    {
+     "Text": "\"Let there be light.\" - Someone"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": "   "
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": ""
+    },
+    {
+     "Text": "A lake city."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A land of endless light."
+    },
+    {
+     "Text": "A tower of glass."
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Abaris"
+    },
+    {
+     "Text": "Agent"
+    },
+    {
+     "Text": "Beyond the north wind."
+    },
+    {
+     "Text": "Boreas"
+    },
+    {
+     "Text": "Brave"
+    },
+    {
+     "Text": "Breacher"
+    },
+    {
+     "Text": "Build Ice Field"
+    },
+    {
+     "Text": "Build early."
+    },
+    {
+     "Text": "Charge across tundra."
+    },
+    {
+     "Text": "Cities claim more."
+    },
+    {
+     "Text": "Cities grow in the light."
+    },
+    {
+     "Text": "Cold Belief"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold CityState"
+    },
+    {
+     "Text": "Cold GameProject"
+    },
+    {
+     "Text": "Cold GameSpeed"
+    },
+    {
+     "Text": "Cold Handicap"
+    },
+    {
+     "Text": "Cold Policy"
+    },
+    {
+     "Text": "Cold Promotion"
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Cold crops."
+    },
+    {
+     "Text": "Coldish"
+    },
+    {
+     "Text": "Columbia"
+    },
+    {
+     "Text": "Columbian Union"
+    },
+    {
+     "Text": "Columbian"
+    },
+    {
+     "Text": "Early."
+    },
+    {
+     "Text": "Endless Day"
+    },
+    {
+     "Text": "Fast on snow."
+    },
+    {
+     "Text": "Field"
+    },
+    {
+     "Text": "Fields under ice."
+    },
+    {
+     "Text": "Fighting pays."
+    },
+    {
+     "Text": "First soldier."
+    },
+    {
+     "Text": "Furrows."
+    },
+    {
+     "Text": "Gems of ice."
+    },
+    {
+     "Text": "Genf"
+    },
+    {
+     "Text": "Genfer"
+    },
+    {
+     "Text": "George"
+    },
+    {
+     "Text": "Glory"
+    },
+    {
+     "Text": "Grows food."
+    },
+    {
+     "Text": "Hail."
+    },
+    {
+     "Text": "Help of Cold Belief."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameProject."
+    },
+    {
+     "Text": "Help of Cold GameSpeed."
+    },
+    {
+     "Text": "Help of Cold Handicap."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Policy."
+    },
+    {
+     "Text": "Help of Cold Promotion."
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "History"
+    },
+    {
+     "Text": "Hyperborea"
+    },
+    {
+     "Text": "Hyperborean"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Age"
+    },
+    {
+     "Text": "Ice Field"
+    },
+    {
+     "Text": "Ice Gem"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice House"
+    },
+    {
+     "Text": "Ice Lore"
+    },
+    {
+     "Text": "Knowledge of ice."
+    },
+    {
+     "Text": "Leader of Hyperborea"
+    },
+    {
+     "Text": "Leader of Plain Folk"
+    },
+    {
+     "Text": "Light for all."
+    },
+    {
+     "Text": "More from the sea."
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody"
+    },
+    {
+     "Text": "Nobody, leader of Plain Folk."
+    },
+    {
+     "Text": "Nobody, the people of Plain Folk look to you to guide them to glory."
+    },
+    {
+     "Text": "Old soldiers."
+    },
+    {
+     "Text": "Page of Cold CityState."
+    },
+    {
+     "Text": "Page of Cold GameProject."
+    },
+    {
+     "Text": "Page of Cold Policy."
+    },
+    {
+     "Text": "Plain Folk Empire"
+    },
+    {
+     "Text": "Plain Folk awaits its history."
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk"
+    },
+    {
+     "Text": "Plain Folk's Ability"
+    },
+    {
+     "Text": "Plainsville"
+    },
+    {
+     "Text": "Quiet Scout"
+    },
+    {
+     "Text": "Riders of the north."
+    },
+    {
+     "Text": "Sea Lord"
+    },
+    {
+     "Text": "Shiny."
+    },
+    {
+     "Text": "Snow Lancer"
+    },
+    {
+     "Text": "Sun Spire"
+    },
+    {
+     "Text": "The Hyperborean Realm"
+    },
+    {
+     "Text": "The study of ice."
+    },
+    {
+     "Text": "The unique ability of Plain Folk."
+    },
+    {
+     "Text": "Thule"
+    },
+    {
+     "Text": "Ultima"
+    },
+    {
+     "Text": "Wide Lands"
+    },
+    {
+     "Text": "\"Cold is a teacher.\""
+    },
+    {
+     "Text": "\"Let there be light.\" - Someone"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Tag": "TXT_KEY_CITYSTATE_GENEVA"
+     },
+     "columns": {
+      "Text": [
+       "(game text)",
+       "Genf"
+      ]
+     }
+    },
+    {
+     "key": {
+      "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_CAP"
+     },
+     "columns": {
+      "Text": [
+       "(game text)",
+       "GLORY"
+      ]
+     }
+    },
+    {
+     "key": {
+      "Tag": "TXT_KEY_POLICY_BRANCH_HONOR_HELP"
+     },
+     "columns": {
+      "Text": [
+       "(game text)",
+       "Fighting pays."
+      ]
+     }
+    }
+   ]
+  },
+  "Leader_Flavors": {
+   "added": [
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_AIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_AIRLIFT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_AIR_CARRIER",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_ANTIAIR",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_ARCHAEOLOGY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_CITY_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_CULTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_DIPLOMACY",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_ESPIONAGE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_GOLD",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_GREAT_PEOPLE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_HAPPINESS",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_INFRASTRUCTURE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_I_LAND_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_I_SEA_TRADE_ROUTE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_I_TRADE_DESTINATION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_I_TRADE_ORIGIN",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_MILITARY_TRAINING",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_NAVAL_GROWTH",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_NAVAL_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_NAVAL_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_PRODUCTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_RANGED",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_RECON",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_RELIGION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_TILE_IMPROVEMENT",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_USE_NUKE",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_WATER_CONNECTION",
+     "Flavor": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 5
+    }
+   ]
+  },
+  "Leader_MajorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_AFRAID",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_DECEPTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_GUARDED",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_HOSTILE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_NEUTRAL",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MajorCivApproachType": "MAJOR_CIV_APPROACH_WAR",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_MinorCivApproachBiases": {
+   "added": [
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_BULLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_CONQUEST",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_FRIENDLY",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_IGNORE",
+     "Bias": 5
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "MinorCivApproachType": "MINOR_CIV_APPROACH_PROTECTIVE",
+     "Bias": 5
+    }
+   ]
+  },
+  "Leader_Traits": {
+   "added": [
+    {
+     "LeaderType": "LEADER_HN_ABARIS",
+     "TraitType": "TRAIT_HN_ENDLESS_DAY"
+    },
+    {
+     "LeaderType": "LEADER_HN_NOBODY",
+     "TraitType": "TRAIT_HN_PLAIN_FOLK_TRAIT"
+    }
+   ]
+  },
+  "Leaders": {
+   "added": [
+    {
+     "Type": "LEADER_HN_ABARIS",
+     "Description": "«Abaris»",
+     "Civilopedia": "«A land of endless light.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED= | NAME=Abaris | SUBTITLE=Leader of Hyperborea | TEXT_1=A land of endless light.»",
+     "ArtDefineTag": "Catherine_Scene.xml",
+     "VictoryCompetitiveness": 6,
+     "WonderCompetitiveness": 6,
+     "MinorCivCompetitiveness": 5,
+     "Boldness": 9,
+     "DiploBalance": 6,
+     "WarmongerHate": 6,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 5,
+     "DoFWillingness": 6,
+     "Loyalty": 3,
+     "Neediness": 5,
+     "Forgiveness": 5,
+     "Chattiness": 5,
+     "Meanness": 5,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_HN_ABARIS"
+    },
+    {
+     "Type": "LEADER_HN_NOBODY",
+     "Description": "«Nobody»",
+     "Civilopedia": "«Nobody, leader of Plain Folk.»",
+     "CivilopediaTag": "«texts under a key prefix: HEADING_1=History | LIVED= | NAME=Nobody | SUBTITLE=Leader of Plain Folk | TEXT_1=Nobody, leader of Plain Folk.»",
+     "ArtDefineTag": "Elizabeth_Scene.xml",
+     "VictoryCompetitiveness": 6,
+     "WonderCompetitiveness": 6,
+     "MinorCivCompetitiveness": 5,
+     "Boldness": 6,
+     "DiploBalance": 6,
+     "WarmongerHate": 6,
+     "WorkAgainstWillingness": 0,
+     "WorkWithWillingness": 0,
+     "DenounceWillingness": 5,
+     "DoFWillingness": 6,
+     "Loyalty": 6,
+     "Neediness": 5,
+     "Forgiveness": 5,
+     "Chattiness": 5,
+     "Meanness": 5,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_LEADER_HN_NOBODY"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "LEADER_WASHINGTON"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_LEADER_WASHINGTON",
+       "«George»"
+      ]
+     }
+    }
+   ],
+   "idOrder": [
+    "LEADER_HN_ABARIS",
+    "LEADER_HN_NOBODY"
+   ]
+  },
+  "MinorCivilization_CityNames": {
+   "added": [
+    {
+     "MinorCivType": "MINOR_CIV_HN_COLD_CITYSTATE",
+     "CityName": "«Cold CityState»"
+    }
+   ],
+   "order": {
+    "MINOR_CIV_HN_COLD_CITYSTATE": [
+     "«Cold CityState»"
+    ]
+   }
+  },
+  "MinorCivilization_Flavors": {
+   "added": [
+    {
+     "MinorCivType": "MINOR_CIV_HN_COLD_CITYSTATE",
+     "FlavorType": "FLAVOR_EXPANSION",
+     "Flavor": 0
+    },
+    {
+     "MinorCivType": "MINOR_CIV_HN_COLD_CITYSTATE",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 8
+    },
+    {
+     "MinorCivType": "MINOR_CIV_HN_COLD_CITYSTATE",
+     "FlavorType": "FLAVOR_NAVAL",
+     "Flavor": 8
+    },
+    {
+     "MinorCivType": "MINOR_CIV_HN_COLD_CITYSTATE",
+     "FlavorType": "FLAVOR_NUKE",
+     "Flavor": 0
+    },
+    {
+     "MinorCivType": "MINOR_CIV_HN_COLD_CITYSTATE",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 0
+    }
+   ]
+  },
+  "MinorCivilizations": {
+   "added": [
+    {
+     "Type": "MINOR_CIV_HN_COLD_CITYSTATE",
+     "Description": "«Cold CityState»",
+     "Civilopedia": "«Page of Cold CityState.»",
+     "ShortDescription": "«Cold CityState»",
+     "Adjective": "«Coldish»",
+     "ArtDefineTag": "ART_DEF_CIVILIZATION_MINOR",
+     "DefaultPlayerColor": "PLAYERCOLOR_MINOR_CYAN",
+     "ArtStyleType": "ARTSTYLE_EUROPEAN",
+     "ArtStyleSuffix": "_EURO",
+     "ArtStylePrefix": "EUROPEAN",
+     "MinorCivTrait": "MINOR_TRAIT_MARITIME"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "MINOR_CIV_GENEVA"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_CITYSTATE_GENEVA",
+       "«Genf»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_CIV5_GENEVA_TEXT",
+       "«A lake city.»"
+      ],
+      "Adjective": [
+       "TXT_KEY_CITYSTATE_GENEVA_ADJ",
+       "«Genfer»"
+      ]
+     }
+    }
+   ]
+  },
+  "PlayerColors": {
+   "added": [
+    {
+     "Type": "PLAYERCOLOR_HN_HYPERBOREA",
+     "PrimaryColor": "COLOR_PLAYER_HN_HYPERBOREA_ICON",
+     "SecondaryColor": "COLOR_PLAYER_HN_HYPERBOREA_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    },
+    {
+     "Type": "PLAYERCOLOR_HN_PLAIN_FOLK",
+     "PrimaryColor": "COLOR_PLAYER_HN_PLAIN_FOLK_ICON",
+     "SecondaryColor": "COLOR_PLAYER_HN_PLAIN_FOLK_BACKGROUND",
+     "TextColor": "COLOR_PLAYER_WHITE_TEXT"
+    }
+   ],
+   "idOrder": [
+    "PLAYERCOLOR_HN_HYPERBOREA",
+    "PLAYERCOLOR_HN_PLAIN_FOLK"
+   ]
+  },
+  "Policies": {
+   "added": [
+    {
+     "Type": "POLICY_HN_COLD_POLICY",
+     "Description": "«Cold Policy»",
+     "Civilopedia": "«Page of Cold Policy.»",
+     "Strategy": "«Help of Cold Policy.»",
+     "Help": "«Help of Cold Policy.»",
+     "PolicyBranchType": "POLICY_BRANCH_TRADITION",
+     "NumExtraBranches": 0,
+     "CultureCost": 10,
+     "GridX": 2,
+     "GridY": 1,
+     "Level": 0,
+     "PolicyCostModifier": 0,
+     "CulturePerCity": 0,
+     "CulturePerWonder": 0,
+     "CultureWonderMultiplier": 0,
+     "CulturePerTechResearched": 0,
+     "CultureImprovementChange": 0,
+     "CultureFromKills": 0,
+     "CultureFromBarbarianKills": 0,
+     "GoldFromKills": 0,
+     "EmbarkedExtraMoves": 0,
+     "AttackBonusTurns": 0,
+     "GoldenAgeTurns": 0,
+     "GoldenAgeMeterMod": 0,
+     "GoldenAgeDurationMod": 0,
+     "NumFreeTechs": 0,
+     "NumFreePolicies": 0,
+     "NumFreeGreatPeople": 0,
+     "MedianTechPercentChange": 0,
+     "StrategicResourceMod": 0,
+     "WonderProductionModifier": 15,
+     "BuildingProductionModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatAdmiralRateModifier": 0,
+     "GreatWriterRateModifier": 0,
+     "GreatArtistRateModifier": 0,
+     "GreatMusicianRateModifier": 0,
+     "GreatMerchantRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "DomesticGreatGeneralRateModifier": 0,
+     "ExtraHappiness": 0,
+     "ExtraHappinessPerCity": 0,
+     "UnhappinessMod": 0,
+     "CityCountUnhappinessMod": 0,
+     "OccupiedPopulationUnhappinessMod": 0,
+     "CapitalUnhappinessMod": 0,
+     "FreeExperience": 0,
+     "WorkerSpeedModifier": 0,
+     "AllFeatureProduction": 0,
+     "ImprovementCostModifier": 0,
+     "ImprovementUpgradeRateModifier": 0,
+     "SpecialistProductionModifier": 0,
+     "SpecialistUpgradeModifier": 0,
+     "MilitaryProductionModifier": 0,
+     "BaseFreeUnits": 0,
+     "BaseFreeMilitaryUnits": 0,
+     "FreeUnitsPopulationPercent": 0,
+     "FreeMilitaryUnitsPopulationPercent": 0,
+     "HappinessPerGarrisonedUnit": 0,
+     "CulturePerGarrisonedUnit": 0,
+     "HappinessPerTradeRoute": 0,
+     "HappinessPerXPopulation": 10,
+     "ExtraHappinessPerLuxury": 0,
+     "UnhappinessFromUnitsMod": 0,
+     "NumExtraBuilders": 0,
+     "PlotGoldCostMod": 0,
+     "PlotCultureCostModifier": 0,
+     "PlotCultureExponentModifier": 0,
+     "NumCitiesPolicyCostDiscount": 0,
+     "GarrisonedCityRangeStrikeModifier": 0,
+     "UnitPurchaseCostModifier": 0,
+     "BuildingPurchaseCostModifier": 0,
+     "CityConnectionTradeRouteGoldModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "FaithCostModifier": 0,
+     "CulturalPlunderMultiplier": 0,
+     "StealTechSlowerModifier": 0,
+     "StealTechFasterModifier": 0,
+     "CatchSpiesModifier": 0,
+     "GoldPerUnit": 0,
+     "GoldPerMilitaryUnit": 0,
+     "RouteGoldMaintenanceMod": 0,
+     "BuildingGoldMaintenanceMod": 0,
+     "UnitGoldMaintenanceMod": 0,
+     "UnitSupplyMod": 0,
+     "UnitUpgradeCostMod": 0,
+     "CityStrengthMod": 0,
+     "CityGrowthMod": 0,
+     "CapitalGrowthMod": 0,
+     "SettlerProductionModifier": 0,
+     "CapitalSettlerProductionModifier": 0,
+     "NewCityExtraPopulation": 0,
+     "FreeFoodBox": 0,
+     "HappyPerMilitaryUnit": 0,
+     "MilitaryFoodProduction": 0,
+     "HappinessToCulture": 0,
+     "HappinessToScience": 0,
+     "NumCitiesFreeCultureBuilding": 0,
+     "NumCitiesFreeFoodBuilding": 0,
+     "HalfSpecialistUnhappiness": 0,
+     "HalfSpecialistFood": 0,
+     "MaxConscript": 0,
+     "UnitSightRangeChange": 0,
+     "WoundedUnitDamageMod": 0,
+     "BarbarianCombatBonus": 0,
+     "AlwaysSeeBarbCamps": 0,
+     "RevealAllCapitals": 0,
+     "FreeSpecialist": 0,
+     "ExpModifier": 0,
+     "ExpInBorderModifier": 0,
+     "MinorQuestFriendshipMod": 0,
+     "MinorGoldFriendshipMod": 0,
+     "MinorFriendshipMinimum": 0,
+     "MinorFriendshipDecayMod": 0,
+     "OtherPlayersMinorFriendshipDecayMod": 0,
+     "CityStateUnitFrequencyModifier": 0,
+     "CommonFoeTourismModifier": 0,
+     "LessHappyTourismModifier": 0,
+     "SharedIdeologyTourismModifier": 0,
+     "LandTradeRouteGoldChange": 0,
+     "SeaTradeRouteGoldChange": 0,
+     "SharedIdeologyTradeGoldChange": 0,
+     "RiggingElectionModifier": 0,
+     "MilitaryUnitGiftExtraInfluence": 0,
+     "ProtectedMinorPerTurnInfluence": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "MinorBullyScoreModifier": 0,
+     "CityStateTradeChange": 0,
+     "ThemingBonusMultiplier": 0,
+     "InternalTradeRouteYieldModifier": 0,
+     "SharedReligionTourismModifier": 0,
+     "TradeRouteTourismModifier": 0,
+     "OpenBordersTourismModifier": 0,
+     "MinorGreatPeopleAllies": 0,
+     "MinorScienceAllies": 0,
+     "MinorResourceBonus": 0,
+     "GarrisonFreeMaintenance": 0,
+     "GoldenAgeCultureBonusDisabled": 0,
+     "SecondReligionPantheon": 0,
+     "AddReformationBelief": 0,
+     "EnablesSSPartHurry": 0,
+     "EnablesSSPartPurchase": 0,
+     "AbleToAnnexCityStates": 0,
+     "OneShot": 0,
+     "IncludesOneShotFreeUnits": 0,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_POLICY_HN_COLD_POLICY",
+     "IconAtlasAchieved": "ATLAS_POLICY_HN_COLD_POLICY"
+    }
+   ]
+  },
+  "PolicyBranchTypes": {
+   "changed": [
+    {
+     "key": {
+      "Type": "POLICY_BRANCH_HONOR"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_POLICY_BRANCH_HONOR",
+       "«Glory»"
+      ],
+      "Help": [
+       "TXT_KEY_POLICY_BRANCH_HONOR_HELP",
+       "«Fighting pays.»"
+      ]
+     }
+    }
+   ]
+  },
+  "Policy_Flavors": {
+   "added": [
+    {
+     "PolicyType": "POLICY_HN_COLD_POLICY",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 20
+    }
+   ]
+  },
+  "Project_Flavors": {
+   "added": [
+    {
+     "ProjectType": "PROJECT_HN_COLD_GAMEPROJECT",
+     "FlavorType": "FLAVOR_SCIENCE",
+     "Flavor": 25
+    },
+    {
+     "ProjectType": "PROJECT_HN_COLD_GAMEPROJECT",
+     "FlavorType": "FLAVOR_SPACESHIP",
+     "Flavor": 0
+    },
+    {
+     "ProjectType": "PROJECT_HN_COLD_GAMEPROJECT",
+     "FlavorType": "FLAVOR_WONDER",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Projects": {
+   "added": [
+    {
+     "Type": "PROJECT_HN_COLD_GAMEPROJECT",
+     "Description": "«Cold GameProject»",
+     "Civilopedia": "«Page of Cold GameProject.»",
+     "Strategy": "«Help of Cold GameProject.»",
+     "Help": "«Help of Cold GameProject.»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": 1,
+     "Cost": 750,
+     "NukeInterception": 0,
+     "CultureBranchesRequired": 0,
+     "TechShare": 0,
+     "VictoryDelayPercent": 0,
+     "Spaceship": 0,
+     "Religious": 0,
+     "AllowsNukes": 0,
+     "VictoryPrereq": "VICTORY_SPACE_RACE",
+     "TechPrereq": "TECH_ROCKETRY",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_PROJECT_HN_COLD_GAMEPROJECT"
+    }
+   ]
+  },
+  "Resource_Flavors": {
+   "added": [
+    {
+     "ResourceType": "RESOURCE_HN_ICE_GEM",
+     "FlavorType": "FLAVOR_GROWTH",
+     "Flavor": 10
+    }
+   ]
+  },
+  "Resources": {
+   "added": [
+    {
+     "Type": "RESOURCE_HN_ICE_GEM",
+     "Description": "«Ice Gem»",
+     "Civilopedia": "«Gems of ice.»",
+     "Help": "«Shiny.»",
+     "ResourceClassType": "RESOURCECLASS_BONUS",
+     "ArtDefineTag": "ART_DEF_RESOURCE_WHEAT",
+     "Happiness": 0,
+     "WonderProductionMod": 0,
+     "StartingResourceQuantity": 0,
+     "AITradeModifier": 0,
+     "AIObjective": 0,
+     "PlacementOrder": 4,
+     "ConstAppearance": 50,
+     "MinAreaSize": 3,
+     "MinLatitude": 0,
+     "MaxLatitude": 90,
+     "RandApp1": 25,
+     "RandApp2": 25,
+     "RandApp3": 0,
+     "RandApp4": 0,
+     "Player": 0,
+     "TilesPer": 5,
+     "MinLandPercent": 0,
+     "Unique": 1,
+     "GroupRange": 0,
+     "GroupRand": 0,
+     "ResourceUsage": 0,
+     "PresentOnAllValidPlots": 0,
+     "Area": 0,
+     "Hills": 0,
+     "Flatlands": 1,
+     "NoRiverSide": 0,
+     "Normalize": 1,
+     "OnlyMinorCivs": 0,
+     "IconString": "[ICON_RES_WHEAT]",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_RESOURCE_HN_ICE_GEM"
+    }
+   ]
+  },
+  "Technologies": {
+   "added": [
+    {
+     "Type": "TECH_HN_ICE_LORE",
+     "Description": "«Ice Lore»",
+     "Civilopedia": "«The study of ice.»",
+     "Help": "«Knowledge of ice.»",
+     "AIWeight": 0,
+     "AITradeModifier": 0,
+     "Cost": 40,
+     "AdvancedStartCost": -1,
+     "Era": "ERA_ANCIENT",
+     "FeatureProductionModifier": 0,
+     "UnitFortificationModifier": 0,
+     "UnitBaseHealModifier": 0,
+     "WorkerSpeedModifier": 0,
+     "FirstFreeTechs": 0,
+     "EmbarkedMoveChange": 0,
+     "InternationalTradeRoutesChange": 0,
+     "InfluenceSpreadModifier": 0,
+     "ExtraVotesPerDiplomat": 0,
+     "EndsGame": 0,
+     "AllowsEmbarking": 0,
+     "AllowsDefensiveEmbarking": 0,
+     "EmbarkedAllWaterPassage": 0,
+     "AllowsBarbarianBoats": 0,
+     "Repeat": 0,
+     "Trade": 0,
+     "Disable": 0,
+     "GoodyTech": 0,
+     "ExtraWaterSeeFrom": 0,
+     "MapCentering": 0,
+     "MapVisible": 0,
+     "MapTrading": 0,
+     "TechTrading": 0,
+     "GoldTrading": 0,
+     "AllowEmbassyTradingAllowed": 0,
+     "OpenBordersTradingAllowed": 0,
+     "DefensivePactTradingAllowed": 0,
+     "ResearchAgreementTradingAllowed": 0,
+     "TradeAgreementTradingAllowed": 0,
+     "PermanentAllianceTradingAllowed": 0,
+     "BridgeBuilding": 0,
+     "WaterWork": 0,
+     "TriggersArchaeologicalSites": 0,
+     "AllowsWorldCongress": 0,
+     "GridX": 2,
+     "GridY": 5,
+     "Quote": "«\"Cold is a teacher.\"»",
+     "PortraitIndex": 0,
+     "ScenarioTechButton": -1,
+     "IconAtlas": "ATLAS_TECH_HN_ICE_LORE"
+    }
+   ]
+  },
+  "Technology_PrereqTechs": {
+   "added": [
+    {
+     "TechType": "TECH_HN_ICE_LORE",
+     "PrereqTech": "TECH_ANIMAL_HUSBANDRY"
+    },
+    {
+     "TechType": "TECH_PHILOSOPHY",
+     "PrereqTech": "TECH_HN_ICE_LORE"
+    }
+   ]
+  },
+  "Traits": {
+   "added": [
+    {
+     "Type": "TRAIT_HN_ENDLESS_DAY",
+     "Description": "«Cities grow in the light.»",
+     "ShortDescription": "«Endless Day»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 0,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 15,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0,
+     "FreeBuilding": "BUILDING_MONUMENT"
+    },
+    {
+     "Type": "TRAIT_HN_PLAIN_FOLK_TRAIT",
+     "Description": "«The unique ability of Plain Folk.»",
+     "ShortDescription": "«Plain Folk's Ability»",
+     "LevelExperienceModifier": 0,
+     "GreatPeopleRateModifier": 0,
+     "GreatScientistRateModifier": 0,
+     "GreatGeneralRateModifier": 0,
+     "GreatGeneralExtraBonus": 0,
+     "GreatPersonGiftInfluence": 0,
+     "MaxGlobalBuildingProductionModifier": 0,
+     "MaxTeamBuildingProductionModifier": 0,
+     "MaxPlayerBuildingProductionModifier": 0,
+     "CityUnhappinessModifier": 0,
+     "PopulationUnhappinessModifier": 0,
+     "CityStateBonusModifier": 0,
+     "CityStateFriendshipModifier": 0,
+     "CityStateCombatModifier": 0,
+     "LandBarbarianConversionPercent": 0,
+     "LandBarbarianConversionExtraUnits": 0,
+     "SeaBarbarianConversionPercent": 0,
+     "LandUnitMaintenanceModifier": 0,
+     "NavalUnitMaintenanceModifier": 0,
+     "CapitalBuildingModifier": 0,
+     "PlotBuyCostModifier": 0,
+     "PlotCultureCostModifier": 0,
+     "CultureFromKills": 0,
+     "FaithFromKills": 0,
+     "CityCultureBonus": 0,
+     "CapitalThemingBonusModifier": 0,
+     "PolicyCostModifier": 0,
+     "CityConnectionTradeRouteChange": 0,
+     "WonderProductionModifier": 0,
+     "PlunderModifier": 0,
+     "ImprovementMaintenanceModifier": 0,
+     "GoldenAgeDurationModifier": 0,
+     "GoldenAgeMoveChange": 0,
+     "GoldenAgeCombatModifier": 0,
+     "GoldenAgeTourismModifier": 0,
+     "GoldenAgeGreatArtistRateModifier": 0,
+     "GoldenAgeGreatMusicianRateModifier": 0,
+     "GoldenAgeGreatWriterRateModifier": 0,
+     "ExtraEmbarkMoves": 0,
+     "NaturalWonderFirstFinderGold": 0,
+     "NaturalWonderSubsequentFinderGold": 0,
+     "NaturalWonderYieldModifier": 0,
+     "NaturalWonderHappinessModifier": 0,
+     "NearbyImprovementCombatBonus": 0,
+     "NearbyImprovementBonusRange": 0,
+     "CultureBuildingYieldChange": 0,
+     "CombatBonusVsHigherTech": 0,
+     "CombatBonusVsLargerCiv": 0,
+     "RazeSpeedModifier": 0,
+     "DOFGreatPersonModifier": 0,
+     "LuxuryHappinessRetention": 0,
+     "ExtraSpies": 0,
+     "UnresearchedTechBonusFromKills": 0,
+     "ExtraFoundedCityTerritoryClaimRange": 0,
+     "FreeSocialPoliciesPerEra": 0,
+     "NumTradeRoutesModifier": 0,
+     "TradeRouteResourceModifier": 0,
+     "UniqueLuxuryCities": 0,
+     "UniqueLuxuryQuantity": 0,
+     "WorkerSpeedModifier": 0,
+     "AfraidMinorPerTurnInfluence": 0,
+     "LandTradeRouteRangeBonus": 0,
+     "TradeReligionModifier": 0,
+     "TradeBuildingModifier": 0,
+     "FightWellDamaged": 0,
+     "MoveFriendlyWoodsAsRoad": 0,
+     "FasterAlongRiver": 0,
+     "FasterInHills": 0,
+     "EmbarkedAllWater": 0,
+     "EmbarkedToLandFlatCost": 0,
+     "NoHillsImprovementMaintenance": 0,
+     "TechBoostFromCapitalScienceBuildings": 0,
+     "StaysAliveZeroCities": 0,
+     "FaithFromUnimprovedForest": 0,
+     "BonusReligiousBelief": 0,
+     "AbleToAnnexCityStates": 0,
+     "CrossesMountainsAfterGreatGeneral": 0,
+     "MayaCalendarBonuses": 0,
+     "NoAnnexing": 0,
+     "TechFromCityConquer": 0,
+     "UniqueLuxuryRequiresNewArea": 0,
+     "RiverTradeRoad": 0,
+     "AngerFreeIntrusionOfCityStates": 0
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "TRAIT_GREAT_EXPANSE"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_TRAIT_GREAT_EXPANSE",
+       "«Cities claim more.»"
+      ],
+      "ShortDescription": [
+       "TXT_KEY_TRAIT_GREAT_EXPANSE_SHORT",
+       "«Wide Lands»"
+      ]
+     }
+    }
+   ],
+   "idOrder": [
+    "TRAIT_HN_ENDLESS_DAY",
+    "TRAIT_HN_PLAIN_FOLK_TRAIT"
+   ]
+  },
+  "UnitClasses": {
+   "added": [
+    {
+     "Type": "UNITCLASS_HN_QUIET_SCOUT",
+     "Description": "«Quiet Scout»",
+     "MaxGlobalInstances": -1,
+     "MaxTeamInstances": -1,
+     "MaxPlayerInstances": -1,
+     "InstanceCostModifier": 0,
+     "DefaultUnit": "UNIT_HN_QUIET_SCOUT"
+    }
+   ]
+  },
+  "UnitGameplay2DScripts": {
+   "added": [
+    {
+     "UnitType": "UNIT_HN_QUIET_SCOUT",
+     "SelectionSound": "AS2D_SELECT_SWORDSMAN",
+     "FirstSelectionSound": "AS2D_BIRTH_SWORDSMAN"
+    },
+    {
+     "UnitType": "UNIT_HN_SNOW_LANCER",
+     "SelectionSound": "AS2D_SELECT_KNIGHT",
+     "FirstSelectionSound": "AS2D_BIRTH_KNIGHT"
+    }
+   ]
+  },
+  "UnitPromotions": {
+   "added": [
+    {
+     "Type": "PROMOTION_HN_COLD_PROMOTION",
+     "Description": "«Cold Promotion»",
+     "Help": "«Help of Cold Promotion.»",
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_PROMOTION_HN_COLD_PROMOTION",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 0,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Sound": "AS2D_IF_LEVELUP",
+     "CannotBeChosen": 0,
+     "LostWithUpgrade": 0,
+     "NotWithUpgrade": 0,
+     "InstaHeal": 0,
+     "Leader": 0,
+     "Blitz": 0,
+     "Amphib": 0,
+     "River": 0,
+     "EnemyRoute": 0,
+     "RivalTerritory": 0,
+     "MustSetUpToRangedAttack": 0,
+     "RangedSupportFire": 0,
+     "CanMoveAfterAttacking": 0,
+     "AlwaysHeal": 0,
+     "HealOutsideFriendly": 0,
+     "HillsDoubleMove": 0,
+     "RoughTerrainEndsTurn": 0,
+     "IgnoreTerrainCost": 0,
+     "HoveringUnit": 0,
+     "FlatMovementCost": 0,
+     "CanMoveImpassable": 0,
+     "NoCapture": 0,
+     "OnlyDefensive": 0,
+     "NoDefensiveBonus": 0,
+     "NukeImmune": 0,
+     "HiddenNationality": 0,
+     "AlwaysHostile": 0,
+     "NoRevealMap": 0,
+     "Recon": 0,
+     "CanMoveAllTerrain": 0,
+     "FreePillageMoves": 0,
+     "AirSweepCapable": 0,
+     "AllowsEmbarkation": 0,
+     "EmbarkedAllWater": 0,
+     "HealIfDestroyExcludesBarbarians": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "CityAttackOnly": 0,
+     "CaptureDefeatedEnemy": 0,
+     "HealOnPillage": 0,
+     "IgnoreGreatGeneralBenefit": 0,
+     "IgnoreZOC": 0,
+     "HasPostCombatPromotions": 0,
+     "PostCombatPromotionsExclusive": 0,
+     "RangedAttackModifier": 0,
+     "InterceptionCombatModifier": 0,
+     "InterceptionDefenseDamageModifier": 0,
+     "AirSweepCombatModifier": 0,
+     "ExtraAttacks": 0,
+     "ExtraNavalMovement": 0,
+     "VisibilityChange": 0,
+     "MovesChange": 0,
+     "MoveDiscountChange": 0,
+     "RangeChange": 0,
+     "InterceptChanceChange": 0,
+     "NumInterceptionChange": 0,
+     "EvasionChange": 0,
+     "CargoChange": 0,
+     "EnemyHealChange": 0,
+     "NeutralHealChange": 0,
+     "FriendlyHealChange": 0,
+     "SameTileHealChange": 0,
+     "AdjacentTileHealChange": 0,
+     "EnemyDamageChance": 0,
+     "NeutralDamageChance": 0,
+     "EnemyDamage": 0,
+     "NeutralDamage": 0,
+     "CombatPercent": 0,
+     "CityAttack": 0,
+     "CityDefense": 0,
+     "RangedDefenseMod": 0,
+     "HillsAttack": 0,
+     "HillsDefense": 0,
+     "OpenAttack": 0,
+     "OpenRangedAttackMod": 0,
+     "OpenDefense": 0,
+     "RoughAttack": 0,
+     "RoughRangedAttackMod": 0,
+     "RoughDefense": 0,
+     "AttackFortifiedMod": 0,
+     "AttackWoundedMod": 0,
+     "FlankAttackModifier": 0,
+     "NearbyEnemyCombatMod": 0,
+     "NearbyEnemyCombatRange": 0,
+     "UpgradeDiscount": 0,
+     "ExperiencePercent": 0,
+     "AdjacentMod": 0,
+     "AttackMod": 0,
+     "DefenseMod": 0,
+     "DropRange": 0,
+     "GreatGeneral": 0,
+     "GreatAdmiral": 0,
+     "GreatGeneralModifier": 0,
+     "GreatGeneralReceivesMovement": 0,
+     "GreatGeneralCombatModifier": 0,
+     "FriendlyLandsModifier": 0,
+     "FriendlyLandsAttackModifier": 0,
+     "OutsideFriendlyLandsModifier": 0,
+     "HPHealedIfDestroyEnemy": 0,
+     "ExtraWithdrawal": 0,
+     "EmbarkExtraVisibility": 0,
+     "EmbarkDefenseModifier": 0,
+     "CapitalDefenseModifier": 0,
+     "CapitalDefenseFalloff": 0,
+     "CityAttackPlunderModifier": 0,
+     "ReligiousStrengthLossRivalTerritory": 0,
+     "TradeMissionInfluenceModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "GoldenAgeValueFromKills": 0,
+     "Sapper": 0,
+     "HeavyCharge": 0,
+     "PediaType": "PEDIA_ATTRIBUTES",
+     "PediaEntry": "«Cold Promotion»"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "PROMOTION_SIEGE"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_PROMOTION_SIEGE",
+       "«Breacher»"
+      ],
+      "PromotionPrereqOr1": [
+       "PROMOTION_SHOCK_2",
+       null
+      ],
+      "PromotionPrereqOr2": [
+       "PROMOTION_DRILL_2",
+       null
+      ],
+      "PromotionPrereqOr3": [
+       "PROMOTION_ACCURACY_1",
+       null
+      ],
+      "PromotionPrereqOr4": [
+       "PROMOTION_BARRAGE_1",
+       null
+      ]
+     }
+    }
+   ]
+  },
+  "Unit_AITypes": {
+   "added": [
+    {
+     "UnitType": "UNIT_HN_QUIET_SCOUT",
+     "UnitAIType": "UNITAI_ATTACK"
+    },
+    {
+     "UnitType": "UNIT_HN_QUIET_SCOUT",
+     "UnitAIType": "UNITAI_DEFENSE"
+    },
+    {
+     "UnitType": "UNIT_HN_SNOW_LANCER",
+     "UnitAIType": "UNITAI_DEFENSE"
+    },
+    {
+     "UnitType": "UNIT_HN_SNOW_LANCER",
+     "UnitAIType": "UNITAI_FAST_ATTACK"
+    }
+   ]
+  },
+  "Unit_Builds": {
+   "added": [
+    {
+     "UnitType": "UNIT_WORKER",
+     "BuildType": "BUILD_HN_ICE_FIELD"
+    }
+   ]
+  },
+  "Unit_ClassUpgrades": {
+   "added": [
+    {
+     "UnitType": "UNIT_HN_QUIET_SCOUT",
+     "UnitClassType": "UNITCLASS_LONGSWORDSMAN"
+    }
+   ]
+  },
+  "Unit_Flavors": {
+   "added": [
+    {
+     "UnitType": "UNIT_HN_QUIET_SCOUT",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 6
+    },
+    {
+     "UnitType": "UNIT_HN_QUIET_SCOUT",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 6
+    },
+    {
+     "UnitType": "UNIT_HN_SNOW_LANCER",
+     "FlavorType": "FLAVOR_DEFENSE",
+     "Flavor": 3
+    },
+    {
+     "UnitType": "UNIT_HN_SNOW_LANCER",
+     "FlavorType": "FLAVOR_MOBILE",
+     "Flavor": 5
+    },
+    {
+     "UnitType": "UNIT_HN_SNOW_LANCER",
+     "FlavorType": "FLAVOR_OFFENSE",
+     "Flavor": 9
+    }
+   ]
+  },
+  "Unit_ResourceQuantityRequirements": {
+   "added": [
+    {
+     "UnitType": "UNIT_HN_QUIET_SCOUT",
+     "ResourceType": "RESOURCE_IRON",
+     "Cost": 1
+    }
+   ]
+  },
+  "Units": {
+   "added": [
+    {
+     "Type": "UNIT_HN_QUIET_SCOUT",
+     "Description": "«Quiet Scout»",
+     "Civilopedia": "«   »",
+     "Strategy": "«   »",
+     "Help": "«   »",
+     "Combat": 14,
+     "RangedCombat": 0,
+     "Cost": 75,
+     "FaithCost": 150,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 2,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_HN_QUIET_SCOUT",
+     "CombatClass": "UNITCOMBAT_MELEE",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_IRON_WORKING",
+     "ObsoleteTech": "TECH_STEEL",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_LONGSWORDSMAN",
+     "HurryCostModifier": 20,
+     "AdvancedStartCost": 20,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 1,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_SWORDSMAN",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "HEAVY_BIPED",
+     "UnitFlagIconOffset": 14,
+     "PortraitIndex": 14,
+     "IconAtlas": "UNIT_ATLAS_1",
+     "UnitFlagAtlas": "UNIT_FLAG_ATLAS"
+    },
+    {
+     "Type": "UNIT_HN_SNOW_LANCER",
+     "Description": "«Snow Lancer»",
+     "Civilopedia": "«Riders of the north.»",
+     "Strategy": "«Charge across tundra.»",
+     "Help": "«Fast on snow.»",
+     "Combat": 22,
+     "RangedCombat": 0,
+     "Cost": 120,
+     "FaithCost": 240,
+     "RequiresFaithPurchaseEnabled": 1,
+     "PurchaseOnly": 0,
+     "MoveAfterPurchase": 0,
+     "Moves": 4,
+     "Immobile": 0,
+     "Range": 0,
+     "BaseSightRange": 2,
+     "Class": "UNITCLASS_KNIGHT",
+     "CombatClass": "UNITCOMBAT_MOUNTED",
+     "Domain": "DOMAIN_LAND",
+     "DefaultUnitAI": "UNITAI_FAST_ATTACK",
+     "Food": 0,
+     "NoBadGoodies": 0,
+     "RivalTerritory": 0,
+     "MilitarySupport": 1,
+     "MilitaryProduction": 1,
+     "Pillage": 1,
+     "Found": 0,
+     "FoundAbroad": 0,
+     "CultureBombRadius": 0,
+     "GoldenAgeTurns": 0,
+     "FreePolicies": 0,
+     "OneShotTourism": 0,
+     "OneShotTourismPercentOthers": 0,
+     "IgnoreBuildingDefense": 0,
+     "PrereqResources": 0,
+     "Mechanized": 0,
+     "Suicide": 0,
+     "CaptureWhileEmbarked": 0,
+     "PrereqTech": "TECH_CHIVALRY",
+     "ObsoleteTech": "TECH_MILITARY_SCIENCE",
+     "GoodyHutUpgradeUnitClass": "UNITCLASS_CAVALRY",
+     "HurryCostModifier": 0,
+     "AdvancedStartCost": 25,
+     "MinAreaSize": -1,
+     "AirInterceptRange": 0,
+     "AirUnitCap": 0,
+     "NukeDamageLevel": -1,
+     "WorkRate": 0,
+     "NumFreeTechs": 0,
+     "BaseBeakersTurnsToCount": 0,
+     "BaseCultureTurnsToCount": 0,
+     "RushBuilding": 0,
+     "BaseHurry": 0,
+     "HurryMultiplier": 0,
+     "BaseGold": 0,
+     "NumGoldPerEra": 0,
+     "SpreadReligion": 0,
+     "RemoveHeresy": 0,
+     "ReligionSpreads": 0,
+     "ReligiousStrength": 0,
+     "FoundReligion": 0,
+     "RequiresEnhancedReligion": 0,
+     "ProhibitsSpread": 0,
+     "CanBuyCityState": 0,
+     "CombatLimit": 100,
+     "RangeAttackOnlyInDomain": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "Trade": 0,
+     "NumExoticGoods": 0,
+     "RangedCombatLimit": 0,
+     "XPValueAttack": 3,
+     "XPValueDefense": 3,
+     "Conscription": 0,
+     "ExtraMaintenanceCost": 0,
+     "NoMaintenance": 0,
+     "Unhappiness": 0,
+     "UnitArtInfo": "ART_DEF_UNIT_KNIGHT",
+     "UnitArtInfoCulturalVariation": 0,
+     "UnitArtInfoEraVariation": 0,
+     "LeaderExperience": 0,
+     "DontShowYields": 0,
+     "ShowInPedia": 1,
+     "MoveRate": "QUADRUPED",
+     "UnitFlagIconOffset": 0,
+     "PortraitIndex": 0,
+     "IconAtlas": "ATLAS_UNIT_HN_SNOW_LANCER",
+     "UnitFlagAtlas": "ATLAS_UNIT_HN_SNOW_LANCER__FLAG"
+    }
+   ],
+   "changed": [
+    {
+     "key": {
+      "Type": "UNIT_WARRIOR"
+     },
+     "columns": {
+      "Description": [
+       "TXT_KEY_UNIT_WARRIOR",
+       "«Brave»"
+      ],
+      "Civilopedia": [
+       "TXT_KEY_CIV5_ANTIQUITY_WARRIOR_TEXT",
+       "«Old soldiers.»"
+      ],
+      "Strategy": [
+       "TXT_KEY_UNIT_WARRIOR_STRATEGY",
+       "«Early.»"
+      ],
+      "Help": [
+       "TXT_KEY_UNIT_HELP_WARRIOR",
+       "«First soldier.»"
+      ],
+      "Combat": [
+       8,
+       9
+      ]
+     }
+    }
+   ],
+   "idOrder": [
+    "UNIT_HN_SNOW_LANCER",
+    "UNIT_HN_QUIET_SCOUT"
+   ]
+  }
+ }
+}

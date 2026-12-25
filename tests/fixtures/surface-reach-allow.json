@@ -1,0 +1,48 @@
+{
+  "typed": [
+    "building/Buildings.BuildingClass",
+    "civilization/Civilization_BuildingClassOverrides",
+    "civilization/Civilization_Start_Along_Ocean",
+    "civilization/Civilization_Start_Along_River",
+    "civilization/Civilization_UnitClassOverrides",
+    "civilization/Civilizations.DefaultPlayerColor",
+    "civilization/Leader_Traits",
+    "improvement/Improvements.CivilizationType",
+    "improvement/Improvements.SpecificCivRequired",
+    "improvement/Improvements.Water",
+    "unit/Units.Class"
+  ],
+  "b1": [],
+  "b2": [],
+  "c": [],
+  "e": [
+    "civilization/Civilizations.ShortDescription",
+    "civilization/Leaders.Boldness",
+    "civilization/Leaders.Chattiness",
+    "civilization/Leaders.DenounceWillingness",
+    "civilization/Leaders.Description",
+    "civilization/Leaders.DiploBalance",
+    "civilization/Leaders.DoFWillingness",
+    "civilization/Leaders.Forgiveness",
+    "civilization/Leaders.Loyalty",
+    "civilization/Leaders.Meanness",
+    "civilization/Leaders.MinorCivCompetitiveness",
+    "civilization/Leaders.Neediness",
+    "civilization/Leaders.VictoryCompetitiveness",
+    "civilization/Leaders.WarmongerHate",
+    "civilization/Leaders.WonderCompetitiveness",
+    "civilization/Traits.FreeUnitPrereqTech",
+    "civilization/Traits.ShortDescription"
+  ],
+  "hLabel": [],
+  "hHint": [
+    "religion/Religions.Civilopedia",
+    "tweak:feature/Features.Civilopedia",
+    "tweak:lakeRiver/FakeFeatures.Civilopedia",
+    "tweak:project/Projects.Strategy",
+    "tweak:route/Routes.Civilopedia",
+    "tweak:specialist/Specialists.Civilopedia",
+    "tweak:specialist/Specialists.Strategy",
+    "tweak:terrain/Terrains.Civilopedia"
+  ]
+}

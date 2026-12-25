@@ -1,0 +1,517 @@
+{
+  "formatVersion": 9,
+  "properties": {
+    "name": "History v9",
+    "teaser": "History v9 — created with FiveCivAlakazam.",
+    "description": "History v9 — created with FiveCivAlakazam.",
+    "authors": "5CAM tests",
+    "version": 1,
+    "guid": "5CA00009-0000-4000-8000-000000000009",
+    "affectsSavedGames": true,
+    "supportsSinglePlayer": true,
+    "supportsMultiplayer": true,
+    "supportsHotSeat": true,
+    "requiresGodsAndKings": false,
+    "requiresBraveNewWorld": true,
+    "typePrefix": "HN"
+  },
+  "components": [
+    {
+      "id": "v9-1",
+      "kind": "civilization",
+      "name": "Hyperborea",
+      "adjective": "Hyperborean",
+      "shortDescription": "The Hyperborean Realm",
+      "leaderName": "Abaris",
+      "changes": {
+        "SoundtrackTag": "Russia"
+      },
+      "trait": {
+        "name": "Endless Day",
+        "description": "Cities grow in the light.",
+        "modifiers": {
+          "WonderProductionModifier": 15,
+          "FreeBuilding": "BUILDING_MONUMENT"
+        }
+      },
+      "primaryColor": {
+        "r": 200,
+        "g": 220,
+        "b": 255
+      },
+      "secondaryColor": {
+        "r": 20,
+        "g": 30,
+        "b": 60
+      },
+      "dawnOfManQuote": "Beyond the north wind.",
+      "civilopediaText": "A land of endless light.",
+      "borrowArtFromCiv": "CIVILIZATION_RUSSIA",
+      "borrowSceneFromLeader": "LEADER_CATHERINE",
+      "iconAssetId": "img1",
+      "alphaIconAssetId": "img1",
+      "leaderIconAssetId": "img1",
+      "dawnOfManImageAssetId": "img2",
+      "leaderChanges": {
+        "Boldness": 9,
+        "Loyalty": 3
+      },
+      "cityLook": "asian",
+      "childRows": {
+        "Civilization_CityNames": {
+          "added": [
+            {
+              "CityName": "Thule"
+            },
+            {
+              "CityName": "Ultima"
+            }
+          ]
+        },
+        "Civilization_SpyNames": {
+          "added": [
+            {
+              "SpyName": "Boreas"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v9-2",
+      "kind": "civilization",
+      "name": "Plain Folk",
+      "adjective": "",
+      "shortDescription": "",
+      "leaderName": "Nobody",
+      "changes": {},
+      "trait": {
+        "name": "",
+        "description": "",
+        "modifiers": {}
+      },
+      "primaryColor": {
+        "r": 30,
+        "g": 60,
+        "b": 130
+      },
+      "secondaryColor": {
+        "r": 235,
+        "g": 235,
+        "b": 235
+      },
+      "dawnOfManQuote": "",
+      "civilopediaText": "",
+      "borrowArtFromCiv": "CIVILIZATION_ENGLAND",
+      "borrowSceneFromLeader": "",
+      "iconAssetId": null,
+      "alphaIconAssetId": null,
+      "leaderIconAssetId": null,
+      "dawnOfManImageAssetId": null,
+      "childRows": {
+        "Civilization_CityNames": {
+          "added": [
+            {
+              "CityName": "Plainsville"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v9-3",
+      "kind": "unit",
+      "name": "Snow Lancer",
+      "cloneFromUnit": "UNIT_KNIGHT",
+      "availability": {
+        "mode": "unique",
+        "civilizationComponentId": "v9-1"
+      },
+      "changes": {
+        "Combat": 22
+      },
+      "helpText": "Fast on snow.",
+      "strategyText": "Charge across tundra.",
+      "civilopediaText": "Riders of the north.",
+      "iconAssetId": "img1",
+      "noCopiedEffects": true
+    },
+    {
+      "id": "v9-4",
+      "kind": "unit",
+      "name": "Quiet Scout",
+      "cloneFromUnit": "UNIT_SWORDSMAN",
+      "availability": {
+        "mode": "everyone"
+      },
+      "changes": {},
+      "helpText": "   ",
+      "strategyText": "",
+      "civilopediaText": "",
+      "iconAssetId": null,
+      "noCopiedEffects": false
+    },
+    {
+      "id": "v9-5",
+      "kind": "building",
+      "name": "Sun Spire",
+      "cloneFromBuilding": "BUILDING_STONEHENGE",
+      "availability": {
+        "mode": "wonder"
+      },
+      "changes": {
+        "GreatPeopleRateChange": 0
+      },
+      "helpText": "Light for all.",
+      "strategyText": "Build early.",
+      "civilopediaText": "A tower of glass.",
+      "iconAssetId": "img1",
+      "noCopiedEffects": true,
+      "quote": "\"Let there be light.\" - Someone"
+    },
+    {
+      "id": "v9-6",
+      "kind": "building",
+      "name": "Ice House",
+      "cloneFromBuilding": "BUILDING_GRANARY",
+      "availability": {
+        "mode": "everyone"
+      },
+      "changes": {},
+      "helpText": "",
+      "strategyText": "",
+      "civilopediaText": "",
+      "iconAssetId": null,
+      "childRows": {
+        "Building_YieldChanges": {
+          "added": [
+            {
+              "YieldType": "YIELD_FOOD",
+              "Yield": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v9-7",
+      "kind": "improvement",
+      "name": "Ice Field",
+      "cloneFromImprovement": "IMPROVEMENT_FARM",
+      "availability": {
+        "mode": "everyone"
+      },
+      "builderUnits": [
+        "UNIT_WORKER"
+      ],
+      "prereqTech": "TECH_POTTERY",
+      "childRows": {
+        "Improvement_ValidTerrains": {
+          "added": [
+            {
+              "TerrainType": "TERRAIN_GRASS"
+            },
+            {
+              "TerrainType": "TERRAIN_PLAINS"
+            },
+            {
+              "TerrainType": "TERRAIN_DESERT"
+            }
+          ]
+        }
+      },
+      "changes": {},
+      "buildTime": 600,
+      "helpText": "Cold crops.",
+      "civilopediaText": "Fields under ice.",
+      "iconAssetId": "img1",
+      "buildStyle": "worker",
+      "buildGoldCost": 10,
+      "buildGoldPerImprovement": 2,
+      "buildWhileEmbarked": false,
+      "resourceTypes": [
+        "RESOURCE_WHEAT"
+      ],
+      "resourceYields": [
+        {
+          "resourceType": "RESOURCE_WHEAT",
+          "yieldType": "YIELD_FOOD",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "v9-8",
+      "kind": "resource",
+      "name": "Ice Gem",
+      "cloneFromResource": "RESOURCE_WHEAT",
+      "changes": {},
+      "helpText": "Shiny.",
+      "civilopediaText": "Gems of ice.",
+      "iconAssetId": "img1",
+      "noCopiedEffects": true
+    },
+    {
+      "id": "v9-9",
+      "kind": "technology",
+      "name": "Ice Lore",
+      "changes": {
+        "Cost": 40,
+        "Era": "ERA_ANCIENT",
+        "GridX": 2,
+        "GridY": 5
+      },
+      "childRows": {
+        "Technology_PrereqTechs": {
+          "added": [
+            {
+              "PrereqTech": "TECH_ANIMAL_HUSBANDRY"
+            }
+          ]
+        }
+      },
+      "helpText": "Knowledge of ice.",
+      "quote": "\"Cold is a teacher.\"",
+      "civilopediaText": "The study of ice.",
+      "iconAssetId": "img1",
+      "leadsTo": [
+        "TECH_PHILOSOPHY"
+      ]
+    },
+    {
+      "id": "v9-10",
+      "kind": "era",
+      "name": "Ice Age",
+      "cloneFromEra": "ERA_FUTURE",
+      "changes": {}
+    },
+    {
+      "id": "v9-11",
+      "kind": "promotion",
+      "name": "Cold Promotion",
+      "cloneFrom": "PROMOTION_ANTI_HELICOPTER",
+      "helpText": "Help of Cold Promotion.",
+      "civilopediaText": "Page of Cold Promotion.",
+      "changes": {},
+      "iconAssetId": "img1",
+      "noPrereqOr": true
+    },
+    {
+      "id": "v9-12",
+      "kind": "policy",
+      "name": "Cold Policy",
+      "cloneFrom": "POLICY_ARISTOCRACY",
+      "helpText": "Help of Cold Policy.",
+      "civilopediaText": "Page of Cold Policy.",
+      "changes": {
+        "GridX": 2,
+        "GridY": 1
+      },
+      "iconAssetId": "img1"
+    },
+    {
+      "id": "v9-13",
+      "kind": "belief",
+      "name": "Cold Belief",
+      "cloneFrom": "BELIEF_GODDESS_HUNT",
+      "helpText": "Help of Cold Belief.",
+      "civilopediaText": "Page of Cold Belief.",
+      "changes": {},
+      "iconAssetId": "img1",
+      "noCopiedEffects": true
+    },
+    {
+      "id": "v9-14",
+      "kind": "gameSpeed",
+      "name": "Cold GameSpeed",
+      "cloneFrom": "GAMESPEED_MARATHON",
+      "helpText": "Help of Cold GameSpeed.",
+      "civilopediaText": "Page of Cold GameSpeed.",
+      "changes": {},
+      "iconAssetId": "img1"
+    },
+    {
+      "id": "v9-15",
+      "kind": "handicap",
+      "name": "Cold Handicap",
+      "cloneFrom": "HANDICAP_SETTLER",
+      "helpText": "Help of Cold Handicap.",
+      "civilopediaText": "Page of Cold Handicap.",
+      "changes": {},
+      "iconAssetId": "img1"
+    },
+    {
+      "id": "v9-16",
+      "kind": "project",
+      "name": "Cold GameProject",
+      "cloneFrom": "PROJECT_APOLLO_PROGRAM",
+      "helpText": "Help of Cold GameProject.",
+      "civilopediaText": "Page of Cold GameProject.",
+      "changes": {},
+      "iconAssetId": "img1",
+      "childRows": {
+        "Project_Flavors": {
+          "added": [
+            {
+              "FlavorType": "FLAVOR_SPACESHIP",
+              "Flavor": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "v9-17",
+      "kind": "cityState",
+      "name": "Cold CityState",
+      "cloneFrom": "MINOR_CIV_RIGA",
+      "helpText": "Help of Cold CityState.",
+      "civilopediaText": "Page of Cold CityState.",
+      "changes": {},
+      "iconAssetId": "img1",
+      "adjective": "Coldish"
+    },
+    {
+      "id": "v9-18",
+      "kind": "tweak",
+      "name": "Warrior words",
+      "target": "unit",
+      "targetType": "UNIT_WARRIOR",
+      "changes": {
+        "Combat": 9
+      },
+      "rename": "Brave",
+      "description": "First soldier.",
+      "texts": {
+        "Strategy": "Early.",
+        "Civilopedia": "Old soldiers."
+      }
+    },
+    {
+      "id": "v9-19",
+      "kind": "tweak",
+      "name": "Belief words",
+      "target": "belief",
+      "targetType": "BELIEF_GOD_SEA",
+      "changes": {},
+      "rename": "Sea Lord",
+      "description": "More from the sea."
+    },
+    {
+      "id": "v9-20",
+      "kind": "tweak",
+      "name": "America words",
+      "target": "civilization",
+      "targetType": "CIVILIZATION_AMERICA",
+      "changes": {
+        "ArtStyleType": "ARTSTYLE_ASIAN",
+        "ArtStyleSuffix": "_ASIA",
+        "ArtStylePrefix": "ASIAN"
+      },
+      "rename": "Columbia",
+      "texts": {
+        "Description": "Columbian Union",
+        "Adjective": "Columbian",
+        "DawnOfManQuote": "Hail."
+      }
+    },
+    {
+      "id": "v9-21",
+      "kind": "tweak",
+      "name": "Geneva words",
+      "target": "cityState",
+      "targetType": "MINOR_CIV_GENEVA",
+      "changes": {},
+      "rename": "Genf",
+      "texts": {
+        "Adjective": "Genfer",
+        "Civilopedia": "A lake city."
+      }
+    },
+    {
+      "id": "v9-22",
+      "kind": "tweak",
+      "name": "Rules",
+      "target": "defines",
+      "targetType": "",
+      "changes": {
+        "CITY_STRENGTH_DEFAULT": 900
+      },
+      "rename": "",
+      "ruleFilter": "city strength"
+    },
+    {
+      "id": "v9-23",
+      "kind": "tweak",
+      "name": "Siege words",
+      "target": "promotion",
+      "targetType": "PROMOTION_SIEGE",
+      "changes": {},
+      "rename": "Breacher",
+      "noPrereqOr": true
+    },
+    {
+      "id": "v9-24",
+      "kind": "tweak",
+      "name": "Trait words",
+      "target": "trait",
+      "targetType": "TRAIT_GREAT_EXPANSE",
+      "changes": {},
+      "rename": "Wide Lands",
+      "description": "Cities claim more."
+    },
+    {
+      "id": "v9-25",
+      "kind": "tweak",
+      "name": "Leader words",
+      "target": "leader",
+      "targetType": "LEADER_WASHINGTON",
+      "changes": {},
+      "rename": "George"
+    },
+    {
+      "id": "v9-26",
+      "kind": "tweak",
+      "name": "Honor words",
+      "target": "policyBranch",
+      "targetType": "POLICY_BRANCH_HONOR",
+      "changes": {},
+      "rename": "Glory",
+      "description": "Fighting pays."
+    },
+    {
+      "id": "v9-27",
+      "kind": "tweak",
+      "name": "Farm words",
+      "target": "improvement",
+      "targetType": "IMPROVEMENT_FARM",
+      "changes": {
+        "OutsideBorders": 1,
+        "InAdjacentFriendly": 0,
+        "OnlyCityStateTerritory": 0,
+        "IgnoreOwnership": 0
+      },
+      "rename": "Field",
+      "description": "Grows food.",
+      "texts": {
+        "Civilopedia": "Furrows."
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "img1",
+      "fileName": "img1.png",
+      "originalName": "img1.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "img2",
+      "fileName": "img2.png",
+      "originalName": "img2.png",
+      "width": 1024,
+      "height": 768
+    }
+  ]
+}

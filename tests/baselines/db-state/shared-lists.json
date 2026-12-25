@@ -1,0 +1,1178 @@
+{
+ "baseline": "shared-lists",
+ "project": "Shared Lists",
+ "errors": [],
+ "textKeys": {
+  "TXT_KEY_GOODY_GIFT": [
+   "GoodyHuts.ChooseDescription@GOODY_GIFT"
+  ],
+  "TXT_KEY_GOODY_GIFT_HELP": [
+   "(under TXT_KEY_GOODY_GIFT)",
+   "GoodyHuts.Description@GOODY_GIFT"
+  ],
+  "TXT_KEY_HANDICAP_NOBLE": [
+   "HandicapInfos.Description@HANDICAP_NOBLE"
+  ],
+  "TXT_KEY_HANDICAP_NOBLE_HELP": [
+   "(under TXT_KEY_HANDICAP_NOBLE)",
+   "HandicapInfos.Help@HANDICAP_NOBLE"
+  ],
+  "TXT_KEY_PROMOTION_DRILL_COPY": [
+   "UnitPromotions.Description@PROMOTION_DRILL_COPY",
+   "UnitPromotions.PediaEntry@PROMOTION_DRILL_COPY"
+  ],
+  "TXT_KEY_PROMOTION_DRILL_COPY_HELP": [
+   "(under TXT_KEY_PROMOTION_DRILL_COPY)",
+   "UnitPromotions.Help@PROMOTION_DRILL_COPY"
+  ],
+  "TXT_KEY_PROMOTION_DRILL_COPY_TWO": [
+   "(under TXT_KEY_PROMOTION_DRILL_COPY)",
+   "UnitPromotions.Description@PROMOTION_DRILL_COPY_TWO",
+   "UnitPromotions.PediaEntry@PROMOTION_DRILL_COPY_TWO"
+  ],
+  "TXT_KEY_PROMOTION_DRILL_COPY_TWO_HELP": [
+   "(under TXT_KEY_PROMOTION_DRILL_COPY)",
+   "(under TXT_KEY_PROMOTION_DRILL_COPY_TWO)",
+   "UnitPromotions.Help@PROMOTION_DRILL_COPY_TWO"
+  ],
+  "TXT_KEY_PROMOTION_PAID_WELL": [
+   "UnitPromotions.Description@PROMOTION_PAID_WELL",
+   "UnitPromotions.PediaEntry@PROMOTION_PAID_WELL"
+  ],
+  "TXT_KEY_PROMOTION_PAID_WELL_HELP": [
+   "(under TXT_KEY_PROMOTION_PAID_WELL)",
+   "UnitPromotions.Help@PROMOTION_PAID_WELL"
+  ],
+  "TXT_KEY_UNITCOMBAT_MERCS": [
+   "UnitCombatInfos.Description@UNITCOMBAT_MERCS"
+  ]
+ },
+ "tables": {
+  "GoodyHuts": {
+   "added": [
+    {
+     "Type": "GOODY_GIFT",
+     "Description": "«You find 20 Culture in the ruins!»",
+     "ChooseDescription": "«Gift»",
+     "Gold": 0,
+     "NumGoldRandRolls": 0,
+     "GoldRandAmount": 0,
+     "MapOffset": 0,
+     "MapRange": 0,
+     "MapProb": 0,
+     "Experience": 0,
+     "Healing": 0,
+     "DamagePrereq": 0,
+     "Population": 0,
+     "Culture": 20,
+     "Faith": 0,
+     "ProphetPercent": 0,
+     "RevealNearbyBarbariansRange": 0,
+     "Tech": 0,
+     "RevealUnknownResource": 0,
+     "UpgradeUnit": 0,
+     "PantheonFaith": 0,
+     "Bad": 0,
+     "BarbarianUnitProb": 0,
+     "MinBarbarians": 0
+    }
+   ]
+  },
+  "HandicapInfo_Goodies": {
+   "added": [
+    {
+     "HandicapType": "HANDICAP_AI_DEFAULT",
+     "GoodyType": "GOODY_GIFT"
+    },
+    {
+     "HandicapType": "HANDICAP_CHIEFTAIN",
+     "GoodyType": "GOODY_GIFT"
+    },
+    {
+     "HandicapType": "HANDICAP_DEITY",
+     "GoodyType": "GOODY_GIFT"
+    },
+    {
+     "HandicapType": "HANDICAP_EMPEROR",
+     "GoodyType": "GOODY_GIFT"
+    },
+    {
+     "HandicapType": "HANDICAP_IMMORTAL",
+     "GoodyType": "GOODY_GIFT"
+    },
+    {
+     "HandicapType": "HANDICAP_KING",
+     "GoodyType": "GOODY_GIFT"
+    },
+    {
+     "HandicapType": "HANDICAP_NOBLE",
+     "GoodyType": "GOODY_GIFT"
+    },
+    {
+     "HandicapType": "HANDICAP_NOBLE",
+     "GoodyType": "GOODY_GOLD"
+    },
+    {
+     "HandicapType": "HANDICAP_NOBLE",
+     "GoodyType": "GOODY_MAP"
+    },
+    {
+     "HandicapType": "HANDICAP_NOBLE",
+     "GoodyType": "GOODY_PANTHEON_FAITH"
+    },
+    {
+     "HandicapType": "HANDICAP_NOBLE",
+     "GoodyType": "GOODY_POPULATION"
+    },
+    {
+     "HandicapType": "HANDICAP_NOBLE",
+     "GoodyType": "GOODY_PROPHET_FAITH"
+    },
+    {
+     "HandicapType": "HANDICAP_NOBLE",
+     "GoodyType": "GOODY_REVEAL_NEARBY_BARBS"
+    },
+    {
+     "HandicapType": "HANDICAP_NOBLE",
+     "GoodyType": "GOODY_TECH"
+    },
+    {
+     "HandicapType": "HANDICAP_NOBLE",
+     "GoodyType": "GOODY_UPGRADE_UNIT"
+    },
+    {
+     "HandicapType": "HANDICAP_SETTLER",
+     "GoodyType": "GOODY_GIFT"
+    },
+    {
+     "HandicapType": "HANDICAP_WARLORD",
+     "GoodyType": "GOODY_GIFT"
+    }
+   ],
+   "removed": [
+    {
+     "HandicapType": "HANDICAP_PRINCE",
+     "GoodyType": "GOODY_CULTURE"
+    }
+   ]
+  },
+  "HandicapInfos": {
+   "added": [
+    {
+     "Type": "HANDICAP_NOBLE",
+     "Description": "«Noble»",
+     "Help": "«Noble»",
+     "StartingLocPercent": 50,
+     "AdvancedStartPointsMod": 100,
+     "StartingPolicyPoints": 0,
+     "HappinessDefault": 9,
+     "ExtraHappinessPerLuxury": 0,
+     "NumCitiesUnhappinessMod": 100,
+     "PopulationUnhappinessMod": 100,
+     "Gold": 0,
+     "GoldFreeUnits": 0,
+     "ProductionFreeUnits": 5,
+     "ProductionFreeUnitsPerCity": 2,
+     "ProductionFreeUnitsPopulationPercent": 50,
+     "RouteCostPercent": 100,
+     "UnitCostPercent": 100,
+     "BuildingCostPercent": 100,
+     "ResearchPercent": 100,
+     "PolicyPercent": 100,
+     "ImprovementCostPercent": 100,
+     "CityProductionNumOptionsConsidered": 2,
+     "TechNumOptionsConsidered": 2,
+     "PolicyNumOptionsConsidered": 2,
+     "InflationPercent": 100,
+     "FreeCulturePerTurn": 0,
+     "AttitudeChange": -1,
+     "NoTechTradeModifier": 70,
+     "TechTradeKnownModifier": 0,
+     "BarbCampGold": 25,
+     "BarbSpawnMod": 0,
+     "BarbarianBonus": 40,
+     "AIBarbarianBonus": 60,
+     "EarliestBarbarianReleaseTurn": 0,
+     "BarbarianLandTargetRange": 5,
+     "BarbarianSeaTargetRange": 10,
+     "StartingDefenseUnits": 0,
+     "StartingWorkerUnits": 0,
+     "StartingExploreUnits": 0,
+     "AIStartingUnitMultiplier": 0,
+     "AIStartingDefenseUnits": 0,
+     "AIStartingWorkerUnits": 0,
+     "AIStartingExploreUnits": 0,
+     "AIDeclareWarProb": 100,
+     "AIWorkRateModifier": 0,
+     "AIUnhappinessPercent": 100,
+     "AIGrowthPercent": 100,
+     "AITrainPercent": 100,
+     "AIWorldTrainPercent": 100,
+     "AIConstructPercent": 100,
+     "AIWorldConstructPercent": 100,
+     "AICreatePercent": 100,
+     "AIWorldCreatePercent": 100,
+     "AIBuildingCostPercent": 100,
+     "AIUnitCostPercent": 85,
+     "AIUnitSupplyPercent": 20,
+     "AIUnitUpgradePercent": 50,
+     "AIInflationPercent": 100,
+     "AIPerEraModifier": 0,
+     "AIAdvancedStartPercent": 100,
+     "AIFreeXP": 0,
+     "AIFreeXPPercent": 0,
+     "PortraitIndex": 3,
+     "IconAtlas": "DIFFICULTY_ATLAS"
+    }
+   ]
+  },
+  "Language_DE_DE": {
+   "added": [
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Gift"
+    },
+    {
+     "Text": "Mercs"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "You find 20 Culture in the ruins!"
+    }
+   ]
+  },
+  "Language_ES_ES": {
+   "added": [
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Gift"
+    },
+    {
+     "Text": "Mercs"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "You find 20 Culture in the ruins!"
+    }
+   ]
+  },
+  "Language_FR_FR": {
+   "added": [
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Gift"
+    },
+    {
+     "Text": "Mercs"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "You find 20 Culture in the ruins!"
+    }
+   ]
+  },
+  "Language_IT_IT": {
+   "added": [
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Gift"
+    },
+    {
+     "Text": "Mercs"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "You find 20 Culture in the ruins!"
+    }
+   ]
+  },
+  "Language_JA_JP": {
+   "added": [
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Gift"
+    },
+    {
+     "Text": "Mercs"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "You find 20 Culture in the ruins!"
+    }
+   ]
+  },
+  "Language_KO_KR": {
+   "added": [
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Gift"
+    },
+    {
+     "Text": "Mercs"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "You find 20 Culture in the ruins!"
+    }
+   ]
+  },
+  "Language_PL_PL": {
+   "added": [
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Gift"
+    },
+    {
+     "Text": "Mercs"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "You find 20 Culture in the ruins!"
+    }
+   ]
+  },
+  "Language_RU_RU": {
+   "added": [
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Gift"
+    },
+    {
+     "Text": "Mercs"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "You find 20 Culture in the ruins!"
+    }
+   ]
+  },
+  "Language_ZH_HANT_HK": {
+   "added": [
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Gift"
+    },
+    {
+     "Text": "Mercs"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "You find 20 Culture in the ruins!"
+    }
+   ]
+  },
+  "Language_en_US": {
+   "added": [
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy Two"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Drill Copy"
+    },
+    {
+     "Text": "Gift"
+    },
+    {
+     "Text": "Mercs"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Noble"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "Paid Well"
+    },
+    {
+     "Text": "You find 20 Culture in the ruins!"
+    }
+   ]
+  },
+  "UnitCombatInfos": {
+   "added": [
+    {
+     "Type": "UNITCOMBAT_MERCS",
+     "Description": "«Mercs»"
+    }
+   ]
+  },
+  "UnitPromotions": {
+   "added": [
+    {
+     "Type": "PROMOTION_DRILL_COPY",
+     "Description": "«Drill Copy»",
+     "Help": "«Drill Copy»",
+     "PortraitIndex": 19,
+     "IconAtlas": "PROMOTION_ATLAS",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 2,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Sound": "AS2D_IF_LEVELUP",
+     "CannotBeChosen": 0,
+     "LostWithUpgrade": 0,
+     "NotWithUpgrade": 0,
+     "InstaHeal": 0,
+     "Leader": 0,
+     "Blitz": 0,
+     "Amphib": 0,
+     "River": 0,
+     "EnemyRoute": 0,
+     "RivalTerritory": 0,
+     "MustSetUpToRangedAttack": 0,
+     "RangedSupportFire": 0,
+     "CanMoveAfterAttacking": 0,
+     "AlwaysHeal": 0,
+     "HealOutsideFriendly": 0,
+     "HillsDoubleMove": 0,
+     "RoughTerrainEndsTurn": 0,
+     "IgnoreTerrainCost": 0,
+     "HoveringUnit": 0,
+     "FlatMovementCost": 0,
+     "CanMoveImpassable": 0,
+     "NoCapture": 0,
+     "OnlyDefensive": 0,
+     "NoDefensiveBonus": 0,
+     "NukeImmune": 0,
+     "HiddenNationality": 0,
+     "AlwaysHostile": 0,
+     "NoRevealMap": 0,
+     "Recon": 0,
+     "CanMoveAllTerrain": 0,
+     "FreePillageMoves": 0,
+     "AirSweepCapable": 0,
+     "AllowsEmbarkation": 0,
+     "EmbarkedAllWater": 0,
+     "HealIfDestroyExcludesBarbarians": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "CityAttackOnly": 0,
+     "CaptureDefeatedEnemy": 0,
+     "HealOnPillage": 0,
+     "IgnoreGreatGeneralBenefit": 0,
+     "IgnoreZOC": 0,
+     "HasPostCombatPromotions": 0,
+     "PostCombatPromotionsExclusive": 0,
+     "RangedAttackModifier": 0,
+     "InterceptionCombatModifier": 0,
+     "InterceptionDefenseDamageModifier": 0,
+     "AirSweepCombatModifier": 0,
+     "ExtraAttacks": 0,
+     "ExtraNavalMovement": 0,
+     "VisibilityChange": 0,
+     "MovesChange": 0,
+     "MoveDiscountChange": 0,
+     "RangeChange": 0,
+     "InterceptChanceChange": 0,
+     "NumInterceptionChange": 0,
+     "EvasionChange": 0,
+     "CargoChange": 0,
+     "EnemyHealChange": 0,
+     "NeutralHealChange": 0,
+     "FriendlyHealChange": 0,
+     "SameTileHealChange": 0,
+     "AdjacentTileHealChange": 0,
+     "EnemyDamageChance": 0,
+     "NeutralDamageChance": 0,
+     "EnemyDamage": 0,
+     "NeutralDamage": 0,
+     "CombatPercent": 0,
+     "CityAttack": 0,
+     "CityDefense": 0,
+     "RangedDefenseMod": 0,
+     "HillsAttack": 0,
+     "HillsDefense": 0,
+     "OpenAttack": 0,
+     "OpenRangedAttackMod": 0,
+     "OpenDefense": 0,
+     "RoughAttack": 15,
+     "RoughRangedAttackMod": 0,
+     "RoughDefense": 15,
+     "AttackFortifiedMod": 0,
+     "AttackWoundedMod": 0,
+     "FlankAttackModifier": 0,
+     "NearbyEnemyCombatMod": 0,
+     "NearbyEnemyCombatRange": 0,
+     "UpgradeDiscount": 0,
+     "ExperiencePercent": 0,
+     "AdjacentMod": 0,
+     "AttackMod": 0,
+     "DefenseMod": 0,
+     "DropRange": 0,
+     "GreatGeneral": 0,
+     "GreatAdmiral": 0,
+     "GreatGeneralModifier": 0,
+     "GreatGeneralReceivesMovement": 0,
+     "GreatGeneralCombatModifier": 0,
+     "FriendlyLandsModifier": 0,
+     "FriendlyLandsAttackModifier": 0,
+     "OutsideFriendlyLandsModifier": 0,
+     "HPHealedIfDestroyEnemy": 0,
+     "ExtraWithdrawal": 0,
+     "EmbarkExtraVisibility": 0,
+     "EmbarkDefenseModifier": 0,
+     "CapitalDefenseModifier": 0,
+     "CapitalDefenseFalloff": 0,
+     "CityAttackPlunderModifier": 0,
+     "ReligiousStrengthLossRivalTerritory": 0,
+     "TradeMissionInfluenceModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "GoldenAgeValueFromKills": 0,
+     "Sapper": 0,
+     "HeavyCharge": 0,
+     "PediaType": "PEDIA_MELEE",
+     "PediaEntry": "«Drill Copy»"
+    },
+    {
+     "Type": "PROMOTION_DRILL_COPY_TWO",
+     "Description": "«Drill Copy Two»",
+     "Help": "«Drill Copy Two»",
+     "PortraitIndex": 19,
+     "IconAtlas": "PROMOTION_ATLAS",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 2,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Sound": "AS2D_IF_LEVELUP",
+     "CannotBeChosen": 0,
+     "LostWithUpgrade": 0,
+     "NotWithUpgrade": 0,
+     "InstaHeal": 0,
+     "Leader": 0,
+     "Blitz": 0,
+     "Amphib": 0,
+     "River": 0,
+     "EnemyRoute": 0,
+     "RivalTerritory": 0,
+     "MustSetUpToRangedAttack": 0,
+     "RangedSupportFire": 0,
+     "CanMoveAfterAttacking": 0,
+     "AlwaysHeal": 0,
+     "HealOutsideFriendly": 0,
+     "HillsDoubleMove": 0,
+     "RoughTerrainEndsTurn": 0,
+     "IgnoreTerrainCost": 0,
+     "HoveringUnit": 0,
+     "FlatMovementCost": 0,
+     "CanMoveImpassable": 0,
+     "NoCapture": 0,
+     "OnlyDefensive": 0,
+     "NoDefensiveBonus": 0,
+     "NukeImmune": 0,
+     "HiddenNationality": 0,
+     "AlwaysHostile": 0,
+     "NoRevealMap": 0,
+     "Recon": 0,
+     "CanMoveAllTerrain": 0,
+     "FreePillageMoves": 0,
+     "AirSweepCapable": 0,
+     "AllowsEmbarkation": 0,
+     "EmbarkedAllWater": 0,
+     "HealIfDestroyExcludesBarbarians": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "CityAttackOnly": 0,
+     "CaptureDefeatedEnemy": 0,
+     "HealOnPillage": 0,
+     "IgnoreGreatGeneralBenefit": 0,
+     "IgnoreZOC": 0,
+     "HasPostCombatPromotions": 0,
+     "PostCombatPromotionsExclusive": 0,
+     "RangedAttackModifier": 0,
+     "InterceptionCombatModifier": 0,
+     "InterceptionDefenseDamageModifier": 0,
+     "AirSweepCombatModifier": 0,
+     "ExtraAttacks": 0,
+     "ExtraNavalMovement": 0,
+     "VisibilityChange": 0,
+     "MovesChange": 0,
+     "MoveDiscountChange": 0,
+     "RangeChange": 0,
+     "InterceptChanceChange": 0,
+     "NumInterceptionChange": 0,
+     "EvasionChange": 0,
+     "CargoChange": 0,
+     "EnemyHealChange": 0,
+     "NeutralHealChange": 0,
+     "FriendlyHealChange": 0,
+     "SameTileHealChange": 0,
+     "AdjacentTileHealChange": 0,
+     "EnemyDamageChance": 0,
+     "NeutralDamageChance": 0,
+     "EnemyDamage": 0,
+     "NeutralDamage": 0,
+     "CombatPercent": 0,
+     "CityAttack": 0,
+     "CityDefense": 0,
+     "RangedDefenseMod": 0,
+     "HillsAttack": 0,
+     "HillsDefense": 0,
+     "OpenAttack": 0,
+     "OpenRangedAttackMod": 0,
+     "OpenDefense": 0,
+     "RoughAttack": 15,
+     "RoughRangedAttackMod": 0,
+     "RoughDefense": 15,
+     "AttackFortifiedMod": 0,
+     "AttackWoundedMod": 0,
+     "FlankAttackModifier": 0,
+     "NearbyEnemyCombatMod": 0,
+     "NearbyEnemyCombatRange": 0,
+     "UpgradeDiscount": 0,
+     "ExperiencePercent": 0,
+     "AdjacentMod": 0,
+     "AttackMod": 0,
+     "DefenseMod": 0,
+     "DropRange": 0,
+     "GreatGeneral": 0,
+     "GreatAdmiral": 0,
+     "GreatGeneralModifier": 0,
+     "GreatGeneralReceivesMovement": 0,
+     "GreatGeneralCombatModifier": 0,
+     "FriendlyLandsModifier": 0,
+     "FriendlyLandsAttackModifier": 0,
+     "OutsideFriendlyLandsModifier": 0,
+     "HPHealedIfDestroyEnemy": 0,
+     "ExtraWithdrawal": 0,
+     "EmbarkExtraVisibility": 0,
+     "EmbarkDefenseModifier": 0,
+     "CapitalDefenseModifier": 0,
+     "CapitalDefenseFalloff": 0,
+     "CityAttackPlunderModifier": 0,
+     "ReligiousStrengthLossRivalTerritory": 0,
+     "TradeMissionInfluenceModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "GoldenAgeValueFromKills": 0,
+     "Sapper": 0,
+     "HeavyCharge": 0,
+     "PediaType": "PEDIA_MELEE",
+     "PediaEntry": "«Drill Copy Two»"
+    },
+    {
+     "Type": "PROMOTION_PAID_WELL",
+     "Description": "«Paid Well»",
+     "Help": "«Paid Well»",
+     "PortraitIndex": 59,
+     "IconAtlas": "ABILITY_ATLAS",
+     "HotKeyPriority": 0,
+     "HotKeyPriorityAlt": 0,
+     "OrderPriority": 0,
+     "AltDown": 0,
+     "AltDownAlt": 0,
+     "ShiftDown": 0,
+     "ShiftDownAlt": 0,
+     "CtrlDown": 0,
+     "CtrlDownAlt": 0,
+     "Sound": "AS2D_IF_LEVELUP",
+     "CannotBeChosen": 0,
+     "LostWithUpgrade": 0,
+     "NotWithUpgrade": 0,
+     "InstaHeal": 0,
+     "Leader": 0,
+     "Blitz": 0,
+     "Amphib": 0,
+     "River": 0,
+     "EnemyRoute": 0,
+     "RivalTerritory": 0,
+     "MustSetUpToRangedAttack": 0,
+     "RangedSupportFire": 0,
+     "CanMoveAfterAttacking": 0,
+     "AlwaysHeal": 0,
+     "HealOutsideFriendly": 0,
+     "HillsDoubleMove": 0,
+     "RoughTerrainEndsTurn": 0,
+     "IgnoreTerrainCost": 0,
+     "HoveringUnit": 0,
+     "FlatMovementCost": 0,
+     "CanMoveImpassable": 0,
+     "NoCapture": 0,
+     "OnlyDefensive": 0,
+     "NoDefensiveBonus": 0,
+     "NukeImmune": 0,
+     "HiddenNationality": 0,
+     "AlwaysHostile": 0,
+     "NoRevealMap": 0,
+     "Recon": 0,
+     "CanMoveAllTerrain": 0,
+     "FreePillageMoves": 0,
+     "AirSweepCapable": 0,
+     "AllowsEmbarkation": 0,
+     "EmbarkedAllWater": 0,
+     "HealIfDestroyExcludesBarbarians": 0,
+     "RangeAttackIgnoreLOS": 0,
+     "CityAttackOnly": 0,
+     "CaptureDefeatedEnemy": 0,
+     "HealOnPillage": 0,
+     "IgnoreGreatGeneralBenefit": 0,
+     "IgnoreZOC": 0,
+     "HasPostCombatPromotions": 0,
+     "PostCombatPromotionsExclusive": 0,
+     "RangedAttackModifier": 0,
+     "InterceptionCombatModifier": 0,
+     "InterceptionDefenseDamageModifier": 0,
+     "AirSweepCombatModifier": 0,
+     "ExtraAttacks": 0,
+     "ExtraNavalMovement": 0,
+     "VisibilityChange": 0,
+     "MovesChange": 0,
+     "MoveDiscountChange": 0,
+     "RangeChange": 0,
+     "InterceptChanceChange": 0,
+     "NumInterceptionChange": 0,
+     "EvasionChange": 0,
+     "CargoChange": 0,
+     "EnemyHealChange": 0,
+     "NeutralHealChange": 0,
+     "FriendlyHealChange": 0,
+     "SameTileHealChange": 0,
+     "AdjacentTileHealChange": 0,
+     "EnemyDamageChance": 0,
+     "NeutralDamageChance": 0,
+     "EnemyDamage": 0,
+     "NeutralDamage": 0,
+     "CombatPercent": 0,
+     "CityAttack": 0,
+     "CityDefense": 0,
+     "RangedDefenseMod": 0,
+     "HillsAttack": 0,
+     "HillsDefense": 0,
+     "OpenAttack": 0,
+     "OpenRangedAttackMod": 0,
+     "OpenDefense": 0,
+     "RoughAttack": 0,
+     "RoughRangedAttackMod": 0,
+     "RoughDefense": 0,
+     "AttackFortifiedMod": 0,
+     "AttackWoundedMod": 0,
+     "FlankAttackModifier": 0,
+     "NearbyEnemyCombatMod": 0,
+     "NearbyEnemyCombatRange": 0,
+     "UpgradeDiscount": 0,
+     "ExperiencePercent": 0,
+     "AdjacentMod": 0,
+     "AttackMod": 0,
+     "DefenseMod": 0,
+     "DropRange": 0,
+     "GreatGeneral": 0,
+     "GreatAdmiral": 0,
+     "GreatGeneralModifier": 0,
+     "GreatGeneralReceivesMovement": 0,
+     "GreatGeneralCombatModifier": 0,
+     "FriendlyLandsModifier": 0,
+     "FriendlyLandsAttackModifier": 0,
+     "OutsideFriendlyLandsModifier": 0,
+     "HPHealedIfDestroyEnemy": 0,
+     "ExtraWithdrawal": 0,
+     "EmbarkExtraVisibility": 0,
+     "EmbarkDefenseModifier": 0,
+     "CapitalDefenseModifier": 0,
+     "CapitalDefenseFalloff": 0,
+     "CityAttackPlunderModifier": 0,
+     "ReligiousStrengthLossRivalTerritory": 0,
+     "TradeMissionInfluenceModifier": 0,
+     "TradeMissionGoldModifier": 0,
+     "GoldenAgeValueFromKills": 0,
+     "Sapper": 0,
+     "HeavyCharge": 0,
+     "PediaType": "PEDIA_ATTRIBUTES",
+     "PediaEntry": "«Paid Well»"
+    }
+   ],
+   "idOrder": [
+    "PROMOTION_DRILL_COPY",
+    "PROMOTION_DRILL_COPY_TWO",
+    "PROMOTION_PAID_WELL"
+   ]
+  },
+  "UnitPromotions_UnitCombats": {
+   "added": [
+    {
+     "PromotionType": "PROMOTION_ADJACENT_BONUS",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_ALLWATER_EMBARKATION",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_ALTITUDE_TRAINING",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_AMBUSH_1",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_AMPHIBIOUS",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_BLITZ",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_BUFFALO_CHEST",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_BUFFALO_HORNS",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_BUFFALO_LOINS",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_COVER_1",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_COVER_2",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_DEFENSIVE_EMBARKATION",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_1",
+     "UnitCombatType": "UNITCOMBAT_ARCHER"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_2",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_3",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_COPY",
+     "UnitCombatType": "UNITCOMBAT_ARCHER"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_COPY",
+     "UnitCombatType": "UNITCOMBAT_ARMOR"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_COPY",
+     "UnitCombatType": "UNITCOMBAT_GUN"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_COPY",
+     "UnitCombatType": "UNITCOMBAT_MOUNTED"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_COPY_TWO",
+     "UnitCombatType": "UNITCOMBAT_ARCHER"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_COPY_TWO",
+     "UnitCombatType": "UNITCOMBAT_ARMOR"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_COPY_TWO",
+     "UnitCombatType": "UNITCOMBAT_GUN"
+    },
+    {
+     "PromotionType": "PROMOTION_DRILL_COPY_TWO",
+     "UnitCombatType": "UNITCOMBAT_MOUNTED"
+    },
+    {
+     "PromotionType": "PROMOTION_EMBARKATION",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_FASTER_HEAL",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_FORMATION_1",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_HIMEJI_CASTLE",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_HOMELAND_GUARDIAN_BOOGALOO",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_INSTA_HEAL",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_MARCH",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_MEDIC",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_MEDIC_II",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_MORALE",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_NATIONALISM",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_PAID_WELL",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_SHOCK_1",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_SHOCK_2",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_SHOCK_3",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_SIEGE",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_STATUE_ZEUS",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    },
+    {
+     "PromotionType": "PROMOTION_WOODSMAN",
+     "UnitCombatType": "UNITCOMBAT_MERCS"
+    }
+   ],
+   "removed": [
+    {
+     "PromotionType": "PROMOTION_DRILL_1",
+     "UnitCombatType": "UNITCOMBAT_MELEE"
+    }
+   ]
+  }
+ }
+}
