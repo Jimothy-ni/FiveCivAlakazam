@@ -17,7 +17,7 @@
  * field on a new item of a hand-typed kind, the column or list elsewhere.
  */
 
-import { messageHead, quotedName, possessive } from '../format';
+import { messageHead, quotedName, possessive, andList } from '../format';
 import type { ModComponent, TweakTarget, ValidationIssue } from '../types';
 import { buildingClassOfType, itemView, oncePerPass, typeNameOf, viewOfType, type ItemView, type ItemViewContext, type ViewIndex } from '../itemView';
 import { BASE_MAIN, BASE_CHILD } from '../schema/baseRows.generated';
@@ -598,6 +598,28 @@ export const ITEM_RULES: ItemRule[] = [
           severity: 'warning',
           field: view.fieldOf('CannotBeChosen'),
           message: `it is only given free, but nothing in ${view.mode === 'new' ? 'this mod' : 'the game or this mod'} gives it, so no unit will have it. Tick it under a unit’s Free promotions, or make it “Picked on level-up”.`,
+        },
+      ];
+    },
+  },
+  {
+    // CvUnit::initWithNameOffset (CvUnit.cpp 371-383) gives a unit its hovering promotions before it is on the map, and
+    // changeExtraVisibilityRange (14579-14591) then asks for the land around it: the game stops. Seen in the game.
+    id: 'promotion.hoversAndSees',
+    areas: ['promotion'],
+    columns: ['HoveringUnit', 'VisibilityChange'],
+    byOwnType: 'which units start with it is asked of its own Type',
+    check: (view) => {
+      const sight = num(view.get('VisibilityChange'));
+      const own = view.ownType;
+      if (!own || !on(view.get('HoveringUnit')) || !sight) return [];
+      const units = promotionGivers(view, own).filter((c) => c.area === 'unit');
+      if (!units.length && !namedByGame(own)) return [];
+      return [
+        {
+          severity: 'error',
+          field: view.fieldOf('VisibilityChange'),
+          message: `it hovers and changes sight, and ${units.length ? `${andList(units.map((c) => quotedName(c.name)))} ${units.length === 1 ? 'starts' : 'start'}` : 'units of the game start'} with it. The game crashes when such a unit appears. Clear “Sight change (tiles)” here and give the unit a second promotion for its sight, such as Extra Sight (1).`,
         },
       ];
     },

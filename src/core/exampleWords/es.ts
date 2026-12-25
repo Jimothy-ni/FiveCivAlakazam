@@ -47,7 +47,7 @@ export const spanish: ExampleWords = {
     sleighArticle:
       'Los samis del norte de Europa, los nenets de Siberia y otros pueblos del extremo norte crían renos desde hace muchos siglos y llevan mucho tiempo enganchándolos a trineos. Son animales muy aptos para ese trabajo. Con sus anchas pezuñas reparten el peso sobre la nieve, se alimentan del liquen que desentierran debajo de ella y, algo poco común entre los cérvidos, las hembras tienen cornamenta igual que los machos.[NEWLINE][NEWLINE]En el norte de Siberia se han hallado objetos de unos dos mil años de antigüedad que parecen ser piezas de arneses. Unos pastores nenets reconocieron en ellos aparejos para enseñar a los renos jóvenes a tirar de un trineo. Todavía hoy hay familias nenets que viajan con sus rebaños, algunas hasta mil kilómetros en un año.',
     flight: { words: 'Vuelo de los renos', gender: 'masculine' },
-    flightHelp: 'Sobrevuela Montañas, pero recibe daño si termina el turno en una. Sobrevuela casillas de Costa hasta que se investiga la Óptica; después se embarca como las demás unidades terrestres. Ignora los costes por terreno al moverse. +1 al Alcance de la visibilidad.',
+    flightHelp: 'Sobrevuela Montañas, pero recibe daño si termina el turno en una. Sobrevuela casillas de Costa hasta que se investiga la Óptica; después se embarca como las demás unidades terrestres. Ignora los costes por terreno al moverse.',
     workshop: { words: 'Taller de juguetes', gender: 'masculine' },
     workshopHelp:
       '+1 a la Producción [ICON_PRODUCTION] por cada casilla de Tundra y Nieve explotada. Permite mover Producción [ICON_PRODUCTION] de esta ciudad por las rutas comerciales que haya dentro de tu civilización.',

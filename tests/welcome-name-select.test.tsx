@@ -29,7 +29,7 @@ describe('welcome version', () => {
     const { readFileSync } = await import('node:fs');
     const { version } = JSON.parse(readFileSync('package.json', 'utf8')) as { version: string };
     const c = await mountApp(null);
-    expect(c.textContent).toContain(`Version ${version}`);
+    expect(c.textContent).toContain(`Version ${version.replace("-", ".")}`);
   });
 });
 

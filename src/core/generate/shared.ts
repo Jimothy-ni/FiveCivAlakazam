@@ -703,16 +703,16 @@ export function quoted(words: string): string {
  * People), whose portrait the screens may take from there (UI.GetUnitPortraitIcon, the game's program; G354): its art
  * definitions are copied under its own name (`ART_DEF_<unit>`, and each era look with its own ending), with their
  * members and map symbol, the icon set to its own atlas where the base's had one, and the unit pointed at the copy.
- * Run when the game loads, and only when the base's art definitions carry an icon, so every other unit keeps its own.
+ * Written only for such a base: in the game an art definition with no icon holds empty text there, not NULL, and a copy the
+ * game's unit system has not read again stops the game when the unit is placed (build.ts asks for that reading).
  * The look is the base's, unchanged.
- * `noIconIn`: the look's name when the game's own art definitions of it carry no icon, for the comment.
  */
-export function ownArtDefineStatements(unitType: string, atlas: string, noIconIn?: string): string[] {
+export function ownArtDefineStatements(unitType: string, atlas: string): string[] {
   const tag = sqlQuote(`ART_DEF_${unitType}`);
   const base = `(SELECT UnitArtInfo FROM Units WHERE Type = ${sqlQuote(unitType)})`;
   const family = (col: string) => `(${col} = ${base} OR ${col} LIKE ${base} || '\\_%' ESCAPE '\\')`;
   const renamed = (col: string) => `${tag} || substr(${col}, length(${base}) + 1)`;
-  const carries = `EXISTS (SELECT 1 FROM ArtDefine_UnitInfos x WHERE ${family('x.Type')} AND x.IconAtlas IS NOT NULL)`;
+  const carries = `EXISTS (SELECT 1 FROM ArtDefine_UnitInfos x WHERE ${family('x.Type')} AND x.IconAtlas <> '')`;
   // One clause a line, so a reader can follow it.
   const copy = (table: string, columns: string, alias: string, values: string[], type: string) =>
     [
@@ -723,13 +723,12 @@ export function ownArtDefineStatements(unitType: string, atlas: string, noIconIn
       `  AND ${carries};`,
     ].join('\n');
   return [
-    `-- Its own art definitions, copied from the base's with its icon, when the base's carry an icon of their own.` +
-      (noIconIn ? `\n-- In the game, ${noIconIn} carries none, so these lines add nothing unless another mod gives it one.` : ''),
+    `-- Its own art definitions, copied from the base's with its icon, when the base's carry an icon of their own.`,
     copy('ArtDefine_UnitInfos', 'Type, DamageStates, Formation, UnitFlagAtlas, UnitFlagIconOffset, IconAtlas, PortraitIndex', 'a', [
       renamed('a.Type'),
       'a.DamageStates, a.Formation, a.UnitFlagAtlas, a.UnitFlagIconOffset',
-      `CASE WHEN a.IconAtlas IS NULL THEN NULL ELSE ${sqlQuote(atlas)} END`,
-      'CASE WHEN a.IconAtlas IS NULL THEN a.PortraitIndex ELSE 0 END',
+      `CASE WHEN a.IconAtlas <> '' THEN ${sqlQuote(atlas)} ELSE a.IconAtlas END`,
+      `CASE WHEN a.IconAtlas <> '' THEN 0 ELSE a.PortraitIndex END`,
     ], 'a.Type'),
     copy('ArtDefine_UnitInfoMemberInfos', 'UnitInfoType, UnitMemberInfoType, NumMembers', 'm', [renamed('m.UnitInfoType'), 'm.UnitMemberInfoType, m.NumMembers'], 'm.UnitInfoType'),
     copy('ArtDefine_StrategicView', 'StrategicViewType, TileType, Asset', 's', [renamed('s.StrategicViewType'), 's.TileType, s.Asset'], 's.StrategicViewType'),

@@ -65,9 +65,10 @@ export const northPole: ExampleProject = {
       const flying = newPromotion('Reindeer Flight');
       // Over Mountains and Coast as the Helicopter Gunship (PROMOTION_HOVERING_UNIT sets the same two). With Optics the game
       // gives every land unit the promotion to embark, a hovering one too, and it then embarks on Coast (CvTeam.cpp 2921).
-      // The Cavalry it becomes must not fly.
-      flying.columns = { CannotBeChosen: true, IgnoreTerrainCost: true, VisibilityChange: 1, HoveringUnit: true, CanMoveImpassable: true, LostWithUpgrade: true };
-      flying.texts = { Help: 'Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving. +1 Sight.' };
+      // The Cavalry it becomes must not fly. Its +1 Sight is the game's own Extra Sight, given beside this one: in one
+      // promotion with hovering it stops the game (validate/itemRules.ts promotion.hoversAndSees).
+      flying.columns = { CannotBeChosen: true, IgnoreTerrainCost: true, HoveringUnit: true, CanMoveImpassable: true, LostWithUpgrade: true };
+      flying.texts = { Help: 'Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving.' };
       flying.assets = { icon: 'flying-icon' };
 
       const civ = newCivilization('The North Pole');
@@ -137,7 +138,7 @@ export const northPole: ExampleProject = {
       sleigh.assets = { icon: 'sleigh-icon', flag: 'sleigh-flag' };
       sleigh.lists = {
         Unit_ResourceQuantityRequirements: { removed: [{ ResourceType: 'RESOURCE_HORSE' }] },
-        Unit_FreePromotions: { added: [{ PromotionType: 'PROMOTION_XMAS_REINDEER_FLIGHT' }] },
+        Unit_FreePromotions: { added: [{ PromotionType: 'PROMOTION_XMAS_REINDEER_FLIGHT' }, { PromotionType: 'PROMOTION_EXTRA_SIGHT_I' }] },
       };
 
       const workshop = newBuilding('Toy Workshop');

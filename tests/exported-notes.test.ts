@@ -78,15 +78,15 @@ describe('SQL that copies a game row', () => {
     expect(sql).not.toContain('Each group of lines');
   });
 
-  it('a unit whose look has no icon in the game is told its art lines add nothing; the Caravan’s do', () => {
+  it('a unit whose look has no icon in the game keeps that look and writes no art lines; the Caravan’s are copied', () => {
     const own = (base: string) => {
       const unit = newUnit('Sleigh');
       unit.row = { ...unit.row, new: base };
       unit.assets = { ...unit.assets, icon: 'pic' };
       return content('SQL/Unit_Sleigh.sql', unit);
     };
-    expect(own('UNIT_KNIGHT')).toContain('-- In the game, ART_DEF_UNIT_KNIGHT carries none, so these lines add nothing unless another mod gives it one.');
-    expect(own('UNIT_CARAVAN')).not.toContain('add nothing');
+    expect(own('UNIT_KNIGHT')).not.toContain('ArtDefine_');
+    expect(own('UNIT_CARAVAN')).toContain('INSERT INTO ArtDefine_UnitInfos');
   });
 
   it('a leader’s theme from a pack says when its stand-in is heard', () => {

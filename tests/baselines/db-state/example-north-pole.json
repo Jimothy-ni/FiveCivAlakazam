@@ -1273,7 +1273,7 @@
      "Text": "Fleischhaken"
     },
     {
-     "Text": "Fliegt über Berge, erleidet jedoch Schaden, wenn die Einheit die Runde auf einem Berg beendet. Fliegt bis zur Erforschung der Optik auch über Küsten-Geländefelder und muss danach wie andere Landeinheiten wassern. Ignoriert die Geländekosten bei der Fortbewegung. +1 Sichtweite."
+     "Text": "Fliegt über Berge, erleidet jedoch Schaden, wenn die Einheit die Runde auf einem Berg beendet. Fliegt bis zur Erforschung der Optik auch über Küsten-Geländefelder und muss danach wie andere Landeinheiten wassern. Ignoriert die Geländekosten bei der Fortbewegung."
     },
     {
      "Text": "Frohe Festtage Euch, Weihnachtsmann, Hüter der Liste und Freund aller Kinder. Solange man sich vom Winter erzählt, ruhen die Schmieden und Werkbänke Eures Volkes nicht, hoch oben am Scheitel der Welt, wo die Sonne im Herbst untergeht und erst im Frühling wiederkehrt. Auf treibendem Eis errichtete es eine Werkstatt, zähmte die Rentiere und lehrte sie das Fliegen, und Jahr für Jahr trägt es in einer einzigen Nacht Geschenke auf jedes Dach der Erde.[NEWLINE][NEWLINE]Doch die Welt wird größer, guter Weihnachtsmann, und Eure Liste wird länger. Jenseits des Eises erheben sich neue Nationen, manche gütig, manche ganz und gar nicht. Euer Volk blickt nun auf Euch, damit Ihr die Rentiere noch einmal anspannt und keinen Schornstein der Welt vergesst. Werdet Ihr die Guten belohnen und mit den Bösen Geduld haben? Könnt Ihr eine Zivilisation errichten, in deren Werkstatt das Licht nie erlischt, eine Zivilisation, die die Zeit überdauern wird?"
@@ -1664,7 +1664,7 @@
      "Plurality": "1"
     },
     {
-     "Text": "Sobrevuela Montañas, pero recibe daño si termina el turno en una. Sobrevuela casillas de Costa hasta que se investiga la Óptica; después se embarca como las demás unidades terrestres. Ignora los costes por terreno al moverse. +1 al Alcance de la visibilidad."
+     "Text": "Sobrevuela Montañas, pero recibe daño si termina el turno en una. Sobrevuela casillas de Costa hasta que se investiga la Óptica; después se embarca como las demás unidades terrestres. Ignora los costes por terreno al moverse."
     },
     {
      "Text": "Taller de juguetes",
@@ -1992,7 +1992,7 @@
      "Plurality": "1"
     },
     {
-     "Text": "Survole les montagnes, mais reçoit des dégâts si l'unité termine son tour sur une case de ce type. Survole les cases côtières jusqu'à la découverte de l'optique, puis embarque comme les autres unités terrestres. Ignore le coût des terrains lors des déplacements. Champ de vision +1."
+     "Text": "Survole les montagnes, mais reçoit des dégâts si l'unité termine son tour sur une case de ce type. Survole les cases côtières jusqu'à la découverte de l'optique, puis embarque comme les autres unités terrestres. Ignore le coût des terrains lors des déplacements."
     },
     {
      "Text": "Traîneau à rennes",
@@ -2288,7 +2288,7 @@
      "Plurality": "1"
     },
     {
-     "Text": "Sorvola le montagne, ma subisce danno se termina il movimento su una di esse. Sorvola le caselle di Costa fino alla scoperta dell'Ottica, poi si imbarca come le altre unità terrestri. Ignora i costi del terreno durante il movimento. +1 al raggio visivo."
+     "Text": "Sorvola le montagne, ma subisce danno se termina il movimento su una di esse. Sorvola le caselle di Costa fino alla scoperta dell'Ottica, poi si imbarca come le altre unità terrestri. Ignora i costi del terreno durante il movimento."
     },
     {
      "Text": "Storia"
@@ -2498,7 +2498,7 @@
      "Text": "国境に貴公の兵が見える。私には皆のことが見えているのだよ。怪我人が出る前に、彼らを家に帰すのだ。"
     },
     {
-     "Text": "山岳の上を飛べるが、山岳でターンを終了するとダメージを受ける。「光学」を研究するまでは近海の上も飛べるが、研究後は他の陸上ユニットと同じく出航が必要になる。移動時に地形コストを無視する。視界+1。"
+     "Text": "山岳の上を飛べるが、山岳でターンを終了するとダメージを受ける。「光学」を研究するまでは近海の上も飛べるが、研究後は他の陸上ユニットと同じく出航が必要になる。移動時に地形コストを無視する。"
     },
     {
      "Text": "工場ができる前、ドイツのおもちゃの産地では、どの品も家庭や小さな工房で手作りされていた。エルツ山地の村々では、家族総出で木の動物や人形、兵隊を彫り、ろくろで挽き、色を塗った。とりわけ盛んだったのは長い冬の間である。この仕事は乏しい暮らしの足しとなり、鉱山が衰えるにつれて、携わる人々はさらに増えた。その品々を国の内外に売ったのは商人たちで、多くはニュルンベルクの者であった。[NEWLINE][NEWLINE]エルツ山地では今もおもちゃが作られている。かつて鉱夫たちがスズを掘ったザイフェン村は、今では木のおもちゃとくるみ割り人形で知られている。"
@@ -2661,7 +2661,7 @@
      "Text": "사부코스키"
     },
     {
-     "Text": "산 위를 날아서 건널 수 있으나 산 위에서 턴을 끝내면 피해를 받습니다. 광학을 연구하기 전까지는 해안 타일 위도 날아서 건널 수 있으나, 그 후에는 다른 지상 유닛처럼 승선해야 합니다. 이동할 때 지형 페널티를 무시합니다. 시야 범위 1 증가."
+     "Text": "산 위를 날아서 건널 수 있으나 산 위에서 턴을 끝내면 피해를 받습니다. 광학을 연구하기 전까지는 해안 타일 위도 날아서 건널 수 있으나, 그 후에는 다른 지상 유닛처럼 승선해야 합니다. 이동할 때 지형 페널티를 무시합니다."
     },
     {
      "Text": "산타클로스"
@@ -2941,7 +2941,7 @@
      "Plurality": "1"
     },
     {
-     "Text": "Przelatuje nad górami, ale odnosi obrażenia, jeśli zakończy turę na terenie górskim. Do czasu wynalezienia optyki przelatuje także nad polami wybrzeża, a potem musi się zaokrętować jak inne jednostki lądowe. Podczas ruchu ignoruje koszt terenu. +1 do zasięgu widzenia."
+     "Text": "Przelatuje nad górami, ale odnosi obrażenia, jeśli zakończy turę na terenie górskim. Do czasu wynalezienia optyki przelatuje także nad polami wybrzeża, a potem musi się zaokrętować jak inne jednostki lądowe. Podczas ruchu ignoruje koszt terenu."
     },
     {
      "Text": "Rovaniemi",
@@ -3249,7 +3249,7 @@
      "Plurality": "1"
     },
     {
-     "Text": "Перелетает через горы, но теряет ОЗ, если заканчивает ход на клетке с горами. До изучения оптики перелетает и через прибрежные воды, а затем приходится грузиться на борт, как и другим сухопутным юнитам. При передвижении по пересеченной местности не тратит дополнительные ОП. +1 к радиусу обзора."
+     "Text": "Перелетает через горы, но теряет ОЗ, если заканчивает ход на клетке с горами. До изучения оптики перелетает и через прибрежные воды, а затем приходится грузиться на борт, как и другим сухопутным юнитам. При передвижении по пересеченной местности не тратит дополнительные ОП."
     },
     {
      "Text": "Пока не появились фабрики, игрушки в тех областях Германии, которые ими славились, делали вручную, дома или в небольших мастерских. В деревнях Рудных гор целые семьи вырезали, вытачивали и расписывали деревянных зверей, кукол и солдатиков, особенно долгими зимами. Это было подспорьем при скудных доходах, а по мере упадка рудников этим ремеслом занималось все больше людей. Торговцы, многие из них из Нюрнберга, продавали их изделия на родине и за границей.[NEWLINE][NEWLINE]В деревнях Рудных гор игрушки делают и сейчас. Зайффен, где когда-то горняки добывали олово, сегодня известен деревянными игрушками и щелкунчиками."
@@ -3435,7 +3435,7 @@
      "Text": "反正大多數國家的邊境，我每年都要越過一次。不如把這件事正式定下來，對我們雙方都好？"
     },
     {
-     "Text": "可以飛越山嶽，但在山嶽上結束回合會受到傷害。研究光學之前還可以飛越近海，之後則須與其他地面單位一樣進行海運。移動時無視地形移動力消耗。視野+1。"
+     "Text": "可以飛越山嶽，但在山嶽上結束回合會受到傷害。研究光學之前還可以飛越近海，之後則須與其他地面單位一樣進行海運。移動時無視地形移動力消耗。"
     },
     {
      "Text": "呵、呵、呵！快請進，把靴子上的雪抖一抖。人們叫我聖誕老人，這裡是北極。您不必報上姓名，我已經記下來了。"
@@ -3625,7 +3625,7 @@
      "Text": "Fast Medieval Era Unit used to scout ahead and raid the enemy. Only the North Pole may build it. It flies over Mountains, but takes damage if ending its turn on one. It flies over Coast until Optics is researched, then embarks like other land units. This Unit ignores terrain costs when moving, has +1 Sight, and does not require the [ICON_RES_HORSE] Horses resource of the Knight it replaces."
     },
     {
-     "Text": "Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving. +1 Sight."
+     "Text": "Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving."
     },
     {
      "Text": "For once I am the one asking. Could you spare this, for Christmas?"
@@ -4223,7 +4223,7 @@
     {
      "Type": "PROMOTION_XMAS_REINDEER_FLIGHT",
      "Description": "«Reindeer Flight»",
-     "Help": "«Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving. +1 Sight.»",
+     "Help": "«Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving.»",
      "PortraitIndex": 0,
      "IconAtlas": "ATLAS_PROMOTION_XMAS_REINDEER_FLIGHT",
      "HotKeyPriority": 0,
@@ -4285,7 +4285,7 @@
      "AirSweepCombatModifier": 0,
      "ExtraAttacks": 0,
      "ExtraNavalMovement": 0,
-     "VisibilityChange": 1,
+     "VisibilityChange": 0,
      "MovesChange": 0,
      "MoveDiscountChange": 0,
      "RangeChange": 0,
@@ -4399,6 +4399,10 @@
     {
      "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
      "PromotionType": "PROMOTION_CITY_PENALTY"
+    },
+    {
+     "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",
+     "PromotionType": "PROMOTION_EXTRA_SIGHT_I"
     },
     {
      "UnitType": "UNIT_XMAS_REINDEER_SLEIGH",

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.2.1 (2026-12-25)
+
+- **The Reindeer Sleigh no longer crashes the game.** Its promotion let it fly and see further, and the game stops when a
+  unit starts with both in one promotion. A project made from the North Pole example before this version still has the old
+  promotion: clear its “Sight change (tiles)” and give the sleigh Extra Sight (1) as well.
+- **5CAM says so** when a unit of yours would start with such a promotion, and does not export it.
+- **A new unit with its own icon keeps the look of the unit it is based on**, as it was meant to. It was given a copy of that
+  look which the game was not told to load.
+
 ## 0.6.2 (2026-12-25)
 
 The first public version. Earlier versions were not public.

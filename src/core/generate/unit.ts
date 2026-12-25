@@ -67,7 +67,7 @@ export function generateUnit(ctx: Ctx, unit: UnitComponent): GeneratedTextFile[]
     overrides.UnitFlagIconOffset = 0;
   }
 
-  // The Caravan's, a Great Writer's, a late Worker's: ownArtDefineStatements copies the look only then.
+  // The Caravan's, a Great Writer's, a late Worker's: ownArtDefineStatements copies the look, only then.
   const look = String(unit.columns.UnitArtInfo ?? startingValue(ctx, unit, 'UnitArtInfo') ?? '');
   const lookHasIcon = DB_UNIT_ART_WITH_ICON.includes(look);
   const statements: string[] = [];
@@ -75,8 +75,8 @@ export function generateUnit(ctx: Ctx, unit: UnitComponent): GeneratedTextFile[]
   statements.push(
     ...cloneRowStatements({ table: 'Units', keyColumn: 'Type', sourceType: unit.row.new, overrides, bumpIdColumn: 'ID' })
   );
-  // Its icon in its art definitions too, when the base's carry one (G354).
-  if (unit.assets.icon) statements.push(...ownArtDefineStatements(unitType, atlasName(unitType), lookHasIcon ? undefined : look));
+  // Its icon in its art definitions too, when the base's carry one (G354); any other unit keeps the base's look by name.
+  if (unit.assets.icon && lookHasIcon) statements.push(...ownArtDefineStatements(unitType, atlasName(unitType)));
   statements.push('');
   // With "Start with no copied effects" on, only the AI and plumbing tables (sounds, AI roles, flavours) are copied.
   const { copied: unitChildTables, skipped: skippedChildTables } = copiedChildTables('unit', unit.row.noCopiedEffects);

@@ -126,7 +126,7 @@ function changeIcons(ctx: Ctx, tweak: TweakComponent): { sets: Record<string, Sq
       const atlas = own ? changeIconNames(ctx, tweak, icon).atlas : String(chosen);
       const art = `(SELECT UnitArtInfo FROM Units WHERE Type = ${sqlQuote(tweak.row.existing)})`;
       after.push(`-- Its art definitions with an icon of their own (a late-era look) show it too.`);
-      after.push(`UPDATE ArtDefine_UnitInfos SET IconAtlas = ${sqlQuote(atlas)}, PortraitIndex = ${own ? 0 : position} WHERE IconAtlas IS NOT NULL AND (Type = ${art} OR Type LIKE ${art} || '\\_%' ESCAPE '\\');`);
+      after.push(`UPDATE ArtDefine_UnitInfos SET IconAtlas = ${sqlQuote(atlas)}, PortraitIndex = ${own ? 0 : position} WHERE IconAtlas <> '' AND (Type = ${art} OR Type LIKE ${art} || '\\_%' ESCAPE '\\');`);
     }
     const sharedPlace = icon.sharesIndexWith;
     const shared = sharedPlace ? tweak.assets[sharedPlace] : undefined;

@@ -58,7 +58,7 @@ import { join } from 'node:path';
 import { buildMod } from '../../src/core/build';
 import { allChildTableSpecs } from '../../src/core/schema/childTables';
 import type { ModProject } from '../../src/core/types';
-import { exportTableRows, exportTables } from './civ5dbReal';
+import { EMPTY_TEXT, exportTableRows, exportTables } from './civ5dbReal';
 import { gameTextKeys } from '../../src/core/schema/gameTextKeys';
 
 /** The applier met XML it does not model: a test bug, never recorded as a game error. */
@@ -193,7 +193,7 @@ function loadExport(db: DatabaseSync, schemaName: 'main' | 'base', textTags: rea
     const { columns, defs } = exportSchema(name);
     db.exec(`CREATE TABLE ${schemaName}."${name}" (${defs.join(', ')});`);
     const insert = db.prepare(`INSERT INTO ${schemaName}."${name}" VALUES (${columns.map(() => '?').join(', ')})`);
-    for (const r of exportTableRows(name).slice(1)) insert.run(...columns.map((_, i) => (r[i] ?? '') === '' ? null : r[i]!));
+    for (const r of exportTableRows(name).slice(1)) insert.run(...columns.map((c, i) => ((r[i] ?? '') === '' ? (EMPTY_TEXT[name]?.includes(c) ? '' : null) : r[i]!)));
   }
   db.exec(`CREATE TABLE ${schemaName}."Language_en_US" (${languageDefs('Language_en_US')})`);
   const text = db.prepare(`INSERT OR IGNORE INTO ${schemaName}."Language_en_US" (Tag, Text) VALUES (?, ?)`);

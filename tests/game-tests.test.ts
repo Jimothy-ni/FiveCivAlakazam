@@ -642,9 +642,16 @@ describe('what the mod sets, told with the test that speaks of it', () => {
 
   it('what a mod is built around has a test of its own, only when the mod has it', () => {
     const pole = ids(example('north-pole'));
-    expect(pole).toEqual(expect.arrayContaining(['G632', 'G633', 'G634', 'G635', 'G636', 'G637', 'G638', 'G639', 'G641']));
+    expect(pole).toEqual(expect.arrayContaining(['G632', 'G633', 'G635', 'G636', 'G637', 'G638', 'G639', 'G641']));
     expect(chosen(example('north-pole'), 'G632')!.join()).toMatch(/falls by 0\.75 a turn .* comes back by 1\.5 /);
     expect(chosen(example('north-pole'), 'G636')).toEqual(['Yields from worked terrain: +1 Production (Tundra); +1 Production (Snow)']);
+    // The sleigh sees farther by the game's own promotion, not by one of the mod's.
+    expect(pole).not.toContain('G634');
+    const far = newPromotion('Far Eyes');
+    far.columns = { ...far.columns, VisibilityChange: 1 };
+    const eyes = newProject('Eyes', 'Test');
+    eyes.components.push(far);
+    expect(ids(eyes)).toContain('G634');
     // Nothing of its ability is left for the test of the other effects.
     expect(pole).not.toContain('G642');
     const plain = newProject('Plain', 'Test');

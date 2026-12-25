@@ -338,7 +338,7 @@ export function Welcome({ notice, onCreated, startupError }: { startupError?: st
       </p>
       <div className="fc-welcome-foot">
         <ThemeChoice />
-        <p className="fc-note">Version {APP_VERSION}</p>
+        <p className="fc-note">Version {APP_VERSION.replace('-', '.')}</p>
       </div>
       <details className="rj-disclosure">
         <summary id="inspect-mod">Look inside a mod you downloaded</summary>

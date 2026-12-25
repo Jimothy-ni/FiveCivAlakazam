@@ -1780,6 +1780,9 @@
           "added": [
             {
               "PromotionType": "PROMOTION_XMAS_REINDEER_FLIGHT"
+            },
+            {
+              "PromotionType": "PROMOTION_EXTRA_SIGHT_I"
             }
           ]
         }
@@ -1996,13 +1999,12 @@
       "columns": {
         "CannotBeChosen": true,
         "IgnoreTerrainCost": true,
-        "VisibilityChange": 1,
         "HoveringUnit": true,
         "CanMoveImpassable": true,
         "LostWithUpgrade": true
       },
       "texts": {
-        "Help": "Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving. +1 Sight."
+        "Help": "Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving."
       },
       "assets": {
         "icon": "flying-icon"
@@ -2034,17 +2036,17 @@
         },
         {
           "key": "TXT_KEY_PROMOTION_{ITEM}_HELP",
-          "of": "Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving. +1 Sight.",
+          "of": "Flies over Mountains, but takes damage if ending its turn on one. Flies over Coast until Optics is researched, then embarks like other land units. Ignores terrain costs when moving.",
           "words": {
-            "fr_FR": "Survole les montagnes, mais reçoit des dégâts si l'unité termine son tour sur une case de ce type. Survole les cases côtières jusqu'à la découverte de l'optique, puis embarque comme les autres unités terrestres. Ignore le coût des terrains lors des déplacements. Champ de vision +1.",
-            "de_DE": "Fliegt über Berge, erleidet jedoch Schaden, wenn die Einheit die Runde auf einem Berg beendet. Fliegt bis zur Erforschung der Optik auch über Küsten-Geländefelder und muss danach wie andere Landeinheiten wassern. Ignoriert die Geländekosten bei der Fortbewegung. +1 Sichtweite.",
-            "es_ES": "Sobrevuela Montañas, pero recibe daño si termina el turno en una. Sobrevuela casillas de Costa hasta que se investiga la Óptica; después se embarca como las demás unidades terrestres. Ignora los costes por terreno al moverse. +1 al Alcance de la visibilidad.",
-            "it_IT": "Sorvola le montagne, ma subisce danno se termina il movimento su una di esse. Sorvola le caselle di Costa fino alla scoperta dell'Ottica, poi si imbarca come le altre unità terrestri. Ignora i costi del terreno durante il movimento. +1 al raggio visivo.",
-            "pl_PL": "Przelatuje nad górami, ale odnosi obrażenia, jeśli zakończy turę na terenie górskim. Do czasu wynalezienia optyki przelatuje także nad polami wybrzeża, a potem musi się zaokrętować jak inne jednostki lądowe. Podczas ruchu ignoruje koszt terenu. +1 do zasięgu widzenia.",
-            "ru_RU": "Перелетает через горы, но теряет ОЗ, если заканчивает ход на клетке с горами. До изучения оптики перелетает и через прибрежные воды, а затем приходится грузиться на борт, как и другим сухопутным юнитам. При передвижении по пересеченной местности не тратит дополнительные ОП. +1 к радиусу обзора.",
-            "ja_JP": "山岳の上を飛べるが、山岳でターンを終了するとダメージを受ける。「光学」を研究するまでは近海の上も飛べるが、研究後は他の陸上ユニットと同じく出航が必要になる。移動時に地形コストを無視する。視界+1。",
-            "ko_KR": "산 위를 날아서 건널 수 있으나 산 위에서 턴을 끝내면 피해를 받습니다. 광학을 연구하기 전까지는 해안 타일 위도 날아서 건널 수 있으나, 그 후에는 다른 지상 유닛처럼 승선해야 합니다. 이동할 때 지형 페널티를 무시합니다. 시야 범위 1 증가.",
-            "zh_Hant_HK": "可以飛越山嶽，但在山嶽上結束回合會受到傷害。研究光學之前還可以飛越近海，之後則須與其他地面單位一樣進行海運。移動時無視地形移動力消耗。視野+1。"
+            "fr_FR": "Survole les montagnes, mais reçoit des dégâts si l'unité termine son tour sur une case de ce type. Survole les cases côtières jusqu'à la découverte de l'optique, puis embarque comme les autres unités terrestres. Ignore le coût des terrains lors des déplacements.",
+            "de_DE": "Fliegt über Berge, erleidet jedoch Schaden, wenn die Einheit die Runde auf einem Berg beendet. Fliegt bis zur Erforschung der Optik auch über Küsten-Geländefelder und muss danach wie andere Landeinheiten wassern. Ignoriert die Geländekosten bei der Fortbewegung.",
+            "es_ES": "Sobrevuela Montañas, pero recibe daño si termina el turno en una. Sobrevuela casillas de Costa hasta que se investiga la Óptica; después se embarca como las demás unidades terrestres. Ignora los costes por terreno al moverse.",
+            "it_IT": "Sorvola le montagne, ma subisce danno se termina il movimento su una di esse. Sorvola le caselle di Costa fino alla scoperta dell'Ottica, poi si imbarca come le altre unità terrestri. Ignora i costi del terreno durante il movimento.",
+            "pl_PL": "Przelatuje nad górami, ale odnosi obrażenia, jeśli zakończy turę na terenie górskim. Do czasu wynalezienia optyki przelatuje także nad polami wybrzeża, a potem musi się zaokrętować jak inne jednostki lądowe. Podczas ruchu ignoruje koszt terenu.",
+            "ru_RU": "Перелетает через горы, но теряет ОЗ, если заканчивает ход на клетке с горами. До изучения оптики перелетает и через прибрежные воды, а затем приходится грузиться на борт, как и другим сухопутным юнитам. При передвижении по пересеченной местности не тратит дополнительные ОП.",
+            "ja_JP": "山岳の上を飛べるが、山岳でターンを終了するとダメージを受ける。「光学」を研究するまでは近海の上も飛べるが、研究後は他の陸上ユニットと同じく出航が必要になる。移動時に地形コストを無視する。",
+            "ko_KR": "산 위를 날아서 건널 수 있으나 산 위에서 턴을 끝내면 피해를 받습니다. 광학을 연구하기 전까지는 해안 타일 위도 날아서 건널 수 있으나, 그 후에는 다른 지상 유닛처럼 승선해야 합니다. 이동할 때 지형 페널티를 무시합니다.",
+            "zh_Hant_HK": "可以飛越山嶽，但在山嶽上結束回合會受到傷害。研究光學之前還可以飛越近海，之後則須與其他地面單位一樣進行海運。移動時無視地形移動力消耗。"
           }
         }
       ],

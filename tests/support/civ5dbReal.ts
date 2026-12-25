@@ -53,6 +53,17 @@ export function exportTables(pattern: RegExp): string[] {
     .filter((t) => pattern.test(t));
 }
 
+/**
+ * Columns whose empty cells are empty text in the game's own database, where every other empty cell is NULL (read from
+ * the database the game keeps: cache/Civ5DebugDatabase.db). `IS NULL` does not find them there.
+ */
+export const EMPTY_TEXT: Readonly<Record<string, readonly string[]>> = {
+  ArtDefine_UnitInfos: ['Formation', 'UnitFlagAtlas', 'IconAtlas'],
+  ArtDefine_UnitMemberInfos: ['Domain', 'MaterialTypeTag', 'MaterialTypeSoundOverrideTag'],
+  ArtDefine_UnitMemberCombats: ['DisableActions', 'RushAttackFormation'],
+  ArtDefine_UnitMemberCombatWeapons: ['ID', 'HitEffect', 'WeaponTypeTag', 'WeaponTypeSoundOverrideTag'],
+};
+
 /** A fresh database holding every export table whose name matches `pattern`. */
 export function realDb(pattern: RegExp): DatabaseSync {
   const db = new DatabaseSync(':memory:');
@@ -65,9 +76,9 @@ export function realDb(pattern: RegExp): DatabaseSync {
     db.exec('BEGIN');
     for (const r of rows) {
       insert.run(
-        ...head!.map((_, i) => {
+        ...head!.map((h, i) => {
           const v = r[i] ?? '';
-          if (v === '') return null;
+          if (v === '') return EMPTY_TEXT[name]?.includes(h) ? '' : null;
           return /^-?\d+$/.test(v) ? Number(v) : v;
         })
       );

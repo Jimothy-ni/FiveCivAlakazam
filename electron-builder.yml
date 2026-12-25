@@ -29,8 +29,9 @@ extraResources:
   - LICENSE
   - THIRD-PARTY-NOTICES.txt
 
-# Keep the app version display friendly across platforms.
-artifactName: ${productName}-${version}-${os}-${arch}.${ext}
+# package.json can hold three numbers only (0.6.2-1): people see the four (tests/release-config.test.ts keeps them the same).
+buildVersion: 0.6.2.1
+artifactName: ${productName}-0.6.2.1-${os}-${arch}.${ext}
 
 win:
   target:
@@ -45,10 +46,10 @@ nsis:
   perMachine: false
   # elevate.exe serves electron-updater, which 5CAM does not have; the setup asks for rights through its UAC plug-in.
   packElevateHelper: false
-  artifactName: ${productName}-${version}-${os}-${arch}-setup.${ext}
+  artifactName: ${productName}-0.6.2.1-${os}-${arch}-setup.${ext}
 
 portable:
-  artifactName: ${productName}-${version}-${os}-${arch}-portable.${ext}
+  artifactName: ${productName}-0.6.2.1-${os}-${arch}-portable.${ext}
 
 linux:
   # The folder of sizes in build/: the small ones are drawings of their own.

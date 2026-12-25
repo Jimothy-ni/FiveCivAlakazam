@@ -19,6 +19,13 @@ describe('the packages', () => {
     expect(pkg.main).toMatch(/^out\//);
     expect(pkg.version).toMatch(/^\d+\.\d+\.\d+/);
   });
+  it('carry the version the start page shows, in the file names and in Windows', () => {
+    const shown = pkg.version.replace('-', '.');
+    expect(/^buildVersion: (.*)$/m.exec(builder)![1]).toBe(shown);
+    const names = [...builder.matchAll(/artifactName: (.*)/g)].map((m) => m[1]!);
+    expect(names).toHaveLength(3);
+    for (const name of names) expect(name.startsWith(`\${productName}-${shown}-`), name).toBe(true);
+  });
   it('leave out elevate.exe: nothing in 5CAM or its setup runs it', () => {
     expect(/^nsis:\n((?: {2}.*\n)+)/m.exec(builder)![1]).toMatch(/^ {2}packElevateHelper: false$/m);
     expect(pkg.dependencies).not.toHaveProperty('electron-updater');
@@ -27,7 +34,7 @@ describe('the packages', () => {
     const names = [...builder.matchAll(/^\s+artifactName: (.+)$/gm)].map((m) => m[1]);
     expect(names).toHaveLength(2);
     expect(new Set(names).size).toBe(2);
-    for (const name of names) expect(name).toContain('${version}');
+    for (const name of names) expect(name).toContain('${os}-${arch}');
   });
 });
 

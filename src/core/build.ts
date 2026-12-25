@@ -336,6 +336,11 @@ export function buildMod(project: ModProject, readAsset: AssetReader, options: B
       reload.add(frozen.components.find(c => c.id === file.target)?.area === 'unit' ? 'Unit' : 'Landmark');
     }
   }
+  // Rows that add or change a unit's art definitions need the units read again: a unit whose definitions the game has not
+  // read stops it when it is placed.
+  const written = files.filter((f) => f.updateDatabase && typeof f.content === 'string').map((f) => f.content as string);
+  if (written.some((sql) => /(?:INTO|UPDATE) ArtDefine_Unit/.test(sql))) reload.add('Unit');
+  if (written.some((sql) => /(?:INTO|UPDATE) ArtDefine_StrategicView/.test(sql))) reload.add('StrategicView');
   // Rows that give the game's own sounds another name, with no recording imported, need the sounds read again too.
   if (generated.files.some((f) => f.updateDatabase && /INTO Audio_2DSounds/.test(f.content))) reload.add('audio');
   const entries: ModinfoFileEntry[] = files.map((f) => ({

@@ -72,7 +72,7 @@ export const polish: ExampleWords = {
     sleighArticle:
       'Saamowie z północnej Europy, Nieńcy z Syberii i inne ludy dalekiej Północy hodują renifery od wielu stuleci i od dawna zaprzęgają je do sań. Zwierzęta te dobrze nadają się do takiej pracy. Szerokie kopyta rozkładają ich ciężar na śniegu, żywią się porostami, które spod niego wygrzebują, a samice, co rzadkie wśród jeleniowatych, mają poroże tak samo jak samce.[NEWLINE][NEWLINE]Na północy Syberii znaleziono liczące około dwóch tysięcy lat przedmioty, które wyglądają na części uprzęży. Nienieccy pasterze rozpoznali w nich sprzęt do uczenia młodych reniferów ciągnięcia sań. Nienieckie rodziny do dziś wędrują ze swoimi stadami, a niektóre pokonują nawet tysiąc kilometrów w ciągu roku.',
     flight: { words: 'Lot reniferów', gender: 'masculine' },
-    flightHelp: 'Przelatuje nad górami, ale odnosi obrażenia, jeśli zakończy turę na terenie górskim. Do czasu wynalezienia optyki przelatuje także nad polami wybrzeża, a potem musi się zaokrętować jak inne jednostki lądowe. Podczas ruchu ignoruje koszt terenu. +1 do zasięgu widzenia.',
+    flightHelp: 'Przelatuje nad górami, ale odnosi obrażenia, jeśli zakończy turę na terenie górskim. Do czasu wynalezienia optyki przelatuje także nad polami wybrzeża, a potem musi się zaokrętować jak inne jednostki lądowe. Podczas ruchu ignoruje koszt terenu.',
     workshop: { words: 'Warsztat zabawek|Warsztatu zabawek|Warsztatowi zabawek|Warsztat zabawek', gender: 'masculine' },
     workshopHelp:
       '+1 do [ICON_PRODUCTION] produkcji z każdego eksploatowanego pola tundry i śniegu. Pozwala na przenoszenie [ICON_PRODUCTION] produkcji z tego miasta wzdłuż szlaków handlowych wewnątrz twojej cywilizacji.',

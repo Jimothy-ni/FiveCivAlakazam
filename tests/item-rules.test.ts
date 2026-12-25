@@ -286,6 +286,21 @@ const CASES: Record<string, { new: Case | NoNew; change: Case | NoNew }> = {
     // The Shock II promotion is given by nothing in the game (only Shock III needs it first).
     change: { make: () => ({ item: change('promotion', 'PROMOTION_SHOCK_2', (t) => (t.columns = { CannotBeChosen: 1 })) }), says: /nothing in the game or this mod gives it/, field: 'CannotBeChosen', severity: 'warning' },
   },
+  'promotion.hoversAndSees': {
+    new: {
+      make: () => {
+        const fly = { ...newPromotion('Fly'), row: { new: 'PROMOTION_SHOCK_1' }, columns: { HoveringUnit: 1, VisibilityChange: 1 } };
+        const kite = newUnit('Kite');
+        kite.lists = { Unit_FreePromotions: { added: [{ PromotionType: own(fly) }] } };
+        return { item: fly, others: [kite] };
+      },
+      says: /“Kite” starts with it\. The game crashes/,
+      field: 'VisibilityChange',
+      severity: 'error',
+    },
+    // The Helicopter Gunship starts with it.
+    change: { make: () => ({ item: change('promotion', 'PROMOTION_HOVERING_UNIT', (t) => (t.columns = { VisibilityChange: 1 })) }), says: /units of the game start with it/, field: 'VisibilityChange', severity: 'error' },
+  },
   'policy.requirements': {
     new: {
       make: () => {
